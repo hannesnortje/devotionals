@@ -9,9 +9,9 @@ ref: "15:1-15:8"
 
 ### Historiese, Kulturele en Literêre Konteks
 
-'n Nuwe teken verskyn in die hemel, *"groot en wonderlik: sewe engele met sewe plae, die laastes, want met hulle is die woede van God voltooi."* Ná die Lam op die berg Sion en die oes van die aarde sou 'n mens verwag dat die volgende toneel die plae self is. Maar voordat een enkele bak uitgestort word, hoor ons eers 'n lied.
+'n Nuwe teken verskyn in die hemel, *"groot en wonderlik: sewe engele met sewe plae, die laastes, want met hulle is die woede van God voltooi."* Ná die Lam op die berg Sion en die oes van die aarde sou 'n mens verwag dat die volgende toneel die plae self is. Maar voordat een enkele bak uitgestort word, hoor ons eers 'n lied. "Plae" is die woord van Egipte. Voordat Israel uitgetrek het, het God tien plae oor Farao se land gebring, en die bakke wat môre uitgestort word, sal dit eggo: swere, water wat bloed word, duisternis, paddas en hael (Eksodus 7–10). Hierdie keer is die verdrukker nie Farao nie, maar die dier.
 
-Johannes sien *"iets soos 'n see van glas ... met vuur gemeng"*. Ons het hierdie see al voor die troon gesien, *"soos kristal"* (4:6). Nou gloei dit van vuur. En langs die see staan *"dié wat die dier en sy beeld en die getal van sy naam oorwin"*, met liere in hulle hande. Elke leser wat die Ou Testament geken het, sou die prentjie herken: Israel aan die oewer van die Rietsee, die water agter hulle wat Farao se leër bedek het, en Moses en Mirjam wat sing: Ek sing vir die HERE, want hoog, hoog het Hy Hom verhef; perd en ruiter het Hy in die see gegooi (Eksodus 15:1, 21). In die Bybel is die see dikwels die beeld van chaos en bedreiging – uit die see het die dier opgekom (13:1). Maar hierdie see lê stil voor die troon, en God se volk staan veilig aan die oorkant daarvan.
+Johannes sien *"iets soos 'n see van glas ... met vuur gemeng"*. Ons het hierdie see al voor die troon gesien, *"soos kristal"* (4:6). Nou gloei dit van vuur. En langs die see staan *"dié wat die dier en sy beeld en die getal van sy naam oorwin"*, met liere in hulle hande. Elke leser wat die Ou Testament geken het, sou die prentjie herken: Israel aan die oewer van die Rietsee, die water agter hulle wat Farao se leër bedek het, en Moses en Mirjam wat sing: Ek sing vir die HERE, want hoog, hoog het Hy Hom verhef; perd en ruiter het Hy in die see gegooi (Eksodus 15:1, 21). Moses se lied sê self dat die see gestol het: die watervloede het in die hart van die see styf geword (Eksodus 15:8) – soos glas. En die vuur in die see herinner aan die vuurkolom wat Israel deur die nag gelei het (Eksodus 13:21). In die Bybel is die see dikwels die beeld van chaos en bedreiging – uit die see het die dier opgekom (13:1). Maar hierdie see lê stil voor die troon, en God se volk staan veilig aan die oorkant daarvan.
 
 Dink aan die eerste lesers. Vir hulle was die dier nie 'n abstrakte idee nie. Dit was die mag wat eis dat almal sy beeld eer, die druk op die markplein, die prys wat sommige van hulle broers en susters al vir hulle getuienis betaal het. Tog sien Johannes juis hulle – nie die keisers nie – aan die oewer staan en sing. Hulle het die dier oorwin op die manier van die Lam: deur nie te buig nie, selfs as dit hulle lewe gekos het (12:11).
 
@@ -38,6 +38,8 @@ Dan, in vers 5, gaan *"die tempel van die tent van die getuienis in die hemel"* 
 
 Die eerste lesers het hierdie lied gehoor terwyl hulle self nog midde-in die see was: die druk van die markplein was nie verby nie, en sommige broers en susters was reeds dood. Tog laat Johannes hulle nou al die lied van die oorkant hoor. Dit geld ook vir ons. Daar is tye wanneer dit maklik is om te sing, en tye wanneer jy die woorde skaars oor jou lippe kry. Miskien staan jy nog nie aan die oewer nie, maar midde-in die see: 'n diagnose wat nie verander nie, 'n huwelik wat swaar gaan, 'n werkplek waar getrouheid jou iets kos. Openbaring 15 vra nie dat jy maak asof alles reg is nie; dit wys jou waar die verhaal eindig: by 'n volk wat langs die see staan en sing.
 
+Openbaring 15 sê vir ons waar ons is: op 'n uittog. Ons is deur Christus uit Egipte gelei – uit die slawerny van die sonde en uit die greep van die dier. Ons het, soos Paulus sê, deur die see gegaan (1 Korintiërs 10:1–2): in Christus se dood en opstanding, en in ons doop. Nou is ons in die woestyn, soos die vrou in 12:6 en 14, op arendsvlerke gedra en deur God gevoed. Die land van die belofte lê nog voor ons: die nuwe hemel en die nuwe aarde. En tog sing ons nou al die lied van die oorkant, want die Lam het die see reeds vir ons oopgemaak.
+
 Daarom is die lied van die kerk nie net 'n uitdrukking van hoe ons voel nie. Dit is 'n daad van geloof. Wanneer 'n klein gemeente op 'n gewone Sondag sing, oefen sy al die lied van die oewer in. Elke keer as ons sing *"regverdig en waaragtig is u weë"*, sê ons iets wat ons nog nie altyd kan sien nie, maar wat God reeds weet.
 
 Let ook op wie die oorwinnaars is. Nie die suksesvolles of die invloedrykes nie, maar gewone gelowiges wat geweier het om voor die dier se beeld te buig. Vandag lyk daardie buiging dalk anders: om met oneerlikheid saam te speel by die werk, of om te aanbid wat almal aanbid – sukses, sekuriteit, aansien. Elke keer as jy nee sê en by die Lam bly, oorwin jy op sy manier, al voel dit glad nie soos 'n oorwinning nie. En omdat die lied nie oor hulleself gaan nie, lig dit ook ons oë op na Hom wie se werke *"groot en wonderlik"* is. Dit maak ons probleme nie kleiner nie, maar dit plaas hulle in groter hande.
@@ -50,6 +52,7 @@ Begin elke oggend hierdie week met die lied van Openbaring 15:3–4 – sing dit
 - Watter "beeld van die dier" vra tans dat jy moet buig – by die werk, in jou vriendekring, in jou eie hart (v. 2)?
 - Hoeveel van jou gebede gaan oor God self – sy werke, sy weë, sy naam – en hoeveel net oor jouself (v. 3–4)?
 - Glo jy dat al die nasies sal kom en aanbid (v. 4)? Vir watter mens of volk wat ver van God af lyk, wil jy begin bid?
+- Waar op die uittog voel jy is jy nou – nog in Egipte, by die see, of in die woestyn? Wat beteken dit vir jou dat die beloofde land seker is?
 
 ## Gebed
 
@@ -57,4 +60,4 @@ Begin elke oggend hierdie week met die lied van Openbaring 15:3–4 – sing dit
 
 *Vergewe my dat ek so dikwels net sing wanneer dit goed gaan, en stil word wanneer die water hoog is. Vergewe my vir die kere wat ek voor die beelde van hierdie wêreld gebuig het omdat dit makliker was as om getrou te bly.*
 
-*Leer my om nou al die lied van die oewer te sing. Hou my by die Lam, en laat my eendag saam met mense uit al die nasies voor U staan en U vir ewig aanbid. Amen.*
+*Leer my om nou al die lied van die oewer te sing. Hou my by die Lam, lei my deur die woestyn tot by die land van u belofte, en laat my eendag saam met mense uit al die nasies voor U staan en U vir ewig aanbid. Amen.*
