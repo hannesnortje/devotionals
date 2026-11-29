@@ -36,9 +36,9 @@ Dan, in vers 5, gaan *"die tempel van die tent van die getuienis in die hemel"* 
 
 ## Praktiese Toepassing
 
-Die eerste lesers het hierdie lied gehoor terwyl hulle self nog midde-in die see was: die druk van die markplein was nie verby nie, en sommige broers en susters was reeds dood. Tog laat Johannes hulle nou al die lied van die oorkant hoor. Dit geld ook vir ons. Daar is tye wanneer dit maklik is om te sing, en tye wanneer jy die woorde skaars oor jou lippe kry. Miskien staan jy nog nie aan die oewer nie, maar midde-in die see: 'n diagnose wat nie verander nie, 'n huwelik wat swaar gaan, 'n werkplek waar getrouheid jou iets kos. Openbaring 15 vra nie dat jy maak asof alles reg is nie; dit wys jou waar die verhaal eindig: by 'n volk wat langs die see staan en sing.
+Die eerste lesers het hierdie lied gehoor terwyl hulle self nog in die woestyn was: die druk van die markplein was nie verby nie, en sommige broers en susters was reeds dood. Tog laat Johannes hulle nou al die lied van die oorkant hoor. Dit geld ook vir ons. Daar is tye wanneer dit maklik is om te sing, en tye wanneer jy die woorde skaars oor jou lippe kry. Die woestyn kan lank en droog wees: 'n diagnose wat nie verander nie, 'n huwelik wat swaar gaan, 'n werkplek waar getrouheid jou iets kos. Openbaring 15 vra nie dat jy maak asof alles reg is nie; dit herinner jou dat die see reeds agter jou lê, en dit wys jou waar die verhaal eindig: by 'n volk wat langs die see staan en sing.
 
-Openbaring 15 sê vir ons waar ons is: op 'n uittog. Ons is deur Christus uit Egipte gelei – uit die slawerny van die sonde en uit die greep van die dier. Ons het, soos Paulus sê, deur die see gegaan (1 Korintiërs 10:1–2): in Christus se dood en opstanding, en in ons doop. Nou is ons in die woestyn, soos die vrou in 12:6 en 14, op arendsvlerke gedra en deur God gevoed. Die land van die belofte lê nog voor ons: die nuwe hemel en die nuwe aarde. En tog sing ons nou al die lied van die oorkant, want die Lam het die see reeds vir ons oopgemaak.
+Openbaring 15 sê vir ons waar ons is: op 'n uittog. Ons is deur Christus uit Egipte gelei – uit die slawerny van die sonde en uit die greep van die dier. Ons het, soos Paulus sê, deur die see gegaan (1 Korintiërs 10:1–2): in Christus se dood en opstanding, en in ons doop. Wie wedergebore is, staan reeds aan die oewer: Farao se leër lê in die see, en die slawerny is verby. Nou is ons in die woestyn, soos die vrou in 12:6 en 14, op arendsvlerke gedra en deur God gevoed. Die land van die belofte lê nog voor ons: die nuwe hemel en die nuwe aarde. En tog sing ons nou al die lied van die oorkant, want die Lam het die see reeds vir ons oopgemaak.
 
 Daarom is die lied van die kerk nie net 'n uitdrukking van hoe ons voel nie. Dit is 'n daad van geloof. Wanneer 'n klein gemeente op 'n gewone Sondag sing, oefen sy al die lied van die oewer in. Elke keer as ons sing *"regverdig en waaragtig is u weë"*, sê ons iets wat ons nog nie altyd kan sien nie, maar wat God reeds weet.
 
@@ -48,7 +48,7 @@ Begin elke oggend hierdie week met die lied van Openbaring 15:3–4 – sing dit
 
 ### Vrae vir Selfondersoek
 
-- Waar staan jy tans: nog in die see, of al aan die oewer? Wat sou dit beteken om nou al die lied van vers 3 te sing?
+- Die see lê agter jou, maar die woestyn nog voor jou. Kan jy nou al die lied van vers 3 sing – en wat maak dit vir jou moeilik?
 - Watter "beeld van die dier" vra tans dat jy moet buig – by die werk, in jou vriendekring, in jou eie hart (v. 2)?
 - Hoeveel van jou gebede gaan oor God self – sy werke, sy weë, sy naam – en hoeveel net oor jouself (v. 3–4)?
 - Glo jy dat al die nasies sal kom en aanbid (v. 4)? Vir watter mens of volk wat ver van God af lyk, wil jy begin bid?
@@ -58,6 +58,6 @@ Begin elke oggend hierdie week met die lied van Openbaring 15:3–4 – sing dit
 
 *Here God, die Almagtige, Koning van die eeue: groot en wonderlik is u werke, regverdig en waaragtig is u weë. U het u volk deur die see gelei, en deur die bloed van die Lam het U ons uit die mag van sonde en dood uitgebring. U alleen is heilig.*
 
-*Vergewe my dat ek so dikwels net sing wanneer dit goed gaan, en stil word wanneer die water hoog is. Vergewe my vir die kere wat ek voor die beelde van hierdie wêreld gebuig het omdat dit makliker was as om getrou te bly.*
+*Vergewe my dat ek so dikwels net sing wanneer dit goed gaan, en stil word wanneer die woestyn lank en droog is. Vergewe my vir die kere wat ek voor die beelde van hierdie wêreld gebuig het omdat dit makliker was as om getrou te bly.*
 
 *Leer my om nou al die lied van die oewer te sing. Hou my by die Lam, lei my deur die woestyn tot by die land van u belofte, en laat my eendag saam met mense uit al die nasies voor U staan en U vir ewig aanbid. Amen.*

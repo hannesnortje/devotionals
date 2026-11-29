@@ -36,9 +36,9 @@ Then, in verse 5, "the temple of the tent of witness in heaven was opened". This
 
 ## Living It Out
 
-The first readers heard this song while they themselves were still in the middle of the sea: the pressure of the marketplace was not over, and some brothers and sisters were already dead. Yet John lets them hear the song from the far shore already now. That holds for us too. There are times when singing comes easily, and times when you can hardly get the words out. Perhaps you are not yet standing on the shore but in the middle of the sea: a diagnosis that does not change, a marriage that has become hard, a workplace where faithfulness costs you something. Revelation 15 does not ask you to pretend that all is well; it shows you where the story ends: with a people standing beside the sea and singing.
+The first readers heard this song while they themselves were still in the wilderness: the pressure of the marketplace was not over, and some brothers and sisters were already dead. Yet John lets them hear the song from the far shore already now. That holds for us too. There are times when it is easy to sing, and times when the words hardly pass your lips. The wilderness can be long and dry: a diagnosis that does not change, a marriage that has become hard, a workplace where faithfulness costs you something. Revelation 15 does not ask you to pretend that everything is fine; it reminds you that the sea already lies behind you, and it shows you where the story ends: with a people standing beside the sea and singing.
 
-Revelation 15 tells us where we are: on an exodus. Christ has led us out of Egypt – out of slavery to sin and out of the grip of the beast. We have, as Paul says, passed through the sea (1 Corinthians 10:1–2): in Christ's death and resurrection, and in our baptism. Now we are in the wilderness, like the woman in 12:6 and 14, carried on eagles' wings and fed by God. The land of promise still lies ahead of us: the new heaven and the new earth. And yet we already sing the song from the far shore, for the Lamb has already opened the sea for us.
+Revelation 15 tells us where we are: on an exodus. Christ has led us out of Egypt – out of slavery to sin and out of the grip of the beast. We have, as Paul says, passed through the sea (1 Corinthians 10:1–2): in Christ's death and resurrection, and in our baptism. Whoever is born again already stands on the shore: Pharaoh's army lies in the sea, and the slavery is over. Now we are in the wilderness, like the woman in 12:6 and 14, carried on eagles' wings and fed by God. The land of promise still lies ahead of us: the new heaven and the new earth. And yet we already sing the song from the far shore, for the Lamb has already opened the sea for us.
 
 That is why the church's song is not merely an expression of how we feel. It is an act of faith. When a small congregation sings on an ordinary Sunday, it is already rehearsing the song of the shore. Every time we sing "just and true are your ways", we say something we cannot always see yet, but which God already knows.
 
@@ -48,7 +48,7 @@ Begin every morning this week with the song of Revelation 15:3–4 – sing it, 
 
 ### Questions for Personal Reflection
 
-- Where are you standing at the moment: still in the sea, or already on the shore? What would it mean to sing the song of verse 3 now already?
+- The sea lies behind you, but the wilderness still ahead. Can you sing the song of verse 3 now already – and what makes it hard for you?
 - Which "image of the beast" is currently asking you to bow – at work, among your friends, in your own heart (v. 2)?
 - How many of your prayers are about God himself – his works, his ways, his name – and how many only about you (vv. 3–4)?
 - Do you believe that all the nations will come and worship (v. 4)? For which person or people who seem far from God do you want to start praying?
@@ -58,6 +58,6 @@ Begin every morning this week with the song of Revelation 15:3–4 – sing it, 
 
 *Lord God, the Almighty, King of the ages: great and wonderful are your works, just and true are your ways. You led your people through the sea, and through the blood of the Lamb you have brought us out from the power of sin and death. You alone are holy.*
 
-*Forgive me for so often singing only when things go well, and falling silent when the water is high. Forgive me for the times I have bowed before the images of this world because it was easier than staying faithful.*
+*Forgive me for so often singing only when things go well, and falling silent when the wilderness is long and dry. Forgive me for the times I have bowed before the images of this world because it was easier than staying faithful.*
 
 *Teach me to sing the song of the shore now already. Keep me with the Lamb, lead me through the wilderness to the land of your promise, and let me one day stand before you with people from all the nations and worship you for ever. Amen.*
