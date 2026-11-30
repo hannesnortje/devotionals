@@ -11,6 +11,8 @@ ref: "11:8-11:22"
 
 Gestern hat der Verfasser in den ersten sieben Versen von Kapitel 11 gezeigt, wie die frühen Helden vor der Sintflut (Abel, Henoch und Noah) durch Glauben mit Gott lebten. Jetzt kommt er zu den Erzvätern Israels: **Abraham, Sara, Isaak, Jakob und Josef** (1. Mose 12 bis 50). Abraham wird in diesem Kapitel mehr Raum gegeben als jeder anderen Person, denn für die Judenchristen war Abraham das Urbild dafür, wie ein Mensch im Glauben auf Gottes Ruf antwortet.
 
+Die ersten Christen haben diese Worte auf sich selbst bezogen. Petrus schreibt an die Gemeinden in Kleinasien und nennt sie mit genau denselben Worten „Fremdlinge und Beisassen“ (1. Petrus 2,11). Und im zweiten Jahrhundert beschreibt der *Brief an Diognet* die Christen so: Sie wohnen in ihren eigenen Ländern, aber wie Beisassen; jedes fremde Land ist ihnen Heimat und jede Heimat ein fremdes Land.
+
 Was macht den Glauben der Erzväter so besonders? Ihr ganzes Leben war von **Pilgerschaft und Ausrichtung auf die Zukunft** geprägt. Sie ließen ihr sicheres, sesshaftes Leben hinter sich und wohnten jahrzehntelang in Zelten – nicht weil sie gern umherzogen, sondern weil ihre geistlichen Augen auf eine ewige Stadt gerichtet waren, die Gott selbst entworfen hat. Selbst auf dem Sterbebett blickten diese Männer und Frauen nicht mit Bedauern zurück, sondern mit unerschütterlicher Gewissheit nach vorn auf Gottes Zukunft.
 
 ### Einsichten aus dem Griechischen
@@ -34,12 +36,14 @@ Graben wir in den Reichtum der griechischen Begriffe und in die theologischen Fu
 
 1. **Glaube gehorcht ohne die ganze Landkarte.** Abraham zog aus, ohne zu wissen, wohin er kommen würde, mit nichts als Gottes Stimme als Kompass.
 2. **Glaube traut Gott das menschlich Unmögliche zu.** Der Blick wandert von unseren eigenen erstorbenen Möglichkeiten zur Treue dessen, der verheißen hat.
-3. **Gläubige sind Pilger auf dem Weg zu einer besseren Heimat.** Ihr wahres Zuhause ist die Stadt mit den Fundamenten, deren Planer und Erbauer Gott ist – und darum schämt sich Gott nicht, ihr Gott genannt zu werden.
+3. **Gläubige sind Pilger auf dem Weg zu einer besseren Heimat.** Ihr wahres Zuhause ist die Stadt mit den Fundamenten, deren Planer und Erbauer Gott ist – und darum schämt sich Gott nicht, ihr Gott genannt zu werden. Paulus sagt es so: Unser Bürgerrecht (*politeuma*) ist im Himmel (Philipper 3,20). Philippi war eine römische Kolonie: Die Einwohner lebten weit weg von Rom, waren aber Bürger Roms, mit Roms Gesetzen und Roms Hoffnung. So sind wir: Wir wohnen hier, aber unser Pass kommt von anderswo. Und diese himmlische Heimat ist keine Flucht aus Gottes Schöpfung. Die Stadt, die Abraham suchte, kommt am Ende aus dem Himmel herab auf eine neue Erde (Offenbarung 21,1–2). Wir sind nicht auf dem Weg weg von der Schöpfung, sondern auf dem Weg zu ihrer Erneuerung.
 4. **Glaube rechnet mit der Auferstehung.** Der Gott, der verheißen hat, kann sogar aus den Toten auferwecken; darum können wir unser Kostbarstes mit offenen Händen auf seinen Altar legen.
 
 ## Für das Leben heute
 
 Hebräer 11,8–22 stellt unserer modernen Lebensweise eine tiefgehende Frage: **Leben wir heute wie dauerhafte Bürger der Erde – oder wie Pilger und Zeltbewohner auf dem Weg zur Stadt mit den Fundamenten?**
+
+Ein bekanntes geistliches Lied sagt es schlicht: „Diese Welt ist nicht mein Zuhause, ich bin nur auf der Durchreise.“ Das stimmt – wenn wir es richtig verstehen. Pilger ziehen ihre Hände nicht von der Welt zurück; Jeremia lehrte die Verbannten in Babylon, das Wohl der Stadt zu suchen (Jeremia 29,7). Aber unser Herz ist hier nicht festgemacht. *„Denn hier haben wir keine Stadt, die bleibt, sondern wir suchen die kommende“* (Hebräer 13,14). Wir arbeiten, bauen, dienen und lieben hier – wie Bürger eines anderen Landes, die wissen, wohin sie eigentlich gehören.
 
 Jeden Tag werden wir darauf getrimmt zu denken, unser Glück hänge davon ab, wie tief wir unsere Zeltheringe in diesen irdischen Boden schlagen können. Wenn wir aber wie die Erzväter begreifen, dass wir hier nur *parepidēmoi* (Durchreisende) sind, unterwegs zu unserer wahren *patris* (Heimat), verändert das drei Dinge in unserem Alltag von Grund auf:
 
@@ -54,6 +58,7 @@ Drittens lehren uns Abraham auf Morija und Josef in Ägypten, **unser Kostbarste
 - **Zeltheringe oder Fundamente?** Wenn jemand auf deine größten Sorgen, deinen Umgang mit der Zeit und deine Träume schaute – würde er schließen, dass diese Erde dein endgültiges Zuhause ist, oder dass du ein Pilger bist, der sich nach der Stadt sehnt, deren Planer und Erbauer Gott ist?
 - **Gehorsam ohne vollständige Karte (V. 8):** Gibt es einen bestimmten Schritt des Gehorsams, zu dem der Herr dich gerade ruft, bei dem du aber noch zögerst, weil du zuerst alle Antworten und Garantien sehen willst?
 - **Josefs Sarg und Ägyptens Pyramiden (V. 22):** Welcher irdische Erfolg oder welche „Schätze Ägyptens“ drohen manchmal, dich vergessen zu lassen, dass dein wahres Bürgerrecht und deine Zukunft bei Gottes Bundesvolk liegen? Und welches Glaubenserbe (wie Jakob auf seinem Stab und Josefs Anweisung) hinterlässt du heute deinen Kindern und der Generation nach dir?
+- **Woher kommt dein Pass?** In welchem Bereich lebst du, als wäre diese Welt dein endgültiges Zuhause – und was würde sich ändern, wenn du ihn als Bürger des Himmels angehst (Philipper 3,20)?
 
 ## Gebet
 

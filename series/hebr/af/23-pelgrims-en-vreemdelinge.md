@@ -11,6 +11,8 @@ ref: "11:8-11:22"
 
 Gister het die skrywer in die eerste sewe verse van hoofstuk 11 gewys hoe die vroeë helde voor die sondvloed (Abel, Henog en Noag) deur geloof met God gewandel het. Nou beweeg hy na die aartsvaders van Israel: **Abraham, Sara, Isak, Jakob en Josef** (Genesis 12 tot 50). Meer ruimte in hierdie hoofstuk word aan Abraham gewy as aan enige ander persoon, want vir die Joodse Christene was Abraham die oervoorbeeld van hoe 'n mens deur geloof op God se roepstem reageer.
 
+Die eerste Christene het hierdie woorde op hulleself van toepassing gemaak. Petrus skryf aan die gemeentes in Klein-Asië en noem hulle met presies dieselfde woorde "bywoners en vreemdelinge" (1 Petrus 2:11). En in die tweede eeu beskryf die *Brief aan Diognetus* die Christene so: hulle woon in hulle eie lande, maar soos bywoners; elke vreemde land is vir hulle 'n vaderland, en elke vaderland 'n vreemde land.
+
 Wat maak die geloof van die aartsvaders so besonders? Hulle hele lewe is gekenmerk deur **pelgrimskap en toekomsgerigtheid**. Hulle het hulle veilige, gevestigde lewe agtergelaat en dekades lank in tente gewoon, nie omdat hulle van rondswerf gehou het nie, maar omdat hulle geestelike oë gevestig was op 'n ewige stad wat deur God self ontwerp is. Selfs op hulle sterfbeddens het hierdie manne en vroue nie met spyt teruggekyk nie, maar met onwrikbare sekerheid vooruitgekyk na God se toekoms.
 
 ### Insigte uit die Grieks
@@ -34,12 +36,14 @@ Kom ons delf in die rykdom van die oorspronklike Griekse terme en die teologiese
 
 1. **Geloof gehoorsaam sonder die volle padkaart:** Abraham het weggetrek sonder om te weet waarheen hy gaan, met net God se stem as sy kompas.
 2. **Geloof vertrou God vir die menslik onmoontlike:** Die fokus skuif van ons eie verstorwe moontlikhede na die getrouheid van die Belower.
-3. **Gelowiges is pelgrims op pad na 'n beter vaderland:** Hulle ware tuiste is die stad met die fondamente, waarvan God die ontwerper en bouer is – en daarom skaam God Hom nie om hulle God genoem te word nie.
+3. **Gelowiges is pelgrims op pad na 'n beter vaderland:** Hulle ware tuiste is die stad met die fondamente, waarvan God die ontwerper en bouer is – en daarom skaam God Hom nie om hulle God genoem te word nie. Paulus sê dit so: ons burgerskap (*politeuma*) is in die hemel (Filippense 3:20). Filippi was 'n Romeinse kolonie: die inwoners het ver van Rome af gewoon, maar was burgers van Rome, met Rome se wette en Rome se hoop. So is ons: ons woon hier, maar ons paspoort kom van elders. En hierdie hemelse vaderland is nie 'n vlug uit God se skepping nie. Die stad wat Abraham gesoek het, kom uiteindelik uit die hemel neer op 'n nuwe aarde (Openbaring 21:1–2). Ons is nie op pad weg van die skepping af nie, maar op pad na sy vernuwing.
 4. **Geloof reken met die opstanding:** Die God wat beloof het, kan selfs uit die dode opwek; daarom kan ons ons kosbaarste dinge met oop hande op sy altaar neerlê.
 
 ## Praktiese Toepassing
 
 Hebreërs 11:8–22 stel 'n diepgaande vraag aan ons moderne lewenswyse: **Leef ons vandag soos permanente burgers van die aarde, of soos pelgrims en tentbewoners op pad na die stad met die fondamente?**
+
+'n Bekende geestelike lied sê dit eenvoudig: "Hierdie wêreld is nie my tuiste nie, ek is net op deurreis." Dit is waar – mits ons dit reg verstaan. Pelgrims trek nie hulle hande van die wêreld af nie; Jeremia het die ballinge in Babilon geleer om die welvaart van die stad te soek (Jeremia 29:7). Maar ons hart is nie hier vasgemaak nie. *"Want hier het ons nie 'n stad wat bly nie; ons soek eerder die stad wat nog kom"* (Hebreërs 13:14). Ons werk, bou, dien en het lief hier – soos burgers van 'n ander land wat weet waar hulle eintlik tuishoort.
 
 Ons word elke dag gekondisioneer om te dink dat ons geluk afhang van hoe diep ons ons tentpenne in hierdie aardse grond kan inslaan. Wanneer ons egter soos die aartsvaders verstaan dat ons hier slegs *parepidēmoi* (reisigers op deurtog) is wat op pad is na ons ware *patris* (vaderland), verander dit drie dinge in ons alledaagse lewe radikaal:
 
@@ -54,6 +58,7 @@ Derdens leer Abraham op Moria en Josef in Egipte vir ons om **ons kosbaarste din
 - **Tentpenne of fondamente?** As iemand na jou grootste bekommernisse, jou tydsbesteding en jou drome sou kyk, sou hulle aflei dat hierdie aarde jou finale tuiste is, of dat jy 'n pelgrim is wat uitsien na die stad waarvan God die ontwerper en bouer is?
 - **Gehoorsaamheid sonder die volledige kaart (vers 8):** Is daar 'n spesifieke stap van gehoorsaamheid waarvoor die Here jou tans roep, maar waar jy nog aarsel omdat jy eers al die antwoorde en waarborge vooraf wil sien?
 - **Josef se kis teenoor Egipte se piramides (vers 22):** Watter aardse sukses of "Egiptiese skatte" dreig soms om jou te laat vergeet dat jou ware burgerskap en toekoms by God se verbondsvolk lê? En watter geloofserfenis (soos Jakob op sy staf en Josef se opdrag) los jy vandag vir jou kinders en die geslag ná jou agter?
+- **Waar kom jou paspoort vandaan?** Op watter gebied leef jy asof hierdie wêreld jou finale tuiste is – en wat sou verander as jy dit as 'n burger van die hemel benader (Filippense 3:20)?
 
 ## Gebed
 

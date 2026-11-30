@@ -11,6 +11,8 @@ ref: "11:8-11:22"
 
 Yesterday, in the first seven verses of chapter 11, the author showed how the early heroes before the flood (Abel, Enoch and Noah) walked with God by faith. Now he moves on to the patriarchs of Israel: **Abraham, Sarah, Isaac, Jacob and Joseph** (Genesis 12 to 50). More space in this chapter is given to Abraham than to anyone else, because for Jewish Christians Abraham was the prime example of how a person responds to God's call by faith.
 
+The first Christians applied these words to themselves. Peter writes to the churches in Asia Minor and calls them with exactly the same words "sojourners and exiles" (1 Peter 2:11). And in the second century the *Epistle to Diognetus* describes the Christians like this: they live in their own countries, but as sojourners; every foreign land is a homeland to them, and every homeland a foreign land.
+
 What makes the faith of the patriarchs so remarkable? Their whole lives were marked by **pilgrimage and a focus on the future**. They left their safe, settled lives behind and lived in tents for decades – not because they liked wandering, but because their spiritual eyes were fixed on an eternal city designed by God himself. Even on their deathbeds these men and women did not look back with regret, but looked forward with unshakeable certainty to God's future.
 
 ### Insights from the Greek
@@ -34,12 +36,14 @@ Let us dig into the riches of the original Greek terms and the theological found
 
 1. **Faith obeys without the whole map.** Abraham went out not knowing where he was going, with only God's voice as his compass.
 2. **Faith trusts God for what is humanly impossible.** The focus shifts from our own worn-out possibilities to the faithfulness of the One who promised.
-3. **Believers are pilgrims on the way to a better homeland.** Their true home is the city that has the foundations, whose designer and builder is God – and so God is not ashamed to be called their God.
+3. **Believers are pilgrims on the way to a better homeland.** Their true home is the city that has the foundations, whose designer and builder is God – and so God is not ashamed to be called their God. Paul puts it like this: our citizenship (*politeuma*) is in heaven (Philippians 3:20). Philippi was a Roman colony: its inhabitants lived far from Rome but were citizens of Rome, with Rome's laws and Rome's hope. So are we: we live here, but our passport comes from elsewhere. And this heavenly homeland is not an escape from God's creation. The city Abraham sought comes down at last out of heaven onto a new earth (Revelation 21:1–2). We are not on our way away from creation, but on our way to its renewal.
 4. **Faith reckons with resurrection.** The God who promised is able even to raise from the dead; so we can lay our most precious things on his altar with open hands.
 
 ## Living It Out
 
 Hebrews 11:8–22 puts a searching question to our modern way of life: **Are we living today as permanent citizens of the earth, or as pilgrims and tent-dwellers on the way to the city that has the foundations?**
+
+A well-known spiritual song puts it simply: "This world is not my home, I'm just passing through." That is true – as long as we understand it rightly. Pilgrims do not withdraw their hands from the world; Jeremiah taught the exiles in Babylon to seek the welfare of the city (Jeremiah 29:7). But our heart is not fastened here. *"For here we have no city that lasts; rather, we are seeking the one that is to come"* (Hebrews 13:14). We work, build, serve and love here – like citizens of another country who know where they really belong.
 
 Every day we are conditioned to think that our happiness depends on how deeply we can drive our tent pegs into this earthly ground. But when, like the patriarchs, we understand that we are only *parepidēmoi* (travellers passing through) here, on the way to our true *patris* (homeland), it radically changes three things in our everyday lives:
 
@@ -54,6 +58,7 @@ Third, Abraham on Moriah and Joseph in Egypt teach us **to hold our most preciou
 - **Tent pegs or foundations?** If someone looked at your biggest worries, how you spend your time and your dreams, would they conclude that this earth is your final home, or that you are a pilgrim looking forward to the city whose designer and builder is God?
 - **Obedience without the full map (v. 8):** Is there a particular step of obedience to which the Lord is calling you at the moment, but where you are still hesitating because you want to see all the answers and guarantees first?
 - **Joseph's coffin and Egypt's pyramids (v. 22):** Which earthly success or "treasures of Egypt" sometimes threaten to make you forget that your true citizenship and future lie with God's covenant people? And what legacy of faith (like Jacob on his staff and Joseph's instruction) are you leaving today for your children and the generation after you?
+- **Where does your passport come from?** In which area do you live as though this world were your final home – and what would change if you approached it as a citizen of heaven (Philippians 3:20)?
 
 ## Prayer
 
