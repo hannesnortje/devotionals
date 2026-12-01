@@ -211,8 +211,42 @@
       cc.hidden = false;
     }
   }
-  var tip = document.querySelector('[data-install-tip]');
-  if (tip && ((window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone)) tip.hidden = true;
+  // ---------------------------------------------------------------- install
+  // Chrome/Edge (Android, computer) fire "beforeinstallprompt": then the button installs directly.
+  // iPhone/iPad have no such event: the button shows the "Add to Home Screen" steps instead.
+  // Other browsers (e.g. Firefox) keep the plain tip. Installed app: everything is hidden.
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone;
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var tip = document.querySelector('[data-install-tip]'), deferred = null;
+  function installShow(on) {
+    document.querySelectorAll('[data-install-btn]').forEach(function (b) { b.hidden = !on; });
+    document.querySelectorAll('[data-install-menu]').forEach(function (m) { m.hidden = !on; });
+  }
+  function installDone() {
+    installShow(false); deferred = null;
+    if (tip) tip.hidden = true;
+  }
+  if (standalone) installDone();
+  else {
+    if (isIOS) installShow(true);
+    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; installShow(true); });
+    window.addEventListener('appinstalled', installDone);
+    document.querySelectorAll('[data-install-btn]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (deferred) {
+          deferred.prompt();
+          deferred.userChoice.then(function (c) { if (c && c.outcome === 'accepted') installDone(); });
+          deferred = null;
+          return;
+        }
+        if (!isIOS) return;
+        var ios = tip && tip.contains(b) ? tip.querySelector('[data-install-ios]') : null;
+        if (ios) { ios.hidden = false; return; }
+        var li = b.parentNode, n = li.querySelector('.drawer-install-ios');
+        if (!n) { n = document.createElement('p'); n.className = 'drawer-install-ios'; n.textContent = b.getAttribute('data-ios-text'); li.appendChild(n); }
+      });
+    });
+  }
 
   // ---------------------------------------------------------------- text size
   // Five steps (0 small … 1 standard … 4 extra large); only the reading area scales.

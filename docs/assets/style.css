@@ -224,6 +224,10 @@ a:hover { color: var(--sea-2); }
 .muted { color: var(--ink-soft); }
 .more-soon { font: 400 .9rem/1.5 var(--sans); text-align: center; margin: 1.4rem 0 0; }
 .install-tip { background: var(--sea-tint); border-radius: .8rem; padding: .9rem 1.1rem; font: 400 .92rem/1.5 var(--sans); margin-top: 1.4rem; }
+.install-tip p { margin: 0; }
+.install-tip .install-btn { margin-top: .8rem; border: 0; cursor: pointer; }
+.install-tip .install-ios { margin-top: .8rem; font-weight: 600; }
+.drawer-install-ios { font: 400 .88rem/1.45 var(--sans); color: var(--ink-soft); margin: .2rem .2rem .6rem; }
 
 /* done + legal */
 .done { text-align: center; }

@@ -50,6 +50,10 @@
     </div>
   </section>
 
+  <ul class="drawer-links" data-install-menu hidden>
+    <li><button type="button" class="link-btn" data-install-btn data-ios-text="{{ t.install_ios }}">⤓ {{ t.install_btn }}</button></li>
+  </ul>
+
   <ul class="drawer-links small foot">
     <li><a href="{{ root }}legal/{{ lang }}.html">{{ t.legal }}</a></li>
     <li><button type="button" class="link-btn" data-reset data-confirm="{{ t.reset_confirm }}" data-done="{{ t.reset_done }}"{% if series %} data-series="{{ series }}"{% endif %}>{{ t.reset }}</button></li>

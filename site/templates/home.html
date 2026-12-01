@@ -39,6 +39,10 @@
 <section class="wrap how">
   <h2>{{ t.home_how_title }}</h2>
   <ol>{% for h in t.home_how %}<li>{{ h }}</li>{% endfor %}</ol>
-  <p class="install-tip" data-install-tip>{{ t.install_tip }}</p>
+  <div class="install-tip" data-install-tip>
+    <p>{{ t.install_tip }}</p>
+    <button type="button" class="btn-solid install-btn" data-install-btn hidden>{{ t.install_btn }}</button>
+    <p class="install-ios" data-install-ios hidden>{{ t.install_ios }}</p>
+  </div>
 </section>
 {% endblock %}
