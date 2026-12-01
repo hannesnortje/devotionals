@@ -15,6 +15,8 @@ Johannes sieht Babylons Fall mit den Augen von drei Gruppen, die von fern stehen
 
 Dann folgt die Frachtliste. Sie liest sich wie der Frachtbrief eines Schiffes, das in Ostia, dem Hafen Roms, anlegt: „Gold und Silber und Edelstein und Perlen, von feinem Leinen und Purpur und Seide und Scharlach“, Thujaholz und Elfenbein, unter anderem aus Afrika, Zimt und Gewürze aus dem Osten, Wein, Öl und Weizen, Rinder, Pferde und Wagen. Und dann, ganz am Ende: „und Leiber – und Menschenseelen“. „Leiber“ war ein Handelswort für Sklaven, und das Reich lief mit Sklavenarbeit. Auch Hesekiel nennt den Handel mit Menschen (Hesekiel 27,13), aber irgendwo in der Mitte der Liste. Johannes rückt ihn ans Ende, wo er am schwersten trifft, und er fügt hinzu, was die Kaufleute nicht sehen wollten: Es sind nicht nur Leiber, es sind Seelen.
 
+Dieser Vers hat in der Geschichte immer wieder eine neue Adresse bekommen. Gestern haben wir gesehen, dass Roms eiserne Macht in London weiterlebt. Im 17. und 18. Jahrhundert war London, zusammen mit Bristol und Liverpool, eines der großen Zentren des atlantischen Sklavenhandels: Schiffe brachten Handelswaren nach Afrika, Menschen nach Amerika und Zucker, Tabak und Baumwolle zurück nach Europa. Das Reich, das die moderne Welt geformt hat, ist – wie Rom – zum Teil auf „Leiber – und Menschenseelen“ gebaut. Aber es war auch in London, wo Gläubige den Ruf „Geht hinaus aus ihr“ hörten. John Newton, ein ehemaliger Sklavenhändler, der später „Amazing Grace“ schrieb, und William Wilberforce mit seinen Freunden haben jahrelang gegen den Sklavenhandel Zeugnis abgelegt und gekämpft, bis er 1807 verboten und die Sklaverei im Britischen Weltreich 1833 abgeschafft wurde. Dieselbe Stadt kann Babylons Becher in der Hand halten und Gottes Volk beherbergen, das dagegen Zeugnis ablegt.
+
 Für die Gemeinden in Asia war das keine ferne Welt. Ephesus und Smyrna waren Hafenstädte, die von diesem Handel lebten; in Thyatira gehörten die Zünfte, wahrscheinlich mit ihren Festmahlen bei den Göttern, zum alltäglichen Arbeitsleben (2,20); und Laodizea sagte: „Ich bin reich, ich bin reich geworden und brauche nichts“ (3,17). Hier hören wir dieselbe Stimme aus Babylons Herzen: „Ich sitze als Königin, und Witwe bin ich nicht, und Trauer werde ich niemals sehen“ – die Worte aus Jesaja 47,7–8 über das alte Babylon. Babylon ist nicht nur da draußen. Ihre Stimme kann auch in der Kirche sprechen.
 
 ### Einsichten aus dem Griechischen
@@ -53,6 +55,7 @@ Tu diese Woche eine Sache, die „Hinausgehen“ bedeutet. Verschenke etwas, das
 - Worüber würdest du am meisten trauern, wenn es morgen verloren ginge – und was sagt das darüber, woran dein Herz gebunden ist (V. 11)?
 - Welche Menschen sind für dich vielleicht nur „Fracht“ – jemand, dessen Arbeit du nutzt, ohne ihn oder sie wahrzunehmen (V. 13)?
 - Was würde „Geht hinaus aus ihr, mein Volk“ für deinen Alltag, deine Arbeit und dein Geldausgeben bedeuten (V. 4)?
+- Newton und Wilberforce sahen, was ihre Zeit nicht sehen wollte. Nach welcher „Fracht“ unserer Zeit – Menschen, deren Leiber und Leben billig gemacht werden – werden die Gläubigen von morgen uns fragen, warum wir sie nicht gesehen haben (V. 13)?
 
 ## Gebet
 

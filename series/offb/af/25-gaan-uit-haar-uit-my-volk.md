@@ -15,6 +15,8 @@ Die hoofstuk is 'n reeks liedere van rou. Johannes sien Babilon se val deur die 
 
 Dan volg die vraglys. Dit lees soos die vragbrief van 'n skip wat in Ostia, Rome se hawe, aanlê: *"goud en silwer en edelgesteentes en pêrels, en fyn linne en purper en systof en skarlaken"*, sitroenhout en ivoor, onder meer uit Afrika, kaneel en speserye uit die Ooste, wyn, olyfolie en koring, beeste, perde en waens. En dan, heel aan die einde: *"en liggame – en mensesiele."* "Liggame" was 'n handelswoord vir slawe, en die ryk het op slawearbeid gedraai. Esegiël noem ook die handel in mense (Esegiël 27:13), maar iewers in die middel van die lys. Johannes skuif dit na die einde, waar dit die swaarste tref, en hy voeg by wat die handelaars nie wou sien nie: dit is nie net liggame nie, dit is siele.
 
+Hierdie vers het in die geskiedenis telkens 'n nuwe adres gekry. Gister het ons gesien dat Rome se ystermag in Londen voortleef. In die sewentiende en agttiende eeu was Londen, saam met Bristol en Liverpool, een van die groot sentrums van die Atlantiese slawehandel: skepe het handelsware na Afrika geneem, mense na Amerika, en suiker, tabak en katoen terug na Europa. Die ryk wat die moderne wêreld gevorm het, is – soos Rome – deels op *"liggame – en mensesiele"* gebou. Maar dit was ook in Londen dat gelowiges die roep *"Gaan uit haar uit"* gehoor het. John Newton, 'n voormalige slawehandelaar wat later "Amazing Grace" geskryf het, en William Wilberforce met sy vriende het jare lank teen die slawehandel getuig en geveg, totdat dit in 1807 verbied en slawerny in 1833 in die Britse Ryk afgeskaf is. Dieselfde stad kan Babilon se beker vashou en God se volk huisves wat daarteen getuig.
+
 Vir die gemeentes in Asië was dit geen verre wêreld nie. Efese en Smirna was hawestede wat van hierdie handel gelewe het; in Tiatira was die vakgildes, waarskynlik met hulle feesmaaltye by die gode, deel van die alledaagse werk (2:20); en Laodisea het gesê: *"Ek is ryk, ek het ryk geword en ek kort niks nie"* (3:17). Hier hoor ons dieselfde stem uit Babilon se hart: *"Ek sit as koningin, en ek is geen weduwee nie, en droefheid sal ek nooit sien nie"* – die woorde van Jesaja 47:7–8 oor die ou Babilon. Babilon is nie net daar buite nie. Haar stem kan ook in die kerk praat.
 
 ### Insigte uit die Grieks
@@ -53,6 +55,7 @@ Doen hierdie week een ding wat "uitgaan" beteken. Gee iets weg wat jy graag sou 
 - Waaroor sou jy die meeste rou as dit môre verlore gaan – en wat sê dit oor waaraan jou hart verbind is (v. 11)?
 - Watter mense is vir jou dalk net "vrag" – iemand wie se werk jy gebruik sonder om hom of haar raak te sien (v. 13)?
 - Wat sou "Gaan uit haar uit, my volk" vir jou daaglikse lewe, werk en besteding beteken (v. 4)?
+- Newton en Wilberforce het gesien wat hulle tyd nie wou sien nie. Oor watter "vrag" in ons tyd – mense wie se liggame en lewens goedkoop gemaak word – sou die gelowiges van môre vir ons vra waarom ons dit nie raakgesien het nie (v. 13)?
 
 ## Gebed
 

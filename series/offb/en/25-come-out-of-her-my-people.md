@@ -15,6 +15,8 @@ John sees Babylon's fall through the eyes of three groups who stand far off and 
 
 Then comes the cargo list. It reads like the bill of lading of a ship docking at Ostia, Rome's port: "gold and silver and precious stone and pearls, and fine linen and purple and silk and scarlet", citron wood and ivory, some of it from Africa, cinnamon and spice from the East, wine, olive oil and wheat, cattle, horses and carriages. And then, at the very end: "and bodies – and human souls". "Bodies" was a trade word for slaves, and the empire ran on slave labour. Ezekiel also mentions the trade in human beings (Ezekiel 27:13), but somewhere in the middle of the list. John moves it to the end, where it strikes hardest, and he adds what the merchants did not want to see: these are not just bodies, they are souls.
 
+This verse has kept finding new addresses throughout history. Yesterday we saw that Rome's iron power lives on in London. In the seventeenth and eighteenth centuries London, together with Bristol and Liverpool, was one of the great centres of the Atlantic slave trade: ships took trade goods to Africa, people to the Americas, and sugar, tobacco and cotton back to Europe. The empire that shaped the modern world was built – like Rome – partly on "bodies – and human souls". But it was also in London that believers heard the call "Come out of her". John Newton, a former slave trader who later wrote "Amazing Grace", and William Wilberforce with his friends testified and fought against the slave trade for years, until it was banned in 1807 and slavery was abolished in the British Empire in 1833. The same city can hold Babylon's cup and shelter God's people who testify against it.
+
 For the churches in Asia this was no distant world. Ephesus and Smyrna were port cities that lived from this trade; in Thyatira the trade guilds, probably with their feasts in honour of the gods, were part of everyday working life (2:20); and Laodicea said, "I am rich, I have become wealthy, and I need nothing" (3:17). Here we hear the same voice from Babylon's heart: "I sit as a queen; I am no widow, and I will never see grief" – the words of Isaiah 47:7–8 about ancient Babylon. Babylon is not only out there. Her voice can speak in the church too.
 
 ### Insights from the Greek
@@ -53,6 +55,7 @@ This week, do one thing that means "coming out". Give away something you would l
 - What would you grieve over most if it were lost tomorrow – and what does that say about what your heart is bound to (v. 11)?
 - Which people are perhaps only "cargo" to you – someone whose work you use without really seeing him or her (v. 13)?
 - What would "Come out of her, my people" mean for your daily life, your work and your spending (v. 4)?
+- Newton and Wilberforce saw what their age did not want to see. Which "cargo" of our time – people whose bodies and lives are made cheap – will the believers of tomorrow ask us about, wondering why we did not see it (v. 13)?
 
 ## Prayer
 
