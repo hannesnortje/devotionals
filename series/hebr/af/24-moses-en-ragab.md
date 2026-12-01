@@ -13,7 +13,7 @@ Gister het ons die aartsvaders leer ken as pelgrims en vreemdelinge wat 'n beter
 
 Vir die eerste hoorders was Moses se keuse nie ou geskiedenis nie. Hulle het self *"die beroof van julle besittings met blydskap aanvaar"* (10:34), en nou het hulle voor dieselfde keuse gestaan as Moses: terug na die veiligheid en aansien van wat hulle geken het, of vorentoe saam met die verdrukte volk van God. Moses het die skatte van Egipte in sy hande gehad en dit prysgegee. Hy is die voorbeeld by uitstek van iemand wat sy oë op die beloning gerig het.
 
-Die uittog is ook vir ons die patroon. Wie wedergebore is, het reeds deur die see getrek: die mag van die slawehuis is gebreek. Ons staan op die oewer – met die woestyn voor ons, en die beloofde land nog verder. Daarom was die waarskuwings van hoofstuk 3 en 4 oor die woestyngeslag so dringend, en daarom is Moses se geloof vir ons so belangrik.
+Die uittog is ook vir ons die patroon. Wie wedergebore is, het reeds deur die see getrek: die mag van die slawehuis is gebreek. Maar ons staan nie nog op die oewer en wag nie. Ons is reeds in God se rus: *"ons wat tot geloof gekom het, gaan die rus in"* (4:3), en *"wie in sy rus ingegaan het, het self ook van sy werke gerus"* (4:10). Ons het reeds *"nader gekom na die berg Sion en na die stad van die lewende God, die hemelse Jerusalem"* (12:22). Terselfdertyd leef ons nog in hierdie wêreld, waar ons geloof getoets word soos dié van Israel in die woestyn. Daarom was die waarskuwings van hoofstuk 3 en 4 so dringend: die woestyngeslag het weens ongeloof nie ingegaan nie. En daarom is Moses se geloof vir ons so belangrik.
 
 ### Insigte uit die Grieks
 

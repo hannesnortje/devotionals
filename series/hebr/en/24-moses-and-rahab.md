@@ -13,7 +13,7 @@ Yesterday we met the patriarchs as pilgrims and strangers who were seeking a bet
 
 For the first hearers, Moses' choice was not ancient history. They themselves had *"accepted the seizure of your possessions with joy"* (10:34), and now they faced the same choice as Moses: back to the safety and status of what they had known, or forward with the oppressed people of God. Moses held the treasures of Egypt in his hands and gave them up. He is the example par excellence of someone who fixed his eyes on the reward.
 
-The exodus is the pattern for us too. Whoever is born again has already passed through the sea: the power of the house of slavery is broken. We stand on the shore – with the wilderness before us, and the promised land further still. That is why the warnings of chapters 3 and 4 about the wilderness generation were so urgent, and why Moses' faith matters so much to us.
+The exodus is the pattern for us too. Whoever is born again has already passed through the sea: the power of the house of slavery is broken. But we are not still standing on the shore, waiting. We are already in God's rest: *"we who have believed are entering the rest"* (4:3), and *"whoever has entered his rest has also rested from his own works"* (4:10). We have already *"approached Mount Zion and the city of the living God, the heavenly Jerusalem"* (12:22). At the same time we still live in this world, where our faith is tested like Israel's in the wilderness. That is why the warnings of chapters 3 and 4 were so urgent: the wilderness generation did not enter because of unbelief. And that is why Moses' faith matters so much to us.
 
 ### Insights from the Greek
 

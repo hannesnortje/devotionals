@@ -13,7 +13,7 @@ Gestern haben wir die Erzväter als Pilger und Fremde kennengelernt, die ein bes
 
 Für die ersten Hörer war die Entscheidung des Mose keine alte Geschichte. Sie hatten selbst *„den Raub eurer Güter mit Freude hingenommen“* (10,34), und nun standen sie vor derselben Wahl wie Mose: zurück in die Sicherheit und das Ansehen des Vertrauten, oder vorwärts mit dem bedrängten Volk Gottes. Mose hatte die Schätze Ägyptens in der Hand und gab sie auf. Er ist das Vorbild schlechthin für jemanden, der den Blick auf den Lohn richtete.
 
-Der Auszug ist auch für uns das Muster. Wer wiedergeboren ist, ist schon durch das Meer gezogen: Die Macht des Sklavenhauses ist gebrochen. Wir stehen am Ufer – die Wüste vor uns und das verheißene Land noch weiter vorn. Darum waren die Warnungen aus Kapitel 3 und 4 über die Wüstengeneration so dringend, und darum ist der Glaube des Mose für uns so wichtig.
+Der Auszug ist auch für uns das Muster. Wer wiedergeboren ist, ist schon durch das Meer gezogen: Die Macht des Sklavenhauses ist gebrochen. Aber wir stehen nicht noch am Ufer und warten. Wir sind schon in Gottes Ruhe: *„wir, die wir zum Glauben gekommen sind, gehen in die Ruhe hinein“* (4,3), und *„wer in seine Ruhe hineingekommen ist, hat auch selbst von seinen Werken geruht“* (4,10). Wir sind schon *„herangetreten zum Berg Zion und zur Stadt des lebendigen Gottes, zum himmlischen Jerusalem“* (12,22). Zugleich leben wir noch in dieser Welt, wo unser Glaube geprüft wird wie der Israels in der Wüste. Darum waren die Warnungen aus Kapitel 3 und 4 so dringend: Die Wüstengeneration kam wegen ihres Unglaubens nicht hinein. Und darum ist der Glaube des Mose für uns so wichtig.
 
 ### Einsichten aus dem Griechischen
 
