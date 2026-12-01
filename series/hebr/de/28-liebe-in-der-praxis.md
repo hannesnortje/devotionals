@@ -1,5 +1,5 @@
 ---
-day: 27
+day: 28
 lang: de
 title: "Liebe in der Praxis: Zufriedenheit, Gnade und der Weg zu Jesus hinaus vor das Lager"
 ref: "13:1-13:14"

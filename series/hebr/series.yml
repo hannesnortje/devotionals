@@ -21,7 +21,7 @@ avoid_words:
 strings:
   de:
     series_title: Den Blick auf Jesus gerichtet
-    series_subtitle: 28 Andachten zum Hebräerbrief
+    series_subtitle: 29 Andachten zum Hebräerbrief
     author: Dr. Johannes (Hannes) A. Nortjé
     whole_book: Der ganze Hebräerbrief
     whole_book_intro: Der vollständige Text des Briefes an die Hebräer in der Übersetzung, die in diesen Andachten verwendet wird.
@@ -30,7 +30,7 @@ strings:
     translation_note: 'Bibeltext: eigene Übersetzung aus dem Griechischen von Dr. Johannes A. Nortjé. Grundtext: SBL Greek New Testament, © 2010 Society of Biblical Literature und Logos Bible Software (CC BY 4.0).'
   en:
     series_title: Eyes Fixed on Jesus
-    series_subtitle: 28 devotionals on Hebrews
+    series_subtitle: 29 devotionals on Hebrews
     author: Dr. Johannes (Hannes) A. Nortjé
     whole_book: The whole of Hebrews
     whole_book_intro: The complete text of the letter to the Hebrews in the translation used in these devotionals.
@@ -39,7 +39,7 @@ strings:
     translation_note: 'Scripture: own translation from the Greek by Dr. Johannes A. Nortjé. Base text: SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software (CC BY 4.0).'
   af:
     series_title: Die Oë op Jesus Gevestig
-    series_subtitle: 28 oordenkings oor die brief aan die Hebreërs
+    series_subtitle: 29 oordenkings oor die brief aan die Hebreërs
     author: Dr. Johannes (Hannes) A. Nortjé
     whole_book: Die hele brief aan die Hebreërs
     whole_book_intro: Die volledige teks van die brief aan die Hebreërs in die vertaling wat in hierdie oordenkings gebruik word.

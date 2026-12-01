@@ -1,5 +1,5 @@
 ---
-day: 26
+day: 27
 lang: de
 title: "Sinai und Zion: ein unerschütterliches Reich empfangen"
 ref: "12:14-12:29"

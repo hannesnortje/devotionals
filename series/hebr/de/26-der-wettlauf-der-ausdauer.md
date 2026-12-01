@@ -1,5 +1,5 @@
 ---
-day: 25
+day: 26
 lang: de
 title: "Der Wettlauf der Ausdauer: den Blick auf Jesus gerichtet und die Erziehung des Vaters"
 ref: "12:1-12:13"

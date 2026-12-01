@@ -1,5 +1,5 @@
 ---
-day: 26
+day: 27
 lang: en
 title: "Sinai and Zion: Receiving a Kingdom That Cannot Be Shaken"
 ref: "12:14-12:29"

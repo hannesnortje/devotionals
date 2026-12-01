@@ -1,5 +1,5 @@
 ---
-day: 25
+day: 26
 lang: af
 title: "Die Wedloop van Volharding: Die Oë op Jesus Gevestig en die Vader se Tug"
 ref: "12:1-12:13"

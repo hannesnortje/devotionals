@@ -1,5 +1,5 @@
 ---
-day: 25
+day: 26
 lang: en
 title: "The Race of Endurance: Eyes Fixed on Jesus and the Father's Discipline"
 ref: "12:1-12:13"

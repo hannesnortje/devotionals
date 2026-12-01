@@ -1,5 +1,5 @@
 ---
-day: 28
+day: 29
 lang: de
 title: "Das Opfer des Lobes und der große Hirte: ausgerüstet vom Gott des Friedens"
 ref: "13:15-13:25"

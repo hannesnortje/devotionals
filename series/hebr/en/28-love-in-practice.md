@@ -1,5 +1,5 @@
 ---
-day: 27
+day: 28
 lang: en
 title: "Love in Practice: Contentment, Grace and Going Out to Jesus outside the Camp"
 ref: "13:1-13:14"

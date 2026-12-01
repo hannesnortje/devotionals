@@ -14,9 +14,9 @@ Thirteen sessions, one per chapter of Hebrews, each 75–90 minutes. They draw o
 | 8 | 8:1-8:13 | 15 |
 | 9 | 9:1-9:28 | 16, 17, 18 |
 | 10 | 10:1-10:39 | 19, 20, 21 |
-| 11 | 11:1-11:40 | 22, 23, 24 |
-| 12 | 12:1-12:29 | 25, 26 |
-| 13 | 13:1-13:25 | 27, 28 |
+| 11 | 11:1-11:40 | 22, 23, 24, 25 |
+| 12 | 12:1-12:29 | 26, 27 |
+| 13 | 13:1-13:25 | 28, 29 |
 
 One YAML file per session per language: `kit/{lang}/session-{n}.yml` (UTF-8, block scalars where needed).
 
