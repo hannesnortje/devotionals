@@ -25,6 +25,7 @@ For the churches in Asia this was no distant world. Ephesus and Smyrna were port
 - **Share in (*synkoinōnēsēte* – συγκοινωνήσητε, v. 4):** Related to *koinōnia*, fellowship or partnership. The danger is not only doing wrong, but becoming Babylon's partner – sharing her values, her fears and her hope.
 - **Luxury (*strēnous*, *estrēniasen* – στρήνους, ἐστρηνίασεν, vv. 3, 7):** From *strēnos*. Extravagant, self-satisfied luxury that makes you think you are safe. The kings and merchants "lived in luxury" and "grew rich from the power of her luxury".
 - **Bodies – and human souls (*sōmatōn, kai psychas anthrōpōn* – σωμάτων, καὶ ψυχὰς ἀνθρώπων, v. 13):** Here the Greek suddenly changes its construction, as though John were interrupting the list; our translation marks this with a dash. The Lamb "purchased people for God" by his blood (5:9); Babylon buys and sells them.
+- **Standing far off (*apo makrothen hestēkotes* – ἀπὸ μακρόθεν ἑστηκότες, vv. 10, 15, 17):** It is said three times: the kings, the merchants and the sailors "will stand far off for fear of her torment". They do not come closer to help, and they do not turn to God. They weep out of fear for their own skin and over what they themselves have lost – all those "who grew rich from her". Three times, too, the lament rings out: "in one hour". What took centuries to build is gone in a moment. Here we see again yesterday's two kinds of people: those who live on the earth stand with Babylon and mourn with her, even while keeping their distance. Whoever's heart was in the city loses everything with the city.
 - **Sorcery (*pharmakeia* – φαρμακείᾳ, v. 23):** The word of Nahum 3:4 about Nineveh, "mistress of sorceries". Babylon's power is not only economic; it is a spell by which "all the nations were deceived".
 
 ### Core Theological Truths
@@ -35,7 +36,9 @@ For the churches in Asia this was no distant world. Ephesus and Smyrna were port
 
 3. **"Come out" is the call of a new exodus.** As Israel was called out of Egypt and out of Babylon, so God's people are called out of the system of this world. The goal is not the wilderness, but the new Jerusalem, where God dwells with people (21:1–3). The letter to the Hebrews puts it this way: "So let us go out to him outside the camp, bearing his reproach. For here we have no city that lasts" (Hebrews 13:13–14).
 
-4. **Babylon's silence makes room for the wedding of the Lamb.** A mighty angel throws a millstone into the sea, as Jeremiah's scroll was thrown with a stone into the Euphrates (Jeremiah 51:63–64). Then it falls silent: no music, no craft, no mill, no lamp, and "the voice of bridegroom and bride will never be heard in you again" (compare Jeremiah 25:10). But tomorrow another song rings out: "for the wedding of the Lamb has come" (19:7).
+4. **Heaven's joy is joy over justice, not gloating.** "Rejoice over her, heaven, and you saints and apostles and prophets, for God has judged your case against her" (v. 20). The Greek sounds like a court case: God has passed sentence in the case his people had against her (*ekrinen ho theos to krima hymōn ex autēs*). It is the answer to the cry of the martyrs under the altar: "How long, holy and true Master, will you not judge and avenge our blood on those who live on the earth?" (6:10). They did not take revenge themselves, but handed their case over to God (Romans 12:19). After all, the Lamb's army does not conquer with the sword (12:11). Now God has answered, and in 19:2 heaven sings: "he has avenged the blood of his servants from her hand". This joy is not gladness that people perish; God takes no pleasure in the death of the wicked (Ezekiel 33:11). It is the joy of the oppressed when injustice ends. When the law against slavery came into force in the British colonies on 1 August 1834, thousands of slaves gathered in churches the evening before and prayed and sang until midnight. That is the joy of verse 20.
+
+5. **Babylon's silence makes room for the wedding of the Lamb.** A mighty angel throws a millstone into the sea, as Jeremiah's scroll was thrown with a stone into the Euphrates (Jeremiah 51:63–64). Then it falls silent: no music, no craft, no mill, no lamp, and "the voice of bridegroom and bride will never be heard in you again" (compare Jeremiah 25:10). But tomorrow another song rings out: "for the wedding of the Lamb has come" (19:7).
 
 ## Living It Out
 
@@ -56,6 +59,7 @@ This week, do one thing that means "coming out". Give away something you would l
 - Which people are perhaps only "cargo" to you – someone whose work you use without really seeing him or her (v. 13)?
 - What would "Come out of her, my people" mean for your daily life, your work and your spending (v. 4)?
 - Newton and Wilberforce saw what their age did not want to see. Which "cargo" of our time – people whose bodies and lives are made cheap – will the believers of tomorrow ask us about, wondering why we did not see it (v. 13)?
+- How do you hold together joy over God's justice and love for your enemies (v. 20; Matthew 5:44)?
 
 ## Prayer
 

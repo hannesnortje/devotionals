@@ -25,6 +25,7 @@ Vir die gemeentes in Asië was dit geen verre wêreld nie. Efese en Smirna was h
 - **Deel hê aan (*synkoinōnēsēte* – συγκοινωνήσητε, v. 4):** Verwant aan *koinōnia*, gemeenskap of vennootskap. Die gevaar is nie net om sleg te doen nie, maar om 'n vennoot van Babilon te word – om haar waardes, haar vrese en haar hoop te deel.
 - **Weelde (*strēnous*, *estrēniasen* – στρήνους, ἐστρηνίασεν, v. 3, 7):** Van *strēnos*. Oordadige, selfvoldane weelde wat jou laat dink jy is veilig. Die konings en handelaars het *"in weelde geleef"* en *"ryk geword deur die mag van haar weelde"*.
 - **Liggame – en mensesiele (*sōmatōn, kai psychas anthrōpōn* – σωμάτων, καὶ ψυχὰς ἀνθρώπων, v. 13):** Die Grieks verander hier skielik van konstruksie, asof Johannes die lys onderbreek; ons vertaling merk dit met 'n strepie. Die Lam het met sy bloed mense *"vir God ... gekoop"* (5:9); Babilon koop en verkoop hulle.
+- **Ver weg staan (*apo makrothen hestēkotes* – ἀπὸ μακρόθεν ἑστηκότες, v. 10, 15, 17):** Drie keer word dit gesê: die konings, die handelaars en die seemanne *"sal ver weg staan uit vrees vir haar pyniging"*. Hulle kom nie nader om te help nie, en hulle draai nie om na God nie. Hulle huil uit vrees vir hulle eie vel en oor wat hulle self verloor het – almal *"wat deur haar ryk geword het"*. Drie keer klink ook die klag: *"in een uur"*. Wat eeue lank gebou is, is in 'n oomblik weg. Hier sien ons weer die twee soorte mense van gister: dié wat op die aarde woon, staan saam met Babilon en treur saam met haar, al staan hulle op 'n afstand. Wie se hart by die stad was, verloor alles saam met die stad.
 - **Towery (*pharmakeia* – φαρμακείᾳ, v. 23):** Die woord van Nahum 3:4 oor Ninevé, *"meesteres van towerye"*. Babilon se mag is nie net ekonomies nie; dit is 'n betowering wat *"al die nasies"* mislei.
 
 ### Teologiese Kernwaarhede
@@ -35,7 +36,9 @@ Vir die gemeentes in Asië was dit geen verre wêreld nie. Efese en Smirna was h
 
 3. **"Gaan uit" is die roep van 'n nuwe uittog.** Soos Israel uit Egipte en uit Babilon geroep is, word God se volk uit die stelsel van hierdie wêreld uitgeroep. Die doel is nie die woestyn nie, maar die nuwe Jerusalem, waar God by mense woon (21:1–3). Die brief aan die Hebreërs sê dit so: *"Laat ons dan na Hom toe uitgaan, buite die laer, en sy smaad dra. Want hier het ons nie 'n stad wat bly nie"* (Hebreërs 13:13–14).
 
-4. **Die stilte van Babilon maak plek vir die bruilof van die Lam.** 'n Sterk engel gooi 'n meulsteen in die see, soos Jeremia se boekrol met 'n klip in die Eufraat gegooi is (Jeremia 51:63–64). Dan word dit stil: geen musiek, geen ambag, geen meul, geen lamp, en *"die stem van bruidegom en bruid sal nooit weer in jou gehoor word nie"* (vgl. Jeremia 25:10). Maar môre klink daar 'n ander lied: *"die bruilof van die Lam het gekom"* (19:7).
+4. **Die hemel se vreugde is vreugde oor geregtigheid, nie leedvermaak nie.** *"Wees bly oor haar, hemel, en julle heiliges en apostels en profete, want God het julle saak teen haar beslis"* (v. 20). Die Grieks klink soos 'n hofsaak: God het die vonnis gevel in die saak wat sy volk teen haar gehad het (*ekrinen ho theos to krima hymōn ex autēs*). Dit is die antwoord op die roep van die martelare onder die altaar: *"Hoe lank, heilige en waaragtige Heerser, oordeel U nie en wreek U nie ons bloed op dié wat op die aarde woon nie?"* (6:10). Hulle het nie self wraak geneem nie, maar hulle saak aan God oorgegee (Romeine 12:19). Die leër van die Lam oorwin immers nie met die swaard nie (12:11). Nou het God geantwoord, en in 19:2 sing die hemel: *"Hy het die bloed van sy knegte gewreek uit haar hand"*. Hierdie vreugde is nie blydskap oor mense wat omkom nie; God het geen behae in die dood van die goddelose nie (Esegiël 33:11). Dit is die vreugde van die verdruktes wanneer die onreg eindig. Toe die wet teen slawerny op 1 Augustus 1834 in die Britse kolonies in werking getree het, het duisende slawe die vorige aand in kerke bymekaargekom en tot middernag gebid en gesing. Dít is die vreugde van vers 20.
+
+5. **Die stilte van Babilon maak plek vir die bruilof van die Lam.** 'n Sterk engel gooi 'n meulsteen in die see, soos Jeremia se boekrol met 'n klip in die Eufraat gegooi is (Jeremia 51:63–64). Dan word dit stil: geen musiek, geen ambag, geen meul, geen lamp, en *"die stem van bruidegom en bruid sal nooit weer in jou gehoor word nie"* (vgl. Jeremia 25:10). Maar môre klink daar 'n ander lied: *"die bruilof van die Lam het gekom"* (19:7).
 
 ## Praktiese Toepassing
 
@@ -56,6 +59,7 @@ Doen hierdie week een ding wat "uitgaan" beteken. Gee iets weg wat jy graag sou 
 - Watter mense is vir jou dalk net "vrag" – iemand wie se werk jy gebruik sonder om hom of haar raak te sien (v. 13)?
 - Wat sou "Gaan uit haar uit, my volk" vir jou daaglikse lewe, werk en besteding beteken (v. 4)?
 - Newton en Wilberforce het gesien wat hulle tyd nie wou sien nie. Oor watter "vrag" in ons tyd – mense wie se liggame en lewens goedkoop gemaak word – sou die gelowiges van môre vir ons vra waarom ons dit nie raakgesien het nie (v. 13)?
+- Hoe hou jy vreugde oor God se geregtigheid en liefde vir jou vyande bymekaar (v. 20; Matteus 5:44)?
 
 ## Gebed
 
