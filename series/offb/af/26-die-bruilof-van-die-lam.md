@@ -24,6 +24,7 @@ Dan verander die musiek van toon. Die lied oor die oordeel word 'n bruilofslied:
 - **Sy het haar gereed gemaak … aan haar is gegee (*hētoimasen heautēn … edothē autē* – ἡτοίμασεν ἑαυτήν … ἐδόθη αὐτῇ, v. 7–8):** Twee kante van een saak. Die bruid maak haar gereed, maar die kleed word aan haar *gegee* – die passiewe vorm wat ons dwarsdeur Openbaring teëkom wanneer God die Gewer is.
 - **Fyn linne, blink en skoon (*byssinon lampron katharon* – βύσσινον λαμπρὸν καθαρόν, v. 8):** Dieselfde stof was op Babilon se vraglys (18:12), en die groot stad was daarin geklee (18:16). Die hoer koop haar prag met die rykdom van die nasies; die bruid ontvang hare as geskenk.
 - **Regverdige dade (*ta dikaiōmata tōn hagiōn* – τὰ δικαιώματα τῶν ἁγίων, v. 8):** Dieselfde woord as vir God se *"regverdige dade"* in 15:4. Die heiliges se getrouheid is nie 'n eie prestasie nie, maar 'n weerkaatsing van God se geregtigheid in hulle lewe.
+- **Die getuienis van Jesus (*hē martyria Iēsou* – ἡ μαρτυρία Ἰησοῦ, v. 10):** Die Griekse uitdrukking kan twee dinge beteken: die getuienis *oor* Jesus, en die getuienis *van* Jesus – dit wat Hy self getuig het. Openbaring hou albei bymekaar. Jesus is self *"die getroue getuie"* (1:5; 3:14). Hy het voor Pilatus en aan die kruis met sy lewe getuig, en dié getuienis het Hy aan sy kerk gegee. Daarom loop die woord soos 'n goue draad deur die boek: Johannes is op Patmos *"ter wille van die woord van God en die getuienis van Jesus"* (1:9); die martelare onder die altaar is geslag *"ter wille van die getuienis wat hulle gehad het"* (6:9); die gelowiges oorwin *"deur die woord van hulle getuienis"* (12:11); die draak voer oorlog teen dié wat *"die getuienis van Jesus het"* (12:17); en dié wat ter wille van die getuienis onthoof is, regeer saam met Christus (20:4). Die getuienis wat ons dra, is nie ons eie opinie oor Jesus nie, maar sy eie getuienis wat deur ons mond verder klink.
 
 ### Teologiese Kernwaarhede
 
@@ -33,7 +34,9 @@ Dan verander die musiek van toon. Die lied oor die oordeel word 'n bruilofslied:
 
 3. **Twee vroue, twee klere.** In hoofstuk 17 was die hoer *"geklee in purper en skarlaken en versier met goud"* (17:4); hier staan die bruid in eenvoudige, skoon linne. Die een koop haar prag ten koste van ander, die ander ontvang hare uit genade.
 
-4. **Net God word aanbid.** Selfs Johannes, oorweldig deur die visioen, val voor die engel neer. Die antwoord is kort: *"Moenie! Ek is 'n medekneg van jou."* Engele, profete en predikers is medeknegte, nie voorwerpe van aanbidding nie. En *"die getuienis van Jesus is die gees van die profesie"*: alle ware profesie wys na Jesus, en wie van Jesus getuig, staan in die lyn van die profete.
+4. **Net God word aanbid, en ons is almal medeknegte van die getuienis.** Selfs Johannes, oorweldig deur die visioen, val voor die engel neer. Die antwoord is kort: *"Moenie! Ek is 'n medekneg van jou en van jou broers en susters wat die getuienis van Jesus het. Aanbid God!"* Let op met wie die engel homself gelykstel: nie net met die apostel nie, maar met al die gewone gelowiges wat die getuienis van Jesus het. Engele, profete, predikers en eenvoudige gemeentelede staan op een vlak, in een diens: om van Jesus te getuig. Dit is dieselfde mense van wie ons sleutelvers sê dat hulle die draak oorwin het *"deur die bloed van die Lam en deur die woord van hulle getuienis"* (12:11). En dan volg die verrassende sin: *"die getuienis van Jesus is die gees van die profesie"*. Dieselfde Gees wat deur die profete van die Ou Testament gespreek het, spreek nou wanneer gelowiges van Jesus getuig. Alle ware profesie wys na Jesus, en wie van Jesus getuig, staan in die lyn van die profete – soos die twee getuies wat in sakgoed profeteer (11:3). Die getuienis is die swaard uit die mond van die Lam se leër; môre sien ons hoe die Ruiter self met die swaard uit sy mond oorwin (19:15).
+
+5. **Profesie is eerstens uitspreek, nie voorspel nie.** Ons dink by "profesie" maklik aan die toekoms voorspel. Maar in die Bybel is 'n profeet eerstens iemand wat God se woord in sy eie tyd uitspreek: hy roep tot bekering, troos die verdruktes en ontmasker die afgode. Openbaring noem homself 'n profesie (1:3; 22:7), en let op wat Johannes van die lesers verwag: *"Geseënd is hy wat voorlees, en dié wat die woorde van die profesie hoor en bewaar wat daarin geskryf is"* (1:3). 'n Voorspelling kan 'n mens net afwag; 'n profesie moet bewaar en gehoorsaam word. Natuurlik kyk Openbaring ook vorentoe – na die wederkoms, die oordeel en die nuwe hemel en aarde. Maar die boek gee nie vir ons 'n kalender van die toekoms nie. Dit gebruik die toekoms om ons nou getrou te maak. Daarom is *"die getuienis van Jesus"* die gees van die profesie: wie vandag van Jesus getuig, spreek God se woord in sy eie tyd uit, net soos die profete van ouds. Die profesie van hierdie boek word nie in die eerste plek ontsyfer nie; dit word geleef en getuig.
 
 ## Praktiese Toepassing
 
@@ -43,6 +46,8 @@ Die kleed van die bruid gee ook troos vir jou eie gewone getrouheid. Die gebede 
 
 En dan is daar die uitnodiging: *"Geseënd is dié wat na die bruilofsmaal van die Lam genooi is."* By Laodisea het die Here Jesus belowe dat Hy saam met elkeen wat die deur oopmaak, sal eet (3:20). Hier sien ons waarheen daardie maaltyd lei. Elke keer as die gemeente nagmaal vier, kry ons 'n voorsmaak van die fees wat kom.
 
+Vers 10 neem ook 'n las van ons skouers af. Jy hoef nie 'n buitengewone profeet met spesiale openbarings te wees om in die lyn van die profete te staan nie. Wanneer jy by die werk, vir jou kinders of langs 'n siekbed eerlik vertel wie Jesus is en wat Hy gedoen het, spreek die Gees van die profesie deur jou. Dit is die wapen van die Lam se leër: nie mag, slimheid of geld nie, maar die woord van ons getuienis (12:11). En die engel wys ook die gesindheid van 'n getuie: hy weier om aanbid te word en wys weg van homself na God. 'n Ware getuie maak nie homself groot nie, maar Jesus.
+
 Dink vandag aan een medegelowige wat jy moeilik vind om lief te hê, en bid vir hom of haar as deel van die bruid van Christus.
 
 ### Vrae vir Selfondersoek
@@ -51,6 +56,7 @@ Dink vandag aan een medegelowige wat jy moeilik vind om lief te hê, en bid vir 
 - Sien jy die kerk eerder as 'n mislukking of as die bruid van die Lam (v. 7)? Wat sou verander as jy haar deur sy oë sien?
 - Probeer jy jou kleed self verdien, of ontvang jy dit as geskenk (v. 8)?
 - Watter goeie dinge – leiers, ervarings, selfs jou bediening – loop gevaar om die plek in te neem wat net aan God toekom (v. 10)?
+- Waar het God jou geplaas om die getuienis van Jesus te hê en te gee (v. 10; 12:11)? Wat weerhou jou daarvan om dit hardop te sê?
 
 ## Gebed
 

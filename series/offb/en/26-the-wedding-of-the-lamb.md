@@ -24,6 +24,7 @@ Then the music changes key. The song about judgement becomes a wedding song: "Fo
 - **She has made herself ready … it was given to her (*hētoimasen heautēn … edothē autē* – ἡτοίμασεν ἑαυτήν … ἐδόθη αὐτῇ, vv. 7–8):** Two sides of one thing. The bride makes herself ready, but the robe is *given* to her – the passive form we meet all through Revelation when God is the Giver.
 - **Fine linen, shining and clean (*byssinon lampron katharon* – βύσσινον λαμπρὸν καθαρόν, v. 8):** The same cloth was on Babylon's cargo list (18:12), and the great city was dressed in it (18:16). The prostitute buys her splendour with the wealth of the nations; the bride receives hers as a gift.
 - **Righteous acts (*ta dikaiōmata tōn hagiōn* – τὰ δικαιώματα τῶν ἁγίων, v. 8):** The same word as for God's "righteous acts" in 15:4. The faithfulness of the saints is not an achievement of their own, but a reflection of God's righteousness in their lives.
+- **The testimony of Jesus (*hē martyria Iēsou* – ἡ μαρτυρία Ἰησοῦ, v. 10):** The Greek phrase can mean two things: the testimony *about* Jesus, and the testimony *of* Jesus – what he himself testified. Revelation holds both together. Jesus himself is "the faithful witness" (1:5; 3:14). He bore witness with his life before Pilate and on the cross, and he has given that testimony to his church. That is why the word runs like a golden thread through the book: John is on Patmos "because of the word of God and the testimony of Jesus" (1:9); the martyrs under the altar were slaughtered "because of the testimony they had" (6:9); the believers conquer "by the word of their testimony" (12:11); the dragon makes war against those who "hold to the testimony of Jesus" (12:17); and those beheaded for the testimony reign with Christ (20:4). The testimony we carry is not our own opinion about Jesus, but his own testimony sounding on through our mouths.
 
 ### Core Theological Truths
 
@@ -33,7 +34,9 @@ Then the music changes key. The song about judgement becomes a wedding song: "Fo
 
 3. **Two women, two robes.** In chapter 17 the prostitute was "dressed in purple and scarlet and adorned with gold" (17:4); here the bride stands in simple, clean linen. The one buys her splendour at the expense of others; the other receives hers by grace.
 
-4. **God alone is worshipped.** Even John, overwhelmed by the vision, falls down before the angel. The answer is short: "Do not do that! I am a fellow servant with you." Angels, prophets and preachers are fellow servants, not objects of worship. And "the testimony of Jesus is the spirit of prophecy": all true prophecy points to Jesus, and whoever bears witness to Jesus stands in the line of the prophets.
+4. **God alone is worshipped, and we are all fellow servants of the testimony.** Even John, overwhelmed by the vision, falls down before the angel. The answer is short: "Do not do that! I am a fellow servant with you and with your brothers and sisters who hold to the testimony of Jesus. Worship God!" Notice whom the angel puts himself on a level with: not only with the apostle, but with all the ordinary believers who hold to the testimony of Jesus. Angels, prophets, preachers and ordinary church members stand on one level, in one service: to bear witness to Jesus. These are the same people of whom our key verse says that they conquered the dragon "by the blood of the Lamb and by the word of their testimony" (12:11). And then comes the surprising sentence: "the testimony of Jesus is the spirit of prophecy". The same Spirit who spoke through the prophets of the Old Testament speaks now when believers bear witness to Jesus. All true prophecy points to Jesus, and whoever bears witness to Jesus stands in the line of the prophets – like the two witnesses who prophesy in sackcloth (11:3). The testimony is the sword from the mouth of the Lamb's army; tomorrow we see how the Rider himself conquers with the sword from his mouth (19:15).
+
+5. **Prophecy is first forth-telling, not foretelling.** When we hear "prophecy" we easily think of predicting the future. But in the Bible a prophet is first of all someone who speaks God's word into his own time: he calls to repentance, comforts the oppressed and unmasks the idols. Revelation calls itself a prophecy (1:3; 22:7), and notice what John expects of his readers: "Blessed is the one who reads aloud, and blessed are those who hear the words of the prophecy and keep what is written in it" (1:3). A prediction you can only wait for; a prophecy must be kept and obeyed. Of course Revelation also looks ahead – to the return of Christ, the judgement and the new heaven and earth. But the book does not give us a calendar of the future. It uses the future to make us faithful now. That is why "the testimony of Jesus" is the spirit of prophecy: whoever bears witness to Jesus today speaks God's word into their own time, just like the prophets of old. The prophecy of this book is not first of all to be decoded; it is to be lived and testified.
 
 ## Living It Out
 
@@ -43,6 +46,8 @@ The bride's robe also brings comfort for your own ordinary faithfulness. The pra
 
 And then there is the invitation: "Blessed are those who are invited to the wedding supper of the Lamb." In Laodicea the Lord Jesus promised to eat with everyone who opens the door (3:20). Here we see where that meal leads. Every time the church celebrates the Lord's Supper, we taste something in advance of the feast that is coming.
 
+Verse 10 also lifts a burden from our shoulders. You do not need to be an extraordinary prophet with special revelations to stand in the line of the prophets. When you tell honestly who Jesus is and what he has done – at work, to your children or at a sickbed – the Spirit of prophecy speaks through you. That is the weapon of the Lamb's army: not power, cleverness or money, but the word of our testimony (12:11). And the angel also shows the attitude of a witness: he refuses to be worshipped and points away from himself to God. A true witness does not make himself great, but Jesus.
+
 Think today of one fellow believer you find hard to love, and pray for him or her as part of the bride of Christ.
 
 ### Questions for Personal Reflection
@@ -51,6 +56,7 @@ Think today of one fellow believer you find hard to love, and pray for him or he
 - Do you see the church more as a failure or as the bride of the Lamb (v. 7)? What would change if you saw her through his eyes?
 - Are you trying to earn your robe yourself, or do you receive it as a gift (v. 8)?
 - Which good things – leaders, experiences, even your ministry – are in danger of taking the place that belongs to God alone (v. 10)?
+- Where has God placed you to hold and to share the testimony of Jesus (v. 10; 12:11)? What keeps you from saying it out loud?
 
 ## Prayer
 
