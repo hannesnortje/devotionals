@@ -1,5 +1,5 @@
 ---
-day: 29
+day: 30
 lang: en
 title: "The Sacrifice of Praise and the Great Shepherd: Equipped by the God of Peace"
 ref: "13:15-13:25"

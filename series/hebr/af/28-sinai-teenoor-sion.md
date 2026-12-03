@@ -1,5 +1,5 @@
 ---
-day: 27
+day: 28
 lang: af
 title: "Sinai teenoor Sion: Ons Ontvang 'n Koninkryk wat nie Geskud kan Word nie"
 ref: "12:14-12:29"

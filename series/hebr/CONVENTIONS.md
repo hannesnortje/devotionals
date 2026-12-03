@@ -30,12 +30,13 @@ General rules: see PLAYBOOK.md ("Writing rules"). Series-specific:
 | 23 | 11:8-11:22 | 1aES41l0P8UqURVcHtQSOcgRSnUAtE6wq7kYGZgtWLto |
 | 24 | 11:23-11:31 | 166QVNaE6-0PmJ5RSdIfDW9370VZDOskIYCkRAAIOgXk (first part; day split by Claude 2026-12-01) |
 | 25 | 11:32-11:40 | 166QVNaE6-0PmJ5RSdIfDW9370VZDOskIYCkRAAIOgXk (second part) |
-| 26 | 12:1-12:13 | 1CNj4ZUYTxNmX_bgGBGY3Yg8oyRIpGYpL6VgJffPNscw |
-| 27 | 12:14-12:29 | 1f-J6pXJt94d4usweMyk0136UyDCqHb_dwsWlchCLifQ |
-| 28 | 13:1-13:14 | 1-shlOPF7RHHDCHga7jDuUXCxQFfNgVfKgh3ZsypVFh4 |
-| 29 | 13:15-13:25 | 1PQlTsygVjA8q1wqz7gsoGHFobOzrMqTe8Vfwb8pqoy8 |
+| 26 | 12:1-12:3 | 1CNj4ZUYTxNmX_bgGBGY3Yg8oyRIpGYpL6VgJffPNscw (first part; split by Claude 2026-12-03) |
+| 27 | 12:4-12:13 | 1CNj4ZUYTxNmX_bgGBGY3Yg8oyRIpGYpL6VgJffPNscw (second part) |
+| 28 | 12:14-12:29 | 1f-J6pXJt94d4usweMyk0136UyDCqHb_dwsWlchCLifQ |
+| 29 | 13:1-13:14 | 1-shlOPF7RHHDCHga7jDuUXCxQFfNgVfKgh3ZsypVFh4 |
+| 30 | 13:15-13:25 | 1PQlTsygVjA8q1wqz7gsoGHFobOzrMqTe8Vfwb8pqoy8 |
 
-Note: in Drive the days are in four runs that each restart at "Dag 1" (ch. 1–3, 4–7, 8–10, 11–13). Here they are numbered 1–29 continuously (day 24 of the docs was split into 24 and 25); any "Dag N", "reeks" or progress-table reference in the docs must follow the new numbering of one 29-day series.
+Note: in Drive the days are in four runs that each restart at "Dag 1" (ch. 1–3, 4–7, 8–10, 11–13). Here they are numbered 1–30 continuously (days 24 and 26 of the docs were each split in two); any "Dag N", "reeks" or progress-table reference in the docs must follow the new numbering of one 30-day series.
 
 ## Headings (exactly)
 | | AF | DE | EN |

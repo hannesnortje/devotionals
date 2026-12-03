@@ -1,5 +1,5 @@
 ---
-day: 29
+day: 30
 lang: af
 title: "Die Lofoffer en die Groot Herder: Toegerus deur die God van Vrede"
 ref: "13:15-13:25"

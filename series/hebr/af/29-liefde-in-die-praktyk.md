@@ -1,5 +1,5 @@
 ---
-day: 28
+day: 29
 lang: af
 title: "Liefde in die Praktyk: Tevredenheid, Genade en Uitgaan na Jesus buite die Laer"
 ref: "13:1-13:14"
