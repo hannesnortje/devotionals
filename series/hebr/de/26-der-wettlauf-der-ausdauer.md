@@ -49,8 +49,10 @@ Drittens: **Rechne es durch** (Vers 3). Wenn der Widerspruch von Menschen dich m
 
 ### Fragen zur persönlichen Besinnung
 
-- **Lasten auf der Rennbahn (*onkos*):** Welche konkrete „Last“ – vielleicht nicht einmal eine offene Sünde, sondern eine Sorgenlast, eine Gehetztheit oder eine Ablenkung – bremst zurzeit mein geistliches Tempo und sollte heute abgelegt werden?
+- **Lasten auf der Rennbahn (*onkos*):** Welche „Last“ – vielleicht nicht einmal eine offene Sünde – bremst zurzeit mein geistliches Tempo? Ist es eine Sorgenlast, Gehetztheit, endlose Bildschirmzeit am Handy oder sogar so viele Aktivitäten in der Gemeinde, dass keine Zeit mehr bleibt, um bei Jesus selbst zu sein? Was soll ich heute ablegen?
+- **Die Sünde, die mich umklammert (Vers 1):** Welche Sünde macht mir das Laufen schwer – eine Gewohnheit, Bitterkeit, eine falsche Beziehung oder Unglaube? Bin ich bereit, sie heute vor Gott zu bekennen und abzulegen, im Vertrauen darauf, dass Christi Blut mich reinigt?
 - **Das Geheimnis von „um der Freude willen“ (Vers 2):** Jesus hat das Kreuz erduldet, indem er auf die Freude auf der anderen Seite schaute. Sehe ich bei meinen jetzigen Opfern und in meinem Dienst nur die gegenwärtigen Kosten, oder sehe ich die ewige Freude, die vor mir liegt?
+- **Die Schande verachten (Vers 2):** Jesus hat die Schande des Kreuzes verachtet. Wo kann es mich etwas kosten – Spott, Ausgrenzung oder Verlust –, Nein zu den Werten der Welt und Ja zu ihm zu sagen? Bin ich bereit, diese Schmach mit ihm zu tragen (13,13)?
 - **Denkt an ihn (Vers 3):** Welcher Widerstand oder Widerspruch macht mich zurzeit müde? Wie sieht es aus, wenn ich ihn neben das Kreuz Jesu lege und abwäge?
 
 ## Gebet

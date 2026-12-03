@@ -49,8 +49,10 @@ Third: **do the sum** (verse 3). When people's opposition wears you out, put it 
 
 ### Questions for Personal Reflection
 
-- **Weights on the track (*onkos*):** What specific "weight" – perhaps not even an open sin, but a load of worry, a restlessness or a distraction – is slowing my spiritual pace right now and needs to be laid down today?
+- **Weights on the track (*onkos*):** What "weight" – perhaps not even an open sin – is slowing my spiritual pace right now? Is it a load of worry, restlessness, endless screen time on my phone, or even so many activities at church that there is no time left to be with Jesus himself? What do I need to lay down today?
+- **The sin that clings to me (verse 1):** What sin is making it hard for me to run – a habit, bitterness, a wrong relationship or unbelief? Am I willing to confess it before God today and lay it down, trusting that Christ's blood cleanses me?
 - **The secret of "for the sake of the joy" (verse 2):** Jesus endured the cross by looking to the joy on the other side. In my present sacrifices and service, do I only see the present cost, or do I see the eternal joy that lies before me?
+- **Despising the shame (verse 2):** Jesus despised the shame of the cross. Where might it cost me something – mockery, exclusion or loss – to say no to the world's values and yes to him? Am I willing to bear that reproach with him (13:13)?
 - **Consider him (verse 3):** What opposition or hostile words are wearing me out right now? What does it look like when I put them next to the cross of Jesus and weigh them up?
 
 ## Prayer

@@ -49,8 +49,10 @@ Derdens: **reken dit uit** (vers 3). Wanneer die teëspraak van mense jou moeg m
 
 ### Vrae vir Selfondersoek
 
-- **Laste op die renbaan (*onkos*):** Watter spesifieke "las" – dalk nie eens 'n openlike sonde nie, maar 'n sorgelas, 'n gejaagdheid of 'n afleiding – trek my geestelike spoed tans af en moet vandag neergelê word?
+- **Laste op die renbaan (*onkos*):** Watter "las" – dalk nie eens 'n openlike sonde nie – trek my geestelike spoed tans af? Is dit 'n sorgelas, gejaagdheid, eindelose skermtyd op my foon, of selfs soveel bedrywighede in die kerk dat daar nie meer tyd oorbly om by Jesus self te wees nie? Wat moet ek vandag neersit?
+- **Die sonde wat aan my klou (vers 1):** Watter sonde maak dit vir my moeilik om te hardloop – 'n gewoonte, bitterheid, 'n verkeerde verhouding of ongeloof? Is ek bereid om dit vandag voor God te bely en neer te lê, in die vertroue dat Christus se bloed my reinig?
 - **Die geheim van "ter wille van die vreugde" (vers 2):** Jesus het die kruis verduur deur vas te kyk op die vreugde aan die ander kant. Kyk ek in my huidige opofferings en diens net vas teen die huidige koste, of sien ek die ewige vreugde wat voor my uitgestrek lê?
+- **Die skande verag (vers 2):** Jesus het die skande van die kruis verag. Waar kan dit my iets kos – spot, uitsluiting of verlies – om nee te sê vir die wêreld se waardes en ja vir Hom? Is ek bereid om daardie smaad saam met Hom te dra (13:13)?
 - **Dink aan Hom (vers 3):** Watter teenstand of teëspraak maak my tans moeg? Hoe lyk dit wanneer ek dit langs Jesus se kruis neersit en opweeg?
 
 ## Gebed
