@@ -1,7 +1,7 @@
 # Series settings – see PLAYBOOK.md (thematic series: section 13)
 slug: grafted
 order: 10
-draft: true
+draft: false
 kind: thematic
 original_language: mixed
 site_url: https://hannesnortje.github.io/devotionals/grafted/
