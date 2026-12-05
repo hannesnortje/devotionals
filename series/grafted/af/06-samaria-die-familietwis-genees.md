@@ -1,7 +1,7 @@
 ---
 day: 6
 lang: af
-title: "Samaria: Die Oudste Familietwis Geheel"
+title: "Samaria: Die Oudste Familietwis Genees"
 ref: "Acts 8:4-8:17"
 ---
 
@@ -9,9 +9,9 @@ ref: "Acts 8:4-8:17"
 
 ### Historiese, Kulturele en Literêre Konteks
 
-Ná Pinkster bly die beweging 'n hele tyd lank in Jerusalem en bestaan net uit Jode en proseliete. Dan kom vervolging. Ná die dood van Stefanus word die gelowiges, behalwe die apostels, oor Judea en Samaria verstrooi (8:1). En presies dít word die middel waardeur die evangelie verder gaan. Jesus het in Handelinge 1:8 die volgorde gegee: Jerusalem, Judea, Samaria, en tot aan die uiterste van die aarde. Nou word die tweede en derde stap gegee.
+Ná Pinkster bly die beweging 'n hele tyd lank in Jerusalem en bestaan net uit Jode en proseliete. Dan kom vervolging. Ná die dood van Stefanus word die gelowiges, behalwe die apostels, oor Judea en Samaria verstrooi (8:1). En presies dít word die middel waardeur die evangelie verder gaan. Jesus het in Handelinge 1:8 die volgorde gegee: Jerusalem, Judea, Samaria, en tot aan die uiterste van die aarde. Nou word die tweede en derde stap geneem.
 
-Maar let op: die evangelie spring nie direk van Jerusalem na die heidense wêreld nie. Die eerste tree buite Judea is die kortste moontlike tree, na Samaria. En die Samaritane was nie heidene nie. Hulle het hulleself as deel van Israel beskou: afstammelinge van die noordelike stamme en van volke wat die Assiriërs ná die val van Samaria in 722 v.C. daar gevestig het (2 Konings 17). Hulle het die vyf boeke van Moses as hulle Skrif gehad, die God van Israel aanbid, besnydenis en die sabbat onderhou, en op 'n Messias gewag, wat hulle die *Taheb* ("die Hersteller") genoem het.
+Maar let op: die evangelie spring nie direk van Jerusalem na die heidense wêreld nie. Die eerste tree buite Judea is die kortste moontlike tree, na Samaria. En die Samaritane was nie heidene nie. Hulle het hulleself as deel van Israel beskou: afstammelinge van die noordelike stamme en van volke wat die Assiriërs ná die val van Samaria in 722 v.C. daar gevestig het (2 Konings 17). Hulle het die vyf boeke van Moses as hulle Skrif gehad, die God van Israel aanbid, die besnydenis en die sabbat onderhou, en op 'n Messias gewag, wat hulle die *Taheb* ("die Hersteller") genoem het.
 
 Die vyandskap tussen Jode en Samaritane was bitter juis omdat dit 'n familietwis was. Dit het gegaan oor die regte plek van aanbidding, die berg Gerisim of Jerusalem (Johannes 4:20), en oor die regte lyn van die priesterskap. Die Samaritaanse tempel op Gerisim is laat in die tweede eeu v.C. deur die Joodse koning Johannes Hirkanus verwoes. Jode het Samaritane vermy (Johannes 4:9). Selfs Jakobus en Johannes wou eenkeer vuur uit die hemel op 'n Samaritaanse dorp laat neerdaal (Lukas 9:52–54). En nou, in vandag se gedeelte, gaan dieselfde Johannes na Samaria, nie om vuur af te bid nie, maar die Heilige Gees.
 
@@ -44,15 +44,15 @@ En laastens: as jy vandag deur moeilikheid of teenstand "verstrooi" voel, onthou
 
 ### Vrae vir Selfondersoek
 
-- **My Samaritane:** Met wie het jy 'n ou "familietwis", 'n mens of groep wat amper soos jy is, maar met wie daar bitterheid is (vers 5)?
-- **Vuur of seën?** Watter verandering het die Gees al in jou houding teenoor ander mense gebring, soos by Johannes (vers 14–17)?
+- **Jou Samaritane:** Met wie het jy 'n ou "familietwis", 'n mens of groep wat amper soos jy is, maar met wie daar bitterheid is (vers 5)?
+- **Vuur of seën?** Watter verandering het die Gees al in jou houding teenoor ander mense gebring, soos by Johannes (verse 14–17)?
 - **Verstrooi:** Is daar 'n moeilike verskuiwing in jou lewe wat God dalk wil gebruik om saad te saai (vers 4)?
-- **Vertoning of krag:** Word jy meer deur indrukwekkende vertonings beïndruk as deur die stille werk van die evangelie (vers 9–13)?
+- **Vertoning of krag:** Word jy meer deur skouspelagtige vertonings beïndruk as deur die stille werk van die evangelie (verse 9–13)?
 
 ## Gebed
 
-*Here Jesus, U het die volgorde gegee: Jerusalem, Judea, Samaria en die uiterste van die aarde. U het ook die oudste familietwis van u volk geheel, en die Samaritane saam met die Jode een gemaak. Ek aanbid U as die Messias wat die verdeeldes bymekaarbring.*
+*Here Jesus, U het die volgorde gegee: Jerusalem, Judea, Samaria en die uiterste van die aarde. U het ook die oudste familietwis van u volk genees, en die Samaritane saam met die Jode een gemaak. Ek aanbid U as die Messias wat die verdeeldes bymekaarbring.*
 
-*Ek bely die bitterheid wat ek soms dra teenoor mense wat amper soos ek is, en die keer wat ek eerder vuur as seën oor hulle sou wou afbid. Verander my hart soos U Johannes se hart verander het.*
+*Ek bely die bitterheid wat ek soms dra teenoor mense wat amper soos ek is, en die kere dat ek eerder vuur as seën oor hulle wou afbid. Verander my hart soos U Johannes se hart verander het.*
 
 *Dankie dat U selfs vervolging en verstrooiing gebruik om u evangelie te saai. Maak my 'n instrument van eenheid in u volk, en vul ons stede met die groot blydskap van u koninkryk. In u Naam. Amen.*
