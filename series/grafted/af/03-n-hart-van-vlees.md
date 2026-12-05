@@ -32,27 +32,27 @@ Die verse net voor vandag se gedeelte is ontstellend eerlik. Israel het God se N
 
 ## Praktiese Toepassing
 
-Hoeveel keer het jy al besluit om te verander, en ná 'n week of twee was alles weer soos voorheen? Ou gewoontes, kort humeur, 'n tong wat seermaak, 'n hart wat koud geword het vir God. Esegiël se boodskap is nie: "Probeer net harder" nie. Dit is: God self kom in jou woon. Die verandering wat jy nodig het, begin nie by jou wilskrag nie, maar by sy Gees.
+Hoeveel keer het jy al besluit om te verander, en ná 'n week of twee was alles weer soos voorheen? Ou gewoontes, 'n kort humeur, 'n tong wat seermaak, 'n hart wat koud geword het vir God. Esegiël se boodskap is nie: 'Probeer net harder' nie. Dit is: 'God self kom in jou woon.' Die verandering wat jy nodig het, begin nie by jou wilskrag nie, maar by sy Gees.
 
-Dit beteken nie dat ons passief kan wees nie. Esegiël sê immers dat ons sal *lewe* volgens God se voorskrifte, dus aktief, met ons hele lewe. Maar die krag kom van binne, van die Gees. Soos 'n seil wat die wind nodig het: jy moet die seil oopmaak, maar dit is die wind wat die boot laat beweeg. Gebed, die Woord, die nagmaal en die gemeenskap van gelowiges is die maniere waarop ons ons seil oopmaak.
+Dit beteken nie dat ons passief kan wees nie. Esegiël sê immers dat ons sal *lewe* volgens God se voorskrifte, dus aktief, met ons hele lewe. Maar die krag kom van binne, van die Gees. Soos 'n seil wat die wind nodig het: jy moet die seil hys, maar dit is die wind wat die boot laat beweeg. Gebed, die Woord, die nagmaal en die gemeenskap van gelowiges is die maniere waarop ons ons seil hys.
 
 Dalk voel jy vandag dat jou hart van klip is: jy bid, maar voel niks; jy lees die Bybel, maar dit raak jou nie. Dit is nie die einde nie. God belowe juis aan mense met klipharte dat Hy hulle 'n hart van vlees sal gee. Bring jou koue hart na Hom, eerlik soos dit is. Hy is nie bang vir klip nie.
 
-En onthou dat hierdie belofte aan 'n *volk* gemaak is, nie net aan individue nie. Die Gees woon in die hele gemeente. Wanneer jy in jou eie stryd vasval, het jy ander gelowiges nodig in wie dieselfde Gees woon.
+En onthou dat hierdie belofte aan 'n *volk* gegee is, nie net aan individue nie. Die Gees woon in die hele gemeente. Wanneer jy in jou eie stryd vasval, het jy ander gelowiges nodig in wie dieselfde Gees woon.
 
-'n Stap vir vandag: bid elke oggend hierdie week: "HERE, neem vandag die klip weg en gee my 'n hart van vlees."
+'n Stap vir vandag – bid elke oggend hierdie week: "HERE, neem vandag die klip weg en gee my 'n hart van vlees."
 
 ### Vrae vir Selfondersoek
 
-- **Wilskrag of Gees?** In watter area van jou lewe probeer jy al lank om op eie krag te verander? Wat sou dit beteken om dit aan die Gees oor te gee (vers 27)?
+- **Wilskrag of Gees?** Op watter gebied van jou lewe probeer jy al lank om in eie krag te verander? Wat sou dit beteken om dit aan die Gees oor te gee (vers 27)?
 - **Klip in die hart:** Is daar 'n plek in jou hart wat koud of hard geword het, teenoor God of teenoor 'n mens (vers 26)?
-- **Afgode:** Watter "afgode" moet God nog uit jou lewe reinig, dinge wat jou vertroue of jou tyd opeis wat aan Hom toekom (vers 25)?
+- **Afgode:** Van watter "afgode" moet God jou lewe nog reinig, dinge wat die vertroue of tyd opeis wat eintlik aan Hom toekom (vers 25)?
 - **Een volk:** Leef jy jou geloof alleen, of laat jy die Gees ook deur ander gelowiges in jou lewe werk (vers 28)?
 
 ## Gebed
 
 *Heilige God, U het u volk nie herstel omdat hulle dit verdien het nie, maar ter wille van u heilige Naam. Ek aanbid U vir 'n genade wat by u karakter begin en nie by my waardigheid nie.*
 
-*Ek bely dat daar plekke in my hart is wat van klip geword het: koud vir U en hard vir ander. Ek bely dat ek dikwels op my eie krag probeer verander en dan moeg en moedeloos word. Sprinkel u skoon water oor my, reinig my van my afgode, en neem die klip weg.*
+*Ek bely dat daar plekke in my hart is wat van klip geword het: koud vir U en hard vir ander. Ek bely dat ek dikwels in my eie krag probeer verander en dan moeg en moedeloos word. Sprinkel u skoon water oor my, reinig my van my afgode, en neem die klip weg.*
 
 *Dankie dat U die belofte van Esegiël vervul het en u Gees uitgestort het, eers op Israel en toe op die nasies. Woon in my, en maak dat ek volgens u wil lewe, nie uit vrees nie, maar uit 'n nuwe hart. Maak ons saam u volk, en wees U ons God. In u Naam. Amen.*

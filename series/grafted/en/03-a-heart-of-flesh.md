@@ -32,7 +32,7 @@ The verses just before today's passage are disturbingly honest. Israel has profa
 
 ## Living It Out
 
-How many times have you decided to change, and after a week or two everything was back to how it was? Old habits, a short temper, a tongue that wounds, a heart that has grown cold towards God. Ezekiel's message is not: 'Just try harder.' It is: God himself comes to live in you. The change you need does not begin with your willpower but with his Spirit.
+How many times have you decided to change, and after a week or two everything was back to how it was? Old habits, a short temper, a tongue that wounds, a heart that has grown cold towards God. Ezekiel's message is not: 'Just try harder.' It is: 'God himself comes to live in you.' The change you need does not begin with your willpower but with his Spirit.
 
 That does not mean we can be passive. Ezekiel says that we will *walk* in God's statutes, actively, with our whole life. But the power comes from within, from the Spirit. Like a sail that needs the wind: you have to raise the sail, but it is the wind that moves the boat. Prayer, the Word, the Lord's Supper and the fellowship of believers are the ways we raise our sail.
 
@@ -40,13 +40,13 @@ Perhaps today you feel that your heart is made of stone: you pray but feel nothi
 
 And remember that this promise was made to a *people*, not just to individuals. The Spirit lives in the whole church. When you get stuck in your own struggle, you need other believers in whom the same Spirit lives.
 
-A step for today: pray every morning this week: "LORD, take away the stone today and give me a heart of flesh."
+A step for today – pray every morning this week: "LORD, take away the stone today and give me a heart of flesh."
 
 ### Questions for Personal Reflection
 
 - **Willpower or Spirit?** In which area of your life have you long been trying to change in your own strength? What would it mean to hand it over to the Spirit (verse 27)?
 - **Stone in the heart:** Is there a place in your heart that has grown cold or hard, towards God or towards a person (verse 26)?
-- **Idols:** Which "idols" does God still need to cleanse from your life, things that claim the trust or the time that belong to him (verse 25)?
+- **Idols:** Which "idols" does God still need to cleanse from your life, things that claim the trust or time that really belong to him (verse 25)?
 - **One people:** Do you live your faith alone, or do you let the Spirit work in your life through other believers too (verse 28)?
 
 ## Prayer

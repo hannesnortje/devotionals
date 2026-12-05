@@ -32,7 +32,7 @@ Die Verse direkt vor dem heutigen Abschnitt sind erschütternd ehrlich. Israel h
 
 ## Für das Leben heute
 
-Wie oft hast du dich schon entschieden, dich zu ändern, und nach ein oder zwei Wochen war alles wieder wie vorher? Alte Gewohnheiten, schnelle Gereiztheit, eine Zunge, die verletzt, ein Herz, das kalt geworden ist für Gott. Hesekiels Botschaft lautet nicht: ‚Streng dich einfach mehr an.‘ Sie lautet: Gott selbst kommt, um in dir zu wohnen. Die Veränderung, die du brauchst, beginnt nicht bei deiner Willenskraft, sondern bei seinem Geist.
+Wie oft hast du dich schon entschieden, dich zu ändern, und nach ein oder zwei Wochen war alles wieder wie vorher? Alte Gewohnheiten, schnelle Gereiztheit, eine Zunge, die verletzt, ein Herz, das kalt geworden ist für Gott. Hesekiels Botschaft lautet nicht: ‚Streng dich einfach mehr an.‘ Sie lautet: ‚Gott selbst kommt, um in dir zu wohnen.‘ Die Veränderung, die du brauchst, beginnt nicht bei deiner Willenskraft, sondern bei seinem Geist.
 
 Das heißt nicht, dass wir passiv sein können. Hesekiel sagt ja, dass wir nach Gottes Ordnungen *leben* werden, also aktiv, mit unserem ganzen Leben. Aber die Kraft kommt von innen, vom Geist. Wie ein Segel, das den Wind braucht: Du musst das Segel setzen, aber es ist der Wind, der das Boot bewegt. Gebet, das Wort, das Abendmahl und die Gemeinschaft der Gläubigen sind die Weisen, wie wir unser Segel setzen.
 
@@ -40,13 +40,13 @@ Vielleicht hast du heute das Gefühl, dass dein Herz aus Stein ist: Du betest, a
 
 Und denk daran, dass diese Verheißung einem *Volk* gegeben wurde, nicht nur Einzelnen. Der Geist wohnt in der ganzen Gemeinde. Wenn du in deinem eigenen Kampf feststeckst, brauchst du andere Gläubige, in denen derselbe Geist wohnt.
 
-Ein Schritt für heute: Bete diese Woche jeden Morgen: „HERR, nimm heute den Stein weg und gib mir ein Herz aus Fleisch.“
+Ein Schritt für heute – bete diese Woche jeden Morgen: „HERR, nimm heute den Stein weg und gib mir ein Herz aus Fleisch.“
 
 ### Fragen zur persönlichen Besinnung
 
 - **Willenskraft oder Geist?** In welchem Bereich deines Lebens versuchst du schon lange, dich aus eigener Kraft zu ändern? Was würde es bedeuten, das dem Geist zu überlassen (Vers 27)?
 - **Stein im Herzen:** Gibt es einen Ort in deinem Herzen, der kalt oder hart geworden ist, gegenüber Gott oder gegenüber einem Menschen (Vers 26)?
-- **Götzen:** Welche „Götzen“ muss Gott noch aus deinem Leben entfernen, Dinge, die dein Vertrauen oder deine Zeit beanspruchen, die ihm zustehen (Vers 25)?
+- **Götzen:** Welche „Götzen“ muss Gott noch aus deinem Leben entfernen, Dinge, die Vertrauen oder Zeit beanspruchen, die eigentlich ihm zustehen (Vers 25)?
 - **Ein Volk:** Lebst du deinen Glauben allein, oder lässt du den Geist auch durch andere Gläubige in deinem Leben wirken (Vers 28)?
 
 ## Gebet
