@@ -38,6 +38,7 @@
     </li>
     {% endfor %}
   </ol>
+  {% if appendix %}<p class="plan-extra"><a href="appendix.html">{{ appendix.title }} →</a>{% if appendix.lead %}<br><small>{{ appendix.lead }}</small>{% endif %}</p>{% endif %}
 </section>
 
 <section class="wrap how">

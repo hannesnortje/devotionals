@@ -8,6 +8,7 @@
   <p class="lead">{{ t.done_text }}</p>
   <h2 class="done-h">{{ t.done_more }}</h2>
   <ul class="done-list">
+    {% if appendix %}<li><a href="appendix.html">{{ appendix.title }}</a></li>{% endif %}
     <li><a href="kit.html">{{ t.kit }}</a></li>
     <li><a href="../pdf/{{ series }}-{{ lang }}.pdf">{{ t.pdf }}</a></li>
     <li><a href="book.html">{{ t.whole_book }}</a></li>

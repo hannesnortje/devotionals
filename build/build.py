@@ -256,6 +256,17 @@ def load_days(lang):
     return days
 
 
+def load_appendix(lang):
+    """Optional '<lang>/appendix.md' (title, eyebrow, lead in front matter): shown after the last day."""
+    p = SERIES["dir"] / lang / "appendix.md"
+    if not p.exists():
+        return None
+    meta, body = read_front_matter(p)
+    html_body = markdown.markdown(fix_list_indent(body), extensions=["extra", "sane_lists"])
+    return {"title": meta["title"], "eyebrow": meta.get("eyebrow", ""), "lead": meta.get("lead", ""),
+            "html": small_caps(wrap_hebrew(html_body))}
+
+
 # ---------------------------------------------------------------- Small-group kit
 def chunk_verses(vs, limit=600):
     """Split a chapter into slide-sized chunks (by characters, never inside a verse)."""
@@ -421,6 +432,7 @@ def build_series(env, sdir: Path):
                    pdf_name=f"{slug}-{lang}.pdf", collection="../../index.html",
                    site_url=conf.get("site_url"), olang=conf.get("original_language", "he"))
         ctx["catalog_lang"] = catalog_for(lang)
+        ctx["appendix"] = load_appendix(lang)
         ldir = sdocs / lang
         ldir.mkdir(parents=True)
         web = dict(root="../../")
@@ -439,6 +451,9 @@ def build_series(env, sdir: Path):
             w["alt"] = {l: f"../{l}/{DAYWORD[l]}-{d['n']:02d}.html" for l in LANGS}
             page = env.get_template("day.html").render(**ctx, **w, d=d, prev=prev, next=nxt)
             (ldir / f"{d['slug']}.html").write_text(page, encoding="utf-8")
+        if ctx["appendix"]:
+            (ldir / "appendix.html").write_text(
+                env.get_template("appendix.html").render(**ctx, **W("appendix", fname="appendix.html")), encoding="utf-8")
         prt = dict(root=str(SITE) + "/")
         (sout / f"booklet-{lang}.html").write_text(env.get_template("booklet.html").render(**ctx, **prt), encoding="utf-8")
         sessions = load_kit(lang, verses)

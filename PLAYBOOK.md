@@ -147,3 +147,6 @@ Differences from a book series:
 - **Headings:** the third H3 is "Insigte uit die Hebreeus" or "Insigte uit die Grieks", depending on the day.
 - **check_series.py** checks every ref part against our translation and the base text of its book; it does not
   require whole chapters to be translated.
+
+## 14. Appendix after the last day (optional)
+A series can have `series/<slug>/<lang>/appendix.md` (front matter: `title`, `eyebrow`, `lead`). It is not a numbered day: the build makes `appendix.html`, links it under the day list and on the "done" page, and prints it in the booklet after the last day (before the whole Bible text). All three languages should have one.
