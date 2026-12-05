@@ -1,0 +1,54 @@
+session: 1
+lang: de
+title: "Die Verheißung"
+ref: "Jer 31:31-31:34; Gen 12:1-12:3; Isa 49:6-49:6; Ezek 36:24-36:28"
+days: [1, 2, 3]
+big_idea: "Der neue Bund ist Israel verheißen, der Segen sollte von Anfang an durch Israel zu den Nationen fließen, und Gott selbst legt sein Gesetz und seinen Geist in das Innere seines Volkes: Die Nationen schließen sich keinem zweiten Volk an, sondern werden zu dem einen Volk hinzugefügt."
+opening: "Hast du schon einmal als Gast am Tisch einer Familie gesessen und gemerkt, dass du die Geschichten und Witze eigentlich nicht kennst? Wie hat es sich angefühlt, als dich jemand ins Gespräch hineingenommen hat?"
+context: >-
+  In diesen fünf Treffen stellen wir eine Frage: Als die ersten Gläubigen Jesus als den Messias verkündigten, entstand da eine neue Religion, oder trat eine sehr alte Verheißung in eine neue Phase ein?
+  Wir beginnen bei den Verheißungen selbst. Jeremia und Hesekiel predigten zur Zeit des Exils, als Jerusalem zerstört wurde. Mitten im Gericht verheißt Gott einen neuen Bund und ein neues Herz. Und Jahrhunderte vorher hatte Gott schon zu Abram gesagt, dass in ihm alle Geschlechter der Erde gesegnet werden sollen.
+read_aloud_tip: "Vier Leser, einer für jeden Abschnitt. Der Leser von Jeremia 31 macht nach jedem „spricht der HERR“ eine kurze Pause."
+hebrew:
+  - word: "ba'alti vam"
+    hebrew: "בָּעַלְתִּי בָם"
+    gloss: "obwohl ich ihr Ehemann war"
+    point: "Gott beschreibt den ersten Bund als Ehe (Jeremia 31,32). Der neue Bund ist keine Scheidung, nach der sich der Mann eine andere Braut sucht, sondern die Wiederherstellung der Ehe mit derselben Braut."
+  - word: "kol mishpechot ha'adamah"
+    hebrew: "כֹּל מִשְׁפְּחֹת הָאֲדָמָה"
+    gloss: "alle Geschlechter der Erde"
+    point: "Dasselbe Wort, mit dem die Nationen in 1. Mose 10 eingeteilt werden. Die zerstreuten Familien von Babel sind genau die, die durch Abram gesegnet werden sollen (1. Mose 12,3)."
+  - word: "beqirbekhem"
+    hebrew: "בְּקִרְבְּכֶם"
+    gloss: "in euer Inneres"
+    point: "Bei Jeremia legt Gott sein Gesetz in das Innere seines Volkes, bei Hesekiel seinen Geist (Hesekiel 36,27). Zusammen beschreiben sie den neuen Bund: Gottes Willen und die Kraft, ihn zu tun, beides im Inneren des Menschen."
+discussion:
+  - q: "Mit wem schließt Gott nach Jeremia 31,31 den neuen Bund? Warum ist es wichtig, dass der Partner so genau genannt wird?"
+    ref: "Jer 31:31"
+  - q: "Gott nennt sich Israels Ehemann (Vers 32). Was sagt das Bild der Ehe über den neuen Bund? Was würde es bedeuten, wenn Gott sich eine andere Braut gesucht hätte?"
+    ref: "Jer 31:32"
+  - q: "Gott verheißt: „Ich lege mein Gesetz in ihr Inneres und schreibe es auf ihr Herz.“ Erlebst du deinen Glauben eher als eine Liste von Regeln von außen oder als Gottes Willen, den er in dein Herz schreibt? Was macht den Unterschied?"
+    ref: "Jer 31:33"
+  - q: "Abram wird gesegnet, bekommt aber auch den Auftrag: „du sollst ein Segen sein“. Wo bleibt Gottes Segen in deinem Leben bei dir stehen, statt weiterzufließen?"
+    ref: "Gen 12:2"
+  - q: "Nach Jesaja 49,6 ist es „zu gering“, nur Israel wiederherzustellen. Was lehrt uns das über Gottes Plan mit Israel und den Nationen: Alternativen oder eine Bewegung, die überfließt?"
+    ref: "Isa 49:6"
+  - q: "In Hesekiel 36 tut Gott fast die ganze Arbeit: Ich werde holen, sprengen, reinigen, geben, wegnehmen. In welchem Bereich deines Lebens versuchst du schon lange, dich aus eigener Kraft zu ändern? Was würde es bedeuten, das dem Geist zu überlassen?"
+    ref: "Ezek 36:25-36:27"
+  - q: "Wenn der neue Bund Israel verheißen ist und wir (meistens) als Gäste am Tisch sitzen, wie verändert das unsere Haltung gegenüber dem jüdischen Volk und gegenüber dem Alten Testament?"
+application:
+  - "Lies diese Woche jeden Morgen Jeremia 31,33 langsam laut, und setze statt „ihr“ deinen eigenen Namen ein. Lass es ein Gebet werden."
+  - "Denk an einen Menschen mit einem anderen Hintergrund, einer anderen Sprache oder Kultur als du, und tu diese Woche etwas Konkretes, um ihm ein Segen zu sein."
+prayer: "Lest Hesekiel 36,26–27 gemeinsam laut. Betet dann zu zweit oder zu dritt: Dankt Gott für seine Treue zu Israel, bittet ihn, den Stein aus euren Herzen wegzunehmen, und betet für einen Menschen, dem ihr ein Segen sein wollt."
+leader_notes:
+  - "Dieses Treffen legt das Fundament für die ganze Reihe. Versucht nicht, am ersten Abend alle Fragen über Israel und die Kirche zu beantworten; lasst die Gruppe neugierig werden."
+  - "Teilnehmer jüdischer Herkunft oder mit messianisch-jüdischen Freunden können eine besondere Perspektive haben. Gebt ihnen Raum, aber behandelt sie nicht als ‚Sprecher‘ für alle Juden."
+  - "Achtet auf zwei Extreme: den Gedanken, dass die Kirche Israel ersetzt hat, und den Gedanken, dass Gott zwei getrennte Völker mit zwei Plänen hat. Die Reihe argumentiert für ein Volk, zu dem die Nationen hinzugefügt werden."
+  - "Die Frage zu Hesekiel 36 kann persönlich werden. Lasst Stille zu, und drängt niemanden, etwas zu teilen."
+  - "Ausblick: Nächste Woche sehen wir, wie diese Verheißungen an Pfingsten in Jerusalem anfangen, sich zu erfüllen."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

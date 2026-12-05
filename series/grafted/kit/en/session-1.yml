@@ -1,0 +1,54 @@
+session: 1
+lang: en
+title: "The promise"
+ref: "Jer 31:31-31:34; Gen 12:1-12:3; Isa 49:6-49:6; Ezek 36:24-36:28"
+days: [1, 2, 3]
+big_idea: "The new covenant was promised to Israel, the blessing was meant from the start to flow through Israel to the nations, and God himself puts his law and his Spirit within his people: the nations do not join a second people, but are added to the one people."
+opening: "Have you ever sat as a guest at a family's table and realised you did not really know the stories and the jokes? How did it feel when someone drew you into the conversation?"
+context: >-
+  In these five sessions we ask one question: When the first believers proclaimed Jesus as the Messiah, did a new religion come into being, or did a very old promise enter a new phase?
+  We begin with the promises themselves. Jeremiah and Ezekiel preached at the time of the exile, when Jerusalem was destroyed. In the midst of judgement God promises a new covenant and a new heart. And centuries earlier God had already told Abram that in him all the families of the earth would be blessed.
+read_aloud_tip: "Four readers, one for each passage. Let the reader of Jeremiah 31 pause briefly after each \"says the LORD\"."
+hebrew:
+  - word: "ba'alti vam"
+    hebrew: "בָּעַלְתִּי בָם"
+    gloss: "although I was their husband"
+    point: "God describes the first covenant as a marriage (Jeremiah 31:32). The new covenant is not a divorce after which the Husband looks for another bride, but the restoration of the marriage with the same bride."
+  - word: "kol mishpechot ha'adamah"
+    hebrew: "כֹּל מִשְׁפְּחֹת הָאֲדָמָה"
+    gloss: "all the families of the earth"
+    point: "The same word by which the nations are grouped in Genesis 10. The scattered families of Babel are exactly the ones who are to be blessed through Abram (Genesis 12:3)."
+  - word: "beqirbekhem"
+    hebrew: "בְּקִרְבְּכֶם"
+    gloss: "within you"
+    point: "In Jeremiah God puts his law within his people, in Ezekiel his Spirit (Ezekiel 36:27). Together they describe the new covenant: God's will, and the power to do it, both within a person."
+discussion:
+  - q: "With whom does God make the new covenant according to Jeremiah 31:31? Why does it matter that the partner is named so precisely?"
+    ref: "Jer 31:31"
+  - q: "God calls himself Israel's husband (verse 32). What does the picture of marriage say about the new covenant? What would it mean if God had looked for another bride?"
+    ref: "Jer 31:32"
+  - q: "God promises: “I will put my law within them and write it on their heart.” Do you experience your faith more as a list of rules from outside, or as God's will that he writes on your heart? What makes the difference?"
+    ref: "Jer 31:33"
+  - q: "Abram is blessed, but also given a task: “you shall be a blessing”. Where does God's blessing stop with you in your life, instead of flowing on?"
+    ref: "Gen 12:2"
+  - q: "According to Isaiah 49:6 it is “too small a thing” only to restore Israel. What does that teach us about God's plan with Israel and the nations: alternatives, or one movement that overflows?"
+    ref: "Isa 49:6"
+  - q: "In Ezekiel 36 God does almost all the work: I will take, sprinkle, cleanse, give, remove. In which area of your life have you long been trying to change in your own strength? What would it mean to hand it over to the Spirit?"
+    ref: "Ezek 36:25-36:27"
+  - q: "If the new covenant was promised to Israel and we (mostly) sit at the table as guests, how does that change our attitude to the Jewish people and to the Old Testament?"
+application:
+  - "Each morning this week, read Jeremiah 31:33 slowly aloud, putting your own name in place of “them”. Let it become a prayer."
+  - "Think of one person whose background, language or culture differs from yours, and do one concrete thing this week to be a blessing to that person."
+prayer: "Read Ezekiel 36:26–27 aloud together. Then pray in twos or threes: thank God for his faithfulness to Israel, ask him to remove the stone from your hearts, and pray for one person to whom you want to be a blessing."
+leader_notes:
+  - "This session lays the foundation for the whole series. Do not try to answer every question about Israel and the church on the first evening; let the group become curious."
+  - "Members of Jewish descent, or with Messianic Jewish friends, may bring a special perspective. Give them room, but do not treat them as 'spokespeople' for all Jews."
+  - "Watch out for two extremes: the idea that the church has replaced Israel, and the idea that God has two separate peoples with two plans. The series argues for one people, to which the nations are added."
+  - "The question on Ezekiel 36 can become personal. Allow silence, and do not press anyone to share."
+  - "Looking ahead: next week we see how these promises begin to be fulfilled at Pentecost in Jerusalem."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15
