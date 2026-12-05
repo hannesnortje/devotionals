@@ -126,3 +126,24 @@ Update the series table in README.md. GitHub Pages publishes from `main` / `docs
 - Any number of days and sessions; Hebrew (rtl) and Greek; series ordered by `order` in series.yml.
 - One Bible book per series. A topical series spanning several books would need a build change (ref format with book names).
 - `DRAFTS=1` builds draft series locally; the published build skips them.
+
+## 13. Thematic series (no single Bible book)
+
+A series can follow a theme through several books (first one: `grafted`, Hannes's paper "Grafted, Not Replaced").
+Differences from a book series:
+
+- **series.yml:** `kind: thematic`, `original_language: mixed`. `book:` is only a short label; the start page
+  shows the series title instead and puts the series on its own shelf "Tematiese reekse / Thematische Reihen /
+  Thematic series" after the book shelves. `whole_book` / `whole_book_intro` describe the "all passages" page.
+- **Base texts:** run `python3 build/fetch_source.py <OSIS> <slug>` once per book (OT → WLC, NT → SBLGNT).
+  The translation note names both.
+- **Bible file:** only the passages used, grouped by book. Each book starts with a line `# <Name> {<OSIS>}`
+  (e.g. `# Handelinge {Acts}`), then the usual `## Hoofstuk/Kapitel/Chapter n` and `**v**` markers.
+  Old Testament verse numbers follow the Hebrew text.
+- **Refs:** always with the OSIS book code: `ref: "Acts 2:1-2:13"`; several passages joined with `;`:
+  `ref: "Gen 12:1-12:3; Isa 49:6-49:6"`. The same works for kit sessions and discussion refs (`Rom 11:18`).
+  Book names in each language come from `build/books.py` (`NAMES`). A day with several passages shows each
+  passage under its own small heading.
+- **Headings:** the third H3 is "Insigte uit die Hebreeus" or "Insigte uit die Grieks", depending on the day.
+- **check_series.py** checks every ref part against our translation and the base text of its book; it does not
+  require whole chapters to be translated.

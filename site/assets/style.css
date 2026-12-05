@@ -142,6 +142,8 @@ a:hover { color: var(--sea-2); }
 .day h1 { font-size: calc(clamp(1.9rem, 5vw, 2.5rem) * var(--fs)); line-height: 1.15; font-weight: 600; margin: .5rem 0 1.8rem; letter-spacing: -.005em; }
 .passage { background: var(--sea-tint); border-radius: .9rem; padding: 1.3rem 1.4rem 1.1rem; margin: 0 0 2.4rem; }
 .passage-ref { font: 600 calc(.95rem * var(--fs))/1.4 var(--sans); margin: 0 0 .6rem; color: var(--sea); }
+.passage-text .part-ref { font: 600 calc(.85rem * var(--fs))/1.4 var(--sans); color: var(--sea); margin: 1.2rem 0 .3rem; }
+.passage-text .part-ref:first-child { margin-top: 0; }
 .passage-ref span { font-size: calc(.7rem * var(--fs)); letter-spacing: .12em; text-transform: uppercase; display: block; color: var(--ink-soft); }
 .passage-text p { margin: 0 0 .7rem; }
 .vn { font: 600 .62em/0 var(--sans); color: var(--sea-2); margin-right: .2em; vertical-align: .55em; }

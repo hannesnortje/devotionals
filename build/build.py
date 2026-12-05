@@ -71,10 +71,14 @@ def parse_bible(lang: str):
     """Return (meta, verses) where verses is an ordered list of dicts:
     {ch, v, kind: 'prose'|'poetry', parts: [str], para: bool}"""
     meta, body = read_front_matter(SERIES["dir"] / "bible" / f"{SERIES['slug']}-{lang}.md")
-    verses, chapter, cur, new_para = [], 0, None, True
+    verses, chapter, cur, new_para, book = [], 0, None, True, None
     marker = re.compile(r"\*\*(\d+)\*\*\s*")
     for line in body.splitlines():
         s = line.rstrip()
+        mb = BOOK_LINE.match(s)
+        if mb:                                  # thematic series: "# Handelinge {Acts}"
+            book, chapter, new_para = mb.group(1), 0, True
+            continue
         if s.startswith("## "):
             if any(w in s for w in CHAPTER_WORDS):
                 chapter = int(re.search(r"\d+", s).group())
@@ -93,38 +97,97 @@ def parse_bible(lang: str):
         if pieces[0].strip():
             if poetry and cur["kind"] == "prose":
                 # a prose verse that continues as poetry (e.g. 2:3 "and said:")
-                cur = {"ch": cur["ch"], "v": cur["v"], "kind": "poetry",
+                cur = {"bk": cur.get("bk"), "ch": cur["ch"], "v": cur["v"], "kind": "poetry",
                        "parts": [pieces[0].strip()], "para": False, "cont": True}
                 verses.append(cur)
             else:
                 cur["parts"].append(pieces[0].strip())
         for i in range(1, len(pieces), 2):
-            cur = {"ch": chapter, "v": int(pieces[i]), "kind": "poetry" if poetry else "prose",
+            cur = {"bk": book, "ch": chapter, "v": int(pieces[i]), "kind": "poetry" if poetry else "prose",
                    "parts": [pieces[i + 1].strip()], "para": new_para}
             verses.append(cur)
             new_para = False
     return meta, verses
 
 
+BOOK_LINE = re.compile(r"^# .*\{(\w+)\}\s*$")
+
+
+def parse_refs(ref: str):
+    """'2:1-2:13' (one-book series) or 'Acts 2:1-2:13; Rom 11:1-11:10' (thematic series)
+    -> [(book or None, (ca, va), (cb, vb)), ...]"""
+    out = []
+    for part in str(ref).split(";"):
+        part = part.strip()
+        bk = None
+        m = re.match(r"^([1-3]?[A-Za-z]+)\s+(.*)$", part)
+        if m:
+            bk, part = m.group(1), m.group(2)
+        a, b = part.split("-")
+        out.append((bk, tuple(map(int, a.split(":"))), tuple(map(int, b.split(":")))))
+    return out
+
+
 def parse_ref(ref: str):
-    a, b = ref.split("-")
-    ca, va = map(int, a.split(":"))
-    cb, vb = map(int, b.split(":"))
-    return (ca, va), (cb, vb)
+    _, a, b = parse_refs(ref)[0]
+    return a, b
+
+
+def select_part(verses, bk, a, b):
+    return [x for x in verses if (bk is None or x.get("bk") == bk) and a <= (x["ch"], x["v"]) <= b]
 
 
 def select(verses, ref):
-    (ca, va), (cb, vb) = parse_ref(ref)
-    return [x for x in verses if (ca, va) <= (x["ch"], x["v"]) <= (cb, vb)]
+    return [x for bk, a, b in parse_refs(ref) for x in select_part(verses, bk, a, b)]
+
+
+def book_name(lang, bk):
+    if bk:
+        from books import NAMES
+        return NAMES[lang][bk]
+    return BOOK[lang]
 
 
 def ref_label(lang, ref):
-    (ca, va), (cb, vb) = parse_ref(ref)
     sep = REF_SEP[lang]
-    book = BOOK[lang]
-    if ca == cb:
-        return f"{book} {ca}{sep}{va}–{vb}"
-    return f"{book} {ca}{sep}{va} – {cb}{sep}{vb}"
+    labels = []
+    for bk, (ca, va), (cb, vb) in parse_refs(ref):
+        book = book_name(lang, bk)
+        if (ca, va) == (cb, vb):
+            labels.append(f"{book} {ca}{sep}{va}")
+        else:
+            labels.append(f"{book} {ca}{sep}{va}–{vb}" if ca == cb else f"{book} {ca}{sep}{va} – {cb}{sep}{vb}")
+    return "; ".join(labels)
+
+
+def passage_html(lang, verses, ref):
+    """Passage of a day or session; several parts (thematic series) each get a small heading."""
+    parts = parse_refs(ref)
+    if len(parts) == 1:
+        return render_passage(select(verses, ref))
+    out = []
+    for bk, a, b in parts:
+        lab = ref_label(lang, f"{bk + ' ' if bk else ''}{a[0]}:{a[1]}-{b[0]}:{b[1]}")
+        out.append(f'<p class="part-ref">{lab}</p>' + render_passage(select_part(verses, bk, a, b)))
+    return "".join(out)
+
+
+def render_whole_thematic(lang, verses, t):
+    """'All passages' page of a thematic series: grouped by book and chapter."""
+    out, key = [], None
+    run = []
+    def flush():
+        if run:
+            out.append(render_passage(run))
+    for x in verses:
+        k = (x.get("bk"), x["ch"])
+        if k != key:
+            flush(); run = []
+            out.append(f'<h2 class="chapter">{book_name(lang, x.get("bk"))} {x["ch"]}</h2>')
+            key = k
+        run.append(x)
+    flush()
+    return "".join(out)
 
 
 def render_passage(vs, show_chapter=False, chapter_word=""):
@@ -210,8 +273,12 @@ def chunk_verses(vs, limit=600):
 
 
 def ref_one(lang, r):
+    bk = None
+    m = re.match(r"^([1-3]?[A-Za-z]+)\s+(.*)$", r.strip())
+    if m:
+        bk, r = m.group(1), m.group(2)
     c, v = r.split(":")
-    return f"{BOOK[lang]} {c}{REF_SEP[lang]}{v}"
+    return f"{book_name(lang, bk)} {c}{REF_SEP[lang]}{v}"
 
 
 def load_kit(lang, verses):
@@ -225,12 +292,13 @@ def load_kit(lang, verses):
             if q.get("ref"):
                 q["ref_label"] = ref_label(lang, q["ref"]) if "-" in str(q["ref"]) else ref_one(lang, str(q["ref"]))
         sel = select(verses, s["ref"])
-        s["passage"] = render_passage(sel)
+        s["passage"] = passage_html(lang, verses, s["ref"])
         chunks = []
-        for ch in chunk_verses(sel):
+        for ch in [c for bk, ra, rb in parse_refs(s["ref"]) for c in chunk_verses(select_part(verses, bk, ra, rb))]:
             nums = [x for x in ch if not x.get("cont")]
             a, b = nums[0], nums[-1]
-            chunks.append({"label": ref_label(lang, f"{a['ch']}:{a['v']}-{b['ch']}:{b['v']}"),
+            bk = f"{a['bk']} " if a.get("bk") else ""
+            chunks.append({"label": ref_label(lang, f"{bk}{a['ch']}:{a['v']}-{b['ch']}:{b['v']}"),
                            "html": render_passage(ch)})
         s["chunks"] = chunks
         def sc_all(o):
@@ -281,8 +349,11 @@ def load_catalog():
         conf = yaml.safe_load((sdir / "series.yml").read_text(encoding="utf-8"))
         total = len(list((sdir / LANGS[0]).glob("[0-9][0-9]-*.md")))
         osis = conf.get("osis") or series_osis(sdir)
-        b = BOOKS.get(osis, {"testament": "nt", "group": "general", "canon": 999})
-        cat.append({"slug": conf["slug"], "order": conf.get("order", 99), "total": total,
+        if conf.get("kind") == "thematic":
+            b = {"testament": "theme", "group": "thematic", "canon": 10000}
+        else:
+            b = BOOKS.get(osis, {"testament": "nt", "group": "general", "canon": 999})
+        cat.append({"slug": conf["slug"], "order": conf.get("order", 99), "total": total, "kind": conf.get("kind", "book"),
                     "strings": conf["strings"], "book": conf.get("book", {}),
                     "testament": b["testament"], "group": b["group"], "canon": b["canon"]})
     cat.sort(key=lambda c: (c["canon"], c["order"]))
@@ -290,9 +361,16 @@ def load_catalog():
 
 
 def catalog_for(lang):
-    return [{"slug": c["slug"], "total": c["total"], "title": c["strings"][lang]["series_title"],
-             "subtitle": c["strings"][lang]["series_subtitle"], "book": c["book"].get(lang, c["slug"]),
-             "testament": c["testament"], "group": c["group"]} for c in CATALOG]
+    out = []
+    for c in CATALOG:
+        s = c["strings"][lang]
+        row = {"slug": c["slug"], "total": c["total"], "title": s["series_title"],
+               "subtitle": s["series_subtitle"], "book": c["book"].get(lang, c["slug"]),
+               "testament": c["testament"], "group": c["group"]}
+        if c["kind"] == "thematic":       # no book: the series title is the main line
+            row["book"], row["title"] = s["series_title"], s["series_subtitle"]
+        out.append(row)
+    return out
 
 
 def shelves_for(lang):
@@ -332,8 +410,11 @@ def build_series(env, sdir: Path):
         days = load_days(lang)
         for d in days:
             d["ref_label"] = ref_label(lang, d["ref"])
-            d["passage"] = render_passage(select(verses, d["ref"]))
-        whole = render_passage(verses, show_chapter=True, chapter_word=t["chapter"])
+            d["passage"] = passage_html(lang, verses, d["ref"])
+        if conf.get("kind") == "thematic":
+            whole = render_whole_thematic(lang, verses, t)
+        else:
+            whole = render_passage(verses, show_chapter=True, chapter_word=t["chapter"])
         all_t = {l: dict(STRINGS[l], **conf["strings"][l]) for l in LANGS}
         ctx = dict(t=t, lang=lang, langs=LANGS, strings=all_t, days=days, year=YEAR,
                    copyright=t["copyright"].format(year=YEAR), whole=whole, series=slug,
@@ -375,7 +456,7 @@ def build_series(env, sdir: Path):
                 env.get_template("slides.html").render(**kctx, **prt, decks=[{"s": s, "chunks": s["chunks"]} for s in sessions]),
                 encoding="utf-8")
         summary[lang] = {"sessions": len(sessions), "days": len(days),
-                         "verses": len({(x["ch"], x["v"]) for x in verses})}
+                         "verses": len({(x.get("bk"), x["ch"], x["v"]) for x in verses})}
     all_t = {l: dict(STRINGS[l], **conf["strings"][l]) for l in LANGS}
     (sdocs / "index.html").write_text(
         env.get_template("router.html").render(langs=LANGS, strings=STRINGS, root="../",
@@ -393,6 +474,8 @@ def build():
             for sub in child.iterdir():
                 if sub.name != "pdf":
                     shutil.rmtree(sub) if sub.is_dir() else sub.unlink()
+            if not any(child.iterdir()):
+                child.rmdir()          # e.g. a draft that was built once with DRAFTS=1
         else:
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     shutil.copytree(SITE / "assets", DOCS / "assets")

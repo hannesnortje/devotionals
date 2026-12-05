@@ -66,6 +66,7 @@ body { margin: 0; color: var(--ink); font: 400 9.6pt/1.55 "Literata", "Noto Seri
 .passage { background: var(--tint); border-radius: 2.5mm; padding: 3.5mm 4mm 2mm; margin: 0 0 6mm; break-inside: avoid; }
 .passage-ref { font: 600 8.4pt/1.4 "Inter", sans-serif; margin: 0 0 1.5mm; color: var(--sea); }
 .passage-ref span { display: block; font-size: 6.4pt; letter-spacing: .14em; text-transform: uppercase; color: var(--soft); }
+.passage-text .part-ref { font: 600 8pt/1.4 "Inter", sans-serif; color: var(--sea); margin: 3mm 0 1mm; }
 .passage-text { font-size: 9.2pt; line-height: 1.5; }
 .passage-text p { margin: 0 0 2mm; }
 .vn { font: 600 5.8pt/0 "Inter", sans-serif; color: var(--sea-2); margin-right: .25em; vertical-align: .6em; }

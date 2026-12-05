@@ -20,7 +20,7 @@
 
   {% for testament, group, items in shelves %}
   <details class="shelf" data-shelf="{{ group }}" open>
-    <summary><span class="shelf-t">{{ t['testament_' ~ testament] }}</span> · {{ t['shelf_' ~ group] }}</summary>
+    <summary>{% if group == 'thematic' %}<span class="shelf-t">{{ t.shelf_thematic }}</span>{% else %}<span class="shelf-t">{{ t['testament_' ~ testament] }}</span> · {{ t['shelf_' ~ group] }}{% endif %}</summary>
     <ul class="series-rows">
       {% for c in items %}
       <li data-series-row="{{ c.slug }}" data-total="{{ c.total }}" data-title="{{ c.book }} – {{ c.title }}">
