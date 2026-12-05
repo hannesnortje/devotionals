@@ -397,7 +397,7 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 
 **1** Daarom is ek, Paulus, die gevangene van Christus Jesus ter wille van julle wat uit die nasies kom –
 **2** julle het tog gehoor van die bestel van God se genade wat aan my gegee is vir julle:
-**3** dat die geheimenis deur 'n openbaring aan my bekend gemaak is, soos ek hierbo kortliks geskryf het.
+**3** dat die geheimenis deur 'n openbaring aan my bekendgemaak is, soos ek hierbo kortliks geskryf het.
 **4** As julle dit lees, kan julle my insig in die geheimenis van Christus verstaan,
-**5** wat in ander geslagte nie aan die mense bekend gemaak is soos dit nou deur die Gees aan sy heilige apostels en profete geopenbaar is nie:
-**6** dat die nasies mede-erfgename is, mede-lede van die liggaam en mededeelgenote van die belofte in Christus Jesus deur die evangelie.
+**5** wat in ander geslagte nie aan die mense bekendgemaak is soos dit nou deur die Gees aan sy heilige apostels en profete geopenbaar is nie:
+**6** dat die nasies mede-erfgename is, medelede van die liggaam en mededeelgenote van die belofte in Christus Jesus deur die evangelie.

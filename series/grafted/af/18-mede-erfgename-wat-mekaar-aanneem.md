@@ -11,7 +11,7 @@ ref: "Eph 3:1-3:6; Rom 14:1-14:12"
 
 Vandag lees ons twee gedeeltes wat saam die lering en die praktyk van die een volk van God beskryf. Die eerste, Efesiërs 3:1–6, gee die lering in een sin: die "geheimenis" wat aan Paulus geopenbaar is. Die tweede, Romeine 14:1–12, wys hoe dit in die alledaagse lewe van 'n gemengde gemeente lyk, met al sy spanninge.
 
-In Efesiërs 3 noem Paulus homself *"die gevangene van Christus Jesus ter wille van julle wat uit die nasies kom"*. Hy is letterlik in die tronk ter wille van sy bediening aan die heidene. En dan gee hy die inhoud van die geheimenis wat in vorige geslagte nie so bekend gemaak is nie: *"dat die nasies mede-erfgename is, mede-lede van die liggaam en mededeelgenote van die belofte in Christus Jesus deur die evangelie"*. Dit is miskien die mees gekonsentreerde stelling van hierdie hele reeks in een vers.
+In Efesiërs 3 noem Paulus homself *"die gevangene van Christus Jesus ter wille van julle wat uit die nasies kom"*. Hy is letterlik in die tronk ter wille van sy bediening aan die heidene. En dan gee hy die inhoud van die geheimenis wat in vorige geslagte nie so bekendgemaak is nie: *"dat die nasies mede-erfgename is, medelede van die liggaam en mededeelgenote van die belofte in Christus Jesus deur die evangelie"*. Dit is miskien die mees gekonsentreerde stelling van hierdie hele reeks in een vers.
 
 Romeine 14 neem ons van die hoogtes van die geheimenis na die tafel en die kalender. In die gemeente in Rome was daar onenigheid oor kos en oor heilige dae. Party het net groente geëet, ander alles. Party het sekere dae as heiliger beskou, ander het elke dag gelyk geag. Die gelowige wat een dag hoër ag en hom van sekere kos weerhou, was in alle waarskynlikheid die Joodse gelowige (of 'n heiden wat die Joodse gebruike gevolg het), wat die sabbat, die feeste en die spysvoorskrifte bly onderhou het. Die gelowige wat elke dag gelyk ag, was die heiden wat nie onder daardie verpligting gestaan het nie.
 
@@ -36,21 +36,21 @@ Die meeste kerkskeurings gaan nie oor die kern van die evangelie nie, maar oor d
 
 Dit beteken nie dat niks saak maak nie. Paulus sou nooit gesê het dat elkeen maar kan glo wat hy wil oor Christus se opstanding of oor die weg van redding nie. Maar oor kos, dae en gebruike waaroor gelowiges met 'n eerlike gewete verskil, moet ons ophou om mekaar se huiskneg te wil oordeel. Die vraag is: Kan ek iemand werklik as broer of suster aanneem wat anders as ek leef in dinge wat God aan elkeen se gewete oorlaat?
 
-Vir die verhouding tussen Joodse en heidense gelowiges vandag het dit 'n duidelike boodskap. Messiaanse Jode wat die sabbat en die feeste onderhou, hoef nie deur ander Christene as "swak" of "wetties" beskou te word nie. En hulle hoef nie van heidense gelowiges te verwag om hulle gebruike oor te neem nie. Albei is mede-erfgename, mede-lede, mededeelgenote. Albei behoort aan die Here.
+Vir die verhouding tussen Joodse en heidense gelowiges vandag het dit 'n duidelike boodskap. Messiaanse Jode wat die sabbat en die feeste onderhou, hoef nie deur ander Christene as "swak" of "wetties" beskou te word nie. En hulle hoef nie van heidense gelowiges te verwag om hulle gebruike oor te neem nie. Albei is mede-erfgename, medelede, mededeelgenote. Albei behoort aan die Here.
 
-'n Stap vir vandag: dink aan 'n gelowige wat oor 'n saak van gewete anders as jy dink of leef. Bid vir daardie persoon by die naam, en dank God dat hy of sy ook aan die Here behoort.
+'n Stap vir vandag: dink aan 'n gelowige wat oor 'n saak van gewete anders as jy dink of leef. Bid vir daardie persoon op die naam, en dank God dat hy of sy ook aan die Here behoort.
 
 ### Vrae vir Selfondersoek
 
-- **Saam met:** Hoe verander dit jou siening van jouself as jy besef dat jy *"mede-erfgename"* is, saam met Israel, en nie die eienaar van 'n eie erfenis nie (Efesiërs 3:6)?
+- **Saam met:** Hoe verander dit jou siening van jouself as jy besef dat ons *"mede-erfgename"* is, saam met Israel, en nie die eienaar van 'n eie erfenis nie (Efesiërs 3:6)?
 - **Verag of oordeel:** Is jy meer geneig om ander te verag (omdat hulle te streng is) of om hulle te oordeel (omdat hulle te los is) (Romeine 14:3)?
 - **Gewete:** Oor watter sake laat jy ander gelowiges die vryheid om in hulle eie gewete oortuig te wees, en oor watter nie (Romeine 14:5)?
 - **Rekenskap:** Wat verander in jou houding as jy onthou dat jy self voor God se regterstoel sal staan, nie as regter nie, maar as een wat rekenskap gee (Romeine 14:10–12)?
 
 ## Gebed
 
-*Here God, U het die geheimenis geopenbaar wat eeue lank verborge was: dat die nasies mede-erfgename is, mede-lede van die liggaam en mededeelgenote van die belofte in Christus. Ek aanbid U vir u genade wat ook my insluit.*
+*Here God, U het die geheimenis geopenbaar wat eeue lank verborge was: dat die nasies mede-erfgename is, medelede van die liggaam en mededeelgenote van die belofte in Christus. Ek aanbid U vir u genade wat ook my insluit.*
 
 *Ek bely dat ek ander gelowiges soms verag of oordeel oor dinge wat U aan elkeen se gewete oorlaat. Ek bely dat ek eerder eenvormigheid soek as eenheid. Vergewe my dat ek op u regterstoel wil sit.*
 
-*Dankie dat ons almal aan U behoort, of ons lewe of sterf. Leer ons om mekaar aan te neem soos U ons aangeneem het, Jood en heiden saam, sterkes en swakkes, tot eer van u Naam. In u Naam. Amen.*
+*Dankie dat ons almal aan U behoort, of ons lewe of sterf. Leer ons om mekaar aan te neem soos U ons aangeneem het, Jood en heiden saam, sterkes en swakkes, tot u eer. In u Naam. Amen.*
