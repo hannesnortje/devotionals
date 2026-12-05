@@ -174,7 +174,7 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **7** Ná baie stryery het Petrus opgestaan en vir hulle gesê: Broers, julle weet dat God lank gelede onder julle gekies het dat die nasies deur my mond die woord van die evangelie sou hoor en glo.
 **8** God, wat die harte ken, het vir hulle getuig deur aan hulle die Heilige Gees te gee net soos aan ons,
 **9** en Hy het geen onderskeid tussen ons en hulle gemaak nie, want Hy het hulle harte deur die geloof gereinig.
-**10** Waarom stel julle God dan nou op die proef deur 'n juk op die nek van die dissipels te sit wat ons vaders nie en ook ons nie kon dra nie?
+**10** Waarom stel julle God dan nou op die proef deur 'n juk op die nek van die dissipels te lê wat nóg ons vaders nóg ons kon dra?
 **11** Nee, ons glo dat ons deur die genade van die Here Jesus gered word, op dieselfde manier as hulle.
 **12** Die hele vergadering het stilgebly en geluister na Barnabas en Paulus, wat vertel het watter tekens en wonders God deur hulle onder die nasies gedoen het.
 
