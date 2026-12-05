@@ -1,0 +1,56 @@
+---
+day: 16
+lang: af
+title: "So sal die Hele Israel Gered Word: Die Diepte van God se Barmhartigheid"
+ref: "Rom 11:25-11:36"
+---
+
+## Dieper Delf: Konteks en Betekenis
+
+### Historiese, Kulturele en Literêre Konteks
+
+Gister het ons die olyfboom gesien: een boom, een wortel, natuurlike takke wat deur ongeloof afgebreek is, wilde takke wat deur geloof ingeënt is, en die belofte dat God magtig is om die natuurlike takke weer in te ent. Vandag bring Paulus sy lang argument van Romeine 9–11 tot 'n slot. En hy doen dit op twee maniere: eers met 'n "geheimenis" oor die toekoms van Israel, en dan met 'n lofsang wat een van die mooiste gedeeltes in al sy briewe is.
+
+Paulus spreek steeds die heidense gelowiges in Rome aan, en sy doel is dieselfde as gister: *"sodat julle nie in julle eie oë wys is nie"*. Die heidene moet nie dink dat hulle God se planne beter verstaan as Israel nie, of dat Israel se verharding die laaste woord is nie. God het 'n plan wat groter is as wat enige van die twee groepe kan oorsien.
+
+Die bekendste en mees bespreekte sin is vers 26: *"en so sal die hele Israel gered word"*. Christene het deur die eeue heen verskillend oor hierdie woorde gedink. Sommige lees "die hele Israel" as die volle volk van God, Jood en heiden saam. Ander lees dit as die volle getal van die uitverkore Jode deur die geskiedenis heen. Nog ander verwag 'n groot bekering onder die Joodse volk voor die wederkoms. Ons hoef nie hier al die vrae te beantwoord nie. Maar een ding is in die teks self duidelik: hoe Israel ook al gered word, dit gebeur deur die Verlosser wat uit Sion kom, en deur dieselfde geloof waardeur die nasies ingeënt is.
+
+### Insigte uit die Grieks
+
+- **"Geheimenis" (*mystērion* – μυστήριον, vers 25):** In die Nuwe Testament is 'n "geheimenis" nie iets wat onverstaanbaar bly nie, maar 'n verborge plan van God wat nou deur openbaring bekend gemaak word. Dieselfde woord sal ons môre en oormôre in Efesiërs 3 teëkom.
+- **"'n Gedeeltelike verharding … totdat" (*pōrōsis apo merous … achri hou* – πώρωσις ἀπὸ μέρους … ἄχρι οὗ, vers 25):** Die verharding is *gedeeltelik* (nie die hele Israel nie, want daar is 'n oorblyfsel) en *tydelik* ("totdat"). Dit het 'n begin en 'n einde in God se plan.
+- **"En so" (*kai houtōs* – καὶ οὕτως, vers 26):** Die woord *houtōs* beteken in die eerste plek "op hierdie manier", nie "daarna" nie. Paulus beskryf hoe God dit doen: deur die ingang van die nasies, deur Israel jaloers te maak, en deur die natuurlike takke weer deur geloof in te ent.
+- **"Onherroeplik" (*ametamelēta* – ἀμεταμέλητα, vers 29):** Letterlik "sonder berou". God het nie spyt oor die gawes wat Hy aan Israel gegee het en die roeping waarmee Hy hulle geroep het nie. Hy trek dit nie terug nie.
+- **"Ingesluit" (*synekleisen* – συνέκλεισεν, vers 32):** Dieselfde werkwoord as in Galasiërs 3:22–23 (ons dag 13), waar die Skrif alles onder die sonde *ingesluit* het. God sluit almal, Jood en heiden, in ongehoorsaamheid in, nie om hulle daar te laat nie, maar *"sodat Hy oor almal barmhartig kan wees"*.
+
+### Teologiese Kernwaarhede
+
+1. **Israel se verharding is gedeeltelik en tydelik.** Daar is 'n oorblyfsel, en die verharding duur *"totdat die volle getal van die nasies ingegaan het"*. God het nie klaar met sy volk nie. Die deur bly oop.
+2. **Vyande en geliefdes tegelyk.** *"Wat die evangelie betref, is hulle vyande ter wille van julle; maar wat die uitverkiesing betref, is hulle geliefdes ter wille van die vaders."* Die twee staan saam. "Geliefdes" beteken nie dat die volk in sy ongeloof reeds in die verbond staan nie; in dieselfde vers noem Paulus hulle vyande wat die evangelie betref. Dit beteken dat God sy voorneme met die volk waaruit die Messias gekom het, nie teruggetrek het nie, en dat die deur terug oop staan.
+3. **God se gawes en roeping is onherroeplik.** Die belofte aan die huis van Israel, die belofte van Jeremia 31 waarmee hierdie reeks begin het, is nie aan 'n ander volk oorgedra nie. Dit bly Israel s'n, en die nasies deel daarin slegs deur ingeënt te word in die boom waarvan daardie belofte die wortel is.
+4. **Uiteindelik is alles barmhartigheid.** Jood en heiden staan albei as ongehoorsames voor God, en albei word deur barmhartigheid gered. Niemand het iets om op te roem nie. Daarom eindig Paulus se argument nie met 'n diagram nie, maar met aanbidding: *"O diepte van die rykdom en wysheid en kennis van God!"*
+
+## Praktiese Toepassing
+
+Dit is opvallend dat Paulus se diepste teologiese argument eindig in lof. Hy het drie hoofstukke lank met moeilike vrae geworstel: Hoekom glo die meeste van sy volk nie? Is God onregverdig? Wat is die toekoms van Israel? Hy gee nie op al die vrae 'n volledige antwoord nie. Maar hy weet genoeg van God om Hom te vertrou en te aanbid. Ook ons het vrae wat nie beantwoord word nie: oor ons eie lewe, oor ons geliefdes wat nie glo nie, oor die toekoms. Die regte reaksie is nie om alles te probeer verklaar nie, maar om soos Paulus te sê: *"Want uit Hom en deur Hom en tot Hom is alle dinge."*
+
+Paulus se woorde oor Israel vra ook iets van ons houding. As die Joodse volk *"geliefdes ter wille van die vaders"* is, hoe kan ons dan met minagting of onverskilligheid oor hulle praat? Die regte houding is liefde, gebed en hoop. Ons mag nie die evangelie vir hulle verswyg nie, want hulle word op dieselfde manier as ons gered: deur die Verlosser uit Sion. Maar ons moet dit met nederigheid bring, as wilde takke wat weet dat die wortel ons dra.
+
+En dan is daar die troos van vers 32: God sluit almal in ongehoorsaamheid in *"sodat Hy oor almal barmhartig kan wees"*. Dit is nie 'n belofte dat almal outomaties gered word nie, maar dit wys wat God se hart is. Sy laaste woord oor ons ongehoorsaamheid is barmhartigheid. As jy vandag swaar dra aan jou eie mislukkings, hoor dit: God het jou nie ingesluit om jou te verwerp nie, maar om jou te ontferm.
+
+'n Stap vir vandag: lees verse 33–36 stadig hardop as jou eie gebed. Bid dit veral oor 'n vraag in jou lewe waarop jy nog nie 'n antwoord het nie.
+
+### Vrae vir Selfondersoek
+
+- **Wys in eie oë:** Is daar maniere waarop jy dink dat jy God se planne beter verstaan as ander, ook as die Joodse volk (vers 25)?
+- **Geliefdes:** Hoe sou jou houding teenoor Joodse mense verander as jy hulle sien as *"geliefdes ter wille van die vaders"* (vers 28)?
+- **Barmhartigheid:** Waar in jou lewe het jy God se barmhartigheid nodig, juis in jou ongehoorsaamheid (vers 32)?
+- **Onbeantwoorde vrae:** Watter vraag moet jy vandag in God se hande laat, met die vertroue dat sy weë onnaspeurlik maar goed is (vers 33)?
+
+## Gebed
+
+*O God, hoe diep is die rykdom en wysheid en kennis wat U het! Hoe ondeurgrondelik is u oordele en onnaspeurlik u weë! U gawes en u roeping is onherroeplik, en u laaste woord oor ons ongehoorsaamheid is barmhartigheid.*
+
+*Ek bely dat ek soms in my eie oë wys is, asof ek u planne kan oorsien. Ek bely ook die onverskilligheid of hoogmoed waarmee ek oor u volk Israel gedink het, terwyl hulle geliefdes is ter wille van die vaders.*
+
+*Dankie dat U my ingesluit het om my te ontferm, en nie om my te verwerp nie. Ek bid dat die Verlosser uit Sion die goddeloosheid van Jakob sal wegneem, en dat die volle getal van die nasies sal ingaan. Want uit U en deur U en tot U is alle dinge. Aan U die heerlikheid tot in ewigheid. In u Naam. Amen.*
