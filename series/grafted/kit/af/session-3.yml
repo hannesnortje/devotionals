@@ -1,0 +1,55 @@
+session: 3
+lang: af
+title: 'Die deur vir die nasies'
+ref: "Acts 15:6-15:21; Acts 21:20-21:26; Acts 26:16-26:18"
+days: [9, 10, 11]
+big_idea: "Die Jerusalemse vergadering laat die heidene sonder besnydenis in die een volk in; Paulus bly self tot die einde 'n Jood wat die wet onderhou; en die opgestane Here stuur hom sodat die nasies 'n erfdeel kan ontvang onder dié wat reeds geheilig is."
+opening: "Het jy al ooit by 'n nuwe klub, werk of gemeente aangesluit waar daar ongeskrewe reëls was wat niemand jou vertel het nie? Hoe het dit gevoel?"
+context: >-
+  Ná Kornelius was een vraag beantwoord: heidene hoort by God se volk. Maar 'n tweede vraag het oopgebly: op watter voorwaardes? Moet hulle eers volledige proseliete word, besny word en die hele wet van Moses onderhou?
+  Die vergadering in Jerusalem (Handelinge 15) beantwoord dit. Jare later kom Paulus terug na Jerusalem, en die ouderlinge vra hom om in die tempel te wys dat hy steeds as Jood leef. En voor koning Agrippa vertel Paulus hoe die opgestane Jesus hom gestuur het.
+read_aloud_tip: "Lees Handelinge 15 met verskillende stemme: 'n verteller, Petrus (verse 7–11) en Jakobus (verse 13–21). Laat iemand anders die Amos-aanhaling in verse 16–18 lees."
+hebrew:
+  - word: "kath' hon tropon kakeinoi"
+    hebrew: "καθʼ ὃν τρόπον κἀκεῖνοι"
+    gloss: "op dieselfde manier as hulle"
+    point: "Petrus sê nie dat die heidene gered word soos die Jode nie, maar dat ons (die Jode) gered word soos hulle: deur genade alleen (Handelinge 15:11). Een genade, een redding."
+  - word: "ex ethnōn laon"
+    hebrew: "ἐξ ἐθνῶν λαόν"
+    gloss: "uit die nasies 'n volk"
+    point: "Laos is die woord waarmee die Griekse Ou Testament gewoonlik Israel aandui. Nou neem God uit die nasies 'n volk vir sy Naam (Handelinge 15:14): die heidene word by sy volk gevoeg."
+  - word: "klēros"
+    hebrew: "κλῆρος"
+    gloss: "'n erfdeel"
+    point: "Die woord vir die erfdele van die stamme van Israel in die land. Die nasies kry 'n erfdeel onder dié wat reeds geheilig is (Handelinge 26:18), nie 'n aparte liggaam nie."
+discussion:
+  - q: "Niemand op die vergadering vra óf heidene by God se volk mag hoort nie; die vraag is hoe hoog die drumpel moet wees. Wat sê dit oor wat almal in die vertrek aangeneem het?"
+    ref: "Acts 15:6-15:7"
+  - q: "Petrus praat van “'n juk … wat nóg ons vaders nóg ons kon dra”. Watter ongeskrewe “jukke” lê ons as gemeente op nuwelinge se nek?"
+    ref: "Acts 15:10"
+  - q: "Jakobus grond sy besluit op Amos: die hut van Dawid word herbou “sodat die res van die mense die Here kan soek”. Hoe help dit ons om die insluiting van die nasies as die doel van Israel se herstel te sien, nie as die einde daarvan nie?"
+    ref: "Acts 15:16-15:17"
+  - q: "Die vier bepalings stem ooreen met wat Levitikus 17–18 van die vreemdeling in Israel gevra het. Wat moet ons ter wille van eenheid aan tafel prysgee?"
+    ref: "Acts 15:19-15:20"
+  - q: "Tienduisende Joodse gelowiges is “almal ywerig vir die wet”, en Jakobus sien dit as rede om God te verheerlik. Hoe dink ons oor Joodse gelowiges wat die sabbat en die feeste onderhou?"
+    ref: "Acts 21:20"
+  - q: "Paulus het die reg gehad om net te sê dat die gerugte vals is, maar hy betaal eerder vir die vier manne se offers. Waar vra eenheid van ons 'n stap wat ons nie verplig is om te doen nie?"
+    ref: "Acts 21:23-21:26"
+  - q: "Die nasies ontvang “'n erfdeel onder dié wat deur die geloof in My geheilig is”. Leef jy soos iemand met 'n vaste erfdeel in God se volk, of soos 'n onseker gas?"
+    ref: "Acts 26:18"
+application:
+  - "Dink na oor een ongeskrewe 'reël' in jou gemeente wat dit vir nuwelinge moeilik maak om in te skakel. Bid daaroor en praat met iemand daaroor."
+  - "Skryf die woorde “'n erfdeel onder dié wat … geheilig is” op 'n kaartjie en dank God elke dag hierdie week dat jy by sy volk hoort."
+prayer: "Dank God dat Jood en heiden “op dieselfde manier” deur genade gered word. Bid vir eenheid in julle gemeente, en vir Joodse gelowiges wat Jesus as Messias volg."
+leader_notes:
+  - "Handelinge 15 is die strukturele hart van die reeks: een volk, met 'n deur vir die nasies. Gee genoeg tyd aan vrae 1–3."
+  - "Die oordenking oor Handelinge 21 volg dr. Nortjé se lesing: Paulus het nie opgehou om as Jood te leef nie. Sommige lede sal 1 Korintiërs 9:20 aanhaal ('vir die Jode 'n Jood geword'). Laat die vraag oop, maar wys op Paulus se gewilligheid."
+  - "Iemand kan vra hoe Paulus se offers in die tempel saamgaan met Hebreërs, waar Christus se offer eenmaal vir altyd is. Erken die vraag; die reeks gaan nie verder daarop in nie."
+  - "Pas op dat die gesprek oor 'jukke' nie in kritiek op spesifieke mense in die gemeente ontaard nie. Hou dit by ons eie houdings."
+  - "Vooruitskouing: volgende week lees ons Paulus se briewe, en kom ons by die olyfboom."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15
