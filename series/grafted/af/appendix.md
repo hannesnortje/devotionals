@@ -73,7 +73,7 @@ Geen van hierdie faktore is 'n teologiese ontdekking dat Israel en die messiaans
 
 **Oor die argument van hierdie reeks**
 
-- Johannes A. Nortjé, *Grafted, Not Replaced: The New Covenant People of God from Pentecost to Rome* (2026); Duits: *Eingepfropft, nicht ersetzt*.
+- Johannes A. Nortjé, *Grafted, Not Replaced: The New Covenant and the Expansion of the Jewish Messianic Movement in Acts* (2026) – [PDF (Engels)](../files/grafted-not-replaced-nortje-en.pdf); Duits: *Eingepfropft, nicht ersetzt* – [PDF (Duits)](../files/eingepfropft-nicht-ersetzt-nortje-de.pdf).
 
 **Oor die dispensasionalisme (deur voorstanders)**
 

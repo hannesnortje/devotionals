@@ -472,6 +472,9 @@ def build_series(env, sdir: Path):
                 encoding="utf-8")
         summary[lang] = {"sessions": len(sessions), "days": len(days),
                          "verses": len({(x.get("bk"), x["ch"], x["v"]) for x in verses})}
+    if (sdir / "files").is_dir():          # extra downloads (e.g. a study paper), linked from texts as ../files/<name>
+        import shutil
+        shutil.copytree(sdir / "files", sdocs / "files", dirs_exist_ok=True)
     all_t = {l: dict(STRINGS[l], **conf["strings"][l]) for l in LANGS}
     (sdocs / "index.html").write_text(
         env.get_template("router.html").render(langs=LANGS, strings=STRINGS, root="../",

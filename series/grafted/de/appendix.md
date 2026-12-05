@@ -73,7 +73,7 @@ Keiner dieser Faktoren ist eine theologische Entdeckung, dass Israel und die mes
 
 **Zur Argumentation dieser Reihe**
 
-- Johannes A. Nortjé, *Eingepfropft, nicht ersetzt* (2026); englisch: *Grafted, Not Replaced: The New Covenant People of God from Pentecost to Rome*.
+- Johannes A. Nortjé, *Eingepfropft, nicht ersetzt: Der Neue Bund und die Ausweitung der jüdischen messianischen Bewegung in der Apostelgeschichte* (2026) – [PDF](../files/eingepfropft-nicht-ersetzt-nortje-de.pdf); englisch: *Grafted, Not Replaced* – [PDF (englisch)](../files/grafted-not-replaced-nortje-en.pdf).
 
 **Zum Dispensationalismus (von Vertretern)**
 
