@@ -9,24 +9,24 @@ ref: "Gen 12:1-12:3; Isa 49:6-49:6"
 
 ### Historiese, Kulturele en Literêre Konteks
 
-Gister het ons gesien dat God die nuwe verbond met die huis van Israel en die huis van Juda belowe. Dit kan die vraag laat ontstaan: Waar pas die nasies dan in? Is die heidene wat later in die boek Handelinge tot geloof kom, 'n soort verleentheid, 'n byvoegsel wat God nie eintlik beplan het nie? Vandag se twee gedeeltes antwoord: Nee. Die nasies was van die begin af deel van die plan. Hulle is nie 'n tweede projek langs Israel nie; hulle is die doel waarheen die seën deur Israel moet vloei.
+Gister het ons gesien dat God die nuwe verbond met die huis van Israel en die huis van Juda belowe. Dit kan die vraag laat ontstaan: Waar pas die nasies dan in? Is die heidene wat later in die boek Handelinge tot geloof kom, 'n soort nagedagte, 'n byvoegsel wat God nie eintlik beplan het nie? Vandag se twee gedeeltes antwoord: Nee. Die nasies was van die begin af deel van die plan. Hulle is nie 'n tweede projek langs Israel nie; hulle is die doel waarheen die seën deur Israel moet vloei.
 
-Die roeping van Abram in Genesis 12 staan nie toevallig waar dit staan nie. Genesis 10 lys die nasies van die aarde, en Genesis 11 vertel hoe die mensdom by Babel probeer het om vir homself 'n naam te maak en toe oor die aarde verstrooi is. Die mensdom is verdeel, verstrooi en ver van God. Dan, in 12:1, begin God van voor af, met een man uit Ur van die Chaldeërs. Hy belowe Abram 'n groot naam, iets wat die bouers van Babel tevergeefs probeer bou het. Maar die doel van die belofte gaan verby Abram en sy nageslag: *"In jou sal al die geslagte van die aarde geseën word."* God kies een om die vele te bereik.
+Die roeping van Abram in Genesis 12 staan nie toevallig waar dit staan nie. Genesis 10 lys die nasies van die aarde, en Genesis 11 vertel hoe die mensdom by Babel probeer het om vir homself 'n naam te maak en toe oor die aarde verstrooi is. Die mensdom is verdeel, verstrooi en ver van God. Dan, in 12:1, begin God van voor af, met een man uit Ur van die Chaldeërs. Hy belowe Abram 'n groot naam, iets wat die bouers van Babel tevergeefs vir hulleself probeer maak het. Maar die doel van die belofte gaan verby Abram en sy nageslag: *"In jou sal al die geslagte van die aarde geseën word."* God kies een om die vele te bereik.
 
 Eeue later, in Jesaja 49, word dieselfde roeping skerper gestel. Die kneg van die HERE word aangespreek. In 49:3 word die kneg "Israel" genoem, maar in 49:5–6 is dit ook iemand wat Israel moet herstel. Die kneg is Israel, en tegelyk die Een uit Israel wat Israel se roeping volbring. Die Nuwe Testament pas hierdie woorde toe op Jesus (Simeon in Lukas 2:32), en ook op Paulus en Barnabas as boodskappers van Jesus (Handelinge 13:47).
 
 ### Insigte uit die Hebreeus
 
 - **"Gaan uit" (*lekh-lekha* – לֶךְ לְךָ, Genesis 12:1):** Letterlik "gaan vir jou". Die roeping begin met 'n vertrek: land, familie, vader se huis. Die drie kringe word al kleiner en al persoonliker. Geloof begin dikwels daar waar jy iets veiligs agterlaat.
-- **"Jy moet 'n seën wees" (*wehyeh berakha* – וֶהְיֵה בְּרָכָה, Genesis 12:2):** Die werkwoord staan in die bevelsvorm. Abram ontvang nie net 'n seën nie; hy word opdrag gegee om 'n seën te wees. Om uitverkies te word, is om 'n roeping te ontvang.
-- **"Al die geslagte van die aarde" (*kol mishpechot ha'adamah* – כֹּל מִשְׁפְּחֹת הָאֲדָמָה, Genesis 12:3):** Die woord *mishpachah* beteken familie, stam of geslag. Dit is dieselfde woord waarmee die lys van die nasies in Genesis 10 hulle indeel (bv. 10:5, 32). Die verstrooide families van Babel is presies dié wat deur Abram geseën moet word. Die werkwoord *wenivrekhu* (וְנִבְרְכוּ) kan "sal geseën word" of "sal hulleself seën" beteken. Paulus lees dit in Galasiërs 3:8 as 'n seën wat aan die nasies gegee word.
+- **"Jy moet 'n seën wees" (*wehyeh berakhah* – וֶהְיֵה בְּרָכָה, Genesis 12:2):** Die werkwoord staan in die bevelsvorm. Abram ontvang nie net 'n seën nie; hy kry opdrag om 'n seën te wees. Om uitverkies te word, is om 'n roeping te ontvang.
+- **"Al die geslagte van die aarde" (*kol mishpechot ha'adamah* – כֹּל מִשְׁפְּחֹת הָאֲדָמָה, Genesis 12:3):** Die woord *mishpachah* beteken familie, stam of geslag. Dit is dieselfde woord waarmee die nasies in Genesis 10 ingedeel word (bv. 10:5, 32). Die verstrooide families van Babel is presies dié wat deur Abram geseën moet word. Die werkwoord *wenivrekhu* (וְנִבְרְכוּ) kan "sal geseën word" of "sal hulleself seën" beteken. Paulus lees dit in Galasiërs 3:8 as 'n seën wat aan die nasies gegee word.
 - **"Te gering" (*naqel* – נָקֵל, Jesaja 49:6):** Om net Israel te herstel, is "te lig", te min vir die kneg. Die herstel van Israel is nie die einde nie, maar die vertrekpunt vir iets groters.
 - **"'n Lig vir die nasies … my redding" (*le'or goyim … yeshu'ati* – לְאוֹר גּוֹיִם … יְשׁוּעָתִי, Jesaja 49:6):** *Yeshu'ah* (redding) kom van dieselfde stam as die Hebreeuse naam van Jesus, *Yeshua*. Die redding van God moet *"tot by die einde van die aarde"* reik.
 
 ### Teologiese Kernwaarhede
 
-1. **Uitverkiesing is vir sending.** God het Abram nie gekies omdat die ander nasies Hom nie meer interesseer het nie, maar juis ter wille van hulle. Israel is uitverkies om 'n seën te wees. Wie uitverkiesing as 'n voorreg sonder roeping verstaan, het Genesis 12 misgelees.
-2. **Die seën vloei deur Israel, nie om Israel heen nie.** Die nasies word geseën *"in jou"*, in Abram en sy nageslag. Daar is nie twee kanale nie, een vir Israel en een vir die heidene, maar een. Paulus sal later sê dat hierdie nageslag in die eerste plek Christus is (Galasiërs 3:16). Die nasies kom nie by God uit langs 'n omweg nie, maar deur Israel se Messias.
+1. **Uitverkiesing is vir sending.** God het Abram nie gekies omdat Hy nie meer in die ander nasies belanggestel het nie, maar juis ter wille van hulle. Israel is uitverkies om 'n seën te wees. Wie uitverkiesing as 'n voorreg sonder roeping verstaan, het Genesis 12 misgelees.
+2. **Die seën vloei deur Israel, nie verby Israel nie.** Die nasies word geseën *"in jou"*, in Abram en sy nageslag. Daar is nie twee kanale nie, een vir Israel en een vir die heidene, maar een. Paulus sal later sê dat hierdie nageslag in die eerste plek Christus is (Galasiërs 3:16). Die nasies kom nie by God uit langs 'n omweg nie, maar deur Israel se Messias.
 3. **Die lig vir die nasies is die oorloop van Israel se herstel, nie 'n alternatief daarvoor nie.** Jesaja sê nie: 'Laat Israel staan en gaan na die nasies' nie. Hy sê: Om Israel te herstel, is te min; Ek gee *ook* die nasies. Soos 'n dam wat volloop en oor die wal stroom, so vloei Israel se herstel uit na die wêreld.
 4. **Jesus is die Kneg; sy volk dra sy lig.** In Christus kom die roeping van Israel tot vervulling. Hy is die ware Israeliet wat volbring het waarin Israel misluk het. En omdat Handelinge 13:47 dieselfde woorde op Paulus en Barnabas toepas, dra almal wat aan Hom behoort, sy lig verder.
 
@@ -45,7 +45,7 @@ Laastens leer Jesaja ons iets oor ons ambisie. God sê vir sy kneg: Wat jy dink 
 - **Ontvanger of kanaal?** Waar stop God se seën in jou lewe by jou, in plaas daarvan dat jy *"'n seën"* is soos Abram (Genesis 12:2)?
 - **Wat moet jy agterlaat?** Is daar 'n "land" of 'n veilige gewoonte waaruit God jou roep om Hom te volg (Genesis 12:1)?
 - **Te gering?** Is jou visie vir God se koninkryk dalk ook "te gering" (Jesaja 49:6)? Vir wie bid jy buite jou eie kring?
-- **Deur Israel:** Hoe beïnvloed dit jou verhouding met die Ou Testament dat jou redding deur die belofte aan Abram na jou toe gekom het?
+- **Deur Israel:** Hoe beïnvloed dit jou houding teenoor die Ou Testament dat jou redding deur die belofte aan Abram na jou toe gekom het?
 
 ## Gebed
 
