@@ -1,7 +1,7 @@
 ---
 day: 14
 lang: af
-title: "Het God Sy Volk Verstoot? Die Oorblyfsel volgens Genade"
+title: "Het God sy Volk Verstoot? Die Oorblyfsel volgens Genade"
 ref: "Rom 11:1-11:10"
 ---
 
@@ -20,25 +20,25 @@ Die eerste vraag van hoofstuk 11 is direk: *"Het God sy volk verstoot? Beslis ni
 - **"Verstoot" (*apōsato* – ἀπώσατο, vers 1–2):** Paulus se vraag eggo Psalm 94:14 en 1 Samuel 12:22, waar dieselfde woord in die Griekse vertaling voorkom: Die HERE sal sy volk nie verstoot nie. Paulus beantwoord sy eie vraag met die woorde van Israel se eie Skrif.
 - **"Beslis nie!" (*mē genoito* – μὴ γένοιτο, vers 1):** Die sterkste ontkenning wat Grieks ken, letterlik "mag dit nooit gebeur nie!" Paulus gebruik dit twee keer in hierdie hoofstuk (vers 1 en 11). Die gedagte dat God sy volk verwerp het, is vir hom ondenkbaar.
 - **"Oorblyfsel" (*leimma* – λεῖμμα, vers 5):** Die oorblyfsel is 'n belangrike begrip by die profete (bv. Jesaja 10:20–22). In elke krisis in Israel se geskiedenis was daar 'n getroue oorblyfsel, deur wie God sy beloftes voortgesit het.
-- **"Die goddelike antwoord" (*ho chrēmatismos* – ὁ χρηματισμός, vers 4):** 'n Woord vir 'n orakel of 'n amptelike antwoord van God. Elia het gedink hy is alleen (1 Konings 19:10, 14), maar God se antwoord was: Ek het sewe duisend wat Baäl nie aanbid het nie (1 Konings 19:18).
+- **"Die goddelike antwoord" (*ho chrēmatismos* – ὁ χρηματισμός, vers 4):** 'n Woord vir 'n orakel of 'n amptelike antwoord van God. Elia het gedink hy is alleen (1 Konings 19:10, 14), maar God se antwoord was: Ek het seweduisend wat Baäl nie aanbid het nie (1 Konings 19:18).
 - **"Verhard" (*epōrōthēsan* – ἐπωρώθησαν, vers 7):** Van *pōros*, 'n harde knop of eelt. Die woord beskryf 'n afgestompte gevoeligheid, nie 'n finale verwerping nie. In vers 25 sal Paulus sê dat dit 'n *gedeeltelike* verharding is, en tydelik: *totdat* die volle getal van die nasies ingegaan het.
 
 ### Teologiese Kernwaarhede
 
 1. **God het sy volk nie verstoot nie.** *"God het sy volk wat Hy vooruit geken het, nie verstoot nie."* Dit is die vaste grond van Romeine 11. Wie leer dat God Israel finaal verwerp het en die kerk in sy plek gestel het, weerspreek Paulus se uitdruklike woorde.
 2. **Die oorblyfsel is die ware lyn van Israel.** Paulus se hoofkategorie vir Israel in hierdie hoofstukke is nie die volk as geheel nie, maar die oorblyfsel. Die ware lyn van Israel loop deur hierdie gelowige oorblyfsel: diegene wat, soos Paulus, deur geloof die nuwe verbond binnegegaan het. Die oorblyfsel is die waarborg dat die verharding nie volkome en ook nie finaal is nie.
-3. **Die oorblyfsel bestaan uit genade, nie uit werke nie.** *"En as dit uit genade is, is dit nie meer uit werke nie, anders is genade nie meer genade nie."* Selfs die getroue Jode is nie oorgebly omdat hulle beter was nie, maar omdat God hulle uit genade uitgekies het. Afkoms red niemand nie; slegs geloof ent 'n mens in die boom.
+3. **Die oorblyfsel bestaan uit genade, nie uit werke nie.** *"En as dit uit genade is, is dit nie meer uit werke nie, anders is genade nie meer genade nie."* Selfs die getroue Jode is nie oorgebly omdat hulle beter was nie, maar omdat God hulle uit genade uitgekies het. Afkoms red niemand nie; slegs geloof ent 'n mens op die boom in.
 4. **Verharding is nie die laaste woord nie.** Die ander *"is verhard"*. Dit is 'n ernstige oordeel, en Paulus haal Moses, Jesaja en Dawid aan om dit te beskryf. Maar die verhaal eindig nie hier nie. Die volgende verse sal wys dat God selfs die verharding gebruik om die nasies te red, en dat die deur terug na die boom oop bly.
 
 ## Praktiese Toepassing
 
-Elia se klag is herkenbaar: *"ek alleen het oorgebly"*. Hoeveel gelowiges voel nie vandag so nie? In die werk, in die familie, in 'n land waar die kerke leeg word, voel dit soms asof jy die laaste een is wat nog glo. God se antwoord aan Elia is ook vir jou: Jy is nie alleen nie. God het sy oorblyfsel, al sien jy hulle nie. Dalk is daar mense in jou straat, jou werk of jou dorp wat ook bid, en wat jy nog nie ontmoet het nie.
+Elia se klag is herkenbaar: *"ek alleen het oorgebly"*. Hoeveel gelowiges voel nie vandag so nie? By die werk, in die familie, in 'n land waar die kerke leegloop, voel dit soms asof jy die laaste een is wat nog glo. God se antwoord aan Elia is ook vir jou: Jy is nie alleen nie. God het sy oorblyfsel, al sien jy hulle nie. Dalk is daar mense in jou straat, jou werk of jou dorp wat ook bid, en wat jy nog nie ontmoet het nie.
 
 Die gedeelte waarsku ons ook teen 'n gevaarlike gevolgtrekking: dat God klaar is met die Joodse volk. Deur die eeue het baie Christene so gedink, met tragiese gevolge. Hulle het die Jode as 'n verworpe volk behandel en hulle verag en vervolg. Paulus se *"Beslis nie!"* staan teen al sulke denke. God het nie sy volk verstoot nie. Die oorblyfsel bewys dit, en die deur bly oop.
 
 Terselfdertyd herinner Paulus ons dat geen afkoms, ook nie 'n Christelike afkoms nie, iemand red nie. Om in 'n gelowige huis groot te word, om lidmaat van 'n gemeente te wees, om die regte tradisies te ken: niks daarvan maak iemand deel van die oorblyfsel nie. Net genade, ontvang deur geloof.
 
-'n Stap vir vandag: bid vir Joodse mense in jou land of omgewing, en bid dat God die verharding sal wegneem en dat hulle hulle Messias sal herken.
+'n Stap vir vandag: bid vir Joodse mense in jou land of omgewing, en bid dat God die verharding sal wegneem en dat hulle hul Messias sal herken.
 
 ### Vrae vir Selfondersoek
 

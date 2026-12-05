@@ -265,7 +265,7 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 
 **4** Maar wat sê die goddelike antwoord vir hom?
 
-> Ek het vir My sewe duisend man laat oorbly
+> Ek het vir My seweduisend man laat oorbly
 > wat nie die knie voor Baäl gebuig het nie.
 
 **5** So is daar dan ook in die huidige tyd 'n oorblyfsel volgens die uitverkiesing uit genade.
@@ -361,7 +361,7 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 
 **15** Broers en susters, ek praat op 'n menslike manier: Selfs 'n mens se verbond wat bekragtig is, kan niemand ongeldig maak of iets byvoeg nie.
 **16** Nou is die beloftes aan Abraham gegee en aan sy nageslag. Daar staan nie: en aan die nageslagte, asof van baie nie, maar asof van een: en aan jou nageslag – en dit is Christus.
-**17** Dit is wat ek bedoel: 'n Verbond wat vooraf deur God bekragtig is, maak die wet, wat vier honderd en dertig jaar later gekom het, nie ongeldig nie, sodat dit die belofte sou ophef.
+**17** Dit is wat ek bedoel: 'n Verbond wat vooraf deur God bekragtig is, maak die wet, wat vierhonderd en dertig jaar later gekom het, nie ongeldig nie, sodat dit die belofte sou ophef.
 **18** Want as die erfenis uit die wet is, is dit nie meer uit die belofte nie. Maar aan Abraham het God dit deur 'n belofte uit genade geskenk.
 
 **19** Waarvoor is die wet dan? Dit is ter wille van die oortredings bygevoeg, totdat die nageslag sou kom aan wie die belofte gemaak is; en dit is deur engele verorden, deur die hand van 'n middelaar.
