@@ -18,10 +18,10 @@ Die beskuldiging het elke Hervormer getref wat genade met vrymoedigheid gepreek 
 ### Insigte uit die Grieks
 
 - **"Glad nie!" (*mē genoito* – μὴ γένοιτο, verse 2 en 15; 3:31):** Paulus se sterkste ontkenning: "Mag dit nooit gebeur nie! Dis ondenkbaar!" Hy gebruik dit wanneer iemand 'n gevolgtrekking uit sy evangelie trek wat die evangelie op sy kop sit.
-- **"In sy dood gedoop" (*eis ton thanaton autou ebaptisthēmen* – εἰς τὸν θάνατον αὐτοῦ ἐβαπτίσθημεν, vers 3):** Die doop is nie net 'n reiniging nie, maar 'n begrafnis. Wie in Christus is, het saam met Hom gesterf. Om 'in die sonde te bly' sou wees soos 'n lyk wat uit die graf terugklim na die ou huis.
+- **"In sy dood gedoop" (*eis ton thanaton autou ebaptisthēmen* – εἰς τὸν θάνατον αὐτοῦ ἐβαπτίσθημεν, vers 3):** Die doop is nie net 'n reiniging nie, maar 'n begrafnis. Wie in Christus is, het saam met Hom gesterf. Om in die sonde te bly, sou wees soos 'n lyk wat uit die graf terugklim na die ou huis.
 - **"Saam met Hom een geword" (*symphytoi* – σύμφυτοι, vers 5):** Letterlik: "saamgegroei", soos 'n ent wat in 'n stam ingegroei het. Ons is nie net langs Christus geplaas nie; ons het met Hom saamgegroei in sy dood en sal saamgroei in sy opstanding.
 - **"Kragteloos gemaak" (*katargēthē* – καταργηθῇ, vers 6; *katargoumen* – καταργοῦμεν, 3:31):** Dieselfde werkwoord in albei verse. Die geloof maak nie die wet kragteloos nie (3:31); maar die kruis maak die liggaam van die sonde kragteloos (6:6). Die genade val nie die wet aan nie, maar die sonde.
-- **"Beskou julleself" (*logizesthe* – λογίζεσθε, vers 11):** 'n Boekhoudwoord: reken dit, tel dit by. Dit is nie 'n poging om iets te voel nie, maar om op grond van wat God gedoen het, te reken met wat waar is: dood vir die sonde, lewend vir God.
+- **"Beskou julleself" (*logizesthe* – λογίζεσθε, vers 11):** 'n Boekhouwoord: reken dit, tel dit by. Dit is nie 'n poging om iets te voel nie, maar om op grond van wat God gedoen het, te reken met wat waar is: dood vir die sonde, lewend vir God.
 - **"Stel … tot beskikking" (*paristanete* – παριστάνετε, vers 13):** Die woord vir 'n soldaat wat hom vir diens aanmeld. Ons liggaamsdele is *hopla*, wapens: Hulle kan óf in diens van die sonde óf in diens van God staan.
 
 ### Teologiese Kernwaarhede
@@ -46,7 +46,7 @@ En dit sluit die vierde deel af met die tou in albei hande. Ons is gered deur ge
 - **Die kussing:** Is daar 'n sonde wat ek koester omdat ek weet God sal tog vergewe (vers 1)?
 - **My identiteit:** Leef ek uit die wete dat ek saam met Christus gesterf het en opgewek is, of probeer ek net beter reëls volg (verse 4–6)?
 - **Reken:** Wat beteken dit vir my vandag om myself te "beskou as dood vir die sonde, maar lewend vir God" (vers 11)?
-- **Wapens:** Watter van my "liggaamsdele" – my oë, my tong, my hande, my tyd – staan op die oomblik in die diens van die sonde (vers 13)?
+- **Wapens:** Watter van my "liggaamsdele" – my oë, my tong, my hande, my tyd – staan op die oomblik in diens van die sonde (vers 13)?
 
 ## Gebed
 

@@ -26,15 +26,15 @@ Die heerlikste sin oor volharding in die Nuwe Testament staan dus nie in 'n leer
 ### Teologiese Kernwaarhede
 
 1. **God voltooi wat Hy begin.** Albei kante bely dat die gelowige se hoop nie op sy eie vasberadenheid berus nie, maar op die getrouheid van God. Ons volhard omdat Hy ons vashou.
-2. **Die Calvinis: wie werklik begin is, sal voltooi word.** Die goeie werk van God kan nie misluk nie. 'n Ware gelowige kan struikel en selfs ver afdwaal, maar hy sal nie finaal verlore gaan nie. Wie weggaan en nie terugkom nie, toon dat die werk nooit werklik begin het nie.
-3. **Die Arminiaan: God is getrou, maar die mens kan weggaan.** God sal nooit sy kind los nie, maar die Skrif waarsku werklik teen afval (Hebreërs 6:4–6; Galasiërs 5:4). Die waarskuwings is nie net 'n middel nie; dit is 'n werklike moontlikheid. Die gelowige word deur geloof bewaar, en geloof kan prysgegee word.
+2. **Die Calvinis: wat werklik begin is, sal voltooi word.** Die goeie werk van God kan nie misluk nie. 'n Ware gelowige kan struikel en selfs ver afdwaal, maar hy sal nie finaal verlore gaan nie. Wie weggaan en nie terugkom nie, toon dat die werk nooit werklik begin het nie.
+3. **Die Arminiaan: God is getrou, maar die mens kan weggaan.** God sal nooit sy kind los nie, maar die Skrif waarsku werklik teen afval (Hebreërs 6:4–6; Galasiërs 5:4). Die waarskuwings is nie net 'n middel nie; hulle wys op 'n werklike moontlikheid. Die gelowige word deur geloof bewaar, en geloof kan prysgegee word.
 4. **Albei het 'n pastorale gevaar.** In die Calvinisme is dit die angstige selfondersoek van die Puritein se dagboek: Is ek werklik uitverkies? In die Arminianisme is dit die angs van herhaalde toewydings: Is ek nog gered? Albei is werklik, en predikers aan albei kante het eeue lank daarmee geworstel.
 
 ## Praktiese Toepassing
 
 Paulus se sekerheid is nie 'n stelsel nie, maar 'n gebed. Hy dank God vir die Filippense, hy dra hulle in sy hart, en hy bid dat hulle liefde sal groei. Wie oor die volharding van die heiliges nadink, behoort dit op die knieë te doen.
 
-Hierdie teks bring ook rus. Jy is nie God se onvoltooide projek wat Hy halfpad gaan los nie. Hy wat begin het, is nie 'n Bouer wat geld opraak of moed verloor nie. Op die dae wanneer jy voel jy staan stil of gaan agteruit, kan jy terugkom na hierdie vers: Hy sál voltooi.
+Hierdie teks bring ook rus. Jy is nie God se onvoltooide projek wat Hy halfpad gaan los nie. Hy wat begin het, is nie 'n Bouer wie se geld opraak of wat moed verloor nie. Op die dae wanneer jy voel jy staan stil of gaan agteruit, kan jy terugkom na hierdie vers: Hy sál voltooi.
 
 Maar die rus is nie lui nie. Die gebed van verse 9–11 wys hoe God voltooi: deur liefde wat groei, deur onderskeiding, deur die vrug van geregtigheid. Die volharding van die heiliges is ook die volharding *van die heiliges* – nie 'n verlossing wat buite ons lewe om gebeur nie. Hier hou ons die tou aan albei kante vas: God voltooi, en ons groei.
 
