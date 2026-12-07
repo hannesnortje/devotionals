@@ -20,6 +20,37 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **19** I call heaven and earth to witness against you today: life and death I have set before you, the blessing and the curse. So choose life, so that you may live, you and your descendants,
 **20** by loving the LORD your God, listening to his voice and holding fast to him. For he is your life and the length of your days, so that you may dwell in the land that the LORD swore to your fathers, to Abraham, Isaac and Jacob, to give them.
 
+# 1 Samuel {1Sam}
+
+## Chapter 10
+
+**24** Then Samuel said to all the people: Do you see the one whom the LORD has chosen? For there is no one like him among all the people. And all the people shouted and said: Long live the king!
+
+## Chapter 15
+
+**10** Then the word of the LORD came to Samuel:
+**11** I regret that I made Saul king, for he has turned away from me and has not carried out my words. Samuel was angry, and he cried out to the LORD all night.
+**12** Samuel rose early in the morning to meet Saul. Then Samuel was told: Saul went to Carmel and set up a monument for himself there; then he turned and moved on and went down to Gilgal.
+**13** When Samuel came to Saul, Saul said to him: Blessed are you by the LORD! I have carried out the word of the LORD.
+**14** But Samuel asked: Then what is this bleating of sheep in my ears, and the lowing of cattle that I hear?
+**15** Saul answered: They brought them from the Amalekites, for the people spared the best of the sheep and the cattle to sacrifice to the LORD your God; but the rest we have devoted to destruction.
+**16** Then Samuel said to Saul: Stop! Let me tell you what the LORD said to me last night. He said to him: Speak.
+**17** Samuel said: Though you were small in your own eyes, did you not become head of the tribes of Israel? The LORD anointed you king over Israel.
+**18** And the LORD sent you on a mission and said: Go, devote the sinners, the Amalekites, to destruction, and fight against them until they are wiped out.
+**19** Why then did you not listen to the voice of the LORD? You swooped on the plunder and did what is evil in the eyes of the LORD.
+**20** Saul answered Samuel: I did listen to the voice of the LORD and went on the mission on which the LORD sent me. I brought Agag the king of Amalek and devoted the Amalekites to destruction.
+**21** But the people took from the plunder sheep and cattle, the best of what was devoted to destruction, to sacrifice to the LORD your God in Gilgal.
+**22** Then Samuel said:
+
+> Does the LORD delight as much in burnt offerings and sacrifices
+> as in listening to the voice of the LORD?
+> See, to obey is better than sacrifice,
+> to pay attention better than the fat of rams.
+> **23** For rebellion is like the sin of divination,
+> and stubbornness like wrongdoing and household idols.
+> Because you have rejected the word of the LORD,
+> he has rejected you as king.
+
 # Ezekiel {Ezek}
 
 ## Chapter 36
@@ -27,6 +58,14 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **25** I will sprinkle clean water on you, and you shall be clean. From all your uncleanness and from all your idols I will cleanse you.
 **26** I will give you a new heart, and a new spirit I will put within you. I will remove the heart of stone from your body and give you a heart of flesh.
 **27** My Spirit I will put within you, and I will cause you to walk in my statutes and to keep my ordinances and do them.
+
+# Matthew {Matt}
+
+## Chapter 23
+
+**37** Jerusalem, Jerusalem, you who kill the prophets and stone those who are sent to you! How often I wanted to gather your children together, as a hen gathers her chicks under her wings, and you were not willing!
+**38** See, your house is left to you desolate.
+**39** For I tell you: you will not see me from now on until you say: Blessed is he who comes in the name of the Lord.
 
 # John {John}
 
@@ -43,8 +82,71 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **43** Jesus answered them: Stop grumbling among yourselves.
 **44** No one can come to me unless the Father who sent me draws him; and I will raise him up on the last day.
 **45** It is written in the prophets: And they will all be taught by God. Everyone who has heard and learned from the Father comes to me.
+**60** Many of his disciples who heard it said: This is a hard word. Who can listen to it?
+**61** Jesus, knowing in himself that his disciples were grumbling about it, said to them: Does this make you stumble?
+**62** What then if you see the Son of Man going up to where he was before?
+**63** It is the Spirit who gives life; the flesh is of no use at all. The words that I have spoken to you are spirit and are life.
+**64** But there are some of you who do not believe. For Jesus knew from the beginning who those were who did not believe, and who it was who would betray him.
+**65** And he said: That is why I told you that no one can come to me unless it has been given to him by the Father.
+**66** From then on many of his disciples turned back and no longer walked with him.
+**67** So Jesus asked the twelve: Do you also want to go away?
+**68** Simon Peter answered him: Lord, to whom shall we go? You have words of eternal life,
+**69** and we have believed and have come to know that you are the Holy One of God.
+**70** Jesus answered them: Did I not choose you, the twelve? And one of you is a devil.
+**71** He was speaking of Judas, the son of Simon Iscariot; for he was going to betray him, one of the twelve.
+
+## Chapter 10
+
+**11** I am the good shepherd. The good shepherd lays down his life for the sheep.
+**12** The hired hand, who is not a shepherd and to whom the sheep do not belong, sees the wolf coming and leaves the sheep and flees – and the wolf snatches them and scatters them –
+**13** because he is a hired hand and does not care about the sheep.
+**14** I am the good shepherd. I know my own, and my own know me,
+**15** just as the Father knows me and I know the Father; and I lay down my life for the sheep.
+**16** I have other sheep that are not of this fold. I must bring them also, and they will listen to my voice, and there will be one flock, one shepherd.
+**17** For this reason the Father loves me, because I lay down my life in order to take it up again.
+**18** No one takes it from me, but I lay it down of my own accord. I have authority to lay it down, and I have authority to take it up again. This command I received from my Father.
+
+# Acts {Acts}
+
+## Chapter 1
+
+**25** to take the place in this ministry and apostleship from which Judas turned aside to go to his own place.
+
+## Chapter 7
+
+**51** You stiff-necked people, uncircumcised in heart and ears! You always resist the Holy Spirit; as your fathers did, so do you.
+**52** Which of the prophets did your fathers not persecute? They killed those who announced beforehand the coming of the Righteous One, whose betrayers and murderers you have now become,
+**53** you who received the law as ordained by angels and did not keep it.
+**54** When they heard this, they were enraged in their hearts and ground their teeth at him.
+**55** But he, full of the Holy Spirit, gazed into heaven and saw the glory of God, and Jesus standing at the right hand of God,
+**56** and he said: Look, I see the heavens opened and the Son of Man standing at the right hand of God.
+**57** Then they cried out with a loud voice, covered their ears and rushed at him with one accord.
+**58** They drove him out of the city and stoned him. And the witnesses laid down their garments at the feet of a young man named Saul.
+**59** While they were stoning Stephen, he called out and said: Lord Jesus, receive my spirit!
+**60** Then he fell on his knees and cried out with a loud voice: Lord, do not hold this sin against them! And when he had said this, he fell asleep.
+
+## Chapter 13
+
+**48** When the people of the nations heard this, they rejoiced and glorified the word of the Lord, and all who were appointed to eternal life came to faith.
+
+## Chapter 16
+
+**13** On the sabbath day we went outside the city gate to a river, where we supposed there was a place of prayer. We sat down and spoke to the women who had gathered there.
+**14** A woman named Lydia, a dealer in purple cloth from the city of Thyatira, who worshipped God, was listening. The Lord opened her heart to pay attention to what Paul was saying.
+**15** When she and her household had been baptised, she urged us: If you are convinced that I believe in the Lord, come and stay in my house. And she prevailed on us.
 
 # Romans {Rom}
+
+## Chapter 1
+
+**18** For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of the people who suppress the truth by unrighteousness.
+**19** For what can be known about God is plain to them, because God has shown it to them.
+**20** His invisible attributes – his eternal power and divine nature – have been clearly seen since the creation of the world, being understood through what he has made, so that they are without excuse.
+**21** For although they knew God, they did not glorify him as God or give thanks to him, but they became futile in their thinking, and their senseless heart was darkened.
+**22** Claiming to be wise, they became fools,
+**23** and they exchanged the glory of the immortal God for an image resembling mortal man and birds and four-footed animals and creeping things.
+**24** Therefore God gave them up in the desires of their hearts to impurity, so that they dishonour their bodies among themselves.
+**25** They exchanged the truth of God for the lie and worshipped and served the creature rather than the Creator, who is blessed for ever. Amen.
 
 ## Chapter 3
 
@@ -68,6 +170,24 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 
 **19** Now we know that whatever the law says, it says to those who are under the law, so that every mouth may be stopped and the whole world may stand accountable before God.
 **20** For by works of the law no human being will be justified before him, for through the law comes the knowledge of sin.
+**31** Do we then nullify the law through faith? Not at all! On the contrary, we uphold the law.
+
+## Chapter 6
+
+**1** What then shall we say? Shall we remain in sin so that grace may increase?
+**2** Not at all! We who died to sin, how can we still live in it?
+**3** Or do you not know that all of us who were baptised into Christ Jesus were baptised into his death?
+**4** We were therefore buried with him through baptism into death, so that, just as Christ was raised from the dead through the glory of the Father, we too might walk in newness of life.
+**5** For if we have been united with him in the likeness of his death, we shall certainly also be united in the likeness of his resurrection.
+**6** We know that our old self was crucified with him, so that the body of sin might be nullified, and we might no longer be slaves to sin.
+**7** For whoever has died has been set free from sin.
+**8** But if we have died with Christ, we believe that we shall also live with him,
+**9** knowing that Christ, having been raised from the dead, will never die again; death no longer has dominion over him.
+**10** For the death he died, he died to sin once for all; but the life he lives, he lives to God.
+**11** So you too must consider yourselves dead to sin but alive to God in Christ Jesus.
+**12** Do not let sin therefore reign in your mortal body, so that you obey its desires.
+**13** Do not present your members to sin as weapons of unrighteousness, but present yourselves to God as those who have been brought from death to life, and your members to God as weapons of righteousness.
+**14** For sin will have no dominion over you, since you are not under law but under grace.
 
 ## Chapter 7
 
@@ -89,6 +209,22 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **28** And we know that for those who love God all things work together for good, for those who are called according to his purpose.
 **29** For those whom he knew beforehand he also determined beforehand to be conformed to the image of his Son, so that he might be the firstborn among many brothers and sisters.
 **30** And those whom he determined beforehand he also called; and those whom he called he also justified; and those whom he justified he also glorified.
+
+## Chapter 9
+
+**6** But it is not as though the word of God has failed. For not all who are descended from Israel are Israel;
+**7** and not all are children because they are Abraham's offspring, but: Through Isaac your offspring will be named.
+**8** That is: it is not the children of the flesh who are children of God, but the children of the promise are counted as offspring.
+**9** For this is the word of promise: About this time I will come, and Sarah will have a son.
+**10** And not only that, but also Rebekah, when she had conceived by one man, our father Isaac –
+**11** for when the children were not yet born and had done nothing either good or bad, so that God's purpose according to election might stand,
+**12** not because of works but because of him who calls – she was told: The older will serve the younger,
+**13** as it is written: Jacob I loved, but Esau I hated.
+**14** What then shall we say? Is there injustice with God? Not at all!
+**15** For he says to Moses: I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.
+**16** So then it depends not on the one who wills or on the one who runs, but on God who has mercy.
+**17** For the Scripture says to Pharaoh: For this very purpose I raised you up, that I might show my power in you, and that my name might be proclaimed in all the earth.
+**18** So then he has mercy on whom he wills, and he hardens whom he wills.
 
 # Ephesians {Eph}
 
@@ -120,6 +256,20 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **9** not from works, so that no one may boast.
 **10** For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, so that we should walk in them.
 
+# Philippians {Phil}
+
+## Chapter 1
+
+**3** I thank my God every time I remember you,
+**4** always in every prayer of mine for all of you, praying with joy
+**5** because of your partnership in the gospel from the first day until now.
+**6** I am sure of this very thing: he who began a good work in you will bring it to completion until the day of Christ Jesus.
+**7** It is right for me to think this way about all of you, because I hold you in my heart; for both in my chains and in the defence and confirmation of the gospel you are all partakers with me of grace.
+**8** For God is my witness how I long for all of you with the tender affection of Christ Jesus.
+**9** And this is my prayer: that your love may overflow more and more in knowledge and all insight,
+**10** so that you may discern what really matters, and be pure and blameless for the day of Christ,
+**11** filled with the fruit of righteousness that comes through Jesus Christ, to the glory and praise of God.
+
 # 1 Timothy {1Tim}
 
 ## Chapter 2
@@ -144,3 +294,16 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **5** he saved us – not because of works done by us in righteousness, but according to his mercy – through the washing of rebirth and renewal by the Holy Spirit,
 **6** whom he poured out on us richly through Jesus Christ our Saviour,
 **7** so that, having been justified by his grace, we might become heirs according to the hope of eternal life.
+
+# 2 Peter {2Pet}
+
+## Chapter 2
+
+**1** But there were also false prophets among the people, just as there will be false teachers among you. They will secretly bring in destructive heresies, even denying the Master who bought them, and so bring swift destruction on themselves.
+
+# 1 John {1John}
+
+## Chapter 2
+
+**1** My little children, I am writing these things to you so that you may not sin. And if anyone does sin, we have an advocate with the Father, Jesus Christ the righteous.
+**2** And he is the atoning sacrifice for our sins, and not for ours only but also for those of the whole world.
