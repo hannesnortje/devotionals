@@ -1,0 +1,53 @@
+session: 5
+lang: af
+title: "Albei tegelyk"
+ref: "Gen 50:19-50:20; Acts 4:27-4:29; Phil 2:12-2:13; Col 3:3-3:5; Rom 11:33-11:36"
+days: [21, 22, 23, 24, 25]
+big_idea: "Die Skrif plaas God se soewereiniteit en die mens se verantwoordelikheid dikwels in een sin, sonder verleentheid. Ons verlossing is nie deels God se werk en deels ons s'n nie: dit is heeltemal God se werk en heeltemal ons antwoord."
+opening: "Ken jy iets in die lewe wat jy nie kan verklaar nie, maar wat jy tog ten volle vertrou? Hoe voel dit om met so iets te leef?"
+context: >-
+  'n Antinomie is 'n situasie waarin twee waarhede wat albei duidelik in die Skrif geleer word, mekaar skynbaar weerspreek, en tog moet albei bely word.
+  Dit is nie 'n teenstrydigheid in God nie, maar in ons verstand, omdat ons nie die hoër uitkykpunt het waarvandaan die twee as een gesien word nie.
+  Charles Spurgeon het gesê: "Ek versoen nooit vriende nie." Die kerk bely reeds sulke antinomieë in die middelpunt van die geloof: die Drie-eenheid, die twee nature van Christus, die huwelik as 'n geheimenis.
+  Vanaand lees ons tekste waarin die twee kante van die tou in een asem gehou word.
+read_aloud_tip: "Vyf lesers. Laat die leser van Filippense 2 die woord “want” in vers 13 duidelik laat hoor."
+hebrew:
+  - word: "chashav"
+    hebrew: "חָשַׁב"
+    gloss: "bedink"
+    point: "Dieselfde werkwoord twee keer in Genesis 50:20: Julle het kwaad bedink, God het dit ten goede bedink. Een daad, twee bedoelings, albei werklik."
+  - word: "gar"
+    hebrew: "γάρ"
+    gloss: "want"
+    point: "Die kleinste woord in Filippense 2:13 dra die meeste gewig: Ons werk, omdat God werk. Die tweede helfte is die grond van die eerste."
+  - word: "bathos"
+    hebrew: "βάθος"
+    gloss: "diepte"
+    point: "Die woord vir die diepte van die see (Romeine 11:33). Paulus eindig drie hoofstukke se worsteling nie met 'n stelsel nie, maar met 'n lied."
+discussion:
+  - q: "Josef sê: “Julle het wel kwaad teen my bedink, maar God het dit ten goede bedink”. Hoe kan albei bedoelings deur dieselfde gebeure loop? Watter van die twee sinne vind jy die moeilikste om oor 'n seer in jou eie lewe te sê?"
+    ref: "Gen 50:20"
+  - q: "Die eerste gemeente bely dat God alles vooraf bepaal het – en bid dan vurig om vrymoedigheid. Hoe kan die wete dat God in beheer is, jou moediger maak eerder as passief?"
+    ref: "Acts 4:28-4:29"
+  - q: "“werk julle verlossing uit met vrees en bewing, want dit is God wat in julle werk”. Waarom is daar geen kompetisie tussen die twee helftes van hierdie vers nie?"
+    ref: "Phil 2:12-2:13"
+  - q: "Waar anders bely die kerk “ten volle God, ten volle mens” sonder om dit te kan verklaar – in die Drie-eenheid, die twee nature van Christus, die huwelik, ons identiteit in Christus (Kolossense 3:3–5)? Wat leer dit ons oor soewereiniteit en verantwoordelikheid?"
+    ref: "Col 3:3-3:5"
+  - q: "Wat sou dit beteken om die verlossing te preek as heeltemal God se werk en heeltemal ons antwoord?"
+  - q: "Paulus eindig met aanbidding (Romeine 11:33–36). Lei ons gesprekke oor hierdie vrae ons na aanbidding, of net na argumente?"
+    ref: "Rom 11:33-11:36"
+application:
+  - "Kies een ding wat God van jou vra en waarvoor jy nie lus het nie. Bid eers: 'Here, werk in my die wil.' Doen dit dan, en dank Hom."
+  - "Lees Romeine 11:33–36 elke aand hierdie week stadig hardop as 'n gebed, en gee een onbeantwoorde vraag doelbewus aan God oor."
+prayer: "Lees Romeine 11:33–36 saam hardop. Bid dan in twee- of drietalle vir vrymoedigheid om te getuig (Handelinge 4:29), en dank God dat Hy in julle werk."
+leader_notes:
+  - "Hierdie byeenkoms is die hart van die reeks. Gee genoeg tyd vir Filippense 2:12–13."
+  - "Sommige mense sal die antinomie as 'n uitvlug ervaar. Erken dat dit ongemaklik is, maar wys daarop dat die kerk dieselfde doen met die Drie-eenheid en die twee nature van Christus."
+  - "Die vraag oor Josef kan seer wees vir mense wat werklik kwaad aangedoen is. Moenie die tweede sin ('God het dit ten goede bedink') te gou laat sê nie."
+  - "Vooruitskouing: volgende week vra ons die vraag wat mense in die nag wakker hou: Kan ek seker wees?"
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

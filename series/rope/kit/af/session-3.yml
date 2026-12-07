@@ -1,0 +1,50 @@
+session: 3
+lang: af
+title: "Die een vraag"
+ref: "Acts 7:51-7:53; Matt 23:37-23:39; Acts 16:13-16:15"
+days: [11, 12]
+big_idea: "Die hele debat kom neer op een vraag: Wanneer God se reddende genade 'n sondige mens bereik, kan daardie mens dit weerstaan, of nie? Die Bybel praat van albei: genade wat weerstaan word, en harte wat God oopmaak."
+opening: "Het jy al iemand vir wie jy lief is, sien wegdraai van die evangelie? Of het jy al gesien hoe iemand wat jy opgegee het, tot geloof gekom het?"
+context: >-
+  Haal die eeue van polemiek, die afkortings en die slagspreuke weg, en die debat kom neer op een vraag: Kan 'n mens God se reddende genade weerstaan?
+  As ons nee sê, volg die vyf punte van Dordrecht. As ons ja sê, volg die vyf artikels van die Remonstrante. Dit is nie vyf argumente nie, maar een argument in vyf kostuums.
+  Vanaand lees ons tekste van albei kante: Stefanus wat sê dat sy hoorders die Heilige Gees weerstaan, Jesus wat oor Jerusalem treur, en Lidia wie se hart die Here geopen het.
+read_aloud_tip: "Drie lesers. Laat 'n kort stilte val tussen Matteus 23 en Handelinge 16, sodat die kontras gehoor word."
+hebrew:
+  - word: "antipiptō"
+    hebrew: "ἀντιπίπτω"
+    gloss: "weerstaan, daarteen val"
+    point: "Net hier in die Nuwe Testament (Handelinge 7:51). Stefanus sê nie dat hulle 'n prediker weerstaan nie, maar die Heilige Gees self."
+  - word: "ēthelēsa … ouk ēthelēsate"
+    hebrew: "ἠθέλησα … οὐκ ἠθελήσατε"
+    gloss: "Ek wou … julle wou nie"
+    point: "Dieselfde werkwoord twee keer (Matteus 23:37). Jesus se wil en Jerusalem se wil staan teenoor mekaar."
+  - word: "dianoigō"
+    hebrew: "διανοίγω"
+    gloss: "oopmaak"
+    point: "Die Here het Lidia se hart geopen (Handelinge 16:14) – dieselfde werkwoord as vir die Emmausgangers se oë, Skrifte en verstand (Lukas 24:31, 32, 45)."
+discussion:
+  - q: "Stefanus sê: “Julle weerstaan altyd die Heilige Gees”. Die Calvinis onderskei tussen 'n algemene roeping wat weerstaan kan word en 'n kragtige roeping wat nie weerstaan word nie. Die Arminiaan sê die teks maak nie hierdie onderskeid nie. Wat dink jy?"
+    ref: "Acts 7:51"
+  - q: "Jesus het oor Jerusalem getreur: “Hoe dikwels wou Ek … en julle wou nie!” Hoe behoort sy klaaglied die toon van ons prediking en ons getuienis te vorm?"
+    ref: "Matt 23:37"
+  - q: "Lidia het geluister, en die Here het haar hart geopen. Wat leer haar verhaal ons oor hoe God deur die prediking werk?"
+    ref: "Acts 16:14"
+  - q: "Die Calvinis het tekste wat die Arminiaan moet verklaar, en die Arminiaan het tekste wat die Calvinis moet verklaar. Watter teks maak dit vir jou die moeilikste om aan jou eie posisie vas te hou?"
+  - q: "Stefanus bid vir die mense wat hom stenig, en by sy voete staan Saulus. Vir wie het jy al opgehou bid?"
+    ref: "Acts 7:58"
+application:
+  - "Bid hierdie week elke dag vir een persoon wat al lank teen God weerstand bied, met Stefanus se woorde: 'Here, moenie hierdie sonde teen hulle hou nie.'"
+  - "Begin jou Bybellees elke dag met die gebed: 'Here, open my hart om ag te gee op u woord.'"
+prayer: "Bid in twee- of drietalle vir mense wat julle liefhet en wat nog nie glo nie. Bid dat God hulle harte sal oopmaak, en dat julle vrymoedigheid sal hê om met hulle te praat."
+leader_notes:
+  - "Hierdie is die byeenkoms waar die verskil die skerpste na vore kom. Laat albei kante eerlik praat, maar hou die gesprek by die tekste."
+  - "Moenie toelaat dat iemand die ander kant as 'n karikatuur voorstel nie. Herinner die groep: Calvyn was geen fatalis nie, en Arminius was geen Pelagiaan nie."
+  - "Die vrae oor mense wat weggedraai het, kan seer wees. Gee ruimte vir stilte en gebed."
+  - "Vooruitskouing: volgende week kyk ons na die vyf punte self, elk van albei kante."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

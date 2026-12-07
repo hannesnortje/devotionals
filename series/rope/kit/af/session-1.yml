@@ -1,0 +1,51 @@
+session: 1
+lang: af
+title: "Die ou vraag"
+ref: "Ezek 36:25-36:27; Rom 7:18-7:25; Deut 30:15-30:20"
+days: [1, 2, 3, 4]
+big_idea: "Die mens kan nie uit homself na God toe kom nie, en tog is hy werklik verantwoordelik. Die Bybel sê albei, en ons begin hierdie reeks deur albei kante van die tou vas te hou."
+opening: "Dink aan 'n besluit wat jy al geneem het en wat jou lewe verander het. Voel dit vir jou, as jy terugkyk, meer of jy gekies het, of meer of jy gelei is?"
+context: >-
+  In hierdie ses byeenkomste gaan ons 'n ou vraag aanpak: Hoe hang God se soewereiniteit en die mens se verantwoordelikheid saam?
+  Die vraag is so oud soos die stryd tussen Augustinus en Pelagius in die vyfde eeu, en dit het in die sewentiende eeu tot die stryd tussen die Calviniste en die Remonstrante (Arminiane) gelei.
+  Ons doel is nie om die een of die ander kant te laat wen nie, maar om te hoor wat die Skrif sê – en om te leer om die tou aan albei kante vas te hou.
+  Vanaand lees ons drie tekste: die belofte van 'n nuwe hart (Esegiël 36), die stryd van die gevangene (Romeine 7), en Moses se oproep om die lewe te kies (Deuteronomium 30).
+read_aloud_tip: "Drie lesers. Laat die leser van Esegiël 36 elke “Ek sal” effens beklemtoon, en laat die leser van Deuteronomium 30 ná “Kies dan die lewe” 'n oomblik stilbly."
+hebrew:
+  - word: "lev even … lev basar"
+    hebrew: "לֵב הָאֶבֶן … לֵב בָּשָׂר"
+    gloss: "hart van klip … hart van vlees"
+    point: "God vra nie die hart van klip om homself sag te maak nie; Hy vervang dit (Esegiël 36:26). Dit is die deur waardeur Augustinus se gebed eeue voor hom al gebid is: Gee wat U beveel."
+  - word: "talaipōros egō anthrōpos"
+    hebrew: "ταλαίπωρος ἐγὼ ἄνθρωπος"
+    gloss: "ek ellendige mens"
+    point: "Paulus beskryf nie 'n vrye wil wat vrylik kies nie, maar 'n gevangene (Romeine 7:23–24). Die uitkoms kom nie uit hom nie, maar deur Jesus Christus (vers 25)."
+  - word: "uvacharta bachayyim"
+    hebrew: "וּבָחַרְתָּ בַּחַיִּים"
+    gloss: "kies dan die lewe"
+    point: "Moses se oproep is werklik (Deuteronomium 30:19). God lê die keuse voor die volk – en belowe in dieselfde hoofstuk om self hulle hart te besny (30:6)."
+discussion:
+  - q: "Lees Esegiël 36:25–27 en tel die kere wat God “Ek sal” sê. Wat doen God hier, en wat doen die mens?"
+    ref: "Ezek 36:25-36:27"
+  - q: "Paulus roep uit: “Ek ellendige mens! Wie sal my verlos uit hierdie liggaam van die dood?” Herken jy iets van hierdie stryd in jou eie lewe? Waar?"
+    ref: "Rom 7:24"
+  - q: "Moses sê: “Kies dan die lewe”. Wat veronderstel elke gebod in die Bybel – bekeer jou, glo, kom, kies – oor die mens wat dit hoor?"
+    ref: "Deut 30:19"
+  - q: "Hoe kan ons nie sonder genade na God toe kom nie, en tog ten volle verantwoordelik wees as ons nie kom nie?"
+  - q: "Die een uiterste maak van God 'n rolprentmaker en van ons akteurs; die ander uiterste sê ons het geen sondige natuur nie. Watter een van die twee is vir jou die groter versoeking, en waarom?"
+  - q: "Augustinus het gebid: Gee wat U beveel, en beveel wat U wil. Hoe sou dit lyk om hierdie week so te bid oor een bepaalde gebod van God?"
+application:
+  - "Bid elke oggend hierdie week Augustinus se gebed oor een gebod wat vir jou moeilik is: 'Gee wat U beveel, en beveel wat U wil.'"
+  - "Lees Deuteronomium 30:15–20 een keer stadig, en skryf neer watter keuse God vandag van jou vra."
+prayer: "Lees Esegiël 36:26–27 saam hardop. Bid dan in twee- of drietalle dat God die harte van klip in julle sal wegneem, en dank Hom dat Hy gee wat Hy beveel."
+leader_notes:
+  - "Jou groep kan oortuigde Calviniste en oortuigde Arminiane bevat, en baie mense wat nie weet wat die woorde beteken nie. Die doel is nie om iemand oor te haal nie, maar om saam na die Skrif te luister."
+  - "Moenie vanaand al die vyf punte probeer bespreek nie. Hierdie byeenkoms gaan net oor die ou vraag: kan die mens uit homself na God toe kom, en is hy tog verantwoordelik?"
+  - "Romeine 7 word op twee maniere gelees: as Paulus se stryd as gelowige, of as die stryd van die mens onder die wet (dag 3). Laat albei lesings staan."
+  - "Vooruitskouing: volgende week hoor ons hoeveel die twee kante eintlik gemeen het."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15
