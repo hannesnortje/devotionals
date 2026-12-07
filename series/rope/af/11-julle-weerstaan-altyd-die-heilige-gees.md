@@ -9,7 +9,7 @@ ref: "Acts 7:51-7:60; Matt 23:37-23:39"
 
 ### Historiese, Kulturele en Literêre Konteks
 
-Vandag begin ons met die derde deel van die reeks. Ons het ses dae lank die gemeenskaplike grond gekarteer, en dit was baie: verlore sonder genade, gered alleen deur genade, God wat die inisiatief neem, die Gees wat nuut maak, God wat uitverkies, God wat die redding van sondaars wil, God wat sy mense bewaar. As soveel gedeel word, moet die verskil op 'n baie spesifieke plek lê. En dit doen. Haal die eeue van polemiek, die afkortings, die sinodes en die slagspreuke weg, en die hele debat kom neer op een vraag:
+Vandag begin ons met die derde deel van die reeks. Ons het ses dae lank die gemeenskaplike grond gekarteer, en dit was baie: verlore sonder genade, gered alleen deur genade, God wat die inisiatief neem, die Gees wat nuut maak, God wat uitverkies, God wat die redding van sondaars wil, God wat sy mense bewaar. As soveel gedeel word, moet die verskil op 'n baie spesifieke plek lê. En dit lê inderdaad daar. Haal die eeue van polemiek, die afkortings, die sinodes en die slagspreuke weg, en die hele debat kom neer op een vraag:
 
 **Wanneer God se reddende genade 'n sondige mens bereik, kan daardie mens dit weerstaan, of nie?**
 
@@ -23,7 +23,7 @@ Vandag luister ons na twee tekste wat aan die een kant van die breuklyn staan. D
 - **"Hardnekkiges, onbesnede van hart en ore" (*sklērotrachēloi kai aperitmētoi kardiais kai tois ōsin* – σκληροτράχηλοι καὶ ἀπερίτμητοι καρδίαις καὶ τοῖς ὠσίν, vers 51):** Stefanus praat in die taal van Moses. "Hardnekkig" (letterlik: met 'n stywe nek) is God se eie woord vir Israel ná die goue kalf (Eksodus 33:3, 5 – ons kom op dag 23 daarby uit). "Onbesnede van hart" eggo Deuteronomium 10:16 en Jeremia 9:26. Onthou Deuteronomium 30:6 (dag 4): God belowe om self die hart te besny. Hier is mense wie se harte nog onbesny is.
 - **"Hoe dikwels wou Ek … en julle wou nie!" (*posakis ēthelēsa … kai ouk ēthelēsate* – ποσάκις ἠθέλησα … καὶ οὐκ ἠθελήσατε, Matteus 23:37):** Dieselfde werkwoord twee keer, *thelō*, "wil" – dieselfde woord as in 1 Timoteus 2:4 (dag 9). Jesus se wil en Jerusalem se wil staan teenoor mekaar, en die sin eindig nie met Jesus se wil nie, maar met hulle weiering.
 - **"Soos 'n hen haar kuikens" (Matteus 23:37):** In die Ou Testament skuil Israel onder die vlerke van God (Psalm 36:8; 91:4; Rut 2:12). Jesus neem hierdie beeld vir Homself. Dit is nie die taal van 'n regter wat 'n vonnis voorlees nie, maar van 'n moeder wat haar kleintjies wil beskerm terwyl die storm aankom.
-- **"Wat aan die regterhand van God staan" (vers 55–56):** Oral elders *sit* Christus aan die regterhand van God (Psalm 110:1; Hebreërs 1:3). Hier *staan* Hy. Baie uitleggers sien Hom as Getuie en Voorspraak wat opstaan vir sy dienaar. Die hof op aarde veroordeel Stefanus; die hof in die hemel staan vir hom op.
+- **"Wat aan die regterhand van God staan" (verse 55–56):** Oral elders *sit* Christus aan die regterhand van God (Psalm 110:1; Hebreërs 1:3). Hier *staan* Hy. Baie uitleggers sien Hom as Getuie en Voorspraak wat opstaan vir sy dienaar. Die hof op aarde veroordeel Stefanus; die hof in die hemel staan vir hom op.
 
 ### Teologiese Kernwaarhede
 
@@ -53,6 +53,6 @@ En hierdie tekste is 'n spieël. Die vraag is nie net of ander mense die Gees we
 
 *Here Jesus, U het oor Jerusalem gehuil, en U wou hulle bymekaarmaak soos 'n hen haar kuikens. Dankie dat u hart nie koud is teenoor dié wat U weerstaan nie. Vergewe my waar ek self u Heilige Gees weerstaan het, waar ek u stem gehoor en my ore toegedruk het.*
 
-*Gee my die gees van Stefanus: om die waarheid te praat sonder vrees, en om te bid vir dié wat my seermaak. Ek bid vandag vir die mense in my lewe wat nog teen U weerstand bied. Moenie hulle sonde teen hulle hou nie.*
+*Gee my die gees van Stefanus: om die waarheid te praat sonder vrees, en om te bid vir dié wat my seermaak. Ek bid vandag vir die mense in my lewe wat nog teen U weerstand bied. Moenie hulle sonde aan hulle toereken nie.*
 
 *Dankie dat U Saulus geroep het, die man wat by Stefanus se voete gestaan het. Leer my om niemand op te gee nie, want u genade is groter as ons weerstand. In u Naam. Amen.*

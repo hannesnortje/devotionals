@@ -9,16 +9,16 @@ ref: "Acts 16:13-16:15"
 
 ### Historiese, Kulturele en Literêre Konteks
 
-Gister het ons tekste gelees aan die een kant van die breuklyn: genade wat weerstaan word. Vandag lees ons 'n teks aan die ander kant: 'n hart wat God oopmaak. Die Calvinis het ook sy tekste. *"Alles wat die Vader aan My gee, sal na My toe kom"* (Johannes 6:37, dag 6). *"Almal wat tot die ewige lewe bestem was, het tot geloof gekom"* (Handelinge 13:48, dag 14). Dit is God wat in ons werk om te wil en te doen (Filippense 2:13, dag 24). En vandag: Lidia, van wie Lukas sê: *"Die Here het haar hart geopen om ag te gee op wat Paulus sê."* Die Calvinis het tekste wat die Arminiaan moet verklaar, en die Arminiaan het tekste wat die Calvinis moet verklaar. Niemand kan sy pad na die oorwinning aanhaal nie.
+Gister het ons tekste gelees aan die een kant van die breuklyn: genade wat weerstaan word. Vandag lees ons 'n teks aan die ander kant: 'n hart wat God oopmaak. Die Calvinis het ook sy tekste. *"Alles wat die Vader aan My gee, sal na My toe kom"* (Johannes 6:37, dag 6). *"Almal wat tot die ewige lewe bestem was, het tot geloof gekom"* (Handelinge 13:48, dag 14). Dit is God wat in ons werk om te wil en te doen (Filippense 2:13, dag 24). En vandag: Lidia, van wie Lukas sê: *"Die Here het haar hart geopen om ag te gee op wat Paulus sê."* Die Calvinis het tekste wat die Arminiaan moet verklaar, en die Arminiaan het tekste wat die Calvinis moet verklaar. Niemand kan die stryd bloot met Bybelverse wen nie.
 
 Paulus het in 'n nagvisioen 'n man uit Masedonië gesien wat roep: "Kom oor en help ons" (Handelinge 16:9). Hy steek oor na Europa en kom in Filippi aan, 'n Romeinse kolonie met Romeinse wette en baie oud-soldate. Daar was blykbaar geen sinagoge nie; volgens latere Joodse tradisie was tien Joodse mans nodig om een te stig. Daarom gaan Paulus op die sabbat buite die stadspoort na die rivier, waar 'n groepie vroue bymekaarkom om te bid. Die man uit die visioen blyk 'n vrou te wees.
 
-Lidia kom van Tiatira in Klein-Asië, 'n stad bekend vir sy kleurstof en sy gildes (vgl. Openbaring 2:18–29). Sy handel in purper, die duur kleur van keisers en senatore. Sy is waarskynlik welgesteld, met 'n huis groot genoeg om die sendingspan te huisves. En sy is 'n heiden *"wat God vereer het"*: sy het die God van Israel aanbid en na die Skrif geluister, maar was nog nie deel van die volk nie. Sy is die eerste bekeerling in Europa wat by die naam genoem word.
+Lidia kom van Tiatira in Klein-Asië, 'n stad bekend vir sy kleurstof en sy gildes (vgl. Openbaring 2:18–29). Sy handel in purper, die duur kleur van keisers en senatore. Sy is waarskynlik welgesteld, met 'n huis groot genoeg om die sendingspan te huisves. En sy is 'n heiden *"wat God vereer het"*: sy het die God van Israel aanbid en na die Skrif geluister, maar was nog nie deel van die volk nie. Sy is die eerste bekeerling in Europa wat by naam genoem word.
 
 ### Insigte uit die Grieks
 
 - **"Het geluister" (*ēkouen* – ἤκουεν, vers 14):** Die Griekse vorm (imperfektum) beskryf 'n voortgaande handeling: sy het bly luister, sy het aanhou luister. Lidia was nie passief nie. Sy het gekom, gesit en geluister.
-- **"Die Here het haar hart geopen" (*ho kyrios diēnoixen tēn kardian* – ὁ κύριος διήνοιξεν τὴν καρδίαν, vers 14):** Lukas gebruik dieselfde werkwoord *dianoigō* in Lukas 24 vir die Emmaüsgangers: Hulle oë is *geopen* (24:31), Jesus het die Skrifte vir hulle *geopen* (24:32), en Hy het hulle verstand *geopen* om die Skrifte te verstaan (24:45). Die opstanding van Jesus maak oë, Skrifte en harte oop.
+- **"Die Here het haar hart geopen" (*ho kyrios diēnoixen tēn kardian* – ὁ κύριος διήνοιξεν τὴν καρδίαν, vers 14):** Lukas gebruik dieselfde werkwoord *dianoigō* in Lukas 24 vir die Emmausgangers: Hulle oë is *geopen* (24:31), Jesus het die Skrifte vir hulle *geopen* (24:32), en Hy het hulle verstand *geopen* om die Skrifte te verstaan (24:45). Die opstanding van Jesus maak oë, Skrifte en harte oop.
 - **"Om ag te gee" (*prosechein* – προσέχειν, vers 14):** Die opening van die hart het 'n doel: dat sy aandag sou gee aan die woord wat Paulus gepreek het. God open die hart nie los van die prediking nie, maar deur die prediking en vir die prediking.
 - **"Sy het daarop aangedring" (*parebiasato* – παρεβιάσατο, vers 15):** 'n Sterk woord: sy het hulle oorreed, amper gedwing. Dit kom net een ander keer in die Nuwe Testament voor, weer by Emmaus: Die twee dissipels het by Jesus *aangedring* om by hulle te bly (Lukas 24:29). Lukas skilder Lidia met Emmaus-kleure: 'n geopende hart en 'n oop huis.
 
@@ -35,7 +35,7 @@ Lidia se verhaal hou die tou aan albei kante vas. Ons preek vir elke mens asof s
 
 Dit verander hoe ons getuig. Jou taak is nie om iemand se hart oop te breek nie; dit kan jy nie. Jou taak is om by die rivier te gaan sit, om te praat, en om te bid. Paulus het nie 'n stadion gehuur nie; hy het met 'n paar vroue onder die bome gepraat. En die Here het 'n hart geopen.
 
-Dit verander ook hoe ons self luister. Lidia het aanhou luister. Wanneer jy die Bybel lees of 'n preek hoor, kan jy bid wat Jesus vir die Emmaüsgangers gedoen het: 'Here, open my hart om ag te gee op u woord.'
+Dit verander ook hoe ons self luister. Lidia het aanhou luister. Wanneer jy die Bybel lees of 'n preek hoor, kan jy bid wat Jesus vir die Emmausgangers gedoen het: 'Here, open my hart om ag te gee op u woord.'
 
 'n Stap vir vandag: Begin jou Bybellees vandag met die gebed: 'Here, open my hart.' En bid dan dieselfde gebed vir een persoon met wie jy hierdie week oor Jesus wil praat.
 
