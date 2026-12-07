@@ -31,7 +31,7 @@ Petrus skryf sy tweede brief kort voor sy dood (1:14) en waarsku teen valse lera
 
 ## Praktiese Toepassing
 
-1 Johannes 2:1–2 is eerstens nie 'n debatsteks nie, maar 'n trosteks. Johannes skryf aan gelowiges wat sondig. Hy sê nie: 'As jy sondig, is jy verlore,' nie. Hy sê ook nie: 'Sonde maak nie saak nie,' nie. Hy sê: Ek skryf sodat julle nie sondig nie – en as julle sondig, het julle 'n Voorspraak. Daar is 'n pad terug.
+1 Johannes 2:1–2 is eerstens nie 'n debatsteks nie, maar 'n troosteks. Johannes skryf aan gelowiges wat sondig. Hy sê nie: 'As jy sondig, is jy verlore,' nie. Hy sê ook nie: 'Sonde maak nie saak nie,' nie. Hy sê: Ek skryf sodat julle nie sondig nie – en as julle sondig, het julle 'n Voorspraak. Daar is 'n pad terug.
 
 Die woorde *"nie net vir ons s'n nie"* maak ons ook nederig. Die versoening is nie ons eiendom nie. Christus se kruis is groter as ons gemeente, ons volk, ons tradisie. Wie dit glo, kan nie neersien op mense wat nog ver van God af is nie.
 
