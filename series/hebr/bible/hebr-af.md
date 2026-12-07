@@ -526,7 +526,7 @@ En weer:
 **15** Laat ons dan deur Hom altyd 'n offer van lof aan God aanbied, dit is die vrug van lippe wat sy Naam bely.
 **16** Moenie vergeet om goed te doen en met ander te deel nie, want aan sulke offers het God behae.
 
-**17** Luister na julle leiers en voeg julle na hulle, want hulle waak oor julle siele as mense wat rekenskap sal moet gee. Laat hulle dit met blydskap doen en nie met gesug nie, want dit sou vir julle geen voordeel inhou nie.
+**17** Luister na julle leiers en gee toe aan hulle leiding, want hulle waak oor julle siele as mense wat rekenskap sal moet gee. Laat hulle dit met blydskap doen en nie met gesug nie, want dit sou vir julle geen voordeel inhou nie.
 **18** Bid vir ons, want ons is oortuig dat ons 'n goeie gewete het, omdat ons in alles reg wil lewe.
 **19** Ek bemoedig julle des te meer om dit te doen, sodat ek gouer aan julle teruggegee kan word.
 
