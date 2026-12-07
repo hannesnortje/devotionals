@@ -13,12 +13,12 @@ Gister het ons gesien dat albei kante bely dat God verkies. Vandag sien ons die 
 
 Paulus skryf aan Timoteus, wat in Efese agtergebly het om die gemeente teen dwaalleraars te beskerm. Die dwaalleraars het blykbaar 'n soort geestelike elite gevorm, met hulle eie geheime kennis en geslagsregisters (1:3–7). Daarteen stel Paulus: bid vir *alle* mense, ook vir konings en owerhede. In die eerste eeu het dit die Romeinse keiser ingesluit, wat die Christene later sou vervolg.
 
-Hoe lees die twee kante vers 4? Die Arminiaan neem dit grotendeels letterlik: God begeer werklik die redding van elke mens, en wie verlore gaan, het 'n werklike aanbod van genade verwerp. Die Calvinis lees dit binne die raamwerk van die onvoorwaardelike uitverkiesing, gewoonlik op een van twee maniere. Sommige onderskei tussen God se besluitende wil (wat Hy bepaal het dat sal gebeur) en sy voorskrywende wil (wat Hy beveel en begeer). Die duidelikste voorbeeld is die kruis: as moord verbode, en tog deur God bepaal (Handelinge 2:23, dag 21). Ander volg John Owen en lees "alle mense" as "alle soorte mense", soos konings en gewone mense in vers 2. Maar hoe ook al, albei kante bely dat God in 'n werklike sin die redding van sondaars begeer.
+Hoe lees die twee kante vers 4? Die Arminiaan neem dit grotendeels letterlik: God begeer werklik die redding van elke mens, en wie verlore gaan, het 'n werklike aanbod van genade verwerp. Die Calvinis lees dit binne die raamwerk van die onvoorwaardelike uitverkiesing, gewoonlik op een van twee maniere. Sommige onderskei tussen God se besluitende wil (wat volgens sy besluit sal gebeur) en sy voorskrywende wil (wat Hy beveel en begeer). Die duidelikste voorbeeld is die kruis: as moord verbode, en tog deur God bepaal (Handelinge 2:23, dag 21). Ander volg John Owen en lees "alle mense" as "alle soorte mense", soos konings en gewone mense in vers 2. Maar hoe ook al, albei kante bely dat God in 'n werklike sin die redding van sondaars begeer.
 
 ### Insigte uit die Grieks
 
 - **"Vir alle mense" (*hyper pantōn anthrōpōn* – ὑπὲρ πάντων ἀνθρώπων, vers 1):** Die woord "alle" kom in hierdie paar verse vier keer voor: bid vir *alle* mense (vers 1), *almal* in hoë posisies (vers 2), God wil hê dat *alle* mense gered word (vers 4), losprys vir *almal* (vers 6). Die gebed van die gemeente moet so wyd wees soos God se hart.
-- **"Wil hê" (*thelei* – θέλει, vers 4):** Die Griekse woord *thelō* dui op 'n begeerte, 'n wil. Hier is die kern van die debat oor God se wil: is dit 'n begeerte wat nie altyd vervul word nie (Arminiaans), of 'n begeerte van God se hart wat onderskei moet word van sy besluit (Calvinisties)? Albei lesings neem die woord ernstig.
+- **"Wil hê" (*thelei* – θέλει, vers 4):** Die Griekse woord *thelō* dui op 'n begeerte, 'n wil. Hier is die kern van die debat oor God se wil: is dit 'n begeerte wat nie altyd vervul word nie (Arminiaans), of 'n begeerte van God se hart wat onderskei moet word van sy besluit (Calvinisties)? Albei lesings neem die woord ernstig op.
 - **"Een Middelaar" (*heis kai mesitēs* – εἷς καὶ μεσίτης, vers 5):** Daar is net een God en net een brug tussen God en mense: *"die mens Christus Jesus"*. Paulus beklemtoon sy mensheid. Omdat Hy werklik mens is, kan Hy vir mense intree.
 - **"Losprys vir almal" (*antilytron hyper pantōn* – ἀντίλυτρον ὑπὲρ πάντων, vers 6):** Die woord *antilytron* kom net hier in die Nuwe Testament voor: 'n losprys *in die plek van*. Dit eggo Jesus se eie woorde in Markus 10:45. Vir wie het Christus die losprys betaal? Ons kom op dae 16 en 17 by die vraag terug.
 
@@ -27,7 +27,7 @@ Hoe lees die twee kante vers 4? Die Arminiaan neem dit grotendeels letterlik: Go
 1. **God se hart is vir die wêreld.** Albei kante bely dat God nie behae het in die dood van die sondaar nie. Dit is nie 'n leerstelling aan die rand van die Bybel nie, maar 'n deel van wie God is.
 2. **Daarom bid die kerk vir almal.** As God wil hê dat alle mense gered word, kan ons gebede nie kleiner wees nie. Die gemeente bid vir konings en buurmanne, vir vriende en vyande.
 3. **Daar is net een weg.** God se wye hart beteken nie dat alle paaie na Hom lei nie. Daar is een Middelaar, Christus Jesus.
-4. **Moeilike tekste verdien eerlike lesing.** Die Calvinis moet vers 4 eerlik verklaar; die Arminiaan moet Romeine 8:29 en Efesiërs 1:4 eerlik verklaar. Wie albei kante se tekste ernstig neem, word nederig.
+4. **Moeilike tekste verdien eerlike lesing.** Die Calvinis moet vers 4 eerlik verklaar; die Arminiaan moet Romeine 8:29 en Efesiërs 1:4 eerlik verklaar. Wie albei kante se tekste ernstig opneem, word nederig.
 
 ## Praktiese Toepassing
 
@@ -37,11 +37,11 @@ Dink aan die mense vir wie jy gereeld bid. Dikwels is dit jou gesin, jou vriende
 
 En dit gee rus in die evangelisasie. Jy hoef nie te weet wie uitverkies is voordat jy die evangelie vertel nie. Jy weet genoeg: God wil hê dat alle mense gered word, en daar is een Middelaar. Dit is genoeg om met vrymoedigheid te praat.
 
-'n Stap vir vandag: Skryf drie name neer van mense vir wie jy nog nooit gebid het nie – iemand in 'n hoë posisie, iemand wat ver van God af is, en iemand wat jou moeilik val. Bid vandag vir al drie.
+'n Stap vir vandag: Skryf drie name neer van mense vir wie jy nog nooit gebid het nie – iemand in 'n hoë posisie, iemand wat ver van God af is, en iemand met wie jy sukkel. Bid vandag vir al drie.
 
 ### Vrae vir Selfondersoek
 
-- **My gebedsirkel:** Hoe wyd is my gebede? Wie ontbreek op my lys (vers 1–2)?
+- **My gebedssirkel:** Hoe wyd is my gebede? Wie ontbreek op my lys (verse 1–2)?
 - **God se hart:** Glo ek werklik dat God die redding van die mense rondom my begeer, ook van dié wat ek moeilik vind (vers 4)?
 - **Een Middelaar:** Is daar dinge waarop ek my verlaat as brug na God, buiten Christus (vers 5)?
 - **Eerlikheid:** Watter teks maak dit vir my moeilik om my eie standpunt in die debat vas te hou? Kan ek dit eerlik laat staan?

@@ -17,9 +17,9 @@ Verse 4–7 is een lang sin in Grieks, waarskynlik 'n stukkie belydenis of lied 
 
 ### Insigte uit die Grieks
 
-- **"Die goedheid en die mensliewendheid van God" (*hē chrēstotēs kai hē philanthrōpia* – ἡ χρηστότης καὶ ἡ φιλανθρωπία, vers 4):** Die woord *philanthrōpia* is in die Griekse wêreld gebruik vir die welwillendheid van konings en goede heersers. Paulus sê: Die ware mensliewendheid het nie in 'n keiser verskyn nie, maar in God, ons Redder. Die werkwoord *epephanē* ("verskyn het") is dieselfde woord as vir 'n epifanie, die skielike verskyning van 'n god of koning.
+- **"Die goedheid en die mensliewendheid van God" (*hē chrēstotēs kai hē philanthrōpia* – ἡ χρηστότης καὶ ἡ φιλανθρωπία, vers 4):** Die woord *philanthrōpia* is in die Griekse wêreld gebruik vir die welwillendheid van konings en goeie heersers. Paulus sê: Die ware mensliewendheid het nie in 'n keiser verskyn nie, maar in God, ons Redder. Die werkwoord *epephanē* ("verskyn het") is dieselfde woord as vir 'n epifanie, die skielike verskyning van 'n god of koning.
 - **"Nie op grond van werke nie … maar volgens sy barmhartigheid" (*ouk ex ergōn … alla kata to autou eleos* – οὐκ ἐξ ἔργων … ἀλλὰ κατὰ τὸ αὐτοῦ ἔλεος, vers 5):** Paulus sluit selfs goeie werke uit: *"werke wat ons in geregtigheid gedoen het"*. Nie net ons sonde kan ons nie red nie; ook ons beste dade kan dit nie.
-- **"Die bad van die wedergeboorte" (*loutrou palingenesias* – λουτροῦ παλιγγενεσίας, vers 5):** *Palingenesia* is letterlik "weer-wording", 'n nuwe begin. Die woord word net nog in Matteus 19:28 gebruik, van die vernuwing van die hele wêreld. Wat God eendag met die skepping doen, begin Hy nou in die mens. Of die "bad" na die doop verwys of na die innerlike reiniging waarvan die doop 'n teken is, word verskillend gelees; maar die Een wat was, is God, nie die water nie.
+- **"Die bad van die wedergeboorte" (*loutrou palingenesias* – λουτροῦ παλιγγενεσίας, vers 5):** *Palingenesia* is letterlik "weer-wording", 'n nuwe begin. Die woord word net nog in Matteus 19:28 gebruik, van die vernuwing van die hele wêreld. Wat God eendag met die skepping doen, begin Hy nou in die mens. Of die "bad" na die doop verwys of na die innerlike reiniging waarvan die doop 'n teken is, word verskillend gelees; maar die Een wat ons was, is God, nie die water nie.
 - **"Die vernuwing deur die Heilige Gees" (*anakainōseōs pneumatos hagiou* – ἀνακαινώσεως πνεύματος ἁγίου, vers 5):** *Kainos* beteken nuut in soort, nie net nuut in tyd nie. Die Gees maak nie die ou mens net 'n bietjie beter nie; Hy maak iets wat daar nie was nie.
 - **"Ryklik uitgestort" (*execheen … plousiōs* – ἐξέχεεν … πλουσίως, vers 6):** Dieselfde werkwoord as by Pinksterdag (Handelinge 2:17, 33). God is nie suinig met sy Gees nie.
 
@@ -38,7 +38,7 @@ Dit verander hoe ons met ander omgaan. As ek eerlik onthou wie ek sonder God se 
 
 En dit is 'n troos as jy moedeloos is oor jou eie vordering. Die vernuwing is die werk van die Heilige Gees, en Hy is *"ryklik"* uitgestort. Jy is nie op jou eie aangewese nie.
 
-'n Stap vir vandag: Dink aan iemand vir wie jy maklik neersien – omdat hy nog *"slaaf van allerlei begeertes"* is, of omdat sy teologie jou irriteer. Bid vir hom of haar met die woorde van vers 4: 'Laat u goedheid en mensliewendheid ook aan hierdie mens verskyn.'
+'n Stap vir vandag: Dink aan iemand op wie jy maklik neersien – omdat hy nog onder die *"slawe van allerlei begeertes"* is, of omdat sy teologie jou irriteer. Bid vir hom of haar met die woorde van vers 4: 'Laat u goedheid en mensliewendheid ook aan hierdie mens verskyn.'
 
 ### Vrae vir Selfondersoek
 

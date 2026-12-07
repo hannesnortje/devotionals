@@ -19,8 +19,8 @@ Paulus skryf dit nie as 'n stuk filosofie nie, maar as troos. Die gemeente in Ro
 
 - **"Alles saamwerk ten goede" (*panta synergei eis agathon* – πάντα συνεργεῖ εἰς ἀγαθόν, vers 28):** Paulus sê nie dat alles goed is nie. Hy sê dat alles *saamwerk* ten goede, soos verskillende bestanddele in 'n resep wat op hulle eie bitter is, maar saam iets goeds word. Die "goeie" word in vers 29 gedefinieer: gelykvormig wees aan die beeld van Christus.
 - **"Vooraf geken" (*proegnō* – προέγνω, vers 29):** Hier skei die twee lesings. Die Arminiaan lees dit as "vooruit geweet": God het vooraf geweet wie sou glo, en hulle bestem. Die Calvinis wys daarop dat "ken" in die Bybel dikwels meer as kennis is; dit is liefdevolle verbondenheid, soos wanneer God sê dat Hy Israel *geken* het (Amos 3:2). Dan beteken *proegnō*: "vooraf liefgehad". Ons vertaling hou die woord neutraal, sodat albei lesings oop bly.
-- **"Vooraf bestem" (*proōrisen* – προώρισεν, vers 29 en 30):** Letterlik: "vooraf die grense trek". Let op waartoe ons bestem is: nie net tot die hemel nie, maar *"om gelykvormig te wees aan die beeld van sy Seun"*. Predestinasie gaan oor 'n doel, nie oor 'n lot nie.
-- **Die vyf skakels (vers 29–30):** vooraf geken – vooraf bestem – geroep – geregverdig – verheerlik. Let op die tyd van die laaste werkwoord: *edoxasen*, "het verheerlik", in die verlede tyd. Ons verheerliking lê nog voor, maar vir God is dit so seker dat Paulus daarvan praat asof dit reeds gebeur het. Geen skakel ontbreek nie.
+- **"Vooraf bestem" (*proōrisen* – προώρισεν, verse 29 en 30):** Letterlik: "vooraf die grense trek". Let op waartoe ons bestem is: nie net tot die hemel nie, maar *"om gelykvormig te wees aan die beeld van sy Seun"*. Predestinasie gaan oor 'n doel, nie oor 'n lot nie.
+- **Die vyf skakels (verse 29–30):** vooraf geken – vooraf bestem – geroep – geregverdig – verheerlik. Let op die tyd van die laaste werkwoord: *edoxasen*, "het verheerlik", in die verlede tyd. Ons verheerliking lê nog voor, maar vir God is dit so seker dat Paulus daarvan praat asof dit reeds gebeur het. Geen skakel ontbreek nie.
 
 ### Teologiese Kernwaarhede
 
