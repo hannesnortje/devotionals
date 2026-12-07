@@ -38,7 +38,7 @@ Dit is opvallend wat hulle nie vra nie. Hulle vra nie: 'Maak ons veilig' nie. Hu
 
 Hier sien ons ook die antinomie in die praktyk. Die gemeente glo dat God alles vooraf bepaal het – en hulle bid asof hulle gebed die verskil maak. Hulle hou die tou aan albei kante vas, nie in 'n studeerkamer nie, maar in 'n biduur in 'n krisis.
 
-'n Stap vir vandag: Dink aan een situasie waar jy bang is om oor jou geloof te praat. Bid die gebed van vers 29 daaroor: 'Here, let op … en gee my om met alle vrymoedigheid u woord te spreek.'
+'n Stap vir vandag: Dink aan een situasie waar jy bang is om oor jou geloof te praat. Bid die gebed van vers 29 daaroor: 'Here, let op … en gee my alle vrymoedigheid om u woord te spreek.'
 
 ### Vrae vir Selfondersoek
 
@@ -51,6 +51,6 @@ Hier sien ons ook die antinomie in die praktyk. Die gemeente glo dat God alles v
 
 *Heerser, U is die Een wat die hemel en die aarde en die see gemaak het en alles wat daarin is. Niks gebeur buite u hand nie, ook nie die kwaad wat mense teen u Seun bedink het nie. Ek aanbid U.*
 
-*Wanneer ek gedreig of teëgestaan word, help my om nie in vrees of woede te reageer nie, maar om na U toe te kom. Let op die dreigemente, Here, en gee my om met alle vrymoedigheid u woord te spreek.*
+*Wanneer ek gedreig of teëgestaan word, help my om nie in vrees of woede te reageer nie, maar om na U toe te kom. Let op die dreigemente, Here, en gee my alle vrymoedigheid om u woord te spreek.*
 
 *Vul my met u Heilige Gees, soos U die eerste gemeente vervul het. Gee my geloofsgenote met wie ek eendragtig kan bid, en laat ons saam u woord met vrymoedigheid spreek. In u Naam. Amen.*

@@ -18,9 +18,9 @@ Die verhaal van Josef is een van die duidelikste voorbeelde in die Skrif. Sy bro
 ### Insigte uit die Hebreeus
 
 - **"Bedink" (*chashav* – חָשַׁב, vers 20):** Dieselfde werkwoord twee keer in een sin: *"Julle het wel kwaad teen my bedink, maar God het dit ten goede bedink"*. Een daad, twee bedoelings, albei werklik. Josef sê nie: 'Julle het nie werklik kwaad bedoel nie; God het alles bedoel' nie – dit is die Calvinistiese versoeking. Hy sê ook nie: 'God het net agterna die beste gemaak van julle kwaad' nie – dit is die Arminiaanse versoeking. Albei bedoelings het deur dieselfde gebeure geloop.
-- **"Is ek dan in die plek van God?" (*hatachat Elohim ani* – הֲתַחַת אֱלֹהִים אָנִי, vers 19):** Josef weier om God se plek in te neem – nie as regter wat moet straf nie, en ook nie as Een wat die geheime raad van God verstaan en verduidelik nie. Hy laat die oordeel en die raadsplan by God.
+- **"Is ek dan in die plek van God?" (*hatachat Elohim ani* – הֲתַחַת אֱלֹהִים אָנִי, vers 19):** Josef weier om God se plek in te neem – nie as regter wat moet straf nie, en ook nie as een wat die geheime raad van God verstaan en verduidelik nie. Hy laat die oordeel en die raadsplan by God.
 - **"Om 'n groot volk in die lewe te hou" (*lehachayot am rav* – לְהַחֲיֹת עַם־רָב, vers 20):** God se goeie bedoeling was groter as Josef se eie lewe. Deur die kwaad van die broers het God die familie gered waaruit Israel sou kom, en uit Israel die Messias.
-- **"Hulle hart bemoedig" (*vaydabber al-libbam* – וַיְדַבֵּר עַל־לִבָּם, vers 21):** Letterlik: 'Hy het op hulle hart gepraat.' Dieselfde uitdrukking word gebruik vir iemand wat teer en vertroostend met 'n ander praat (vgl. Jesaja 40:2). Josef se teologie eindig nie in 'n argument nie, maar in vertroosting.
+- **"Hulle hart bemoedig" (*vaydabber al-libbam* – וַיְדַבֵּר עַל־לִבָּם, vers 21):** Letterlik: "Hy het op hulle hart gepraat." Dieselfde uitdrukking word gebruik vir iemand wat teer en vertroostend met 'n ander praat (vgl. Jesaja 40:2). Josef se teologie eindig nie in 'n argument nie, maar in vertroosting.
 - **"Volgens die vasgestelde raad en voorkennis van God" (Handelinge 2:23):** Petrus sê dieselfde oor die kruis: Jesus is *"volgens die vasgestelde raad en voorkennis van God oorgelewer"*, en tog het die hoorders Hom *"deur die hand van wetteloses aan die kruis vasgenael en doodgemaak"*. Die kruis is tegelyk die plan van God en die skuld van mense. Petrus skrik nie daarvoor terug nie en verduidelik dit ook nie. Hy bely albei en preek verder.
 
 ### Teologiese Kernwaarhede
@@ -34,7 +34,7 @@ Die verhaal van Josef is een van die duidelikste voorbeelde in die Skrif. Sy bro
 
 Baie van ons dra 'n verhaal soos Josef s'n: iemand het ons kwaad aangedoen, en die gevolge was werklik. Josef leer ons om twee dinge gelyktydig te sê. Eerstens: *"Julle het wel kwaad teen my bedink"*. Hy maak nie die kwaad klein nie, en hy noem dit nie by 'n mooier naam nie. Tweedens: *"maar God het dit ten goede bedink"*. Hy glo dat God groter is as die kwaad.
 
-Die volgorde is belangrik. Ons kan nie die tweede sin te gou sê nie, asof die eerste nie saak maak nie. 'n Mens wat seergemaak is, moet eers die kwaad by die naam mag noem. Maar ons hoef ook nie in die eerste sin vas te sit nie. Josef het jare lank in 'n put en 'n tronk geleef voordat hy dit kon sien.
+Die volgorde is belangrik. Ons kan nie die tweede sin te gou sê nie, asof die eerste nie saak maak nie. 'n Mens wat seergemaak is, moet eers die kwaad by naam mag noem. Maar ons hoef ook nie in die eerste sin vas te sit nie. Josef het jare lank in 'n put en 'n tronk geleef voordat hy dit kon sien.
 
 En die vrug van Josef se geloof is vergifnis. Hy hoef nie God se plek in te neem nie. Hy kan sy broers vertroos en vir hulle kinders sorg. Wie glo dat God die geskiedenis in sy hand het, word bevry van die las om self alles reg te stel.
 
@@ -44,7 +44,7 @@ En die vrug van Josef se geloof is vergifnis. Hy hoef nie God se plek in te neem
 
 - **Twee sinne:** Watter van Josef se twee sinne vind ek die moeilikste om te sê oor 'n seer in my eie lewe (vers 20)?
 - **God se plek:** Waar probeer ek "in die plek van God" staan – as regter wat moet straf, of as een wat alles moet verstaan (vers 19)?
-- **Vertroosting:** Is daar iemand wat bang is vir my, en wie se hart ek kan bemoedig, soos Josef sy broers (vers 21)?
+- **Vertroosting:** Is daar iemand wat bang is vir my, en wie se hart ek kan bemoedig, soos Josef sy broers s'n (vers 21)?
 - **Die kruis:** Wat beteken dit vir my dat die grootste kwaad in die geskiedenis, die kruisiging, ook die grootste goed geword het (Handelinge 2:23)?
 
 ## Gebed
