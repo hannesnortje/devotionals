@@ -1,0 +1,4 @@
+# Reviewed quotations that intentionally differ from our Bible text (prayers, book titles, paraphrases).
+# check_series.py skips quotes containing any line below.
+Neem die hart van klip uit my weg, en gee my 'n hart van vlees
+Oor die Gebondenheid van die Wil
