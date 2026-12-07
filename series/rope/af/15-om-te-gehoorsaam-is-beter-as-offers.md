@@ -18,14 +18,14 @@ Saul se opdrag was duidelik: Hy moes die Amalekiete onder die banvloek bring, di
 ### Insigte uit die Hebreeus
 
 - **"Uitverkies" (*bachar* – בָּחַר, 1 Samuel 10:24):** Dieselfde werkwoord waarmee God Israel uitverkies (Deuteronomium 7:6). In die Griekse Nuwe Testament staan by Judas dieselfde woord as vir die uitverkiesing van gelowiges: *exelexamēn* (Johannes 6:70; vgl. Efesiërs 1:4). Die Skrif se taal van "uitverkies" beteken dus nie altyd uitverkiesing tot die ewige lewe nie. Saul is gekies vir die koningskap, Judas vir die apostelamp.
-- **"Ek het berou" (*nichamti* – נִחַמְתִּי, vers 11):** God het berou dat Hy Saul as koning aangestel het. En in vers 29 staan: Die Roem van Israel *"kry Hy nie berou nie, want Hy is nie 'n mens dat Hy berou sou kry nie"*. Albei in dieselfde hoofstuk. Ons kom op dag 23 hierop terug.
+- **"Ek het berou" (*nichamti* – נִחַמְתִּי, vers 11):** God het berou dat Hy Saul as koning aangestel het. En in vers 29 staan: *"En ook lieg die Roem van Israel nie en kry Hy nie berou nie, want Hy is nie 'n mens dat Hy berou sou kry nie."* Albei in dieselfde hoofstuk. Ons kom op dag 23 hierop terug.
 - **"Om te luister" (*shemoa'* – שְׁמֹעַ, vers 22):** Die Hebreeuse woord vir gehoorsaam is "luister". Saul sê: *"Ek hét na die stem van die HERE geluister"* (vers 20), maar hy het net gehoor wat hy wou hoor. God wil nie in die eerste plek offers hê nie, maar 'n luisterende hart.
 - **"Verwerp" (*ma'as* – מָאַס, vers 23):** Dieselfde werkwoord twee keer, in 'n spieëlbeeld: *"Omdat jy die woord van die HERE verwerp het, het Hy jou as koning verwerp."* God se verwerping van Saul is nie 'n willekeurige besluit nie, maar 'n antwoord op Saul se verwerping van God se woord.
 
 ### Teologiese Kernwaarhede
 
 1. **Uitverkies vir 'n amp is nie dieselfde as uitverkies tot die redding nie.** Saul en Judas was werklik uitverkies – vir 'n taak. Dit moet ons versigtig maak voordat ons elke teks oor uitverkiesing as 'n besluit oor iemand se ewige bestemming lees.
-2. **Die Calvinis lees hulle so:** Saul en Judas was nooit tot die ewige lewe uitverkies nie; hulle was uitverkies vir 'n amp. Hulle val bewys dus nie dat ware uitverkorenes kan verlore gaan nie. Jesus het Judas se verraad vooruit geken (Johannes 6:64, 70), en God het selfs sy verraad in sy plan opgeneem.
+2. **Die Calvinis lees hulle so:** Saul en Judas was nooit tot die ewige lewe uitverkies nie; hulle was uitverkies vir 'n amp. Hulle val bewys dus nie dat ware uitverkorenes verlore kan gaan nie. Jesus het Judas se verraad vooruit geken (Johannes 6:64, 70), en God het selfs sy verraad in sy plan opgeneem.
 3. **Die Arminiaan lees hulle so:** Saul en Judas wys dat God se keuse die mens se antwoord nie uitskakel nie. God het Saul gekies, en Saul het God verwerp; God het Saul daarop verwerp. Die mens se gehoorsaamheid en ongehoorsaamheid maak 'n werklike verskil.
 4. **Albei sê:** Om deur God gekies en gebruik te word, is geen waarborg dat jou hart reg is nie. Godsdienstige taal kan ongehoorsaamheid bedek. God soek nie offers nie, maar 'n luisterende hart.
 

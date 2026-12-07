@@ -13,14 +13,14 @@ Op dag 8 het ons gesien dat albei kante die uitverkiesing bely. Hulle verskil oo
 
 Romeine 9 is die Calvinistiese vesting. Maar ons moet onthou waarom Paulus hierdie hoofstuk skryf. Dit begin nie met 'n leerstelling nie, maar met trane: Paulus het groot droefheid en onophoudelike pyn in sy hart oor sy volk Israel; hy sou self vervloek wou wees ter wille van hulle (9:1–3). Die vraag is: As die meeste van Israel Jesus as Messias verwerp, het God se woord dan misluk? Paulus se antwoord: *"Dit is egter nie asof die woord van God misluk het nie."* God was nog altyd vry in sy keuse: Isak en nie Ismael nie, Jakob en nie Esau nie.
 
-Paulus sluit sy betoog oor Israel in hoofstuk 11 nie af met 'n stelsel nie, maar met 'n lofsang: "O diepte van die rykdom" (11:33, dag 25). En tussenin, in hoofstuk 10, staan die universele roeping: Elkeen wat die Naam van die Here aanroep, sal gered word (10:13). Dieselfde Paulus het albei hoofstukke geskryf.
+Paulus sluit sy betoog oor Israel in hoofstuk 11 nie af met 'n stelsel nie, maar met 'n lofsang: *"O diepte van die rykdom"* (11:33, dag 25). En tussenin, in hoofstuk 10, staan die universele roeping: Elkeen wat die Naam van die Here aanroep, sal gered word (10:13). Dieselfde Paulus het albei hoofstukke geskryf.
 
 ### Insigte uit die Grieks
 
 - **"Volgens die uitverkiesing" (*kat' eklogēn* – κατ' ἐκλογήν, vers 11):** Die kinders was nog nie gebore nie en het nog niks goeds of slegs gedoen nie. Paulus sê duidelik: God se keuse het nie op hulle werke berus nie. Albei kante stem hieroor saam. Die vraag is of dit ook beteken dat dit nie op die geloof wat God vooruitsien, berus nie.
 - **"Jakob het Ek liefgehad, maar Esau het Ek gehaat" (vers 13):** Paulus haal Maleagi 1:2–3 aan. "Haat" is hier 'n Semitiese uitdrukking vir 'n keuse vir die een bo die ander, nie 'n emosie van wrok nie (vgl. Lukas 14:26 met Matteus 10:37). Albei kante erken dit. Maar hulle lees die keuse verskillend. Die Calvinis lees dit as die keuse van individue vir die ewige lewe. Die Arminiaan wys daarop dat Genesis 25:23 van *twee nasies* praat, en dat Maleagi oor Israel en Edom skryf: Dit gaan oor die roete van die heilsgeskiedenis – deur watter lyn die Messias sou kom – en nie oor die ewige bestemming van elke individu nie.
 - **"Van God wat Hom ontferm" (*tou eleōntos theou* – τοῦ ἐλεῶντος θεοῦ, vers 16):** Die redding hang nie af van die een wat wil of hardloop nie. Die Calvinis hoor hierin die hart van die onvoorwaardelike uitverkiesing. Die Arminiaan antwoord dat geloof juis nie 'n "wil" of "hardloop" in die sin van 'n werk is nie, maar die leë hand wat ontvang. 'n Bedelaar wat 'n geskenk aanneem, het dit nie verdien nie; hy het net opgehou om dit te weier.
-- **"Hy verhard wie Hy wil" (*hon de thelei sklērynei* – ὃν δὲ θέλει σκληρύνει, vers 18):** Die Calvinis neem dit soos dit staan: God is vry om genade te bewys of te weerhou. Die Arminiaan wys daarop dat Farao in Eksodus eers sy eie hart verhard het (Eksodus 8:15, 32) voordat daar staan dat God sy hart verhard het (Eksodus 9:12): God bevestig 'n keuse wat die mens self gemaak het.
+- **"Hy verhard wie Hy wil" (*hon de thelei sklērynei* – ὃν δὲ θέλει σκληρύνει, vers 18):** Die Calvinis neem dit soos dit staan: God is vry om genade te bewys of te weerhou. Die Arminiaan wys daarop dat Farao in Eksodus eers sy eie hart verhard het (Eksodus 8:15, 32) voordat daar staan dat God sy hart verhard het (Eksodus 9:12): God bevestig 'n keuse wat die mens self gedoen het.
 - **"Bestem" (*tetagmenoi* – τεταγμένοι, Handelinge 13:48):** *"Almal wat tot die ewige lewe bestem was, het tot geloof gekom."* Die Griekse vorm kan passief gelees word ("aangestel, bestem" – deur God), en so lees die Calvinis dit. Dit kan ook as 'n middelvorm gelees word ("dié wat hulle daarop ingestel het"), en die Arminiaan wys op vers 46, waar Paulus vir die Jode sê dat hulle hulleself die ewige lewe onwaardig ag. Ons vertaling hou die woord neutraal. Die tekste beslis nie die vraag nie; die vraag beslis hoe die tekste gelees word.
 
 ### Teologiese Kernwaarhede
@@ -34,7 +34,7 @@ Paulus sluit sy betoog oor Israel in hoofstuk 11 nie af met 'n stelsel nie, maar
 
 Romeine 9 is een van die moeilikste hoofstukke in die Bybel, en ons doen goed om dit met bewende hande te lees. Die Calvinis het tekste wat die Arminiaan moet verklaar, en die Arminiaan het tekste wat die Calvinis moet verklaar. Wie maklik oor hierdie hoofstuk praat, het dit waarskynlik nog nie ernstig gelees nie.
 
-Maar let op hoe Paulus self die tou vashou. In hoofstuk 9 sê hy: *"Dit hang dus nie af van die een wat wil of van die een wat hardloop nie, maar van God wat Hom ontferm."* In hoofstuk 10 sê hy: Elkeen wat die Naam van die Here aanroep, sal gered word. Hy sien nie 'n teenspraak wat hy moet oplos nie; hy preek albei, en hy eindig in aanbidding (11:33–36).
+Maar let op hoe Paulus self die tou vashou. In hoofstuk 9 sê hy: *"Dit hang dus nie af van die een wat wil of van die een wat hardloop nie, maar van God wat Hom ontferm."* In hoofstuk 10 sê hy: Elkeen wat die Naam van die Here aanroep, sal gered word. Hy sien nie 'n teenstrydigheid wat hy moet oplos nie; hy preek albei, en hy eindig in aanbidding (11:33–36).
 
 Vir ons beteken dit eerstens: dankbaarheid. As jy glo, is dit omdat God Hom oor jou ontferm het. Jy het niks om op te roem nie. Tweedens: dringendheid. Paulus se leer van die uitverkiesing het hom nie koud gemaak nie; dit het hom laat huil en preek. Derdens: nederigheid. Hierdie hoofstuk eindig nie met ons antwoord nie, maar met God se diepte.
 
@@ -44,7 +44,7 @@ Vir ons beteken dit eerstens: dankbaarheid. As jy glo, is dit omdat God Hom oor 
 
 - **Barmhartigheid:** Leef ek met die wete dat ek alles aan God se ontferming te danke het (vers 16), of dink ek stilletjies dat ek dit tog 'n bietjie verdien het?
 - **Paulus se trane:** Raak die verlorenheid van ander my soos dit vir Paulus geraak het (9:1–3), of is die uitverkiesing vir my net 'n debatsonderwerp?
-- **Moeilike tekste:** Watter vers in Romeine 9 vind ek die moeilikste? Kan ek dit eerlik laat staan sonder om dit weg te verklaar?
+- **Moeilike tekste:** Watter vers in Romeine 9 vind ek die moeilikste? Kan ek dit eerlik laat staan sonder om dit weg te redeneer?
 - **Albei hoofstukke:** Hoe hou ek Romeine 9 en Romeine 10 saam vas in my eie geloof en getuienis?
 
 ## Gebed
@@ -53,4 +53,4 @@ Vir ons beteken dit eerstens: dankbaarheid. As jy glo, is dit omdat God Hom oor 
 
 *Gee my Paulus se hart: 'n hart wat huil oor dié wat U nog nie ken nie en wat nie ophou om te bid en te getuig nie. Bewaar my daarvan om oor u uitverkiesing te stry sonder liefde vir die verlorenes.*
 
-*Wanneer ek u weë nie verstaan nie, leer my om met Paulus te buig in aanbidding: O diepte van die rykdom en wysheid en kennis van God! In u Naam. Amen.*
+*Wanneer ek u weë nie verstaan nie, leer my om met Paulus te buig in aanbidding: O diepte van die rykdom en die wysheid en die kennis van God! In u Naam. Amen.*
