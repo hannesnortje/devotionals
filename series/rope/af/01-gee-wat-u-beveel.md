@@ -23,12 +23,12 @@ Ons begin by Esegiël, want dié profeet het Augustinus se gebed eeue voor hom a
 
 - **"'n Nuwe hart … en 'n nuwe gees" (*lev chadash … weruach chadashah* – לֵב חָדָשׁ … וְרוּחַ חֲדָשָׁה, vers 26):** In Hebreeus is die hart (*lev*) nie in die eerste plek die setel van gevoelens nie, maar van denke, wil en besluite. 'n Nuwe hart is dus 'n nuwe wil. Dit is presies wat Pelagius nie kon aanvaar nie, en wat Augustinus uit eie ervaring geweet het: die probleem lê nie net by ons gedrag nie, maar by die wil self.
 - **"Die hart van klip … 'n hart van vlees" (*lev ha'even … lev basar* – לֵב הָאֶבֶן … לֵב בָּשָׂר, vers 26):** 'n Klip kan nie besluit om sag te word nie. God sê nie: 'Maak jou hart sag' nie, maar: *"Ek sal die hart van klip uit julle liggaam wegneem."* Wat die mens nie kan doen nie, doen God.
-- **'Ek sal maak … en julle sal uitvoer' (*we'asiti … wa'asitem* – וְעָשִׂיתִי … וַעֲשִׂיתֶם, vers 27):** Hier lê die hele reeks in een vers opgesluit. Die werkwoord *'asah* (doen, maak) kom twee keer voor, aan die begin en aan die einde. Eers doen God: *"Ek sal maak dat julle volgens my voorskrifte lewe."* Dan doen die volk: hulle sal *"my verordeninge nakom en uitvoer"*. Dieselfde werkwoord, twee onderwerpe. God doen dit alles, en tog doen die mens dit werklik. Esegiël probeer nie verklaar hoe dit saamgaan nie. Hy hou albei vas.
+- **"Ek sal maak" … "nakom en uitvoer" (*we'asiti … wa'asitem* – וְעָשִׂיתִי … וַעֲשִׂיתֶם, vers 27):** Hier lê die hele reeks in een vers opgesluit. Die werkwoord *'asah* (doen, maak) kom twee keer voor, aan die begin en aan die einde. Eers doen God: *"Ek sal maak dat julle volgens my voorskrifte lewe."* Dan doen die volk: hulle sal *"my verordeninge nakom en uitvoer"*. Dieselfde werkwoord, twee onderwerpe. God doen dit alles, en tog doen die mens dit werklik. Esegiël probeer nie verklaar hoe dit saamgaan nie. Hy hou albei vas.
 - **"My Gees sal Ek binne-in julle gee" (*we'et ruchi etten beqirbekhem* – וְאֶת רוּחִי אֶתֵּן בְּקִרְבְּכֶם, vers 27):** God se antwoord op die gebroke wil is nie beter raad nie, maar sy eie teenwoordigheid. Dit is die "gee" in Augustinus se gebed: God gee nie net 'n opdrag nie, Hy gee Homself.
 
 ### Teologiese Kernwaarhede
 
-1. **Die vraag is oud en eerlik.** Wie oor die verhouding tussen God se werk en ons verantwoordelikheid wonder, staan in 'n lang ry gelowiges. Dit is nie ongeloof om dit te vra nie; dit is ernstig neem van albei soorte tekste in die Bybel.
+1. **Die vraag is oud en eerlik.** Wie oor die verhouding tussen God se werk en ons verantwoordelikheid wonder, staan in 'n lang ry gelowiges. Dit is nie ongeloof om dit te vra nie; dit beteken om albei soorte tekste in die Bybel ernstig op te neem.
 2. **Genade is nie net goeie raad nie.** Pelagius het die erns van die sonde onderskat. As genade net 'n voorbeeld is wat ons moet navolg, het ons nie 'n Verlosser nodig nie, net 'n beter afrigter. Esegiël belowe nie 'n beter afrigter nie, maar 'n nuwe hart en God se eie Gees.
 3. **God beveel én gee.** God trek sy gebooie nie terug omdat ons dit nie kan hou nie. Hy beveel steeds, en Hy gee wat Hy beveel. Dit is die hart van Augustinus se gebed, en die hart van die nuwe verbond.
 4. **God se werk en ons werk is albei werklik.** In vers 27 doen God en doen die volk, met dieselfde werkwoord. Ons is nie poppe nie, en ons is nie ons eie redders nie. Hierdie spanning gaan ons die volgende dertig dae vergesel.
@@ -41,7 +41,7 @@ Maar Augustinus het die dieper waarheid gesien. Wie al ooit eerlik probeer het o
 
 Albei ente van die tou word hier vasgehou. Jy kan nie God se opdragte afmaak met 'Ek kan nie' nie, en jy kan dit ook nie uit eie krag doen nie. Jy staan voor God met 'n opdrag in die een hand en 'n leë hand in die ander. En juis daardie leë hand is die hand wat God vul.
 
-'n Stap vir vandag: Kies een opdrag uit die Bybel waarmee jy sukkel – om iemand te vergewe, om eerlik te wees, om nie te bekommer nie. Moenie dit afmaak nie, en moenie probeer om dit net harder te doen nie. Bid Augustinus se gebed daaroor: 'Gee wat U beveel, en beveel wat U wil.'
+'n Stap vir vandag: Kies een opdrag uit die Bybel waarmee jy sukkel – om iemand te vergewe, om eerlik te wees, om jou nie te bekommer nie. Moenie dit afmaak nie, en moenie probeer om dit net harder te doen nie. Bid Augustinus se gebed daaroor: 'Gee wat U beveel, en beveel wat U wil.'
 
 ### Vrae vir Selfondersoek
 
@@ -56,4 +56,4 @@ Albei ente van die tou word hier vasgehou. Jy kan nie God se opdragte afmaak met
 
 *Neem die hart van klip uit my weg, en gee my 'n hart van vlees. Gee my u Gees binne-in my, en maak dat ek volgens u voorskrifte lewe. Gee wat U beveel, en beveel wat U wil.*
 
-*Lei my die komende dae deur u Woord, sodat ek nie 'n kamp kies nie, maar U leer ken, die God wat alles doen en tog van my verwag dat ek werklik doen. In u Naam. Amen.*
+*Lei my die komende dae deur u woord, sodat ek nie 'n kamp kies nie, maar U leer ken, die God wat alles doen en tog van my verwag dat ek werklik doen. In u Naam. Amen.*

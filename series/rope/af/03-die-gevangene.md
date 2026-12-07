@@ -31,7 +31,7 @@ Maar vir ons vraag maak dit nie soveel saak nie. Of dit nou die mens onder die w
 
 ## Praktiese Toepassing
 
-Romeine 7 is een van die eerlikste hoofstukke in die Bybel. Die apostel wat die halwe Romeinse wêreld met die evangelie bereik het, sê: *"die goeie wat ek wil, doen ek nie"*. As Paulus so kon praat, mag ons ook.
+Romeine 7 is een van die eerlikste hoofstukke in die Bybel. Die apostel wat die helfte van die Romeinse wêreld met die evangelie bereik het, sê: *"die goeie wat ek wil, doen ek nie"*. As Paulus so kon praat, mag ons ook.
 
 Baie gelowiges dra 'n geheime skaamte. Hulle dink: 'As ek werklik 'n Christen was, sou ek nie meer so stry nie.' Maar Romeine 7 sê iets anders. Die stryd self is nie die probleem nie. Die probleem sou wees as jy ophou stry, of as jy probeer om die stryd in eie krag te wen.
 
@@ -41,7 +41,7 @@ Die gevangene word nie bevry deur harder teen die tralies te druk nie, maar deur
 
 ### Vrae vir Selfondersoek
 
-- **Wil en kan:** Waar herken jy jouself in verse 18–19: jy wil die goeie, maar dit lukmaak nie?
+- **Wil en kan:** Waar herken jy jouself in verse 18–19: jy wil die goeie, maar jy kry dit nie reg nie?
 - **Tralies of sleutel:** Probeer jy jou stryd in eie krag wen – deur meer voornemens en harder probeer – eerder as om dit na Christus te bring?
 - **Skaamte:** Dra jy 'n skaamte oor jou stryd wat jou van God en ander gelowiges weghou? Wat sê vers 25 vir jou?
 - **Wie, nie wat nie:** Soek jy jou verlossing in 'n metode of 'n program, of in 'n Persoon (vers 24)?

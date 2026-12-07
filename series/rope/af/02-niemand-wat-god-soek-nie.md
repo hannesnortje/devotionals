@@ -15,11 +15,11 @@ Vandag lees ons die teks van die eerste kant. Paulus het in Romeine 1 en 2 'n ho
 
 Hier is iets wat die meeste mense nie besef nie: oor hierdie waarheid verskil Calvinisme en Arminianisme nie. Arminius self het geskryf dat die menslike wil sonder genade "gevange, vernietig en verlore" is. Geen ernstige Arminiaan is 'n Pelagiaan nie. En aan die ander kant leer die ortodokse Calvinisme ook nie dat ons net akteurs is in 'n film wat God geskryf het nie. Die uiterstes is twee punte op die kaart; die kerk het van die begin af tussen hulle gestaan.
 
-Daar is 'n rede waarom die uiterste van "geen sondige natuur nie" nie kan staan nie: die geskiedenis self getuig daarteen. Die leer van die sondige natuur is die een Christelike leer wat die menslike geskiedenis onweerlegbaar bevestig. Hoe meer beskaafd 'n samelewing word, hoe meer gesofistikeerd word sy kwaad. Hoe meer welvaart, vryheid en gemak toeneem, hoe meer steek die kwaad sy kop uit: die Nazi's, die uitwissing van inheemse volke, oorloë sonder einde, aborsie, genadedood, verwronge menseregte-bestelle, die verbrokkeling van die huwelik en van geslagtelikheid. As ons self die hemel op aarde kon bou, sou een of ander samelewing dit al reggekry het. Nie een het nie. Inteendeel: hoe ryker en gesonder 'n samelewing word, hoe ongelukkiger en onredeliker is sy keuses dikwels.
+Daar is 'n rede waarom die uiterste van "geen sondige natuur nie" nie kan staan nie: die geskiedenis self getuig daarteen. Die leer van die sondige natuur is die een Christelike leer wat die menslike geskiedenis onweerlegbaar bevestig. Hoe meer beskaafd 'n samelewing word, hoe meer gesofistikeerd word sy kwaad. Hoe meer welvaart, vryheid en gemak toeneem, hoe meer steek die kwaad sy kop uit: die Nazi's, die uitwissing van inheemse volke, oorloë sonder einde, aborsie, genadedood, verwronge menseregtebestelle, die verbrokkeling van die huwelik en van geslagtelikheid. As ons self die hemel op aarde kon bou, sou een of ander samelewing dit al reggekry het. Nie een het nie. Inteendeel: hoe ryker en gesonder 'n samelewing word, hoe ongelukkiger en onredeliker is sy keuses dikwels.
 
 ### Insigte uit die Grieks
 
-- **"Niemand wat God soek nie" (*ouk estin ho ekzētōn ton theon* – οὐκ ἔστιν ὁ ἐκζητῶν τὸν θεόν, vers 11):** Die werkwoord *ekzēteō* is 'n versterkte vorm van "soek": ywerig, deeglik soek. Mense soek baie dinge – sin, geluk, selfs godsdiens – maar uit onsself soek ons nie die lewende God soos Hy werklik is nie. Die Bybel vertel van die begin af 'n ander verhaal: nie die mens soek God nie, maar God soek die mens. In die tuin is dit God wat roep: Waar is jy? (Genesis 3:9).
+- **"Niemand wat God soek nie" (*ouk estin ho ekzētōn ton theon* – οὐκ ἔστιν ὁ ἐκζητῶν τὸν θεόν, vers 11):** Die werkwoord *ekzēteō* is 'n versterkte vorm van "soek": ywerig, deeglik soek. Mense soek baie dinge – sin, geluk, selfs godsdiens – maar uit onsself soek ons nie die lewende God soos Hy werklik is nie. Die Bybel vertel van die begin af 'n ander verhaal: nie die mens soek God nie, maar God soek die mens. In die tuin is dit God wat roep: 'Waar is jy?' (Genesis 3:9).
 - **"Saam het hulle nutteloos geword" (*hama ēchreōthēsan* – ἅμα ἠχρειώθησαν, vers 12):** Die woord word gebruik van iets wat bederf en onbruikbaar geword het, soos melk wat suur geword het. Die mens is nie vernietig nie, maar onbruikbaar vir die doel waarvoor hy geskep is.
 - **"Strafskuldig" (*hypodikos* – ὑπόδικος, vers 19):** 'n Hofterm: iemand wat aangekla is en geen verweer het nie, wat die vonnis moet aanhoor. Daarom moet *"elke mond gestop"* word: daar is niks meer om tot ons verdediging te sê nie.
 - **"Die kennis van die sonde" (*epignōsis hamartias* – ἐπίγνωσις ἁμαρτίας, vers 20):** Die wet is 'n spieël, nie 'n seep nie. Dit wys die vuil, maar was dit nie af nie. Wie meen dat hy deur die wet te hou voor God regverdig kan word, het nog nie eerlik in die spieël gekyk nie.
@@ -28,18 +28,18 @@ Daar is 'n rede waarom die uiterste van "geen sondige natuur nie" nie kan staan 
 
 1. **Die sonde is universeel.** Daar is nie 'n goeie groep en 'n slegte groep nie. Jode en Grieke, godsdienstiges en ongodsdienstiges, staan almal onder die sonde. Dit is nie pessimisme nie, maar realisme.
 2. **Albei kante bely dit saam.** Die Calvinis en die Arminiaan bely saam dat die mens gevalle is en sonder genade nie tot God kan kom nie. Die stryd tussen hulle gaan nie oor hierdie waarheid nie.
-3. **Die uiterstes is gevaarlik.** As die mens heeltemal geen keuse het nie, word God 'n filmmaker en ons akteurs in sy draaiboek, en dan is skuld en onskuld betekenisloos. As die mens geen sondige natuur het nie, het ons nie 'n Verlosser nodig nie, en die geskiedenis lê daaroor. Die waarheid lê nie in 'n louwarm middelweg nie, maar in iets veel veeleisender, soos ons nog sal sien.
+3. **Die uiterstes is gevaarlik.** As die mens hoegenaamd geen keuse het nie, word God 'n filmmaker en ons akteurs in sy draaiboek, en dan is skuld en onskuld betekenisloos. As die mens geen sondige natuur het nie, het ons nie 'n Verlosser nodig nie, en die geskiedenis weerlê dit. Die waarheid lê nie in 'n louwarm middelweg nie, maar in iets veel veeleisender, soos ons nog sal sien.
 4. **Die goeie nuus begin waar ons verweer eindig.** Paulus stop nie by vers 20 nie. Net daarna kom die woord *"Maar nou"* (vers 21): God se geregtigheid deur die geloof in Jesus Christus. Eers wanneer ons mond gestop is, kan ons die evangelie hoor.
 
 ## Praktiese Toepassing
 
-Romeine 3 is nie lekker leesstof nie. Ons wil graag glo dat ons basies goeie mense is wat soms 'n fout maak. Maar Paulus haal ons in die hofsaak, en elke getuie sê dieselfde: *"daar is niemand wat goed doen nie, daar is nie selfs een nie."*
+Romeine 3 is nie lekker leesstof nie. Ons wil graag glo dat ons basies goeie mense is wat soms 'n fout maak. Maar Paulus daag ons voor die hof, en elke getuie sê dieselfde: *"daar is niemand wat goed doen nie, daar is nie selfs een nie."*
 
 Die versoeking is om die teks op ander toe te pas. Ons dink aan die tiran, die misdadiger, die mense in die nuus. Maar Paulus sê *"ons"* (vers 9), en hy sluit homself in. Die spieël is vir my bedoel, nie vir my buurman nie.
 
 Juis hierdie eerlikheid maak vry. Wie weet dat hy nie goed genoeg is nie, hoef nie meer voor te gee nie. Hy hoef nie meer sy verweer op te bou of homself met ander te vergelyk nie. Hy kan sy mond toemaak en luister na wat God sê. En wat God sê, kom in vers 21: genade.
 
-Moenie die teks ook gebruik om te sê: 'Ek kan niks doen nie, dus is ek nie verantwoordelik nie' nie. Paulus sê die teenoorgestelde: omdat ons verantwoordelik is, is ons *"strafskuldig"*. Die tou het twee ente, en ons sal albei vashou.
+Moet ook nie die teks gebruik om te sê: 'Ek kan niks doen nie, dus is ek nie verantwoordelik nie' nie. Paulus sê die teenoorgestelde: omdat ons verantwoordelik is, is ons *"strafskuldig"*. Die tou het twee ente, en ons sal albei vashou.
 
 'n Stap vir vandag: Lees verse 10–18 stadig en hardop, en sê na elke reël: 'Dit is ook ek.' Lees dan verse 21–24 en sê: 'Dit is ook vir my.'
 
@@ -47,7 +47,7 @@ Moenie die teks ook gebruik om te sê: 'Ek kan niks doen nie, dus is ek nie vera
 
 - **Die spieël:** By watter reël van verse 10–18 sou jy die liefste wou sê: 'Dit is nie ek nie'? Waarom?
 - **Soek ek God?** Is daar dinge wat jy "soek" in die plek van God – sukses, goedkeuring, gemak (vers 11)?
-- **Verweer of stilte:** Wanneer jy verkeerd gedoen het, begin jy dan eerder jouself verdedig, of kan jy jou mond toemaak en erken (vers 19)?
+- **Verweer of stilte:** Wanneer jy verkeerd gedoen het, begin jy dan eerder jouself verdedig, of kan jy jou mond toemaak en skuld erken (vers 19)?
 - **Goeie nuus:** Het jou besef van jou sonde jou al ooit nader aan Christus gedryf, eerder as verder van Hom af?
 
 ## Gebed
