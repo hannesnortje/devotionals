@@ -1,0 +1,51 @@
+session: 1
+lang: de
+title: "Die alte Frage"
+ref: "Ezek 36:25-36:27; Rom 7:18-7:25; Deut 30:15-30:20"
+days: [1, 2, 3, 4]
+big_idea: "Der Mensch kann nicht aus sich selbst zu Gott kommen, und doch ist er wirklich verantwortlich. Die Bibel sagt beides, und wir beginnen diese Reihe, indem wir das Seil an beiden Enden festhalten."
+opening: "Denk an eine Entscheidung, die dein Leben verändert hat. Fühlt es sich im Rückblick eher so an, als hättest du gewählt, oder eher so, als wärst du geführt worden?"
+context: >-
+  In diesen sechs Treffen gehen wir eine alte Frage an: Wie hängen Gottes Souveränität und die Verantwortung des Menschen zusammen?
+  Die Frage ist so alt wie der Streit zwischen Augustinus und Pelagius im fünften Jahrhundert, und im siebzehnten Jahrhundert führte sie zum Konflikt zwischen den Calvinisten und den Remonstranten (Arminianern).
+  Unser Ziel ist nicht, die eine oder die andere Seite gewinnen zu lassen, sondern zu hören, was die Schrift sagt – und zu lernen, das Seil an beiden Enden festzuhalten.
+  Heute lesen wir drei Texte: die Verheißung eines neuen Herzens (Hesekiel 36), den Kampf des Gefangenen (Römer 7) und den Ruf des Mose, das Leben zu wählen (5. Mose 30).
+read_aloud_tip: "Drei Leser. Wer Hesekiel 36 liest, betont jedes „ich werde“ ein wenig; wer 5. Mose 30 liest, macht nach „So wähle das Leben“ einen Augenblick Pause."
+hebrew:
+  - word: "lev even … lev basar"
+    hebrew: "לֵב הָאֶבֶן … לֵב בָּשָׂר"
+    gloss: "Herz aus Stein … Herz aus Fleisch"
+    point: "Gott verlangt nicht, dass das Herz aus Stein sich selbst erweicht; er ersetzt es (Hesekiel 36,26). Hier betet Hesekiel schon Jahrhunderte vor Augustinus dessen berühmtes Gebet: Gib, was du befiehlst."
+  - word: "talaipōros egō anthrōpos"
+    hebrew: "ταλαίπωρος ἐγὼ ἄνθρωπος"
+    gloss: "ich elender Mensch"
+    point: "Paulus beschreibt keinen freien Willen, der frei wählt, sondern einen Gefangenen (Römer 7,23–24). Der Ausweg kommt nicht aus ihm, sondern durch Jesus Christus (Vers 25)."
+  - word: "uvacharta bachayyim"
+    hebrew: "וּבָחַרְתָּ בַּחַיִּים"
+    gloss: "so wähle das Leben"
+    point: "Der Ruf des Mose ist wirklich (5. Mose 30,19). Gott legt dem Volk die Wahl vor – und verheißt im selben Kapitel, selbst ihr Herz zu beschneiden (30,6)."
+discussion:
+  - q: "Lies Hesekiel 36,25–27 und zähle, wie oft Gott „ich werde“ sagt. Was tut Gott hier, und was tut der Mensch?"
+    ref: "Ezek 36:25-36:27"
+  - q: "Paulus ruft: „Ich elender Mensch! Wer wird mich retten aus diesem Leib des Todes?“ Erkennst du etwas von diesem Kampf in deinem eigenen Leben? Wo?"
+    ref: "Rom 7:24"
+  - q: "Mose sagt: „So wähle das Leben“. Was setzt jedes Gebot der Bibel – kehrt um, glaubt, kommt, wählt – über den Menschen voraus, der es hört?"
+    ref: "Deut 30:19"
+  - q: "Wie können wir ohne Gnade nicht zu Gott kommen und doch voll verantwortlich sein, wenn wir nicht kommen?"
+  - q: "Das eine Extrem macht Gott zum Filmemacher und uns zu seinen Schauspielern; das andere sagt, wir hätten keine sündige Natur. Welches der beiden ist für dich die größere Versuchung, und warum?"
+  - q: "Augustinus betete: Gib, was du befiehlst, und befiehl, was du willst. Wie sähe es aus, diese Woche so über ein bestimmtes Gebot Gottes zu beten?"
+application:
+  - "Bete diese Woche jeden Morgen das Gebet des Augustinus über ein Gebot, das dir schwerfällt: ‚Gib, was du befiehlst, und befiehl, was du willst.‘"
+  - "Lies 5. Mose 30,15–20 einmal langsam, und schreib auf, welche Wahl Gott heute von dir erwartet."
+prayer: "Lest Hesekiel 36,26–27 gemeinsam laut. Betet dann zu zweit oder zu dritt, dass Gott die Herzen aus Stein unter euch wegnimmt, und dankt ihm, dass er gibt, was er befiehlt."
+leader_notes:
+  - "Deine Gruppe kann überzeugte Calvinisten und überzeugte Arminianer umfassen und viele, die nicht wissen, was die Wörter bedeuten. Das Ziel ist nicht, jemanden zu überzeugen, sondern gemeinsam auf die Schrift zu hören."
+  - "Versuche nicht, heute schon alle fünf Punkte zu besprechen. Dieses Treffen geht nur um die alte Frage: Kann der Mensch aus sich selbst zu Gott kommen, und ist er trotzdem verantwortlich?"
+  - "Römer 7 wird auf zwei Weisen gelesen: als Kampf des Paulus als Gläubiger oder als Kampf des Menschen unter dem Gesetz (3. Tag). Lass beide Lesarten stehen."
+  - "Ausblick: Nächste Woche hören wir, wie viel die beiden Seiten eigentlich gemeinsam haben."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

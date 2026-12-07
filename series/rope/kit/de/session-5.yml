@@ -1,0 +1,53 @@
+session: 5
+lang: de
+title: "Beides zugleich"
+ref: "Gen 50:19-50:20; Acts 4:27-4:29; Phil 2:12-2:13; Col 3:3-3:5; Rom 11:33-11:36"
+days: [21, 22, 23, 24, 25]
+big_idea: "Die Schrift stellt Gottes Souveränität und die Verantwortung des Menschen oft in einen Satz, ohne Verlegenheit. Unsere Rettung ist nicht teils Gottes Werk und teils unseres: Sie ist ganz Gottes Werk und ganz unsere Antwort."
+opening: "Kennst du etwas im Leben, das du nicht erklären kannst, dem du aber trotzdem ganz vertraust? Wie ist es, mit so etwas zu leben?"
+context: >-
+  Eine Antinomie ist eine Lage, in der zwei Wahrheiten, die beide deutlich in der Schrift gelehrt werden, einander scheinbar widersprechen, und doch müssen beide bekannt werden.
+  Es ist kein Widerspruch in Gott, sondern in unserem Verstand, weil uns der höhere Standpunkt fehlt, von dem aus die beiden als eins gesehen werden.
+  Charles Spurgeon sagte: "Ich versöhne nie Freunde." Die Kirche bekennt solche Antinomien schon in der Mitte des Glaubens: die Dreieinigkeit, die zwei Naturen Christi, die Ehe als Geheimnis.
+  Heute lesen wir Texte, in denen beide Enden des Seils in einem Atemzug gehalten werden.
+read_aloud_tip: "Fünf Leser. Wer Philipper 2 liest, lässt das Wort „denn“ in Vers 13 deutlich hören."
+hebrew:
+  - word: "chashav"
+    hebrew: "חָשַׁב"
+    gloss: "ersinnen"
+    point: "Zweimal dasselbe Verb in 1. Mose 50,20: Ihr habt Böses ersonnen, Gott hat es zum Guten ersonnen. Eine Tat, zwei Absichten, beide wirklich."
+  - word: "gar"
+    hebrew: "γάρ"
+    gloss: "denn"
+    point: "Das kleinste Wort in Philipper 2,13 trägt das meiste Gewicht: Wir wirken, weil Gott wirkt. Die zweite Hälfte ist der Grund der ersten."
+  - word: "bathos"
+    hebrew: "βάθος"
+    gloss: "Tiefe"
+    point: "Das Wort für die Tiefe des Meeres (Römer 11,33). Paulus beendet drei Kapitel des Ringens nicht mit einem System, sondern mit einem Lied."
+discussion:
+  - q: "Josef sagt: „Ihr habt zwar Böses gegen mich ersonnen, Gott aber hat es zum Guten ersonnen“. Wie können beide Absichten durch dasselbe Geschehen laufen? Welcher der beiden Sätze fällt dir am schwersten, wenn du an eine Wunde in deinem eigenen Leben denkst?"
+    ref: "Gen 50:20"
+  - q: "Die erste Gemeinde bekennt, dass Gott alles im Voraus bestimmt hat – und betet dann inbrünstig um Freimut. Wie kann dich das Wissen, dass Gott alles in der Hand hat, mutiger statt passiv machen?"
+    ref: "Acts 4:28-4:29"
+  - q: "„wirkt eure Rettung aus mit Furcht und Zittern, denn Gott ist es, der in euch wirkt“. Warum gibt es zwischen den beiden Hälften dieses Verses keine Konkurrenz?"
+    ref: "Phil 2:12-2:13"
+  - q: "Wo sonst bekennt die Kirche solche Antinomien, ohne sie erklären zu können – in der Dreieinigkeit, in den zwei Naturen Christi („ganz Gott, ganz Mensch“), in der Ehe, in unserer Identität in Christus (Kolosser 3,3–5)? Was lehren sie uns über Souveränität und Verantwortung?"
+    ref: "Col 3:3-3:5"
+  - q: "Was würde es bedeuten, die Rettung als ganz Gottes Werk und ganz unsere Antwort zu predigen?"
+  - q: "Paulus endet in Anbetung (Römer 11,33–36). Führen unsere Gespräche über diese Fragen uns zur Anbetung oder nur zu Argumenten?"
+    ref: "Rom 11:33-11:36"
+application:
+  - "Wähle eine Sache, die Gott von dir erwartet und zu der du keine Lust hast. Bete zuerst: ‚Herr, wirke in mir das Wollen.‘ Tu es dann, und danke ihm."
+  - "Lies diese Woche jeden Abend Römer 11,33–36 langsam laut als Gebet, und gib eine unbeantwortete Frage bewusst an Gott ab."
+prayer: "Lest Römer 11,33–36 gemeinsam laut. Betet dann zu zweit oder zu dritt um Freimut zum Zeugnis (Apostelgeschichte 4,29), und dankt Gott, dass er in euch wirkt."
+leader_notes:
+  - "Dieses Treffen ist das Herz der Reihe. Nehmt euch genug Zeit für Philipper 2,12–13."
+  - "Manche werden die Antinomie als Ausrede empfinden. Gib zu, dass sie unbequem ist, aber weise darauf hin, dass die Kirche dasselbe mit der Dreieinigkeit und den zwei Naturen Christi tut."
+  - "Die Frage nach Josef kann Menschen wehtun, denen wirklich Unrecht geschehen ist. Lass den zweiten Satz (‚Gott hat es zum Guten ersonnen‘) nicht zu schnell sagen."
+  - "Ausblick: Nächste Woche stellen wir die Frage, die Menschen nachts wach hält: Kann ich mir sicher sein?"
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

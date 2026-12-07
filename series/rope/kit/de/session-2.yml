@@ -1,0 +1,52 @@
+session: 2
+lang: de
+title: "Was beide Seiten bekennen"
+ref: "Eph 2:4-2:10; John 6:37-6:44; Rom 8:28-8:30; Eph 1:3-1:6"
+days: [5, 6, 7, 8, 9, 10]
+big_idea: "Ein treuer Calvinist und ein treuer Arminianer bekennen viel mehr gemeinsam, als sie trennt: tot ohne Gnade, allein aus Gnade gerettet, Gott ergreift die Initiative, und Gott erwählt – immer in Christus."
+opening: "Hast du schon einmal einen Mitgläubigen wegen einer Lehrfrage als ‚Gegner‘ gesehen und später entdeckt, dass ihr viel mehr gemeinsam habt, als du dachtest?"
+context: >-
+  Bevor wir uns ansehen, wo die beiden Seiten auseinandergehen, müssen wir den Boden vermessen, auf dem beide stehen.
+  Calvin war kein Fatalist, und Arminius war kein Pelagianer.
+  Beide bekennen, dass wir tot waren in unseren Übertretungen, dass wir allein aus Gnade gerettet werden, dass niemand zu Jesus kommt, wenn der Vater ihn nicht zieht, und dass Gott erwählt.
+  Sie unterscheiden sich im Grund der Erwählung, aber nicht in der Tatsache. Und die Schrift spricht mit Gläubigen immer über die Erwählung, und immer in Christus.
+read_aloud_tip: "Vier Leser. Wer Epheser 1,3–6 liest, liest es wie einen Lobgesang, nicht wie einen Lehrsatz."
+hebrew:
+  - word: "chariti este sesōsmenoi"
+    hebrew: "χάριτί ἐστε σεσῳσμένοι"
+    gloss: "aus Gnade seid ihr gerettet"
+    point: "Das Perfekt beschreibt eine abgeschlossene Handlung mit bleibender Wirkung (Epheser 2,5.8). Beide Seiten bekennen das als unverhandelbar."
+  - word: "helkyō"
+    hebrew: "ἑλκύω"
+    gloss: "ziehen"
+    point: "Niemand kann kommen, wenn der Vater ihn nicht zieht (Johannes 6,44). Der Calvinist liest das Ziehen als wirksam, der Arminianer als allgemein (vgl. Johannes 12,32). Aber beide sagen: Das Ziehen muss geschehen, und es beginnt bei Gott."
+  - word: "en autō"
+    hebrew: "ἐν αὐτῷ"
+    gloss: "in ihm"
+    point: "Gott hat uns in ihm erwählt (Epheser 1,4). Die Erwählung ist nie eine geheime Liste hinter Christi Rücken."
+discussion:
+  - q: "Lies Epheser 2,8–9. Warum ist es beiden Seiten so wichtig, dass die Rettung „nicht aus Werken“ ist? Was bedeutet das für die Art, wie wir über unsere eigene Theologie reden?"
+    ref: "Eph 2:8-2:9"
+  - q: "Jesus sagt: „wer zu mir kommt, den werde ich niemals hinausstoßen“. Wie kann diese Verheißung jemandem helfen, der wegen der Frage ‚Bin ich erwählt?‘ wach liegt?"
+    ref: "John 6:37"
+  - q: "In Römer 8,29 ist das Ziel der Erwählung, „dem Bild seines Sohnes gleichgestaltet zu werden“. Was verändert sich, wenn wir die Erwählung als Ziel sehen statt als Schicksal?"
+    ref: "Rom 8:29"
+  - q: "Warum spricht die Schrift mit Gläubigen immer über die Erwählung, und immer in Christus? Was würde sich ändern, wenn wir sie so predigten?"
+    ref: "Eph 1:4"
+  - q: "Was ist der Unterschied, ob man die Erwählung als Trost hört oder sie benutzt, um Menschen einzusortieren?"
+  - q: "Welches von dem, was beide Seiten gemeinsam bekennen, hat dich am meisten überrascht?"
+application:
+  - "Denk an einen Gläubigen, mit dem du in einer Lehrfrage nicht übereinstimmst. Bete diese Woche für ihn oder sie, und danke Gott für das, was ihr gemeinsam bekennt."
+  - "Lies Epheser 1,3–14 einmal laut als Lobgesang. Jedes Mal, wenn du „in ihm“ oder „in Christus“ liest, sag: ‚Danke, Herr.‘"
+prayer: "Lest Epheser 1,3–6 gemeinsam. Betet dann zu zweit oder zu dritt: Dankt Gott, dass er euch in Christus erwählt hat, und betet für Gläubige aus anderen Traditionen."
+leader_notes:
+  - "Dieses Treffen baut Brücken. Wenn jemand über die Unterschiede zu streiten beginnt, sag freundlich, dass sie in den Treffen 3 und 4 an die Reihe kommen."
+  - "Der 9. Tag (1. Timotheus 2,4) bringt beide calvinistischen Lesarten und die arminianische Lesart. Wenn die Frage aufkommt, verweise darauf."
+  - "Achte darauf, dass niemand die Erwählung als Waffe gegen andere benutzt. Die Schrift meint sie als Trost für Gläubige."
+  - "Ausblick: Nächste Woche kommen wir zu der einen Frage, in der die beiden Seiten sich wirklich unterscheiden."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

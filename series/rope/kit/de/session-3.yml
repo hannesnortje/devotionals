@@ -1,0 +1,50 @@
+session: 3
+lang: de
+title: "Die eine Frage"
+ref: "Acts 7:51-7:53; Matt 23:37-23:39; Acts 16:13-16:15"
+days: [11, 12]
+big_idea: "Die ganze Debatte läuft auf eine Frage hinaus: Wenn Gottes rettende Gnade einen sündigen Menschen erreicht, kann dieser Mensch ihr widerstehen oder nicht? Die Bibel spricht von beidem: von Gnade, der widerstanden wird, und von Herzen, die Gott öffnet."
+opening: "Hast du schon einmal erlebt, wie sich ein Mensch, den du liebst, vom Evangelium abgewandt hat? Oder hast du gesehen, wie jemand, den du schon aufgegeben hattest, zum Glauben gekommen ist?"
+context: >-
+  Nimm die Jahrhunderte der Polemik, die Abkürzungen und die Schlagworte weg, und die Debatte läuft auf eine Frage hinaus: Kann ein Mensch Gottes rettender Gnade widerstehen?
+  Wenn wir Nein sagen, folgen die fünf Punkte von Dordrecht. Wenn wir Ja sagen, folgen die fünf Artikel der Remonstranten. Es sind nicht fünf Argumente, sondern ein Argument in fünf Kostümen.
+  Heute lesen wir Texte von beiden Seiten: Stephanus, der sagt, dass seine Zuhörer sich dem Heiligen Geist widersetzen, Jesus, der über Jerusalem klagt, und Lydia, der der Herr das Herz öffnete.
+read_aloud_tip: "Drei Leser. Lasst zwischen Matthäus 23 und Apostelgeschichte 16 eine kurze Stille, damit der Gegensatz gehört wird."
+hebrew:
+  - word: "antipiptō"
+    hebrew: "ἀντιπίπτω"
+    gloss: "sich widersetzen, dagegen fallen"
+    point: "Nur hier im Neuen Testament (Apostelgeschichte 7,51). Stephanus sagt nicht, dass sie sich einem Prediger widersetzen, sondern dem Heiligen Geist selbst."
+  - word: "ēthelēsa … ouk ēthelēsate"
+    hebrew: "ἠθέλησα … οὐκ ἠθελήσατε"
+    gloss: "ich wollte … ihr habt nicht gewollt"
+    point: "Zweimal dasselbe Verb (Matthäus 23,37). Jesu Wille und Jerusalems Wille stehen einander gegenüber."
+  - word: "dianoigō"
+    hebrew: "διανοίγω"
+    gloss: "öffnen"
+    point: "Der Herr öffnete Lydias Herz (Apostelgeschichte 16,14) – dasselbe Verb wie für die Augen, die Schriften und den Verstand der Emmausjünger (Lukas 24,31.32.45)."
+discussion:
+  - q: "Stephanus sagt: „Ihr widersetzt euch allezeit dem Heiligen Geist“. Der Calvinist unterscheidet zwischen einem allgemeinen Ruf, dem man widerstehen kann, und einem wirksamen Ruf, dem nicht widerstanden wird. Der Arminianer sagt, der Text mache diese Unterscheidung nicht. Was denkst du?"
+    ref: "Acts 7:51"
+  - q: "Jesus klagte über Jerusalem: „Wie oft wollte ich … und ihr habt nicht gewollt!“ Wie sollte seine Klage den Ton unserer Predigt und unseres Zeugnisses prägen?"
+    ref: "Matt 23:37"
+  - q: "Lydia hörte zu, und der Herr öffnete ihr das Herz. Was lehrt uns ihre Geschichte darüber, wie Gott durch die Predigt wirkt?"
+    ref: "Acts 16:14"
+  - q: "Der Calvinist hat Texte, die der Arminianer erklären muss, und der Arminianer hat Texte, die der Calvinist erklären muss. Welcher Text macht es dir am schwersten, an deiner eigenen Position festzuhalten?"
+  - q: "Stephanus betet für die Menschen, die ihn steinigen, und zu seinen Füßen steht Saulus. Für wen hast du aufgehört zu beten?"
+    ref: "Acts 7:58"
+application:
+  - "Bete diese Woche jeden Tag für einen Menschen, der sich Gott schon lange widersetzt, mit den Worten des Stephanus: ‚Herr, rechne ihnen diese Sünde nicht an.‘"
+  - "Beginne dein Bibellesen jeden Tag mit dem Gebet: ‚Herr, öffne mein Herz, damit ich auf dein Wort achte.‘"
+prayer: "Betet zu zweit oder zu dritt für Menschen, die ihr liebt und die noch nicht glauben. Betet, dass Gott ihre Herzen öffnet und dass ihr Freimut habt, mit ihnen zu reden."
+leader_notes:
+  - "In diesem Treffen tritt der Unterschied am schärfsten hervor. Lass beide Seiten ehrlich reden, aber halte das Gespräch bei den Texten."
+  - "Lass nicht zu, dass jemand die andere Seite als Karikatur darstellt. Erinnere die Gruppe: Calvin war kein Fatalist, und Arminius war kein Pelagianer."
+  - "Die Fragen nach Menschen, die sich abgewandt haben, können wehtun. Gib Raum für Stille und Gebet."
+  - "Ausblick: Nächste Woche sehen wir uns die fünf Punkte selbst an, jeden von beiden Seiten."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

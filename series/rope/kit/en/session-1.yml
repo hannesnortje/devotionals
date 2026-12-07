@@ -1,0 +1,51 @@
+session: 1
+lang: en
+title: "The old question"
+ref: "Ezek 36:25-36:27; Rom 7:18-7:25; Deut 30:15-30:20"
+days: [1, 2, 3, 4]
+big_idea: "Human beings cannot come to God of themselves, and yet they are truly responsible. The Bible says both, and we begin this series by holding both ends of the rope."
+opening: "Think of a decision you once made that changed your life. Looking back, does it feel more as if you chose, or more as if you were led?"
+context: >-
+  In these six sessions we tackle an old question: how do God's sovereignty and human responsibility fit together?
+  The question is as old as the dispute between Augustine and Pelagius in the fifth century, and in the seventeenth century it led to the conflict between the Calvinists and the Remonstrants (Arminians).
+  Our aim is not to let one side or the other win, but to hear what Scripture says – and to learn to hold the rope at both ends.
+  Tonight we read three texts: the promise of a new heart (Ezekiel 36), the struggle of the prisoner (Romans 7), and Moses' call to choose life (Deuteronomy 30).
+read_aloud_tip: "Three readers. Let the reader of Ezekiel 36 lightly stress each “I will”, and let the reader of Deuteronomy 30 pause for a moment after “So choose life”."
+hebrew:
+  - word: "lev even … lev basar"
+    hebrew: "לֵב הָאֶבֶן … לֵב בָּשָׂר"
+    gloss: "heart of stone … heart of flesh"
+    point: "God does not ask the heart of stone to soften itself; he replaces it (Ezekiel 36:26). Here, centuries before Augustine, Ezekiel already prays his famous prayer: Give what you command."
+  - word: "talaipōros egō anthrōpos"
+    hebrew: "ταλαίπωρος ἐγὼ ἄνθρωπος"
+    gloss: "wretched man that I am"
+    point: "Paul does not describe a free will choosing freely, but a prisoner (Romans 7:23–24). The way out does not come from within him, but through Jesus Christ (verse 25)."
+  - word: "uvacharta bachayyim"
+    hebrew: "וּבָחַרְתָּ בַּחַיִּים"
+    gloss: "so choose life"
+    point: "Moses' call is real (Deuteronomy 30:19). God sets the choice before the people – and promises in the same chapter to circumcise their heart himself (30:6)."
+discussion:
+  - q: "Read Ezekiel 36:25–27 and count how many times God says “I will”. What does God do here, and what does the human being do?"
+    ref: "Ezek 36:25-36:27"
+  - q: "Paul cries out: “Wretched man that I am! Who will rescue me from this body of death?” Do you recognise something of this struggle in your own life? Where?"
+    ref: "Rom 7:24"
+  - q: "Moses says: “So choose life”. What does every command in the Bible – repent, believe, come, choose – assume about the person who hears it?"
+    ref: "Deut 30:19"
+  - q: "How can we be unable to come to God without grace, and yet fully accountable for not coming?"
+  - q: "One extreme makes God a film-maker and us his actors; the other says we have no sinful nature at all. Which of the two is the greater temptation for you, and why?"
+  - q: "Augustine prayed: Give what you command, and command what you will. What would it look like to pray like that this week about one particular command of God?"
+application:
+  - "Each morning this week, pray Augustine's prayer over one command that you find hard: 'Give what you command, and command what you will.'"
+  - "Read Deuteronomy 30:15–20 slowly once, and write down which choice God is asking of you today."
+prayer: "Read Ezekiel 36:26–27 aloud together. Then pray in twos or threes that God would take away the hearts of stone among you, and thank him that he gives what he commands."
+leader_notes:
+  - "Your group may include convinced Calvinists and convinced Arminians, and many people who do not know what the words mean. The aim is not to win anyone over, but to listen to Scripture together."
+  - "Do not try to discuss all five points tonight. This session is only about the old question: can a person come to God of himself, and is he responsible all the same?"
+  - "Romans 7 is read in two ways: as Paul's struggle as a believer, or as the struggle of the person under the law (day 3). Let both readings stand."
+  - "Looking ahead: next week we hear how much the two sides actually have in common."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

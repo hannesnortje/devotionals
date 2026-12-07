@@ -1,0 +1,51 @@
+session: 4
+lang: en
+title: "The five points"
+ref: "Rom 9:14-9:18; 1Sam 15:22-15:23; John 10:11-10:11; 1John 2:1-2:2; John 6:66-6:69"
+days: [13, 14, 15, 16, 17, 18, 19, 20]
+big_idea: "On every point both sides have texts the other must explain. Whoever hears the five points honestly from both sides becomes humble – and learns to hear election as a comfort, the atonement as an invitation, and perseverance as a call to holiness."
+opening: "Where did you first hear about the 'five points' or about 'TULIP'? Was it a conversation that brought people together or divided them?"
+context: >-
+  The Remonstrants set out their position in 1610 in five articles, and the Synod of Dort (1618–1619) answered in five heads of doctrine. Dort's answer was later summarised as TULIP.
+  In the devotionals from day 13 to day 20 we heard each point from both sides: depravity, election, atonement, grace and perseverance.
+  Tonight we cannot read all the texts. We choose five short passages, one for each key question.
+read_aloud_tip: "Five readers. After each passage, let the group say briefly which side (Calvinist or Arminian) would find the text easiest to take on board – and why."
+hebrew:
+  - word: "tou eleōntos theou"
+    hebrew: "τοῦ ἐλεῶντος θεοῦ"
+    gloss: "on God who has mercy"
+    point: "Salvation does not depend on the one who wills or runs (Romans 9:16). The Calvinist hears unconditional election; the Arminian replies that faith is not a work, but the empty hand that receives."
+  - word: "ma'as"
+    hebrew: "מָאַס"
+    gloss: "reject"
+    point: "The same verb twice in 1 Samuel 15:23: Saul rejected the word of the LORD, and the LORD rejected him as king. Chosen for an office is not the same as chosen for salvation."
+  - word: "hilasmos"
+    hebrew: "ἱλασμός"
+    gloss: "atoning sacrifice"
+    point: "Christ is the atoning sacrifice for our sins, and also for those of the whole world (1 John 2:2). Both sides confess that his death is sufficient for all; they differ on its intention."
+discussion:
+  - q: "Romans 9 speaks of Jacob and Esau, and of Pharaoh. Is Paul speaking here of the eternal destiny of individuals, of peoples, or of God's route through salvation history?"
+    ref: "Rom 9:14-9:18"
+  - q: "Saul and Judas were both chosen, and both were lost. What is the difference between being chosen for a task and being chosen for salvation? What does this mean for people with an office in the church?"
+    ref: "1Sam 15:23"
+  - q: "The good shepherd lays down his life for the sheep (John 10:11), and Christ is the atoning sacrifice also for those of the whole world (1 John 2:2). How do you hold these two texts together?"
+    ref: "1John 2:2"
+  - q: "“From then on many of his disciples turned back”. Were they never truly his (the Calvinist), or did they resist real grace (the Arminian)? What does Peter's answer say to both sides?"
+    ref: "John 6:66-6:68"
+  - q: "Both sides have been accused of teaching a doctrine that opens the door to careless living. How does Paul answer this charge in Romans 6 (day 20)?"
+  - q: "On which of the five points did you learn most about understanding the other side?"
+application:
+  - "Choose the one of the five points you find hardest, and this week read again the devotional for the other side, asking: What is this side trying to protect?"
+  - "If you have an office or task in the church, ask the LORD this week: 'Is there a place where I am bringing sacrifices instead of listening?'"
+prayer: "Read John 6:68 aloud together. Then pray in twos or threes for people who have gone away, and thank God that Christ is the atoning sacrifice for your sins."
+leader_notes:
+  - "This is the session with the most content. Do not try to discuss all five points equally deeply; choose together with the group one or two that touch them most."
+  - "The devotionals give both sides without a verdict. The author's own assessment is in the appendix 'For Further Study'; point interested people to it, but do not present it tonight as the 'right answer'."
+  - "Dort itself confesses that the death of Christ is abundantly sufficient for the whole world (Canons II.3). This can help if someone thinks Calvinists cannot offer the gospel to the whole world."
+  - "Looking ahead: next week we come to the antinomy: two truths, both fully true."
+timing:
+  welcome: 10
+  read: 15
+  context: 10
+  discussion: 40
+  prayer: 15

@@ -1,0 +1,53 @@
+session: 5
+lang: en
+title: "Both at once"
+ref: "Gen 50:19-50:20; Acts 4:27-4:29; Phil 2:12-2:13; Col 3:3-3:5; Rom 11:33-11:36"
+days: [21, 22, 23, 24, 25]
+big_idea: "Scripture often places God's sovereignty and human responsibility in one sentence, without embarrassment. Our salvation is not partly God's work and partly ours: it is wholly God's work and wholly our response."
+opening: "Do you know something in life that you cannot explain, but that you still trust completely? What is it like to live with something like that?"
+context: >-
+  An antinomy is a situation in which two truths, both clearly taught in Scripture, appear to contradict each other, and yet both must be confessed.
+  It is not a contradiction in God, but in our understanding, because we lack the higher vantage point from which the two are seen as one.
+  Charles Spurgeon said: "I never reconcile friends." The church already confesses such antinomies at the centre of the faith: the Trinity, the two natures of Christ, marriage as a mystery.
+  Tonight we read texts in which both ends of the rope are held in one breath.
+read_aloud_tip: "Five readers. Let the reader of Philippians 2 make the word “for” in verse 13 clearly heard."
+hebrew:
+  - word: "chashav"
+    hebrew: "חָשַׁב"
+    gloss: "mean, intend"
+    point: "The same verb twice in Genesis 50:20: you meant evil, God meant it for good. One act, two intentions, both real."
+  - word: "gar"
+    hebrew: "γάρ"
+    gloss: "for"
+    point: "The smallest word in Philippians 2:13 carries the most weight: we work because God works. The second half is the ground of the first."
+  - word: "bathos"
+    hebrew: "βάθος"
+    gloss: "depth"
+    point: "The word for the depth of the sea (Romans 11:33). Paul ends three chapters of wrestling not with a system, but with a song."
+discussion:
+  - q: "Joseph says: “You meant evil against me, but God meant it for good”. How can both intentions run through the same event? Which of the two sentences do you find hardest to say about a wound in your own life?"
+    ref: "Gen 50:20"
+  - q: "The first church confesses that God determined everything beforehand – and then prays fervently for boldness. How can knowing that God is in control make you braver rather than passive?"
+    ref: "Acts 4:28-4:29"
+  - q: "“work out your own salvation with fear and trembling, for it is God who is at work in you”. Why is there no competition between the two halves of this verse?"
+    ref: "Phil 2:12-2:13"
+  - q: "Where else does the church confess such antinomies without being able to explain them – in the Trinity, in the two natures of Christ (“fully God, fully man”), in marriage, in our identity in Christ (Colossians 3:3–5)? What do they teach us about sovereignty and responsibility?"
+    ref: "Col 3:3-3:5"
+  - q: "What would it mean to preach salvation as wholly God's work and wholly our response?"
+  - q: "Paul ends in worship (Romans 11:33–36). Do our conversations about these questions lead us to worship, or only to arguments?"
+    ref: "Rom 11:33-11:36"
+application:
+  - "Choose one thing God is asking of you that you do not feel like doing. First pray: 'Lord, work in me the will.' Then do it, and thank him."
+  - "Every evening this week, read Romans 11:33–36 slowly aloud as a prayer, and deliberately hand one unanswered question over to God."
+prayer: "Read Romans 11:33–36 aloud together. Then pray in twos or threes for boldness to bear witness (Acts 4:29), and thank God that he is at work in you."
+leader_notes:
+  - "This session is the heart of the series. Give enough time to Philippians 2:12–13."
+  - "Some people will experience the antinomy as a cop-out. Acknowledge that it is uncomfortable, but point out that the church does the same with the Trinity and the two natures of Christ."
+  - "The question about Joseph can hurt people who have truly been wronged. Do not let the second sentence ('God meant it for good') be said too quickly."
+  - "Looking ahead: next week we ask the question that keeps people awake at night: Can I be sure?"
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

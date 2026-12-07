@@ -1,0 +1,53 @@
+session: 6
+lang: en
+title: "Assurance"
+ref: "Heb 6:4-6:6; Heb 6:17-6:20; John 10:27-10:29; Jer 31:33-31:34; Mark 9:23-9:24"
+days: [26, 27, 28, 29, 30]
+big_idea: "Scripture warns as if the believer can fall, and promises as if he cannot. The warnings are the means by which God secures the promises. Our assurance lies not in our system or our grip, but in Christ's grip on us."
+opening: "Have you ever lain awake at night with the question: Do I really belong to God? What helped you then – or what would have helped?"
+context: >-
+  The question of assurance drove Luther into the monastery and back out, and filled the Puritan diaries with self-examination.
+  The Bible contains warnings that make falling away a real possibility (Hebrews 6), and promises that hold the believer in a grip that cannot be broken (John 10).
+  In the last week of the series we found four anchors for the heart: family (we are children, not employees), trust in Christ rather than in ourselves, the covenant, and the sufficiency of the atonement.
+  And the series ends with the prayer of a desperate father: "I believe! Help my unbelief!"
+read_aloud_tip: "Five readers. Read Hebrews 6:4–6 and 6:17–20 directly after each other, so that the warning and the anchor are heard together."
+hebrew:
+  - word: "ankyra"
+    hebrew: "ἄγκυρα"
+    gloss: "anchor"
+    point: "Our hope is not fastened within us, but in heaven, where Jesus has gone ahead of us (Hebrews 6:19–20)."
+  - word: "harpazō"
+    hebrew: "ἁρπάζω"
+    gloss: "snatch, seize"
+    point: "The same verb as for the wolf in John 10:12. The wolf can seize the hired hand's sheep, but no one will snatch the good Shepherd's sheep out of his hand (10:28)."
+  - word: "boēthei mou tē apistia"
+    hebrew: "βοήθει μου τῇ ἀπιστίᾳ"
+    gloss: "help my unbelief"
+    point: "The verb means to run in answer to a cry for help (Mark 9:24). Even weak faith reaches a Saviour whose blood is enough for that weak faith itself."
+discussion:
+  - q: "To whom are the warnings of Hebrews 6 addressed, and what are they meant to do in the hearer?"
+    ref: "Heb 6:4-6:6"
+  - q: "How can the warnings be preached with full seriousness without driving tender consciences into despair?"
+  - q: "Jesus says: “no one will snatch them out of my hand”. How does the question change when it is no longer 'Can I lose him?' but 'Will he lose me?'"
+    ref: "John 10:28"
+  - q: "The last week names four anchors of assurance: family, trust in Christ rather than in ourselves, the covenant, and the sufficiency of the atonement. Which one speaks to you most, and why?"
+    ref: "Jer 31:33-31:34"
+  - q: "The father cries out: “I believe! Help my unbelief!” Where in your life do you need to pray like that today?"
+    ref: "Mark 9:24"
+  - q: "Two questions for the whole series: Can we let biblical truths stand side by side, or must we resolve them? And must we fathom these questions to the very end? Read Deuteronomy 29:28 and Romans 11:33–36 together before you answer."
+    ref: "Deut 29:28"
+application:
+  - "Write John 10:28 on a card and put it where you can see it at night. Read it aloud when the question comes back."
+  - "Think of one believer from a tradition other than yours. Contact him or her this week, and share what you have learned in this series about the faith you share."
+prayer: "Pray the father's prayer together: 'I believe, Lord … help my unbelief.' Then give everyone the chance to give thanks briefly for one thing they have learned in these six sessions. Close with: Soli Deo gloria – to God alone be the glory."
+leader_notes:
+  - "This session can become very personal. People who struggle with doubt about their salvation do not need an argument, but a pointer to Christ. Do not search their hearts for evidence; point them to his cross, his resurrection and his intercession."
+  - "Take the warnings seriously, but do not turn them into a ground for anxiety; take the promises seriously, but do not turn them into a ground for carelessness."
+  - "At the end, give time to look back on the whole series. Ask which end of the rope each person has learned to hold anew."
+  - "Those who want to read further can use the appendix 'For Further Study' and the short edition of the book."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

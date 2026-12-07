@@ -1,0 +1,53 @@
+session: 6
+lang: de
+title: "Gewissheit"
+ref: "Heb 6:4-6:6; Heb 6:17-6:20; John 10:27-10:29; Jer 31:33-31:34; Mark 9:23-9:24"
+days: [26, 27, 28, 29, 30]
+big_idea: "Die Schrift warnt, als könnte der Gläubige fallen, und verheißt, als könnte er es nicht. Die Warnungen sind das Mittel, durch das Gott die Verheißungen sichert. Unsere Gewissheit liegt nicht in unserem System oder unserem Griff, sondern in Christi Griff um uns."
+opening: "Hast du schon einmal nachts wach gelegen mit der Frage: Gehöre ich wirklich zu Gott? Was hat dir damals geholfen – oder was hätte dir geholfen?"
+context: >-
+  Die Frage nach der Heilsgewissheit hat Luther ins Kloster getrieben und wieder heraus und die Tagebücher der Puritaner mit Selbstprüfung gefüllt.
+  Die Bibel enthält Warnungen, die den Abfall zu einer wirklichen Möglichkeit machen (Hebräer 6), und Verheißungen, die den Gläubigen mit einem Griff festhalten, der nicht gebrochen werden kann (Johannes 10).
+  In der letzten Woche der Reihe haben wir vier Anker für das Herz gefunden: die Familie (wir sind Kinder, nicht Angestellte), das Vertrauen auf Christus statt auf uns selbst, den Bund und die Genugsamkeit der Versöhnung.
+  Und die Reihe endet mit dem Gebet eines verzweifelten Vaters: „Ich glaube! Hilf meinem Unglauben!“
+read_aloud_tip: "Fünf Leser. Lest Hebräer 6,4–6 und 6,17–20 direkt hintereinander, damit die Warnung und der Anker zusammen gehört werden."
+hebrew:
+  - word: "ankyra"
+    hebrew: "ἄγκυρα"
+    gloss: "Anker"
+    point: "Unsere Hoffnung ist nicht in uns festgemacht, sondern im Himmel, wohin Jesus uns vorausgegangen ist (Hebräer 6,19–20)."
+  - word: "harpazō"
+    hebrew: "ἁρπάζω"
+    gloss: "reißen, rauben"
+    point: "Dasselbe Verb wie für den Wolf in Johannes 10,12. Der Wolf kann die Schafe des Mietlings reißen, aber niemand wird die Schafe des guten Hirten aus seiner Hand reißen (10,28)."
+  - word: "boēthei mou tē apistia"
+    hebrew: "βοήθει μου τῇ ἀπιστίᾳ"
+    gloss: "hilf meinem Unglauben"
+    point: "Das Verb bedeutet, auf einen Hilfeschrei hin herbeizulaufen (Markus 9,24). Selbst schwacher Glaube erreicht einen Retter, dessen Blut sogar für diesen schwachen Glauben selbst reicht."
+discussion:
+  - q: "An wen richten sich die Warnungen von Hebräer 6, und was sollen sie im Hörer bewirken?"
+    ref: "Heb 6:4-6:6"
+  - q: "Wie kann man die Warnungen mit vollem Ernst predigen, ohne zarte Gewissen in die Verzweiflung zu treiben?"
+  - q: "Jesus sagt: „niemand wird sie aus meiner Hand reißen“. Wie verändert sich die Frage, wenn sie nicht mehr lautet ‚Kann ich ihn verlieren?‘, sondern ‚Wird er mich verlieren?‘"
+    ref: "John 10:28"
+  - q: "Die letzte Woche nennt vier Anker der Gewissheit: die Familie, das Vertrauen auf Christus statt auf uns selbst, den Bund und die Genugsamkeit der Versöhnung. Welcher spricht dich am meisten an, und warum?"
+    ref: "Jer 31:33-31:34"
+  - q: "Der Vater schreit: „Ich glaube! Hilf meinem Unglauben!“ Wo in deinem Leben musst du heute so beten?"
+    ref: "Mark 9:24"
+  - q: "Zwei Fragen für die ganze Reihe: Können wir biblische Wahrheiten nebeneinander stehen lassen, oder müssen wir sie auflösen? Und müssen wir diese Fragen bis auf den Grund ergründen? Lest 5. Mose 29,28 und Römer 11,33–36 gemeinsam, bevor ihr antwortet."
+    ref: "Deut 29:28"
+application:
+  - "Schreib Johannes 10,28 auf eine Karte und leg sie dorthin, wo du sie nachts sehen kannst. Lies den Vers laut, wenn die Frage zurückkommt."
+  - "Denk an einen Gläubigen aus einer anderen Tradition als deiner. Melde dich diese Woche bei ihm oder ihr und erzähle, was du in dieser Reihe über euren gemeinsamen Glauben gelernt hast."
+prayer: "Betet gemeinsam das Gebet des Vaters: ‚Ich glaube, Herr … hilf meinem Unglauben.‘ Gebt dann jedem die Gelegenheit, kurz für eine Sache zu danken, die er oder sie in diesen sechs Treffen gelernt hat. Schließt mit: Soli Deo gloria – Gott allein die Ehre."
+leader_notes:
+  - "Dieses Treffen kann sehr persönlich werden. Menschen, die mit Zweifeln an ihrer Rettung ringen, brauchen kein Argument, sondern einen Hinweis auf Christus. Sucht nicht in ihrem Herzen nach Beweisen; weist sie auf sein Kreuz, seine Auferstehung und seine Fürbitte hin."
+  - "Nehmt die Warnungen ernst, aber macht sie nicht zu einem Grund zur Angst; nehmt die Verheißungen ernst, aber macht sie nicht zu einem Grund zur Sorglosigkeit."
+  - "Nehmt euch am Ende Zeit, auf die ganze Reihe zurückzublicken. Fragt, welches Ende des Seils jeder neu festzuhalten gelernt hat."
+  - "Wer weiterlesen möchte, kann den Anhang ‚Zum Weiterstudium‘ und die Kurzausgabe des Buches nutzen."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

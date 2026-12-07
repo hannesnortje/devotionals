@@ -1,0 +1,50 @@
+session: 3
+lang: en
+title: "The one question"
+ref: "Acts 7:51-7:53; Matt 23:37-23:39; Acts 16:13-16:15"
+days: [11, 12]
+big_idea: "The whole debate comes down to one question: when God's saving grace reaches a sinful human being, can that person resist it, or not? The Bible speaks of both: grace that is resisted, and hearts that God opens."
+opening: "Have you ever watched someone you love turn away from the gospel? Or have you seen someone you had given up on come to faith?"
+context: >-
+  Strip away the centuries of polemic, the acronyms and the slogans, and the debate comes down to one question: can a person resist God's saving grace?
+  If we say no, the five points of Dort follow. If we say yes, the five articles of the Remonstrants follow. It is not five arguments, but one argument in five costumes.
+  Tonight we read texts from both sides: Stephen saying that his hearers resist the Holy Spirit, Jesus lamenting over Jerusalem, and Lydia, whose heart the Lord opened.
+read_aloud_tip: "Three readers. Let a short silence fall between Matthew 23 and Acts 16, so that the contrast is heard."
+hebrew:
+  - word: "antipiptō"
+    hebrew: "ἀντιπίπτω"
+    gloss: "resist, fall against"
+    point: "Only here in the New Testament (Acts 7:51). Stephen does not say that they resist a preacher, but the Holy Spirit himself."
+  - word: "ēthelēsa … ouk ēthelēsate"
+    hebrew: "ἠθέλησα … οὐκ ἠθελήσατε"
+    gloss: "I wanted … you were not willing"
+    point: "The same verb twice (Matthew 23:37). Jesus' will and Jerusalem's will stand against each other."
+  - word: "dianoigō"
+    hebrew: "διανοίγω"
+    gloss: "open"
+    point: "The Lord opened Lydia's heart (Acts 16:14) – the same verb as for the eyes, the Scriptures and the minds of the disciples on the road to Emmaus (Luke 24:31, 32, 45)."
+discussion:
+  - q: "Stephen says: “You always resist the Holy Spirit”. The Calvinist distinguishes between a general call that can be resisted and an effectual call that is not resisted. The Arminian says the text does not make this distinction. What do you think?"
+    ref: "Acts 7:51"
+  - q: "Jesus lamented over Jerusalem: “How often I wanted … and you were not willing!” How should his lament shape the tone of our preaching and our witness?"
+    ref: "Matt 23:37"
+  - q: "Lydia was listening, and the Lord opened her heart. What does her story teach us about how God works through preaching?"
+    ref: "Acts 16:14"
+  - q: "The Calvinist has texts the Arminian must explain, and the Arminian has texts the Calvinist must explain. Which text makes it hardest for you to hold on to your own position?"
+  - q: "Stephen prays for the people stoning him, and Saul stands at his feet. For whom have you stopped praying?"
+    ref: "Acts 7:58"
+application:
+  - "Pray every day this week for one person who has long resisted God, with Stephen's words: 'Lord, do not hold this sin against them.'"
+  - "Begin your Bible reading each day with the prayer: 'Lord, open my heart to pay attention to your word.'"
+prayer: "Pray in twos or threes for people you love who do not yet believe. Pray that God will open their hearts, and that you will have boldness to speak with them."
+leader_notes:
+  - "This is the session where the difference shows most sharply. Let both sides speak honestly, but keep the conversation on the texts."
+  - "Do not let anyone present the other side as a caricature. Remind the group: Calvin was no fatalist, and Arminius was no Pelagian."
+  - "The questions about people who have turned away can hurt. Give room for silence and prayer."
+  - "Looking ahead: next week we look at the five points themselves, each from both sides."
+timing:
+  welcome: 10
+  read: 10
+  context: 10
+  discussion: 40
+  prayer: 15

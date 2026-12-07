@@ -1,0 +1,51 @@
+session: 4
+lang: de
+title: "Die fünf Punkte"
+ref: "Rom 9:14-9:18; 1Sam 15:22-15:23; John 10:11-10:11; 1John 2:1-2:2; John 6:66-6:69"
+days: [13, 14, 15, 16, 17, 18, 19, 20]
+big_idea: "Bei jedem Punkt haben beide Seiten Texte, die die andere erklären muss. Wer die fünf Punkte ehrlich von beiden Seiten hört, wird demütig – und lernt, die Erwählung als Trost, die Versöhnung als Einladung und die Beharrlichkeit als Ruf zur Heiligung zu hören."
+opening: "Wo hast du zum ersten Mal von den ‚fünf Punkten‘ oder von ‚TULIP‘ gehört? War es ein Gespräch, das Menschen zusammengebracht oder getrennt hat?"
+context: >-
+  Die Remonstranten haben ihre Position 1610 in fünf Artikeln niedergelegt, und die Synode von Dordrecht (1618–1619) hat in fünf Lehrkapiteln darauf geantwortet. Dordrechts Antwort wurde später als TULIP zusammengefasst.
+  In den Andachten vom 13. bis zum 20. Tag haben wir jeden Punkt von beiden Seiten gehört: die Verdorbenheit, die Erwählung, die Versöhnung, die Gnade und die Beharrlichkeit.
+  Heute können wir nicht alle Texte lesen. Wir wählen fünf kurze Abschnitte, einen für jede Kernfrage.
+read_aloud_tip: "Fünf Leser. Nach jedem Abschnitt sagt die Gruppe kurz, welche Seite (Calvinist oder Arminianer) den Text am leichtesten annehmen würde – und warum."
+hebrew:
+  - word: "tou eleōntos theou"
+    hebrew: "τοῦ ἐλεῶντος θεοῦ"
+    gloss: "an Gott, der sich erbarmt"
+    point: "Die Rettung liegt nicht an dem, der will oder läuft (Römer 9,16). Der Calvinist hört die bedingungslose Erwählung; der Arminianer antwortet, dass der Glaube kein Werk ist, sondern die leere Hand, die empfängt."
+  - word: "ma'as"
+    hebrew: "מָאַס"
+    gloss: "verwerfen"
+    point: "Zweimal dasselbe Verb in 1. Samuel 15,23: Saul hat das Wort des HERRN verworfen, und der HERR hat ihn als König verworfen. Erwählt für ein Amt ist nicht dasselbe wie erwählt zur Rettung."
+  - word: "hilasmos"
+    hebrew: "ἱλασμός"
+    gloss: "Sühnung"
+    point: "Christus ist die Sühnung für unsere Sünden, und auch für die der ganzen Welt (1. Johannes 2,2). Beide Seiten bekennen, dass sein Tod für alle ausreicht; sie unterscheiden sich in der Absicht."
+discussion:
+  - q: "Römer 9 spricht von Jakob und Esau und vom Pharao. Spricht Paulus hier von der ewigen Bestimmung Einzelner, von Völkern oder von Gottes Weg durch die Heilsgeschichte?"
+    ref: "Rom 9:14-9:18"
+  - q: "Saul und Judas waren beide erwählt, und beide gingen verloren. Was ist der Unterschied zwischen erwählt für eine Aufgabe und erwählt zur Rettung? Was bedeutet das für Menschen mit einem Amt in der Kirche?"
+    ref: "1Sam 15:23"
+  - q: "Der gute Hirte gibt sein Leben hin für die Schafe (Johannes 10,11), und Christus ist die Sühnung auch für die der ganzen Welt (1. Johannes 2,2). Wie hältst du diese beiden Texte zusammen?"
+    ref: "1John 2:2"
+  - q: "„Von da an gingen viele seiner Jünger zurück“. Waren sie nie wirklich die Seinen (der Calvinist), oder haben sie wirklicher Gnade widerstanden (der Arminianer)? Was sagt die Antwort des Petrus beiden Seiten?"
+    ref: "John 6:66-6:68"
+  - q: "Beiden Seiten wurde vorgeworfen, ihre Lehre öffne einem sorglosen Leben die Tür. Wie beantwortet Paulus diesen Vorwurf in Römer 6 (20. Tag)?"
+  - q: "Bei welchem der fünf Punkte hast du am meisten gelernt, die andere Seite zu verstehen?"
+application:
+  - "Wähle den der fünf Punkte, der dir am schwersten fällt, und lies diese Woche die Andacht der anderen Seite noch einmal mit der Frage: Was will diese Seite schützen?"
+  - "Wenn du ein Amt oder eine Aufgabe in der Kirche hast, frag den HERRN diese Woche: ‚Gibt es eine Stelle, an der ich Opfer bringe, statt zu hören?‘"
+prayer: "Lest Johannes 6,68 gemeinsam laut. Betet dann zu zweit oder zu dritt für Menschen, die weggegangen sind, und dankt Gott, dass Christus die Sühnung für eure Sünden ist."
+leader_notes:
+  - "Dies ist das Treffen mit dem meisten Inhalt. Versuche nicht, alle fünf Punkte gleich tief zu besprechen; wähle mit der Gruppe einen oder zwei, die sie am meisten berühren."
+  - "Die Andachten bringen beide Seiten ohne Urteil. Die eigene Beurteilung des Verfassers steht im Anhang ‚Zum Weiterstudium‘; verweise Interessierte darauf, aber stelle sie heute nicht als die ‚richtige Antwort‘ dar."
+  - "Dordrecht selbst bekennt, dass der Tod Christi überreich genug ist für die ganze Welt (Lehrregeln II,3). Das kann helfen, wenn jemand meint, Calvinisten könnten das Evangelium nicht der ganzen Welt anbieten."
+  - "Ausblick: Nächste Woche kommen wir zur Antinomie: zwei Wahrheiten, beide ganz wahr."
+timing:
+  welcome: 10
+  read: 15
+  context: 10
+  discussion: 40
+  prayer: 15
