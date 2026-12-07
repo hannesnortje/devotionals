@@ -34,15 +34,15 @@ En dieselfde hoofstuk wat die skerpste waarskuwing in die Nuwe Testament bevat, 
 
 Die gelowige kan nooit sê: 'Ek is uitverkies, daarom kan ek vrylik sondig' nie. Wie dit kan sê, het die uitverkiesing so diep misverstaan dat die woorde self teen die bewering getuig. Maar die gelowige kan ook nie sê: 'Die waarskuwings bewys dat my verlossing van my afhang' nie. Die waarskuwings word aan my gerig juis as iemand wat bewaar word – wie se volharding self die werk van die Gees is wat my verseël het.
 
-Wat doen jy dan wanneer jy Hebreërs 6 lees en bang word? Moenie die waarskuwing wegredeneer nie, en moenie daardeur verlam word nie. Laat dit jou na Christus toe dryf. Die gelowige wat bewe en na die anker gryp, is presies die mens wat die waarskuwing wou maak.
+Wat doen jy dan wanneer jy Hebreërs 6 lees en bang word? Moenie die waarskuwing wegredeneer nie, en moenie daardeur verlam word nie. Laat dit jou na Christus toe dryf. Die gelowige wat bewe en na die anker gryp, is presies wat die waarskuwing bedoel het om te bewerk.
 
-Die resultaat is die soort gelowige wat die Nuwe Testament verwag: diep veilig en diep ernstig. Rustig en hardloop, albei tegelyk.
+Die resultaat is die soort gelowige wat die Nuwe Testament verwag: diep veilig en diep ernstig. In rus en tog in die wedloop, albei tegelyk.
 
 'n Stap vir vandag: Lees Hebreërs 6:4–6 en 6:17–20 na mekaar. Laat die eerste jou ernstig maak, en die tweede jou laat rus. Dank God dat jou anker nie in jou nie, maar in Christus is.
 
 ### Vrae vir Selfondersoek
 
-- **Die waarskuwing:** Hoe reageer ek op die skerp waarskuwings van die Skrif – met verlamming, met wegredeneer, of met erns wat my na Christus dryf?
+- **Die waarskuwing:** Hoe reageer ek op die skerp waarskuwings van die Skrif – met verlamming, met wegredenering, of met erns wat my na Christus dryf?
 - **Smaak of eet:** Is daar 'n gevaar dat ek net "geproe" het aan die dinge van God, sonder dat hulle my lewe werklik verander (verse 4–5)?
 - **Die anker:** Waar is my anker – in my eie gevoel van sekerheid, of agter die voorhangsel, waar Jesus is (verse 19–20)?
 - **Ywer:** Waar het ek traag geword, en waar roep God my tot nuwe ywer vir die volle sekerheid van die hoop (verse 11–12)?
@@ -53,4 +53,4 @@ Die resultaat is die soort gelowige wat die Nuwe Testament verwag: diep veilig e
 
 *En tog, Here, het U met 'n eed gesweer, en dit is vir U onmoontlik om te lieg. Dankie dat my hoop 'n anker van die siel is, seker en vas, en dat Jesus as voorloper vir my ingegaan het.*
 
-*Laat my diep veilig en diep ernstig wees, rustig en hardloop. Dryf my elke keer na Christus toe, wanneer ek bang word en wanneer ek te gemaklik word. In u Naam. Amen.*
+*Laat my diep veilig en diep ernstig wees, in rus en tog in die wedloop. Dryf my elke keer na Christus toe, wanneer ek bang word en wanneer ek te gemaklik word. In u Naam. Amen.*

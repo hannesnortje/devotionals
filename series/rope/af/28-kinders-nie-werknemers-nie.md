@@ -19,7 +19,7 @@ Lukas 15 vertel dieselfde in 'n verhaal. 'n Jongste seun het sy erfdeel opgeëis
 
 - **"Watter liefde" (*potapēn agapēn* – ποταπὴν ἀγάπην, 1 Johannes 3:1):** Die woord *potapos* het oorspronklik beteken "van watter land?" – iets so vreemd dat jy vra waar dit vandaan kom. Dit is 'n liefde wat nie van hierdie wêreld is nie.
 - **"En dit is ons ook!" (*kai esmen* – καὶ ἐσμέν, 1 Johannes 3:1):** Twee klein woordjies wat Johannes byvoeg, amper soos 'n uitroep. Ons word nie net so *genoem* nie; ons *is* dit.
-- **"innig jammer gekry vir hom" (*esplanchnisthē* – ἐσπλαγχνίσθη, Lukas 15:20):** Van *splanchna*, die ingewande. Dit is 'n jammerte wat in die maag voel. Die vader *hardloop* – iets wat 'n ou man met 'n lang kleed in daardie kultuur nie gedoen het nie, want dit was onwaardig. Hy het hom *"om die hals geval"* en hom *"gesoen"* (*katephilēsen*), herhaaldelik.
+- **"Innig jammer gekry vir hom" (*esplanchnisthē* – ἐσπλαγχνίσθη, Lukas 15:20):** Van *splanchna*, die ingewande. Dit is 'n jammerte wat 'n mens in jou maag voel. Die vader *hardloop* – iets wat 'n ou man met 'n lang kleed in daardie kultuur nie gedoen het nie, want dit was onwaardig. Hy het hom *"om die hals geval"* en hom *"gesoen"* (*katephilēsen*), herhaaldelik.
 - **"Hierdie seun van my" (vers 24):** Die vader het nooit opgehou om vader te wees nie. Die seunskap het gerus op die vader se vaderskap, nie op die seun se gedrag nie. Die kleed, die ring en die skoene is tekens van seunskap: Slawe het kaalvoet geloop.
 - **"Dien" (*douleuō* – δουλεύω, vers 29):** Die oudste seun gebruik die woord vir 'n slaaf se diens. Hy het al die jare in die huis gewoon, maar soos 'n werknemer gedink. Die vader antwoord: *"My kind, jy is altyd by my, en alles wat ek het, is joune."* Hy gebruik die teer woord *teknon* – kind.
 
@@ -32,7 +32,7 @@ Lukas 15 vertel dieselfde in 'n verhaal. 'n Jongste seun het sy erfdeel opgeëis
 
 ## Praktiese Toepassing
 
-Baie gelowiges leef soos die oudste seun: getrou, hardwerkend, nooit 'n gebod oortree nie – en tog nie seker van die vader se liefde nie. Hulle dien, maar hulle fees nie. Hulle voel dat hulle sekerheid afhang van hoe goed hulle hierdie week was. Die vader se antwoord is vir hulle: *"My kind, jy is altyd by my, en alles wat ek het, is joune."*
+Baie gelowiges leef soos die oudste seun: getrou, hardwerkend, nooit 'n gebod oortree nie – en tog nie seker van die vader se liefde nie. Hulle dien, maar hulle vier nie fees nie. Hulle voel dat hulle sekerheid afhang van hoe goed hulle hierdie week was. Die vader se antwoord is vir hulle: *"My kind, jy is altyd by my, en alles wat ek het, is joune."*
 
 Ander gelowiges leef soos die jongste seun op pad terug: met 'n ingeoefende toespraak, oortuig dat hulle hoogstens 'n dagloner kan wees. Maar die vader hardloop. Hy laat jou nie eens jou toespraak klaarmaak nie.
 

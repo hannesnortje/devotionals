@@ -11,7 +11,7 @@ ref: "John 10:22-10:30"
 
 Gister het ons die skerpste waarskuwing in die Nuwe Testament gelees. Vandag lees ons een van die sterkste beloftes. Die eerlikheid sny albei kante toe: Die Bybel bevat ook beloftes wat, as ons hulle reguit lees, die gelowige vashou met 'n greep wat nie gebreek kan word nie.
 
-Johannes plaas hierdie gesprek *"die fees van die tempelinwyding"* – wat ons vandag as Chanoeka ken. Die fees het gevier hoe Judas die Makkabeër in 164 v.C. die tempel van die Siriese onteiening bevry en weer ingewy het. Dit was 'n fees van bevryding en van nasionale hoop. Dit is winter, en Jesus loop in die suilegang van Salomo, aan die oostekant van die tempelterrein. Die Jode drom om Hom saam: *"Hoe lank hou U ons nog in spanning? As U die Christus is, sê dit vir ons reguit."* Hulle soek 'n nuwe Makkabeër.
+Johannes plaas hierdie gesprek tydens *"die fees van die tempelinwyding"* – wat ons vandag as Chanoeka ken. Die fees het gevier hoe Judas die Makkabeër in 164 v.C. die tempel van die Siriese ontheiliging bevry en weer ingewy het. Dit was 'n fees van bevryding en van nasionale hoop. Dit is winter, en Jesus loop in die suilegang van Salomo, aan die oostekant van die tempelterrein. Die Jode drom om Hom saam: *"Hoe lank hou U ons nog in spanning? As U die Christus is, sê dit vir ons reguit."* Hulle soek 'n nuwe Makkabeër.
 
 Jesus antwoord nie met 'n politieke program nie, maar met die beeld wat Hy reeds gebruik het (10:1–18, dag 16): die herder en sy skape. Sy skape luister na sy stem. En dan volg een van die heerlikste beloftes in die Bybel: *"En Ek gee hulle die ewige lewe, en hulle sal tot in ewigheid nooit verlore gaan nie, en niemand sal hulle uit my hand ruk nie."*
 
@@ -25,13 +25,13 @@ Jesus antwoord nie met 'n politieke program nie, maar met die beeld wat Hy reeds
 ### Teologiese Kernwaarhede
 
 1. **Die greep is syne, nie ons s'n nie.** Die hele punt van Johannes 10 is dat die skape nie die Herder vashou nie; die Herder hou die skape vas. Die hand is syne, die greep is syne.
-2. **Die Calvinis: niemand, ook nie die skaap self nie.** "Niemand" is absoluut. Wie stilweg byvoeg "behalwe jy self", doen werk wat die teks nie uitnooi nie. Die ware skape sal nooit verlore gaan nie.
+2. **Die Calvinis: niemand, ook nie die skaap self nie.** "Niemand" is absoluut. Wie stilweg byvoeg "behalwe jy self", lees iets in wat die teks nie sê nie. Die ware skape sal nooit verlore gaan nie.
 3. **Die Arminiaan: geen mag van buite nie.** Geen duiwel, geen vervolger, geen wolf kan die gelowige uit Christus se hand ruk nie. Maar die belofte geld vir dié wat luister en volg, en die Skrif waarsku elders werklik teen wegdraai (dag 26).
 4. **Die vraag verander van vorm.** Vir wie na Christus gevlug het, verander die vraag stadig. Dit hou op om te wees: 'Kan ek Hom verloor?' en word: 'Sal Hy my verloor?' En op daardie vraag het Hy self die antwoord gegee.
 
 ## Praktiese Toepassing
 
-Die gelowige wat sy sekerheid in sy eie geloof soek, sal vind dat dit styg en daal met sy buie, sy omstandighede en hoe goed hy gisternag geslaap het. Die gelowige wat dit in Christus se greep soek, het 'n fondament wat nie beweeg nie. Moenie in jou eie hart soek na skoon bewyse van jou uitverkiesing nie – geen eerlike gelowige het dit nog ooit daar gevind nie. Kyk na Christus.
+Die gelowige wat sy sekerheid in sy eie geloof soek, sal vind dat dit styg en daal met sy buie, sy omstandighede en hoe goed hy gisternag geslaap het. Die gelowige wat dit in Christus se greep soek, het 'n fondament wat nie beweeg nie. Moenie in jou eie hart soek na duidelike bewyse van jou uitverkiesing nie – geen eerlike gelowige het dit nog ooit daar gevind nie. Kyk na Christus.
 
 Hierdie teks praat ook met mense wat bang is dat hulle te swak is om vas te hou. Jy hoef nie die Herder vas te hou nie. Jy is 'n skaap. Skape is nie bekend vir hulle sterk greep nie. Maar hulle Herder is groter as almal.
 
