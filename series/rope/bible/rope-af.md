@@ -5,7 +5,36 @@ translation: "Eie vertaling: Ou Testament uit die Hebreeus (Masoretiese Teks, We
 divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God = Theos"
 ---
 
+# Genesis {Gen}
+
+## Hoofstuk 50
+
+**15** Toe die broers van Josef sien dat hulle vader dood is, het hulle gesê: Miskien sal Josef ons haat en ons ten volle vergeld vir al die kwaad wat ons hom aangedoen het.
+**16** Daarom het hulle 'n boodskap na Josef gestuur: Jou vader het voor sy dood dit beveel:
+**17** So moet julle vir Josef sê: Ag, vergewe tog die oortreding van jou broers en hulle sonde, want hulle het jou kwaad aangedoen. Vergewe dan nou tog die oortreding van die dienaars van die God van jou vader. En Josef het gehuil toe hulle so met hom praat.
+**18** Toe het sy broers self ook gekom en voor hom neergeval en gesê: Hier is ons, ons is jou slawe.
+**19** Maar Josef het vir hulle gesê: Moenie bang wees nie, want is ek dan in die plek van God?
+**20** Julle het wel kwaad teen my bedink, maar God het dit ten goede bedink, om te doen wat vandag gebeur: om 'n groot volk in die lewe te hou.
+**21** Moet dan nou nie bang wees nie. Ek sal vir julle en julle kinders sorg. So het hy hulle getroos en hulle hart bemoedig.
+
+# Eksodus {Exod}
+
+## Hoofstuk 32
+
+**7** Toe sê die HERE vir Moses: Gaan, klim af, want jou volk wat jy uit Egipteland laat optrek het, het hulle verdorwe gedra.
+**8** Hulle het gou afgewyk van die pad wat Ek hulle beveel het. Hulle het vir hulle 'n gegote kalf gemaak en dit aanbid en daaraan geoffer en gesê: Dit is jou gode, Israel, wat jou uit Egipteland laat optrek het.
+**9** En die HERE sê vir Moses: Ek het hierdie volk gesien, en kyk, dit is 'n hardnekkige volk.
+**10** Laat My nou begaan, sodat my toorn teen hulle kan ontvlam en Ek hulle kan verteer; en van jou sal Ek 'n groot nasie maak.
+**11** Maar Moses het die HERE sy God gesmeek en gesê: Waarom, HERE, sou u toorn ontvlam teen u volk wat U met groot krag en 'n sterk hand uit Egipteland uitgelei het?
+**12** Waarom sou die Egiptenare sê: Met kwade bedoelings het Hy hulle uitgelei, om hulle in die berge dood te maak en hulle van die aardbodem af te vernietig? Draai terug van u brandende toorn, en kry berou oor die onheil wat U u volk wou aandoen.
+**13** Dink aan Abraham, Isak en Israel, u dienaars, aan wie U by Uself gesweer en vir wie U gesê het: Ek sal julle nageslag so talryk maak soos die sterre van die hemel, en hierdie hele land waarvan Ek gepraat het, sal Ek aan julle nageslag gee, en hulle sal dit vir altyd besit.
+**14** Toe het die HERE berou gekry oor die onheil wat Hy gesê het Hy sy volk sou aandoen.
+
 # Deuteronomium {Deut}
+
+## Hoofstuk 29
+
+**28** Die verborge dinge is vir die HERE ons God, maar die geopenbaarde dinge is vir ons en ons kinders tot in ewigheid, sodat ons al die woorde van hierdie wet kan nakom.
 
 ## Hoofstuk 30
 
@@ -51,6 +80,17 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 > Omdat jy die woord van die HERE verwerp het,
 > het Hy jou as koning verwerp.
 
+**29** En ook lieg die Roem van Israel nie en kry Hy nie berou nie, want Hy is nie 'n mens dat Hy berou sou kry nie.
+
+# Jeremia {Jer}
+
+## Hoofstuk 31
+
+**31** Kyk, daar kom dae, sê die HERE, dat Ek met die huis van Israel en met die huis van Juda 'n nuwe verbond sal sluit.
+**32** Nie soos die verbond wat Ek met hulle vaders gesluit het op die dag toe Ek hulle aan die hand gevat het om hulle uit Egipteland uit te lei nie – my verbond wat hulle verbreek het, al was Ek hulle eggenoot, sê die HERE.
+**33** Want dit is die verbond wat Ek ná daardie dae met die huis van Israel sal sluit, sê die HERE: Ek sal my wet binne-in hulle gee en dit op hulle hart skryf. Ek sal vir hulle 'n God wees, en hulle sal vir My 'n volk wees.
+**34** Hulle sal nie meer elkeen sy naaste en elkeen sy broer leer en sê: Ken die HERE nie, want hulle sal My almal ken, van die kleinste tot die grootste onder hulle, sê die HERE. Want Ek sal hulle ongeregtigheid vergewe en aan hulle sonde nie meer dink nie.
+
 # Esegiël {Ezek}
 
 ## Hoofstuk 36
@@ -66,6 +106,45 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **37** Jerusalem, Jerusalem, jy wat die profete doodmaak en dié stenig wat na jou gestuur is! Hoe dikwels wou Ek jou kinders bymekaarmaak soos 'n hen haar kuikens onder haar vlerke bymekaarmaak, en julle wou nie!
 **38** Kyk, julle huis word verlate aan julle oorgelaat.
 **39** Want Ek sê vir julle: Julle sal My van nou af nie meer sien voordat julle sê: Geseënd is Hy wat kom in die Naam van die Here nie.
+
+# Markus {Mark}
+
+## Hoofstuk 9
+
+**14** Toe hulle by die dissipels kom, het hulle 'n groot skare rondom hulle gesien en skrifgeleerdes wat met hulle redekawel.
+**15** En sodra die hele skare Hom sien, was hulle verbaas, en hulle het na Hom toe gehardloop en Hom gegroet.
+**16** Hy het hulle gevra: Waaroor redekawel julle met hulle?
+**17** Een uit die skare het Hom geantwoord: Meester, ek het my seun na U toe gebring; hy het 'n gees wat hom stom maak.
+**18** Waar dit hom ook al aangryp, gooi dit hom neer, en hy skuim en kners op sy tande en word styf. Ek het vir u dissipels gevra om dit uit te dryf, maar hulle kon nie.
+**19** Hy het hulle geantwoord: O ongelowige geslag, hoe lank moet Ek nog by julle wees? Hoe lank moet Ek julle nog verdra? Bring hom na My toe.
+**20** Hulle het hom na Hom toe gebring. Toe die gees Hom sien, het dit die seun dadelik ruk-ruk laat stuiptrek, en hy het op die grond geval en rondgerol en geskuim.
+**21** Jesus het sy vader gevra: Hoe lank het hy dit al? Hy antwoord: Van kleins af.
+**22** Dikwels het dit hom al in die vuur en in die water gegooi om hom dood te maak. Maar as U iets kan doen, het medelye met ons en help ons!
+**23** Jesus sê vir hom: Wat bedoel jy met 'as U kan'? Alles is moontlik vir hom wat glo.
+**24** Dadelik het die vader van die kind uitgeroep: Ek glo! Help my ongeloof!
+**25** Toe Jesus sien dat 'n skare saamdrom, het Hy die onrein gees bestraf en vir hom gesê: Jou stom en dowe gees, Ek beveel jou: Gaan uit hom uit en moet nooit weer in hom ingaan nie!
+**26** Met 'n skreeu en baie stuiptrekkings het dit uitgegaan, en die seun het soos 'n dooie geword, sodat baie gesê het dat hy dood is.
+**27** Maar Jesus het hom by die hand gevat en hom opgerig, en hy het opgestaan.
+**28** Toe Jesus in 'n huis ingegaan het, het sy dissipels Hom alleen gevra: Waarom kon ons dit nie uitdryf nie?
+**29** Hy het vir hulle gesê: Hierdie soort kan deur niks anders uitgaan as deur gebed nie.
+
+# Lukas {Luke}
+
+## Hoofstuk 15
+
+**20** En hy het opgestaan en na sy vader toe gegaan. Toe hy nog ver weg was, het sy vader hom gesien en innig jammer gekry vir hom; hy het gehardloop, hom om die hals geval en hom gesoen.
+**21** Die seun het vir hom gesê: Vader, ek het gesondig teen die hemel en teen u. Ek is nie meer werd om u seun genoem te word nie.
+**22** Maar die vader het vir sy slawe gesê: Bring gou die beste kleed en trek dit vir hom aan, en sit 'n ring aan sy hand en skoene aan sy voete.
+**23** Bring die vetgemaakte kalf en slag dit, en laat ons eet en fees vier,
+**24** want hierdie seun van my was dood en het weer lewend geword; hy was verlore en is gevind. En hulle het begin fees vier.
+**25** Maar sy oudste seun was op die land. Toe hy aankom en naby die huis kom, het hy musiek en dans gehoor.
+**26** Hy het een van die slawe nader geroep en gevra wat dit beteken.
+**27** Hy het vir hom gesê: Jou broer het gekom, en jou vader het die vetgemaakte kalf geslag, omdat hy hom gesond terug ontvang het.
+**28** Toe het hy kwaad geword en wou nie ingaan nie. Maar sy vader het uitgekom en hom gesmeek.
+**29** Hy het sy vader geantwoord: Kyk, so baie jare dien ek u al, en ek het nog nooit 'n gebod van u oortree nie, en vir my het u nog nooit 'n bokkie gegee dat ek saam met my vriende kon fees vier nie.
+**30** Maar toe hierdie seun van u kom, wat u besittings saam met prostitute deurgebring het, het u vir hom die vetgemaakte kalf geslag.
+**31** Toe sê hy vir hom: My kind, jy is altyd by my, en alles wat ek het, is joune.
+**32** Maar ons moes fees vier en bly wees, want hierdie broer van jou was dood en het lewend geword, hy was verlore en is gevind.
 
 # Johannes {John}
 
@@ -105,12 +184,43 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **16** Ek het ook ander skape wat nie uit hierdie kraal is nie. Hulle moet Ek ook bring, en hulle sal na my stem luister, en dit sal een kudde word, een herder.
 **17** Daarom het die Vader My lief, omdat Ek my lewe aflê om dit weer terug te neem.
 **18** Niemand neem dit van My af nie, maar Ek lê dit uit eie beweging af. Ek het mag om dit af te lê, en Ek het mag om dit weer terug te neem. Hierdie opdrag het Ek van my Vader ontvang.
+**22** Toe was dit die fees van die tempelinwyding in Jerusalem. Dit was winter,
+**23** en Jesus het in die tempel in die suilegang van Salomo rondgeloop.
+**24** Die Jode het toe om Hom saamgedrom en vir Hom gesê: Hoe lank hou U ons nog in spanning? As U die Christus is, sê dit vir ons reguit.
+**25** Jesus het hulle geantwoord: Ek het dit vir julle gesê, en julle glo nie. Die werke wat Ek in die Naam van my Vader doen, getuig van My.
+**26** Maar julle glo nie, omdat julle nie van my skape is nie.
+**27** My skape luister na my stem, en Ek ken hulle, en hulle volg My.
+**28** En Ek gee hulle die ewige lewe, en hulle sal tot in ewigheid nooit verlore gaan nie, en niemand sal hulle uit my hand ruk nie.
+**29** My Vader, wat hulle aan My gegee het, is groter as almal, en niemand kan hulle uit die hand van die Vader ruk nie.
+**30** Ek en die Vader is een.
 
 # Handelinge {Acts}
 
 ## Hoofstuk 1
 
 **25** om die plek in te neem van hierdie diens en apostelamp, waarvan Judas afgewyk het om na sy eie plek te gaan.
+
+## Hoofstuk 2
+
+**23** Hierdie Man, wat volgens die vasgestelde raad en voorkennis van God oorgelewer is, het julle deur die hand van wetteloses aan die kruis vasgenael en doodgemaak.
+
+## Hoofstuk 4
+
+**23** Nadat hulle vrygelaat is, het hulle na hulle eie mense gegaan en vertel wat die leierpriesters en die ouderlinge vir hulle gesê het.
+**24** Toe hulle dit hoor, het hulle eendragtig hulle stem tot God verhef en gesê: Heerser, U is die Een wat die hemel en die aarde en die see gemaak het en alles wat daarin is,
+**25** wat deur die Heilige Gees, deur die mond van ons vader Dawid, u kneg, gesê het:
+
+> Waarom het die nasies gewoed
+> en die volke nietige dinge bedink?
+> **26** Die konings van die aarde het opgestaan,
+> en die heersers het saam vergader
+> teen die Here en teen sy Gesalfde.
+
+**27** Want werklik, in hierdie stad het Herodes en Pontius Pilatus saam met die nasies en die volke van Israel vergader teen u heilige Kneg Jesus, wat U gesalf het,
+**28** om te doen wat u hand en u raad vooraf bepaal het dat moes gebeur.
+**29** En nou, Here, let op hulle dreigemente en gee aan u diensknegte om met alle vrymoedigheid u woord te spreek,
+**30** terwyl U u hand uitstrek om te genees, en tekens en wonders laat gebeur deur die Naam van u heilige Kneg Jesus.
+**31** Terwyl hulle bid, het die plek waar hulle vergader was, geskud, en hulle is almal met die Heilige Gees vervul en het die woord van God met vrymoedigheid gespreek.
 
 ## Hoofstuk 7
 
@@ -226,6 +336,17 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **17** Want die Skrif sê vir Farao: Juis hiervoor het Ek jou laat opstaan, sodat Ek in jou my krag kan toon en sodat my Naam op die hele aarde verkondig kan word.
 **18** Hy ontferm Hom dus oor wie Hy wil, en Hy verhard wie Hy wil.
 
+## Hoofstuk 11
+
+**33** O diepte van die rykdom en die wysheid en die kennis van God! Hoe ondeurgrondelik is sy oordele en onnaspeurlik sy weë!
+
+> **34** Want wie het die gedagtes van die Here geken?
+> Of wie was sy raadgewer?
+> **35** Of wie het Hom eerste iets gegee,
+> sodat dit aan hom terugbetaal moet word?
+
+**36** Want uit Hom en deur Hom en tot Hom is alle dinge. Aan Hom die heerlikheid tot in ewigheid! Amen.
+
 # Efesiërs {Eph}
 
 ## Hoofstuk 1
@@ -270,6 +391,21 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **10** sodat julle kan onderskei wat werklik saak maak, en suiwer en onberispelik kan wees vir die dag van Christus,
 **11** vervul met die vrug van geregtigheid wat deur Jesus Christus kom, tot eer en lof van God.
 
+## Hoofstuk 2
+
+**12** Daarom, my geliefdes, soos julle altyd gehoorsaam was – nie net wanneer ek by julle is nie, maar nou nog baie meer terwyl ek nie by julle is nie – werk julle verlossing uit met vrees en bewing,
+**13** want dit is God wat in julle werk, sowel die wil as die werk, ter wille van sy welbehae.
+
+# Kolossense {Col}
+
+## Hoofstuk 3
+
+**1** As julle dan saam met Christus opgewek is, soek die dinge wat daarbo is, waar Christus aan die regterhand van God sit.
+**2** Bedink die dinge wat daarbo is, nie dié wat op die aarde is nie.
+**3** Want julle het gesterf, en julle lewe is saam met Christus in God verborge.
+**4** Wanneer Christus, julle lewe, verskyn, dan sal julle ook saam met Hom in heerlikheid verskyn.
+**5** Maak dan dood wat aards in julle is: ontug, onreinheid, hartstog, slegte begeerte en die hebsug, wat afgodery is.
+
 # 1 Timoteus {1Tim}
 
 ## Hoofstuk 2
@@ -295,6 +431,32 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **6** wat Hy ryklik oor ons uitgestort het deur Jesus Christus, ons Redder,
 **7** sodat ons, geregverdig deur sy genade, erfgename kan word volgens die hoop op die ewige lewe.
 
+# Hebreërs {Heb}
+
+## Hoofstuk 6
+
+**4** Want dit is onmoontlik om dié wat een keer verlig is, wat die hemelse gawe gesmaak het en deelgenote van die Heilige Gees geword het,
+**5** wat die goeie woord van God en die kragte van die komende eeu gesmaak het,
+**6** en wat afgeval het, weer tot bekering te vernuwe – hulle wat vir hulleself die Seun van God weer kruisig en Hom aan die spot prysgee.
+**7** Want grond wat die reën indrink wat dikwels daarop val, en plante voortbring wat nuttig is vir dié ter wille van wie dit bewerk word, ontvang seën van God.
+**8** Maar as dit dorings en distels voortbring, deurstaan dit die toets nie en is dit naby aan die vloek; die einde daarvan is om verbrand te word.
+**9** Al praat ons so, geliefdes, is ons tog oortuig van beter dinge by julle, dinge wat by redding hoort.
+**10** Want God is nie onregverdig dat Hy julle werk sou vergeet en die liefde wat julle vir sy Naam bewys het toe julle die heiliges gedien het en hulle nog dien nie.
+**11** Maar ons verlang dat elkeen van julle dieselfde ywer toon vir die volle sekerheid van die hoop tot die einde toe,
+**12** sodat julle nie traag word nie, maar navolgers word van dié wat deur geloof en geduld die beloftes erf.
+**13** Want toe God aan Abraham die belofte gegee het, het Hy by Homself gesweer, omdat Hy by niemand groter kon sweer nie,
+**14** en gesê: "Ek sal jou sekerlik ryklik seën en jou ryklik vermeerder."
+**15** En so het Abraham, nadat hy geduldig gewag het, die belofte verkry.
+**16** Mense sweer immers by iemand wat groter is, en vir hulle maak die eed as bekragtiging 'n einde aan elke geskil.
+**17** Daarom het God, omdat Hy aan die erfgename van die belofte nog duideliker wou toon hoe onveranderlik sy raadsbesluit is, Hom met 'n eed borg gestel,
+**18** sodat ons deur twee onveranderlike dinge, waarin dit vir God onmoontlik is om te lieg, 'n sterk bemoediging kan hê – ons wat ons toevlug geneem het om die hoop vas te hou wat voor ons lê.
+**19** Hierdie hoop het ons as 'n anker van die siel, seker en vas, en dit reik tot in die binneste agter die voorhangsel,
+**20** waar Jesus as voorloper vir ons ingegaan het, Hy wat vir ewig hoëpriester geword het volgens die orde van Melgisedek.
+
+## Hoofstuk 7
+
+**25** Daarom kan Hy ook dié ten volle red wat deur Hom na God nader kom, omdat Hy altyd lewe om vir hulle in te tree.
+
 # 2 Petrus {2Pet}
 
 ## Hoofstuk 2
@@ -307,3 +469,15 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 
 **1** My liewe kinders, ek skryf hierdie dinge aan julle sodat julle nie sondig nie. En as iemand sondig, het ons 'n Voorspraak by die Vader, Jesus Christus, die Regverdige.
 **2** En Hy is die versoening vir ons sondes, en nie net vir ons s'n nie, maar ook vir dié van die hele wêreld.
+
+## Hoofstuk 3
+
+**1** Kyk watter liefde die Vader aan ons gegee het: dat ons kinders van God genoem word – en dit is ons ook! Daarom ken die wêreld ons nie, omdat dit Hom nie geken het nie.
+**2** Geliefdes, nou is ons kinders van God, en wat ons sal wees, is nog nie geopenbaar nie. Ons weet dat ons, wanneer Hy verskyn, soos Hy sal wees, want ons sal Hom sien soos Hy is.
+**3** En elkeen wat hierdie hoop op Hom het, reinig homself, net soos Hy rein is.
+
+# Openbaring {Rev}
+
+## Hoofstuk 13
+
+**8** En almal wat op die aarde woon, sal hom aanbid – elkeen wie se naam nie geskryf is in die boek van die lewe van die geslagte Lam van die grondlegging van die wêreld af nie.

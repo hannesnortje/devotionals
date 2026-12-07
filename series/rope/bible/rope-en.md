@@ -5,7 +5,36 @@ translation: "Own translation: Old Testament from the Hebrew (Masoretic Text, We
 divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = Theos"
 ---
 
+# Genesis {Gen}
+
+## Chapter 50
+
+**15** When Joseph's brothers saw that their father was dead, they said: Perhaps Joseph will hate us and pay us back in full for all the evil we did to him.
+**16** So they sent word to Joseph: Your father gave this command before he died:
+**17** This is what you shall say to Joseph: Please, forgive the transgression of your brothers and their sin, for they did evil to you. So now, please forgive the transgression of the servants of the God of your father. And Joseph wept when they spoke to him.
+**18** Then his brothers themselves also came, fell down before him and said: Here we are, we are your slaves.
+**19** But Joseph said to them: Do not be afraid, for am I in the place of God?
+**20** You meant evil against me, but God meant it for good, to bring about what is happening today: to keep many people alive.
+**21** So now, do not be afraid. I will provide for you and your little ones. So he comforted them and spoke to their hearts.
+
+# Exodus {Exod}
+
+## Chapter 32
+
+**7** Then the LORD said to Moses: Go, get down, for your people, whom you brought up out of the land of Egypt, have acted corruptly.
+**8** They have quickly turned aside from the way that I commanded them. They have made themselves a cast calf, bowed down to it, sacrificed to it and said: These are your gods, Israel, who brought you up out of the land of Egypt.
+**9** And the LORD said to Moses: I have seen this people, and see, it is a stiff-necked people.
+**10** Now leave me alone, so that my anger may burn against them and I may consume them; and of you I will make a great nation.
+**11** But Moses implored the LORD his God and said: Why, LORD, should your anger burn against your people, whom you brought out of the land of Egypt with great power and a mighty hand?
+**12** Why should the Egyptians say: With evil intent he brought them out, to kill them in the mountains and to wipe them off the face of the earth? Turn from your burning anger, and relent from the disaster you intended for your people.
+**13** Remember Abraham, Isaac and Israel, your servants, to whom you swore by yourself and said to them: I will make your offspring as numerous as the stars of heaven, and all this land of which I have spoken I will give to your offspring, and they shall possess it for ever.
+**14** Then the LORD relented from the disaster that he had said he would bring on his people.
+
 # Deuteronomy {Deut}
+
+## Chapter 29
+
+**28** The secret things belong to the LORD our God, but the things revealed belong to us and to our children for ever, so that we may do all the words of this law.
 
 ## Chapter 30
 
@@ -51,6 +80,17 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 > Because you have rejected the word of the LORD,
 > he has rejected you as king.
 
+**29** And the Glory of Israel does not lie and does not relent, for he is not a human being, that he should relent.
+
+# Jeremiah {Jer}
+
+## Chapter 31
+
+**31** See, days are coming, says the LORD, when I will make a new covenant with the house of Israel and with the house of Judah.
+**32** Not like the covenant that I made with their fathers on the day I took them by the hand to bring them out of the land of Egypt – my covenant that they broke, although I was their husband, says the LORD.
+**33** For this is the covenant that I will make with the house of Israel after those days, says the LORD: I will put my law within them and write it on their heart. I will be their God, and they shall be my people.
+**34** No longer shall each one teach his neighbour and each one his brother, saying: Know the LORD!, for they shall all know me, from the least of them to the greatest, says the LORD. For I will forgive their iniquity and remember their sin no more.
+
 # Ezekiel {Ezek}
 
 ## Chapter 36
@@ -66,6 +106,45 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **37** Jerusalem, Jerusalem, you who kill the prophets and stone those who are sent to you! How often I wanted to gather your children together, as a hen gathers her chicks under her wings, and you were not willing!
 **38** See, your house is left to you desolate.
 **39** For I tell you: you will not see me from now on until you say: Blessed is he who comes in the name of the Lord.
+
+# Mark {Mark}
+
+## Chapter 9
+
+**14** When they came to the disciples, they saw a large crowd around them and scribes arguing with them.
+**15** And as soon as the whole crowd saw him, they were amazed, and they ran to him and greeted him.
+**16** He asked them: What are you arguing with them about?
+**17** Someone from the crowd answered him: Teacher, I brought my son to you; he has a spirit that makes him mute.
+**18** Wherever it seizes him, it throws him down, and he foams and grinds his teeth and becomes rigid. I asked your disciples to cast it out, but they could not.
+**19** He answered them: O faithless generation, how long am I to be with you? How long am I to bear with you? Bring him to me.
+**20** They brought him to him. When the spirit saw him, it immediately threw the boy into convulsions, and he fell on the ground, rolling about and foaming.
+**21** Jesus asked his father: How long has this been happening to him? He said: From childhood.
+**22** It has often thrown him into fire and into water to destroy him. But if you can do anything, have compassion on us and help us!
+**23** Jesus said to him: What do you mean, 'if you can'? All things are possible for the one who believes.
+**24** Immediately the father of the child cried out: I believe! Help my unbelief!
+**25** When Jesus saw that a crowd was running together, he rebuked the unclean spirit and said to it: You mute and deaf spirit, I command you: come out of him and never enter him again!
+**26** With a shriek and many convulsions it came out, and the boy became like a corpse, so that many said that he was dead.
+**27** But Jesus took him by the hand and lifted him up, and he stood up.
+**28** When Jesus had gone into a house, his disciples asked him privately: Why could we not cast it out?
+**29** He said to them: This kind cannot come out by anything but prayer.
+
+# Luke {Luke}
+
+## Chapter 15
+
+**20** And he got up and went to his father. But while he was still far off, his father saw him and was filled with compassion; he ran, threw his arms around his neck and kissed him.
+**21** The son said to him: Father, I have sinned against heaven and before you. I am no longer worthy to be called your son.
+**22** But the father said to his slaves: Quickly bring out the best robe and put it on him, and put a ring on his hand and sandals on his feet.
+**23** Bring the fattened calf and kill it, and let us eat and celebrate,
+**24** for this son of mine was dead and has come to life again; he was lost and has been found. And they began to celebrate.
+**25** Now his elder son was in the field. As he came and drew near to the house, he heard music and dancing.
+**26** He called one of the servants and asked what this meant.
+**27** He said to him: Your brother has come, and your father has killed the fattened calf, because he has received him back safe and sound.
+**28** Then he became angry and refused to go in. But his father came out and pleaded with him.
+**29** He answered his father: Look, all these years I have been serving you, and I have never disobeyed a command of yours, and you never gave me a young goat so that I could celebrate with my friends.
+**30** But when this son of yours came, who has devoured your property with prostitutes, you killed the fattened calf for him.
+**31** And he said to him: Child, you are always with me, and all that is mine is yours.
+**32** But we had to celebrate and rejoice, for this brother of yours was dead and has come to life, he was lost and has been found.
 
 # John {John}
 
@@ -105,12 +184,43 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **16** I have other sheep that are not of this fold. I must bring them also, and they will listen to my voice, and there will be one flock, one shepherd.
 **17** For this reason the Father loves me, because I lay down my life in order to take it up again.
 **18** No one takes it from me, but I lay it down of my own accord. I have authority to lay it down, and I have authority to take it up again. This command I received from my Father.
+**22** At that time the feast of the Dedication took place in Jerusalem. It was winter,
+**23** and Jesus was walking in the temple, in the colonnade of Solomon.
+**24** So the Jews gathered around him and said to him: How long will you keep us in suspense? If you are the Christ, tell us plainly.
+**25** Jesus answered them: I told you, and you do not believe. The works that I do in my Father's name bear witness about me.
+**26** But you do not believe, because you are not among my sheep.
+**27** My sheep listen to my voice, and I know them, and they follow me.
+**28** And I give them eternal life, and they will never perish, and no one will snatch them out of my hand.
+**29** My Father, who has given them to me, is greater than all, and no one can snatch them out of the Father's hand.
+**30** I and the Father are one.
 
 # Acts {Acts}
 
 ## Chapter 1
 
 **25** to take the place in this ministry and apostleship from which Judas turned aside to go to his own place.
+
+## Chapter 2
+
+**23** This man, handed over according to the determined counsel and foreknowledge of God, you nailed to a cross and killed by the hands of lawless people.
+
+## Chapter 4
+
+**23** When they had been released, they went to their own people and reported what the chief priests and the elders had said to them.
+**24** When they heard it, they raised their voices to God with one accord and said: Sovereign Lord, you are the one who made the heaven and the earth and the sea and everything in them,
+**25** who said by the Holy Spirit, through the mouth of our father David, your servant:
+
+> Why did the nations rage
+> and the peoples plot in vain?
+> **26** The kings of the earth took their stand,
+> and the rulers gathered together
+> against the Lord and against his Anointed.
+
+**27** For truly, in this city Herod and Pontius Pilate, along with the nations and the peoples of Israel, gathered together against your holy servant Jesus, whom you anointed,
+**28** to do whatever your hand and your counsel had determined beforehand should happen.
+**29** And now, Lord, look on their threats and grant to your servants to speak your word with all boldness,
+**30** while you stretch out your hand to heal, and signs and wonders take place through the name of your holy servant Jesus.
+**31** When they had prayed, the place where they were gathered together was shaken, and they were all filled with the Holy Spirit and spoke the word of God with boldness.
 
 ## Chapter 7
 
@@ -226,6 +336,17 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **17** For the Scripture says to Pharaoh: For this very purpose I raised you up, that I might show my power in you, and that my name might be proclaimed in all the earth.
 **18** So then he has mercy on whom he wills, and he hardens whom he wills.
 
+## Chapter 11
+
+**33** O the depth of the riches and wisdom and knowledge of God! How unsearchable are his judgements and how inscrutable his ways!
+
+> **34** For who has known the mind of the Lord?
+> Or who has been his counsellor?
+> **35** Or who has first given to him,
+> that he should be repaid?
+
+**36** For from him and through him and to him are all things. To him be the glory for ever! Amen.
+
 # Ephesians {Eph}
 
 ## Chapter 1
@@ -270,6 +391,21 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **10** so that you may discern what really matters, and be pure and blameless for the day of Christ,
 **11** filled with the fruit of righteousness that comes through Jesus Christ, to the glory and praise of God.
 
+## Chapter 2
+
+**12** Therefore, my beloved, as you have always obeyed – not only when I am with you, but now much more while I am away – work out your own salvation with fear and trembling,
+**13** for it is God who is at work in you, both to will and to work, for his good pleasure.
+
+# Colossians {Col}
+
+## Chapter 3
+
+**1** If then you have been raised with Christ, seek the things that are above, where Christ is seated at the right hand of God.
+**2** Set your minds on the things that are above, not on the things that are on earth.
+**3** For you have died, and your life is hidden with Christ in God.
+**4** When Christ, who is your life, appears, then you also will appear with him in glory.
+**5** Put to death therefore what is earthly in you: sexual immorality, impurity, passion, evil desire and greed, which is idolatry.
+
 # 1 Timothy {1Tim}
 
 ## Chapter 2
@@ -295,6 +431,32 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **6** whom he poured out on us richly through Jesus Christ our Saviour,
 **7** so that, having been justified by his grace, we might become heirs according to the hope of eternal life.
 
+# Hebrews {Heb}
+
+## Chapter 6
+
+**4** For it is impossible for those who have once been enlightened, who have tasted the heavenly gift and have become partners of the Holy Spirit,
+**5** who have tasted the goodness of the word of God and the powers of the age to come,
+**6** and who have fallen away, to be renewed again to repentance – crucifying the Son of God again for themselves and holding him up to contempt.
+**7** For land that drinks the rain that often falls on it, and produces vegetation useful to those for whose sake it is cultivated, receives a blessing from God.
+**8** But if it bears thorns and thistles, it fails the test and is close to being cursed, and its end is to be burned.
+**9** But even though we speak like this, dear friends, we are convinced of better things in your case, things that belong to salvation.
+**10** For God is not unjust; he will not forget your work and the love you have shown for his name when you served the saints, as you still serve them.
+**11** And we long for each one of you to show the same eagerness for the full assurance of hope to the end,
+**12** so that you do not become sluggish, but imitate those who through faith and patience inherit the promises.
+**13** For when God made his promise to Abraham, since he had no one greater by whom to swear, he swore by himself,
+**14** saying: "I will surely bless you and surely multiply you."
+**15** And so, after waiting patiently, Abraham obtained the promise.
+**16** For people swear by someone greater than themselves, and for them an oath is the end of every dispute, as confirmation.
+**17** In the same way God, wanting to show even more clearly to the heirs of the promise how unchangeable his purpose was, guaranteed it with an oath,
+**18** so that through two unchangeable things, in which it is impossible for God to lie, we who have fled for refuge might have strong encouragement to hold fast to the hope set before us.
+**19** We have this hope as an anchor of the soul, sure and firm, and it enters the inner place behind the curtain,
+**20** where Jesus has entered as a forerunner on our behalf, having become high priest for ever according to the order of Melchizedek.
+
+## Chapter 7
+
+**25** That is why he is able to save completely those who approach God through him, since he always lives to intercede for them.
+
 # 2 Peter {2Pet}
 
 ## Chapter 2
@@ -307,3 +469,15 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 
 **1** My little children, I am writing these things to you so that you may not sin. And if anyone does sin, we have an advocate with the Father, Jesus Christ the righteous.
 **2** And he is the atoning sacrifice for our sins, and not for ours only but also for those of the whole world.
+
+## Chapter 3
+
+**1** See what kind of love the Father has given us: that we should be called children of God – and so we are! The reason the world does not know us is that it did not know him.
+**2** Beloved, we are God's children now, and what we will be has not yet been revealed. We know that when he appears we shall be like him, because we shall see him as he is.
+**3** And everyone who has this hope in him purifies himself, just as he is pure.
+
+# Revelation {Rev}
+
+## Chapter 13
+
+**8** And all who live on the earth will worship it – everyone whose name has not been written in the book of life of the slaughtered Lamb from the foundation of the world.

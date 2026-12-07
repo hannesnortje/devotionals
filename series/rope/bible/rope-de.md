@@ -5,7 +5,36 @@ translation: "Eigene Übersetzung: Altes Testament aus dem Hebräischen (Masoret
 divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = Theos"
 ---
 
+# 1. Mose {Gen}
+
+## Kapitel 50
+
+**15** Als die Brüder Josefs sahen, dass ihr Vater gestorben war, sagten sie: Vielleicht wird Josef uns hassen und uns all das Böse vergelten, das wir ihm angetan haben.
+**16** Darum ließen sie Josef sagen: Dein Vater hat vor seinem Tod geboten:
+**17** So sollt ihr zu Josef sagen: Ach, vergib doch die Übertretung deiner Brüder und ihre Sünde, denn sie haben dir Böses angetan. So vergib nun doch die Übertretung der Diener des Gottes deines Vaters. Und Josef weinte, als sie so zu ihm redeten.
+**18** Da kamen auch seine Brüder selbst, fielen vor ihm nieder und sagten: Siehe, wir sind deine Sklaven.
+**19** Josef aber sagte zu ihnen: Fürchtet euch nicht! Bin ich denn an Gottes Stelle?
+**20** Ihr habt zwar Böses gegen mich ersonnen, Gott aber hat es zum Guten ersonnen, um zu tun, was heute geschieht: ein großes Volk am Leben zu erhalten.
+**21** So fürchtet euch nun nicht! Ich will für euch und eure Kinder sorgen. So tröstete er sie und redete ihnen zu Herzen.
+
+# 2. Mose {Exod}
+
+## Kapitel 32
+
+**7** Da sagte der HERR zu Mose: Geh, steig hinab, denn dein Volk, das du aus dem Land Ägypten heraufgeführt hast, hat verderblich gehandelt.
+**8** Sie sind schnell von dem Weg abgewichen, den ich ihnen geboten habe. Sie haben sich ein gegossenes Kalb gemacht, es angebetet, ihm geopfert und gesagt: Das sind deine Götter, Israel, die dich aus dem Land Ägypten heraufgeführt haben.
+**9** Und der HERR sagte zu Mose: Ich habe dieses Volk gesehen, und siehe, es ist ein halsstarriges Volk.
+**10** Nun lass mich, damit mein Zorn gegen sie entbrennt und ich sie verzehre; dich aber will ich zu einem großen Volk machen.
+**11** Mose aber flehte den HERRN, seinen Gott, an und sagte: Warum, HERR, sollte dein Zorn entbrennen gegen dein Volk, das du mit großer Kraft und starker Hand aus dem Land Ägypten herausgeführt hast?
+**12** Warum sollen die Ägypter sagen: In böser Absicht hat er sie herausgeführt, um sie in den Bergen umzubringen und sie vom Erdboden zu vertilgen? Kehr um von deinem glühenden Zorn, und lass dich das Unheil reuen, das du deinem Volk antun wolltest.
+**13** Denk an Abraham, Isaak und Israel, deine Diener, denen du bei dir selbst geschworen und gesagt hast: Ich will eure Nachkommen so zahlreich machen wie die Sterne des Himmels, und dieses ganze Land, von dem ich geredet habe, will ich euren Nachkommen geben, und sie sollen es für immer besitzen.
+**14** Da reute den HERRN das Unheil, von dem er gesagt hatte, er werde es seinem Volk antun.
+
 # 5. Mose {Deut}
+
+## Kapitel 29
+
+**28** Das Verborgene gehört dem HERRN, unserem Gott, das Offenbarte aber gehört uns und unseren Kindern für immer, damit wir alle Worte dieses Gesetzes tun.
 
 ## Kapitel 30
 
@@ -51,6 +80,17 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 > Weil du das Wort des HERRN verworfen hast,
 > hat er dich als König verworfen.
 
+**29** Auch lügt der Ruhm Israels nicht und reut ihn nichts; denn er ist nicht ein Mensch, dass ihn etwas reuen müsste.
+
+# Jeremia {Jer}
+
+## Kapitel 31
+
+**31** Siehe, es kommen Tage, spricht der HERR, da werde ich mit dem Haus Israel und mit dem Haus Juda einen neuen Bund schließen.
+**32** Nicht wie der Bund, den ich mit ihren Vätern geschlossen habe an dem Tag, als ich sie bei der Hand nahm, um sie aus dem Land Ägypten herauszuführen – meinen Bund, den sie gebrochen haben, obwohl ich ihr Ehemann war, spricht der HERR.
+**33** Denn das ist der Bund, den ich nach jenen Tagen mit dem Haus Israel schließen werde, spricht der HERR: Ich lege mein Gesetz in ihr Inneres und schreibe es auf ihr Herz. Ich werde ihnen Gott sein, und sie werden mir Volk sein.
+**34** Und sie werden nicht mehr einer seinen Nächsten und einer seinen Bruder lehren und sagen: Erkennt den HERRN!, denn sie werden mich alle kennen, vom Kleinsten bis zum Größten unter ihnen, spricht der HERR. Denn ich werde ihre Schuld vergeben und an ihre Sünde nicht mehr denken.
+
 # Hesekiel {Ezek}
 
 ## Kapitel 36
@@ -66,6 +106,45 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 **37** Jerusalem, Jerusalem, die du die Propheten tötest und die steinigst, die zu dir gesandt sind! Wie oft wollte ich deine Kinder sammeln, wie eine Henne ihre Küken unter ihre Flügel sammelt, und ihr habt nicht gewollt!
 **38** Siehe, euer Haus wird euch verlassen überlassen.
 **39** Denn ich sage euch: Ihr werdet mich von jetzt an nicht mehr sehen, bis ihr sagt: Gesegnet sei, der da kommt im Namen des Herrn.
+
+# Markus {Mark}
+
+## Kapitel 9
+
+**14** Als sie zu den Jüngern kamen, sahen sie eine große Menge um sie herum und Schriftgelehrte, die mit ihnen stritten.
+**15** Und sobald die ganze Menge ihn sah, erschraken sie, liefen zu ihm hin und begrüßten ihn.
+**16** Er fragte sie: Was streitet ihr mit ihnen?
+**17** Einer aus der Menge antwortete ihm: Lehrer, ich habe meinen Sohn zu dir gebracht; er hat einen Geist, der ihn stumm macht.
+**18** Wo er ihn auch packt, reißt er ihn zu Boden, und er schäumt, knirscht mit den Zähnen und wird starr. Ich habe deine Jünger gebeten, ihn auszutreiben, aber sie konnten es nicht.
+**19** Er antwortete ihnen: O ungläubiges Geschlecht, wie lange soll ich noch bei euch sein? Wie lange soll ich euch noch ertragen? Bringt ihn zu mir.
+**20** Sie brachten ihn zu ihm. Als der Geist ihn sah, zerrte er den Jungen sofort hin und her, und er fiel auf die Erde, wälzte sich und schäumte.
+**21** Jesus fragte seinen Vater: Wie lange hat er das schon? Er antwortete: Von Kind auf.
+**22** Oft hat er ihn schon ins Feuer und ins Wasser geworfen, um ihn umzubringen. Aber wenn du etwas kannst, hab Erbarmen mit uns und hilf uns!
+**23** Jesus sagte zu ihm: Was heißt ‚wenn du kannst‘? Alles ist möglich dem, der glaubt.
+**24** Sofort schrie der Vater des Kindes: Ich glaube! Hilf meinem Unglauben!
+**25** Als Jesus sah, dass die Menge zusammenlief, bedrohte er den unreinen Geist und sagte zu ihm: Du stummer und tauber Geist, ich gebiete dir: Fahr aus von ihm und fahr nie wieder in ihn hinein!
+**26** Da schrie er, zerrte ihn heftig und fuhr aus; und der Junge wurde wie tot, sodass viele sagten, er sei gestorben.
+**27** Jesus aber nahm ihn bei der Hand und richtete ihn auf, und er stand auf.
+**28** Als Jesus in ein Haus gegangen war, fragten ihn seine Jünger allein: Warum konnten wir ihn nicht austreiben?
+**29** Er sagte zu ihnen: Diese Art kann durch nichts ausfahren als durch Gebet.
+
+# Lukas {Luke}
+
+## Kapitel 15
+
+**20** Und er stand auf und ging zu seinem Vater. Als er aber noch weit entfernt war, sah ihn sein Vater, und es jammerte ihn; er lief, fiel ihm um den Hals und küsste ihn.
+**21** Der Sohn sagte zu ihm: Vater, ich habe gesündigt gegen den Himmel und vor dir. Ich bin nicht mehr wert, dein Sohn zu heißen.
+**22** Der Vater aber sagte zu seinen Sklaven: Bringt schnell das beste Gewand und zieht es ihm an, und steckt ihm einen Ring an die Hand und gebt ihm Schuhe an die Füße.
+**23** Bringt das gemästete Kalb und schlachtet es, und lasst uns essen und feiern,
+**24** denn dieser mein Sohn war tot und ist wieder lebendig geworden; er war verloren und ist gefunden worden. Und sie fingen an zu feiern.
+**25** Sein älterer Sohn aber war auf dem Feld. Als er kam und sich dem Haus näherte, hörte er Musik und Tanz.
+**26** Er rief einen der Knechte herbei und erkundigte sich, was das sei.
+**27** Der sagte zu ihm: Dein Bruder ist gekommen, und dein Vater hat das gemästete Kalb geschlachtet, weil er ihn gesund wiederbekommen hat.
+**28** Da wurde er zornig und wollte nicht hineingehen. Sein Vater aber kam heraus und redete ihm zu.
+**29** Er antwortete seinem Vater: Siehe, so viele Jahre diene ich dir und habe nie ein Gebot von dir übertreten, und mir hast du nie einen Ziegenbock gegeben, dass ich mit meinen Freunden feiern konnte.
+**30** Als aber dieser dein Sohn gekommen ist, der dein Vermögen mit Prostituierten verprasst hat, hast du ihm das gemästete Kalb geschlachtet.
+**31** Er aber sagte zu ihm: Kind, du bist immer bei mir, und alles, was mein ist, ist dein.
+**32** Aber man musste feiern und sich freuen, denn dieser dein Bruder war tot und ist lebendig geworden, er war verloren und ist gefunden worden.
 
 # Johannes {John}
 
@@ -105,12 +184,43 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 **16** Ich habe noch andere Schafe, die nicht aus diesem Hof sind. Auch sie muss ich führen, und sie werden auf meine Stimme hören, und es wird eine Herde werden, ein Hirte.
 **17** Darum liebt mich der Vater, weil ich mein Leben hingebe, um es wieder zu nehmen.
 **18** Niemand nimmt es von mir, sondern ich gebe es von mir aus hin. Ich habe Vollmacht, es hinzugeben, und ich habe Vollmacht, es wieder zu nehmen. Diesen Auftrag habe ich von meinem Vater empfangen.
+**22** Damals fand in Jerusalem das Fest der Tempelweihe statt. Es war Winter,
+**23** und Jesus ging im Tempel in der Säulenhalle Salomos umher.
+**24** Da umringten ihn die Juden und sagten zu ihm: Wie lange hältst du uns noch hin? Wenn du der Christus bist, so sag es uns offen.
+**25** Jesus antwortete ihnen: Ich habe es euch gesagt, und ihr glaubt nicht. Die Werke, die ich im Namen meines Vaters tue, sie zeugen von mir.
+**26** Aber ihr glaubt nicht, weil ihr nicht von meinen Schafen seid.
+**27** Meine Schafe hören auf meine Stimme, und ich kenne sie, und sie folgen mir.
+**28** Und ich gebe ihnen ewiges Leben, und sie werden in Ewigkeit nicht verloren gehen, und niemand wird sie aus meiner Hand reißen.
+**29** Mein Vater, der sie mir gegeben hat, ist größer als alle, und niemand kann sie aus der Hand des Vaters reißen.
+**30** Ich und der Vater sind eins.
 
 # Apostelgeschichte {Acts}
 
 ## Kapitel 1
 
 **25** den Platz dieses Dienstes und Apostelamtes einzunehmen, von dem Judas abgewichen ist, um an seinen eigenen Ort zu gehen.
+
+## Kapitel 2
+
+**23** Diesen, der nach dem festgesetzten Ratschluss und der Vorkenntnis Gottes ausgeliefert wurde, habt ihr durch die Hand von Gesetzlosen ans Kreuz geschlagen und getötet.
+
+## Kapitel 4
+
+**23** Als sie freigelassen worden waren, gingen sie zu den Ihren und berichteten, was die Hohenpriester und die Ältesten zu ihnen gesagt hatten.
+**24** Als diese das hörten, erhoben sie einmütig ihre Stimme zu Gott und sagten: Herrscher, du bist es, der den Himmel und die Erde und das Meer gemacht hat und alles, was darin ist,
+**25** der du durch den Heiligen Geist, durch den Mund unseres Vaters David, deines Knechtes, gesagt hast:
+
+> Warum haben die Nationen getobt
+> und die Völker Nichtiges ersonnen?
+> **26** Die Könige der Erde sind aufgestanden,
+> und die Herrscher haben sich versammelt
+> gegen den Herrn und gegen seinen Gesalbten.
+
+**27** Denn wahrhaftig, in dieser Stadt haben sich Herodes und Pontius Pilatus mit den Nationen und den Völkern Israels versammelt gegen deinen heiligen Knecht Jesus, den du gesalbt hast,
+**28** um zu tun, was deine Hand und dein Ratschluss im Voraus bestimmt hatten, dass es geschehen sollte.
+**29** Und nun, Herr, sieh auf ihre Drohungen und gib deinen Knechten, mit allem Freimut dein Wort zu reden,
+**30** indem du deine Hand ausstreckst zur Heilung und Zeichen und Wunder geschehen lässt durch den Namen deines heiligen Knechtes Jesus.
+**31** Als sie gebetet hatten, erbebte der Ort, an dem sie versammelt waren, und sie wurden alle mit dem Heiligen Geist erfüllt und redeten das Wort Gottes mit Freimut.
 
 ## Kapitel 7
 
@@ -226,6 +336,17 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 **17** Denn die Schrift sagt zum Pharao: Eben dazu habe ich dich aufstehen lassen, damit ich an dir meine Kraft erweise und damit mein Name auf der ganzen Erde verkündigt werde.
 **18** So erbarmt er sich nun, wessen er will, und verhärtet, wen er will.
 
+## Kapitel 11
+
+**33** O Tiefe des Reichtums und der Weisheit und der Erkenntnis Gottes! Wie unergründlich sind seine Gerichte und unerforschlich seine Wege!
+
+> **34** Denn wer hat die Gedanken des Herrn erkannt?
+> Oder wer ist sein Ratgeber gewesen?
+> **35** Oder wer hat ihm zuerst etwas gegeben,
+> sodass es ihm vergolten werden müsste?
+
+**36** Denn aus ihm und durch ihn und zu ihm hin sind alle Dinge. Ihm sei die Herrlichkeit in Ewigkeit! Amen.
+
 # Epheser {Eph}
 
 ## Kapitel 1
@@ -270,6 +391,21 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 **10** damit ihr prüfen könnt, worauf es wirklich ankommt, und lauter und ohne Anstoß seid für den Tag Christi,
 **11** erfüllt mit der Frucht der Gerechtigkeit, die durch Jesus Christus kommt, zur Ehre und zum Lob Gottes.
 
+## Kapitel 2
+
+**12** Darum, meine Geliebten, wie ihr allezeit gehorsam gewesen seid – nicht nur, wenn ich bei euch bin, sondern jetzt noch viel mehr, da ich nicht bei euch bin –, wirkt eure Rettung aus mit Furcht und Zittern,
+**13** denn Gott ist es, der in euch wirkt, sowohl das Wollen als auch das Wirken, zu seinem Wohlgefallen.
+
+# Kolosser {Col}
+
+## Kapitel 3
+
+**1** Seid ihr nun mit Christus auferweckt, so sucht, was droben ist, wo Christus zur Rechten Gottes sitzt.
+**2** Sinnt auf das, was droben ist, nicht auf das, was auf der Erde ist.
+**3** Denn ihr seid gestorben, und euer Leben ist mit Christus verborgen in Gott.
+**4** Wenn Christus, euer Leben, offenbar wird, dann werdet auch ihr mit ihm offenbar werden in Herrlichkeit.
+**5** So tötet nun, was irdisch an euch ist: Unzucht, Unreinheit, Leidenschaft, böse Begierde und die Habsucht, die Götzendienst ist.
+
 # 1. Timotheus {1Tim}
 
 ## Kapitel 2
@@ -295,6 +431,32 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 **6** den er reichlich über uns ausgegossen hat durch Jesus Christus, unseren Retter,
 **7** damit wir, gerechtfertigt durch seine Gnade, Erben werden nach der Hoffnung auf das ewige Leben.
 
+# Hebräer {Heb}
+
+## Kapitel 6
+
+**4** Denn es ist unmöglich, diejenigen, die einmal erleuchtet worden sind, die die himmlische Gabe geschmeckt haben und Teilhaber am Heiligen Geist geworden sind,
+**5** die das gute Wort Gottes und die Kräfte des kommenden Zeitalters geschmeckt haben
+**6** und die abgefallen sind, noch einmal zur Umkehr zu erneuern – sie, die für sich selbst den Sohn Gottes wieder kreuzigen und ihn dem Spott preisgeben.
+**7** Denn ein Land, das den Regen trinkt, der oft darauf fällt, und Pflanzen hervorbringt, die denen nützen, für die es bebaut wird, empfängt Segen von Gott.
+**8** Bringt es aber Dornen und Disteln hervor, so hält es der Prüfung nicht stand und ist dem Fluch nahe; sein Ende ist das Verbrennen.
+**9** Auch wenn wir so reden, ihr Lieben, sind wir doch bei euch vom Besseren überzeugt, von dem, was zur Rettung gehört.
+**10** Denn Gott ist nicht ungerecht, dass er euer Werk vergessen würde und die Liebe, die ihr seinem Namen erwiesen habt, als ihr den Heiligen gedient habt und noch dient.
+**11** Wir wünschen aber sehr, dass jeder von euch denselben Eifer zeigt für die volle Gewissheit der Hoffnung bis zum Ende,
+**12** damit ihr nicht träge werdet, sondern Nachahmer derer werdet, die durch Glauben und Geduld die Verheißungen erben.
+**13** Denn als Gott Abraham die Verheißung gab, schwor er bei sich selbst, da er bei keinem Größeren schwören konnte,
+**14** und sprach: „Gewiss, ich will dich reich segnen und dich reich vermehren.“
+**15** Und so erlangte Abraham, nachdem er geduldig gewartet hatte, die Verheißung.
+**16** Menschen schwören ja bei einem Größeren, und der Eid dient ihnen zur Bekräftigung und beendet jeden Streit.
+**17** Darum hat sich Gott, weil er den Erben der Verheißung noch deutlicher zeigen wollte, wie unwandelbar sein Ratschluss ist, mit einem Eid verbürgt,
+**18** damit wir durch zwei unwandelbare Dinge, bei denen Gott unmöglich lügen kann, eine starke Ermutigung haben, wir, die wir unsere Zuflucht genommen haben, um die Hoffnung festzuhalten, die vor uns liegt.
+**19** Diese Hoffnung haben wir als einen Anker der Seele, sicher und fest, der hineinreicht in das Innere hinter dem Vorhang,
+**20** wohin Jesus als Vorläufer für uns hineingegangen ist, der Hoherpriester in Ewigkeit geworden ist nach der Ordnung Melchisedeks.
+
+## Kapitel 7
+
+**25** Darum kann er auch die völlig retten, die durch ihn zu Gott herantreten, da er allezeit lebt, um für sie einzutreten.
+
 # 2. Petrus {2Pet}
 
 ## Kapitel 2
@@ -307,3 +469,15 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 
 **1** Meine Kinder, ich schreibe euch dies, damit ihr nicht sündigt. Und wenn jemand sündigt, haben wir einen Fürsprecher beim Vater, Jesus Christus, den Gerechten.
 **2** Und er ist die Sühnung für unsere Sünden, aber nicht nur für die unseren, sondern auch für die der ganzen Welt.
+
+## Kapitel 3
+
+**1** Seht, welche Liebe uns der Vater gegeben hat: dass wir Kinder Gottes heißen – und wir sind es! Darum kennt uns die Welt nicht, weil sie ihn nicht erkannt hat.
+**2** Geliebte, jetzt sind wir Kinder Gottes, und was wir sein werden, ist noch nicht offenbar geworden. Wir wissen, dass wir ihm gleich sein werden, wenn er offenbar wird, denn wir werden ihn sehen, wie er ist.
+**3** Und jeder, der diese Hoffnung auf ihn hat, reinigt sich selbst, wie er rein ist.
+
+# Offenbarung {Rev}
+
+## Kapitel 13
+
+**8** Und alle, die auf der Erde wohnen, werden es anbeten – jeder, dessen Name nicht geschrieben ist im Buch des Lebens des geschlachteten Lammes seit Grundlegung der Welt.
