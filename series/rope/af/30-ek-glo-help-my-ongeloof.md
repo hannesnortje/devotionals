@@ -38,7 +38,7 @@ Na dertig dae hou ons die tou nog aan albei kante vas. Ons het nie die spanning 
 
 **Tweedens: verwag geheimenis en leer om dit lief te hê.** Die verborge dinge behoort aan die HERE (dag 25). Hou op om in die geheime raad van God op te klim. Aanbidding is wat gebeur waar die verstand nie verder kan nie.
 
-**Derdens: plant jou sekerheid in Christus, nie in jou stelsel nie – en laat daardie sekerheid in gehoorsaamheid wandel.** Geen stelsel, hoe sorgvuldig ook al gebou, kan 'n siel in die klein uurtjies van die nag vashou nie. Net Christus kan. Bid asof alles van God se soewereine genade afhang – want dit doen. Leef asof alles van jou getroue wandel afhang – want dit doen ook. Albei, altyd albei.
+**Derdens: plant jou sekerheid in Christus, nie in jou stelsel nie – en laat daardie sekerheid in gehoorsaamheid wandel.** Geen stelsel, hoe sorgvuldig ook al gebou, kan 'n siel in die klein uurtjies van die nag vashou nie. Net Christus kan. Bid asof alles van God se soewereine genade afhang – want dit is so. Leef asof alles van jou getroue wandel afhang – want dit is ook so. Albei, altyd albei.
 
 'n Stap vir vandag: Bid die vader se gebed, met jou eie woorde vir wat jy glo en vir waar jy twyfel: 'Ek glo, Here … help my ongeloof.' Sluit dan af met die ou woorde van die Hervorming: *Soli Deo gloria* – aan God alleen die eer.
 
@@ -47,7 +47,7 @@ Na dertig dae hou ons die tou nog aan albei kante vas. Ons het nie die spanning 
 - **My gebed:** Waar in my lewe moet ek vandag bid: "Ek glo! Help my ongeloof!"?
 - **Die vallei:** Waar sien ek in my gemeente "skrifgeleerdes wat redekawel" terwyl iemand met nood wag? Hoe kan ek help?
 - **Die tou:** Watter kant van die tou het ek in hierdie dertig dae opnuut leer vashou?
-- **Die drie oortuigings:** Watter van die drie oortuigings het ek die meeste nodig – die valse keuse weier, die geheimenis liefhê, of my sekerheid in Christus plant?
+- **Die drie oortuigings:** Watter van die drie oortuigings het ek die meeste nodig – om die valse keuse te weier, om die geheimenis lief te hê, of om my sekerheid in Christus te plant?
 
 ## Gebed
 
