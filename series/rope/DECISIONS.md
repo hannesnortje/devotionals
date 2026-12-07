@@ -1,0 +1,13 @@
+# Decisions – rope (Albei Ente van die Tou / Beide Enden des Seils / Holding the Rope at Both Ends)
+
+Source: Hannes's booklet "Calvinism vs. Arminianism: A Journey into the Antinomy of Grace – Holding the Rope at Both Ends" (EN PDF, DE docx in source/).
+
+| Date | Decision |
+|---|---|
+| 2026-12-07 | Thematic series (kind: thematic, original_language: mixed), slug `rope`, draft. Titles: AF "Albei Ente van die Tou", DE "Beide Enden des Seils", EN "Holding the Rope at Both Ends" (Hannes). |
+| 2026-12-07 | Length: 30 days in six parts (Hannes chose "about 30" over the proposed 21), one kit session per part: 1 the old question (1–4), 2 what both sides share (5–10), 3 the one question – can grace be resisted? (11–12), 4 the five points, both sides (13–20), 5 holding the rope at both ends (21–25), 6 assurance (26–30). Each day built on one Bible passage, not on a system. |
+| 2026-12-07 | Five-point days present the Calvinist and Arminian readings fairly and land in the antinomy in the application; Hannes's verdicts (Omnisnullus test, witness of history, ch. 8), Dort vs. Remonstrance in detail and Owen's trilemma go to the appendix (PLAYBOOK §14). Reason: many AF readers confess the Canons of Dort. Hannes's positions stay as he wrote them. |
+| 2026-12-07 | Base text: the short editions (EN "Short Edition", DE "Kurzausgabe", in source/); the long editions are background only. Short editions offered as PDFs in files/, linked from the appendix, with a notice page after the title page (EN: NIV notice; DE: Lutherbibel 2017 © 2016 DBG; author copyright), as for grafted (Hannes). |
+| 2026-12-07 | Outline adjusted to the short edition: day 4 Deut 30:11–20 (instead of Ezek 18); day 15 1 Sam 15:10–23 – Saul and Judas chosen for an office (John 6:70); tetagmenoi (Acts 13:48) as a note in day 14; day 18 John 6:60–71; day 24 Phil 2:12–13 with Col 3:1–5 and the "fully divine, fully human" analogies (Trinity, Chalcedon, marriage). Kit sessions 1–6 build on the discussion guide in Appendix C (FCGL preachers' circle). |
+| 2026-12-07 | Bible text: own translation of the passages used (WLC/SBLGNT), never the NIV quoted in the booklet. AF drafted from the EN booklet (no AF original); DE stays close to Hannes's DE translation. |
+| 2026-12-07 | Bible text days 1–10 (Deut 30:11–20; Ezek 36:25–27; John 6:35–45; Rom 3:9–20, 7:14–25, 8:28–30; Eph 1:3–14, 2:1–10; 1 Tim 2:1–6; Titus 3:3–7) approved by Hannes in AF; DE/EN translated. Reused verbatim: Ezek 36:25–27 from grafted, 1 Tim 2:1–6 from 1tim. Choices: Rom 8:29 proegnō/proōrisen neutral "vooraf geken / vooraf bestem" (both readings open); Rom 3:9 "Is ons beter daaraan toe?"; Rom 3:20 "geen mens" (pasa sarx); Eph 2:2 "die ongehoorsame mense"; John 6:44 helkuō "trek"; sōtēr "Redder" (as 1tim). |
