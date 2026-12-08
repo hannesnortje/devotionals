@@ -57,7 +57,7 @@ Maar let op die teks: jy kan nie vers 22 ("laat ons nader kom") en vers 23 ("laa
 
 ## Gebed
 
-*Hemelse Vader, met diepe verwondering en dankbaarheid kom ek vandag met vrymoedigheid nader tot in U heilige teenwoordigheid. Ek kom nie op grond van my eie verdienste nie, maar alleen deur die kosbare bloed van Jesus, langs die nuwe en lewende weg wat Hy deur Sy gebroke liggaam aan die kruis vir my oopgeskeur het.*
+*Hemelse Vader, met diepe verwondering en dankbaarheid kom ek vandag met vrymoedigheid nader tot in u heilige teenwoordigheid. Ek kom nie op grond van my eie verdienste nie, maar alleen deur die kosbare bloed van Jesus, langs die nuwe en lewende weg wat Hy deur sy gebroke liggaam aan die kruis vir my oopgeskeur het.*
 
 *Here Jesus, my groot Priester oor die huis van God, dankie dat U my hart skoon gesprinkel het van 'n slegte gewete. Help my om vandag met 'n opregte, onverdeelde hart en in die volle sekerheid van die geloof naby aan U te leef. Waar die storms van die lewe teen my waai, gee my die genade om die belydenis van my hoop sonder om te wankel en regop vas te hou, omdat ek weet dat U wat dit beloof het, volkome getrou is.*
 

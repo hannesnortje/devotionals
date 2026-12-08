@@ -45,8 +45,8 @@ Tweedens herinner verse 12 en 13 ons dat ware rus slegs moontlik is wanneer ons 
 
 ## Gebed
 
-*Lewende en Alwetende Vader, ek kom buig vandag sonder enige skyn of maskers voor U neer. Voor U oë is niks verborge nie; U sien dwarsdeur my uiterlike woorde en dade tot in die diepste oorlegginge en motiewe van my hart. En tog, ten spyte daarvan dat U alles van my weet, nooi U my vandag liefdevol uit om in U rus in te gaan.*
+*Lewende en Alwetende Vader, ek kom buig vandag sonder enige skyn of maskers voor U neer. Voor u oë is niks verborge nie; U sien dwarsdeur my uiterlike woorde en dade tot in die diepste oorlegginge en motiewe van my hart. En tog, ten spyte daarvan dat U alles van my weet, nooi U my vandag liefdevol uit om in u rus in te gaan.*
 
-*Here Jesus, dankie dat U my ware Josua is wat my nie net na 'n tydelike aardse belofte lei nie, maar my inbring in die ewige sabbatsrus van God. Vergewe my vir al die kere wat ek U Woord gehoor het, maar dit nie met geloof in my hart verenig het nie. Vergewe my vir my rustelose geswoeg om dinge in my eie krag te probeer regruk en beheer.*
+*Here Jesus, dankie dat U my ware Josua is wat my nie net na 'n tydelike aardse belofte lei nie, maar my inbring in die ewige sabbatsrus van God. Vergewe my vir al die kere wat ek u Woord gehoor het, maar dit nie met geloof in my hart verenig het nie. Vergewe my vir my rustelose geswoeg om dinge in my eie krag te probeer regruk en beheer.*
 
-*Ek gee vandag my hart gewillig oor aan die skerp, lewende swaard van U Woord. Sny deur my eie selfbedrog, my trots en my kleingeloof. Genees wat gebroke is in my binneste en help my om vandag te rus van my eie werke, volkome geborge in die voltooide kruiswerk van my Verlosser. Amen.*
+*Ek gee vandag my hart gewillig oor aan die skerp, lewende swaard van u Woord. Sny deur my eie selfbedrog, my trots en my kleingeloof. Genees wat gebroke is in my binneste en help my om vandag te rus van my eie werke, volkome geborge in die voltooide kruiswerk van my Verlosser. Amen.*

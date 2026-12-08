@@ -54,8 +54,8 @@ Meer nog: Hy het jou nie net tweeduisend jaar gelede aan die kruis gered en jou 
 
 ## Gebed
 
-*Heilige en verhewe Vader, ek loof U dat U my nie oorgelaat het aan 'n swak en magtelose stelsel van uiterlike wette wat my nooit volmaak kon maak nie. Dankie vir die beter hoop waardeur ek vandag met vrymoedigheid tot vlak voor U troon mag nader.*
+*Heilige en verhewe Vader, ek loof U dat U my nie oorgelaat het aan 'n swak en magtelose stelsel van uiterlike wette wat my nooit volmaak kon maak nie. Dankie vir die beter hoop waardeur ek vandag met vrymoedigheid tot vlak voor u troon mag nader.*
 
-*Here Jesus, ek aanbid U as my ewige Hoëpriester volgens die orde van Melgisedek. U priesterskap berus nie op sterflike mensewerk nie, maar op die krag van U onvernietigbare opstandingslewe en die onveranderlike eed van God. Dankie dat U eens en vir altyd die volmaakte offer gebring het toe U Uself aan die kruis vir my gegee het — daar is niks wat ek ooit by U voltooide werk kan of hoef te voeg nie.*
+*Here Jesus, ek aanbid U as my ewige Hoëpriester volgens die orde van Melgisedek. U priesterskap berus nie op sterflike mensewerk nie, maar op die krag van u onvernietigbare opstandingslewe en die onveranderlike eed van God. Dankie dat U eens en vir altyd die volmaakte offer gebring het toe U Uself aan die kruis vir my gegee het — daar is niks wat ek ooit by u voltooide werk kan of hoef te voeg nie.*
 
-*Wat 'n onbeskryflike troos om te weet dat U my Borg is wat persoonlik vir my lewe instaan, en dat U op hierdie oomblik in die hemel leef om vir my by die Vader in te tree! Red my vandag ten volle, Here — tot in die diepste hoeke van my hart en tot aan die uiterste einde van my reis. Ek rus veilig in U hande. Amen.*
+*Wat 'n onbeskryflike troos om te weet dat U my Borg is wat persoonlik vir my lewe instaan, en dat U op hierdie oomblik in die hemel leef om vir my by die Vader in te tree! Red my vandag ten volle, Here — tot in die diepste hoeke van my hart en tot aan die uiterste einde van my reis. Ek rus veilig in u hande. Amen.*

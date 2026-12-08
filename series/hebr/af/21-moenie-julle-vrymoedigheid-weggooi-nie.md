@@ -62,8 +62,8 @@ Kyk derdens na die oproep in verse 35–39: **Moenie jou skild van vrymoedigheid
 
 ## Gebed
 
-*Lewende en heilige God, met diepe eerbied buig ek voor U majesteit. U Woord herinner my vandag hoe ernstig en kosbaar die offer van U Seun is. Bewaar my hart daarvan om ooit die kosbare bloed van die verbond waardeur ek geheilig is, as iets alledaags of vanselfsprekend te beskou, of om die Gees van genade deur ongeloof te bedroef.*
+*Lewende en heilige God, met diepe eerbied buig ek voor u majesteit. U Woord herinner my vandag hoe ernstig en kosbaar die offer van u Seun is. Bewaar my hart daarvan om ooit die kosbare bloed van die verbond waardeur ek geheilig is, as iets alledaags of vanselfsprekend te beskou, of om die Gees van genade deur ongeloof te bedroef.*
 
-*Here Jesus, dankie dat U my in my verlede al deur soveel storms en worstelinge gedra het. Wanneer ek vandag moeg word op die pad, herinner my aan U getrouheid in die vroeëre dae. Maak my oë oop vir die onverganklike skat wat ek in U het – 'n beter en blywende besitting wat geen aardse verlies ooit van my kan wegneem nie.*
+*Here Jesus, dankie dat U my in my verlede al deur soveel storms en worstelinge gedra het. Wanneer ek vandag moeg word op die pad, herinner my aan u getrouheid in die vroeëre dae. Maak my oë oop vir die onverganklike skat wat ek in U het – 'n beter en blywende besitting wat geen aardse verlies ooit van my kan wegneem nie.*
 
-*Ek kies vandag om my vrymoedigheid en my skild van geloof nie weg te gooi nie. Gee my deur U Gees die volharding en uithouvermoë om U wil te bly doen terwyl ek uitsien na U koms. Nog net 'n klein, klein rukkie, dan sal U wat kom, kom en nie talm nie! Dankie dat ek deur U genade nie behoort aan dié wat terugtrek tot verderf nie, maar aan dié wat glo tot behoud van die siel. Amen.*
+*Ek kies vandag om my vrymoedigheid en my skild van geloof nie weg te gooi nie. Gee my deur u Gees die volharding en uithouvermoë om u wil te bly doen terwyl ek uitsien na u koms. Nog net 'n klein, klein rukkie, dan sal U wat kom, kom en nie talm nie! Dankie dat ek deur u genade nie behoort aan dié wat terugtrek tot verderf nie, maar aan dié wat glo tot behoud van die siel. Amen.*

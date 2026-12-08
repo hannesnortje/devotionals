@@ -51,8 +51,8 @@ Terselfdertyd leer vers 8 ons 'n kosbare les oor ons eie beproewings: as selfs d
 
 ## Gebed
 
-*Barmhartige Vader, met diepe dankbaarheid en verwondering nader ek vandag met vrymoedigheid tot U troon van genade. Ek kom nie op grond van my eie prestasie of waardigheid nie, maar alleen omdat my groot Hoëpriester, Jesus die Seun van God, reeds deur die hemele gegaan het en die weg vir my met Sy eie bloed geopen het.*
+*Barmhartige Vader, met diepe dankbaarheid en verwondering nader ek vandag met vrymoedigheid tot u troon van genade. Ek kom nie op grond van my eie prestasie of waardigheid nie, maar alleen omdat my groot Hoëpriester, Jesus die Seun van God, reeds deur die hemele gegaan het en die weg vir my met sy eie bloed geopen het.*
 
 *Here Jesus, dankie dat U nie koud of onverskillig staan teenoor my menslike broosheid nie. U ken die gewig van versoeking, U ken die druk van angs in Getsemane, en U weet hoe dit voel om met trane tot die Vader te roep. Dankie dat U volkome met my swakhede kan meevoel, en dat U my met sagte geduld dra wanneer ek dwaal of kortkom.*
 
-*Ek vra vandag vir U barmhartigheid oor my foute en U vars genade vir die uitdagings wat voor my lê. Gee my U hulp presies op die regte tyd. Leer my ook om, net soos U, nie teen die moeilike seisoene van die lewe te rebelleer nie, maar om in elke beproewing gehoorsaamheid te leer en naby aan die Vader se hart te bly. Amen.*
+*Ek vra vandag vir u barmhartigheid oor my foute en u vars genade vir die uitdagings wat voor my lê. Gee my u hulp presies op die regte tyd. Leer my ook om, net soos U, nie teen die moeilike seisoene van die lewe te rebelleer nie, maar om in elke beproewing gehoorsaamheid te leer en naby aan die Vader se hart te bly. Amen.*

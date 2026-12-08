@@ -55,8 +55,8 @@ Laastens, leef vandag in die vrede van vers 14 se balans: jy hoef nie moedeloos 
 
 ## Gebed
 
-*Hemelse Vader, ek staan vandag verstom voor die volmaaktheid van U verlossingsplan. Waar geen menslike poging en geen duisende offers ooit die skuldvlek van my siel kon uitwis nie, het U self die weg gebaan.*
+*Hemelse Vader, ek staan vandag verstom voor die volmaaktheid van u verlossingsplan. Waar geen menslike poging en geen duisende offers ooit die skuldvlek van my siel kon uitwis nie, het U self die weg gebaan.*
 
-*Here Jesus, ek dank U dat U in gehoorsaamheid aan die Vader gekom het en met die liggaam wat vir U berei is, die volle prys aan die kruis betaal het. Dankie dat U nie meer hoef te staan soos 'n aardse priester wie se werk nooit klaar is nie, maar dat U ná U eenmalige, volmaakte offer aan die regterhand van God gaan sit het. Ek loof U dat ek deur daardie een enkele offer vir altyd voor die Vader volmaak gemaak is terwyl U Gees my daagliks heilig.*
+*Here Jesus, ek dank U dat U in gehoorsaamheid aan die Vader gekom het en met die liggaam wat vir U berei is, die volle prys aan die kruis betaal het. Dankie dat U nie meer hoef te staan soos 'n aardse priester wie se werk nooit klaar is nie, maar dat U ná U eenmalige, volmaakte offer aan die regterhand van God gaan sit het. Ek loof U dat ek deur daardie een enkele offer vir altyd voor die Vader volmaak gemaak is terwyl u Gees my daagliks heilig.*
 
-*Vergewe my wanneer ek deur my eie selfverwyt en boetedoening nog probeer om iets by U kruiswerk te voeg, asof U bloed nie genoeg was nie. Omdat daar nou volkome vergewing is, lê ek elke eie "offer" vir skuld vandag neer. Neem my lewe, my liggaam en my wil vandag opnuut in U diens; laat my hart se lied wees: Hier is ek om U wil te doen, o God! Amen.*
+*Vergewe my wanneer ek deur my eie selfverwyt en boetedoening nog probeer om iets by u kruiswerk te voeg, asof u bloed nie genoeg was nie. Omdat daar nou volkome vergewing is, lê ek elke eie "offer" vir skuld vandag neer. Neem my lewe, my liggaam en my wil vandag opnuut in u diens; laat my hart se lied wees: Hier is ek om u wil te doen, o God! Amen.*

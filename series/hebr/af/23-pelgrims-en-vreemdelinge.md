@@ -62,8 +62,8 @@ Derdens leer Abraham op Moria en Josef in Egipte vir ons om **ons kosbaarste din
 
 ## Gebed
 
-*God van Abraham, Isak en Jakob – die lewende God wat Hom nie skaam om my God genoem te word nie – ek buig vandag net soos Jakob van ouds in aanbidding voor U neer. Dankie vir U genadige hand wat my soos 'n Herder tot op hierdie dag gelei en gedra het.*
+*God van Abraham, Isak en Jakob – die lewende God wat Hom nie skaam om my God genoem te word nie – ek buig vandag net soos Jakob van ouds in aanbidding voor U neer. Dankie vir u genadige hand wat my soos 'n Herder tot op hierdie dag gelei en gedra het.*
 
 *Here, wanneer U my roep om nuwe treë van gehoorsaamheid te gee, bewaar my van die verlammende vrees vir die onbekende. Gee my die geloof van Abraham om te trek selfs wanneer ek nog nie die volle pad voor my kan sien nie, omdat ek weet dat U by my is. En waar ek voor menslik onmoontlike omstandighede staan, laat my soos Abraham en Sara nie vaskyk in my eie swakheid nie, maar vas glo dat U wat die belofte gegee het, volkome getrou is.*
 
-*Maak my hart vandag los van 'n oormatige gehegtheid aan hierdie tydelike wêreld. Herinner my dat ek hier slegs 'n pelgrim en 'n tentbewoner is op pad na my ware vaderland – die ewige stad met onwankelbare fondamente waarvan U self die Ontwerper en Bouer is. Ek lê vandag my "Isak" – my toekoms, my gesin en alles wat vir my kosbaar is – met oop hande op U altaar neer, in die vaste vertroue op U opstandingsmag. Laat ek leef én eendag sterf met my oë vol vreugde gerig op U beloftes. Amen.*
+*Maak my hart vandag los van 'n oormatige gehegtheid aan hierdie tydelike wêreld. Herinner my dat ek hier slegs 'n pelgrim en 'n tentbewoner is op pad na my ware vaderland – die ewige stad met onwankelbare fondamente waarvan U self die Ontwerper en Bouer is. Ek lê vandag my "Isak" – my toekoms, my gesin en alles wat vir my kosbaar is – met oop hande op u altaar neer, in die vaste vertroue op u opstandingsmag. Laat ek leef én eendag sterf met my oë vol vreugde gerig op u beloftes. Amen.*

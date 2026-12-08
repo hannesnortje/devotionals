@@ -54,8 +54,8 @@ Laastens herinner vers 12 ons dat God se beloftes nie net deur *geloof* verkry w
 
 ## Gebed
 
-*Getroue en regverdige Vader, ek dank U vir die oorvloedige reën van U genade wat so dikwels op my lewe val. Dankie dat U my verlig het met die waarheid van die evangelie, dat ek die soetheid van U goeie Woord kon smaak en die krag van U Heilige Gees in my binneste mag ken.*
+*Getroue en regverdige Vader, ek dank U vir die oorvloedige reën van u genade wat so dikwels op my lewe val. Dankie dat U my verlig het met die waarheid van die evangelie, dat ek die soetheid van u goeie Woord kon smaak en die krag van u Heilige Gees in my binneste mag ken.*
 
-*Here, bewaar my hart daarvan om ooit U genade as vanselfsprekend te aanvaar. Laat die grond van my lewe sag en ontvanklik bly sodat elke druppel van U Woord 'n ryk oes van gehoorsaamheid en vrug tot U eer sal oplewer. Dankie vir die diepe troos dat U nooit die werk en liefde vergeet wat in U Naam gedoen word nie. Vernuwe my krag waar ek moeg geword het om te dien.*
+*Here, bewaar my hart daarvan om ooit u genade as vanselfsprekend te aanvaar. Laat die grond van my lewe sag en ontvanklik bly sodat elke druppel van u Woord 'n ryk oes van gehoorsaamheid en vrug tot u eer sal oplewer. Dankie vir die diepe troos dat U nooit die werk en liefde vergeet wat in u Naam gedoen word nie. Vernuwe my krag waar ek moeg geword het om te dien.*
 
-*Ek bid vandag vir die gawe van geduld. Waar ek nog wag op die vervulling van U beloftes en waar die pad lank voel, bewaar my van traagheid. Gee my 'n volhardende geloof wat met volle sekerheid van hoop tot die einde toe aan my Verlosser vashou. Amen.*
+*Ek bid vandag vir die gawe van geduld. Waar ek nog wag op die vervulling van u beloftes en waar die pad lank voel, bewaar my van traagheid. Gee my 'n volhardende geloof wat met volle sekerheid van hoop tot die einde toe aan my Verlosser vashou. Amen.*

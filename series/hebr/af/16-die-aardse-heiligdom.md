@@ -60,8 +60,8 @@ Hierdie teks berei ons harte voor om die glorie van Christus (waaroor ons môre 
 
 ## Gebed
 
-*Heilige en Drie-enige God, met diepe eerbied dink ek vandag na oor die skoonheid en heiligheid van U ou tabernakel. Elke stukkie goud, elke voorhangsel en elke offer het getuig van U vlekkelose suiwerheid en het vir ons gewys hoe ernstig my sonde in U oë is.*
+*Heilige en Drie-enige God, met diepe eerbied dink ek vandag na oor die skoonheid en heiligheid van u ou tabernakel. Elke stukkie goud, elke voorhangsel en elke offer het getuig van u vlekkelose suiwerheid en het vir ons gewys hoe ernstig my sonde in u oë is.*
 
 *Here, ek bely vandag dat geen uiterlike godsdienstige ritueel, geen goeie voorneme en geen poging van my eie hande ooit my gewete voor U volkome kan skoonmaak nie. Net soos die items binne-in die verbondsark, getuig my eie geskiedenis dikwels van gebroke wette en ondankbaarheid. As U my volgens my eie werke moes oordeel, sou ek nooit voor U kon bly staan nie.*
 
-*Maar ek loof U dat die tyd van herstel in Jesus Christus aangebreek het! Dankie dat die skaduwees gewyk het vir die volle sonlig van U genade, en dat Jesus self my Versoeningsdeksel geword het wat al my oortredinge voor U heilige oë bedek. Maak my hart vandag los van alle dooie vormgodsdiens en berei my voor om die volle krag van Christus se kosbare bloed vir my gewete te verstaan en te ontvang. Amen.*
+*Maar ek loof U dat die tyd van herstel in Jesus Christus aangebreek het! Dankie dat die skaduwees gewyk het vir die volle sonlig van u genade, en dat Jesus self my Versoeningsdeksel geword het wat al my oortredinge voor u heilige oë bedek. Maak my hart vandag los van alle dooie vormgodsdiens en berei my voor om die volle krag van Christus se kosbare bloed vir my gewete te verstaan en te ontvang. Amen.*

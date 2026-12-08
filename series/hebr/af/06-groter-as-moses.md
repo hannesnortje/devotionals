@@ -47,8 +47,8 @@ Hebreërs 3:1 gee vir ons die eenvoudige, kragtige teenmiddel vir geestelike moe
 
 ## Gebed
 
-*Hemelse Vader, ek dank U dat U my uit genade geroep het om 'n heilige kind van U en 'n deelgenoot aan die hemelse roeping te wees. Dankie dat ek nie 'n vreemdeling of 'n buitestander is nie, maar deel vorm van U eie huishouding — die lewende tempel wat U deur U Gees bewoon.*
+*Hemelse Vader, ek dank U dat U my uit genade geroep het om 'n heilige kind van U en 'n deelgenoot aan die hemelse roeping te wees. Dankie dat ek nie 'n vreemdeling of 'n buitestander is nie, maar deel vorm van u eie huishouding — die lewende tempel wat U deur u Gees bewoon.*
 
-*Here Jesus, vandag gehoorsaam ek die oproep van U Woord en vestig ek my gedagtes en my hart se oë opnuut op U. U is die volmaakte Apostel wat uit die hemel na my toe gekom het om die Vader se liefde aan my te openbaar, en U is die getroue Hoëpriester wat namens my voor die troon van genade intree. U is oneindig groter as elke aardse leier of profeet, want U is die Bouer van alles en die ewige Seun wat oor U huis regeer.*
+*Here Jesus, vandag gehoorsaam ek die oproep van u Woord en vestig ek my gedagtes en my hart se oë opnuut op U. U is die volmaakte Apostel wat uit die hemel na my toe gekom het om die Vader se liefde aan my te openbaar, en U is die getroue Hoëpriester wat namens my voor die troon van genade intree. U is oneindig groter as elke aardse leier of profeet, want U is die Bouer van alles en die ewige Seun wat oor u huis regeer.*
 
-*Vergewe my wanneer my oë afdwaal na mense of omstandighede. Bou my lewe en my gesin volgens U volmaakte argiteksplan. Gee my deur U Gees die krag om tot die einde toe onwrikbaar vas te hou aan die vrymoedigheid en die vreugdevolle roem van die hoop wat ek in U het. Amen.*
+*Vergewe my wanneer my oë afdwaal na mense of omstandighede. Bou my lewe en my gesin volgens u volmaakte argiteksplan. Gee my deur u Gees die krag om tot die einde toe onwrikbaar vas te hou aan die vrymoedigheid en die vreugdevolle roem van die hoop wat ek in U het. Amen.*

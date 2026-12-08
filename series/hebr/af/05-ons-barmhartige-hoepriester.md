@@ -52,6 +52,6 @@ Derdens, onthou wie Hy is wanneer jy **versoek en beproef** word. Wanneer versoe
 
 *Here Jesus, my Baanbreker en my Barmhartige Hoëpriester, my hart loop vandag oor van dankbaarheid. Dit gaan my verstand te bowe dat U, deur wie en vir wie alle dinge geskape is, gewillig was om vlees en bloed aan te neem en in alle opsigte soos ek te word — behalwe die sonde.*
 
-*Dankie dat U U nie vir my skaam nie. Al ken U elke swakheid, elke litteken en elke mislukking in my lewe, noem U my steeds U broer, U suster, en sing U oor my in die teenwoordigheid van die Vader. Dankie dat U deur U kruisdood die duiwel se mag oor die dood verbreek het en die volle versoening vir my sondes bewerk het.*
+*Dankie dat U U nie vir my skaam nie. Al ken U elke swakheid, elke litteken en elke mislukking in my lewe, noem U my steeds u broer, u suster, en sing U oor my in die teenwoordigheid van die Vader. Dankie dat U deur U kruisdood die duiwel se mag oor die dood verbreek het en die volle versoening vir my sondes bewerk het.*
 
-*Here, bevry my gees vandag van elke oorblyfsel van vrees wat my nog in slawerny wil vashou. En wanneer ek vandag deur versoeking of beproewing gaan, herinner my dat ek nie alleen veg nie. U ken die pyn van die stryd. Hoor my noodkreet, o Barmhartige en Getroue Hoëpriester, en kom my te hulp met U krag en genade. Amen.*
+*Here, bevry my gees vandag van elke oorblyfsel van vrees wat my nog in slawerny wil vashou. En wanneer ek vandag deur versoeking of beproewing gaan, herinner my dat ek nie alleen veg nie. U ken die pyn van die stryd. Hoor my noodkreet, o Barmhartige en Getroue Hoëpriester, en kom my te hulp met u krag en genade. Amen.*

@@ -47,8 +47,8 @@ Terselfdertyd gee hierdie gedeelte vir ons 'n geweldige sleutel vir geestelike g
 
 ## Gebed
 
-*Lewende en Heilige God, U wat die harte en niere toets, ek buig vandag in eerlikheid voor U. Dankie dat U nie stilbly nie, maar dat U Heilige Gees vandag nog duidelik en liefdevol deur U Woord tot my hart spreek.*
+*Lewende en Heilige God, U wat die harte en niere toets, ek buig vandag in eerlikheid voor U. Dankie dat U nie stilbly nie, maar dat u Heilige Gees vandag nog duidelik en liefdevol deur u Woord tot my hart spreek.*
 
 *Here, ek bely dat my hart so maklik kan afdwaal wanneer die pad deur die woestyn lank en warm raak. Bewaar my van 'n bose hart vol ongeloof wat vergeet van al die wonderwerke en getrouheid wat U reeds in my verlede bewys het. Ontmasker elke leuen en bedrog van die sonde in my denke voordat dit wortel skiet en my gees verhard.*
 
-*Gee my vandag 'n sagte, buigsame en gehoorsame hart wat onmiddellik antwoord wanneer U roep. Maak my ook 'n instrument van aanmoediging vir die mense om my — in my huis en my geloofsgemeenskap — sodat ons mekaar elke dag sal vashou en aanspoor. Dankie dat ek 'n deelgenoot van Christus is; hou my deur U genade vas sodat ek my vertroue tot die einde toe onwrikbaar in U sal behou en U volle rus sal binnegaan. Amen.*
+*Gee my vandag 'n sagte, buigsame en gehoorsame hart wat onmiddellik antwoord wanneer U roep. Maak my ook 'n instrument van aanmoediging vir die mense om my — in my huis en my geloofsgemeenskap — sodat ons mekaar elke dag sal vashou en aanspoor. Dankie dat ek 'n deelgenoot van Christus is; hou my deur u genade vas sodat ek my vertroue tot die einde toe onwrikbaar in U sal behou en u volle rus sal binnegaan. Amen.*

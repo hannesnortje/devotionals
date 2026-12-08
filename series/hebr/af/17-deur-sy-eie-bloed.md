@@ -35,10 +35,10 @@ Die Griekse terme in hierdie vier verse is vol teologiese skatte:
 ### Teologiese Kernwaarhede
 
 1. **Christus is die Hoëpriester van die hemelse heiligdom:** Hy het nie 'n aardse tent binnegegaan nie, maar die werklikheid self, die troonsaal van God, waarvan die tabernakel net 'n skaduwee was.
-2. **Sy offer is eenmalig en Sy loskoping is ewig:** Waar Aäron jaar ná jaar moes terugkeer, het Christus eens en vir altyd ingegaan, met Sy eie bloed, en 'n ewige loskoping verkry.
+2. **Sy offer is eenmalig en sy loskoping is ewig:** Waar Aäron jaar ná jaar moes terugkeer, het Christus eens en vir altyd ingegaan, met sy eie bloed, en 'n ewige loskoping verkry.
 3. **Die hele Drie-eenheid werk saam vir ons redding:** Kyk mooi hoe die hele **Drie-eenheid** in vers 14 saamwerk:
    - **Die Seun:** *"die bloed van Christus, wat Homself … sonder gebrek … aangebied het"*.
-   - **Die Gees:** Hy het Homself *"deur die ewige Gees"* aangebied. Dit was die Heilige Gees wat Jesus tydens Sy hele aardse bediening gesalf, gedra en bygestaan het om Sy lewe in volmaakte, ewige liefdesoorgawe aan die kruis te gee (vgl. Jesaja 42:1; 61:1).
+   - **Die Gees:** Hy het Homself *"deur die ewige Gees"* aangebied. Dit was die Heilige Gees wat Jesus tydens sy hele aardse bediening gesalf, gedra en bygestaan het om sy lewe in volmaakte, ewige liefdesoorgawe aan die kruis te gee (vgl. Jesaja 42:1; 61:1).
    - **Die Vader:** Hy het Homself *"aan God"* aangebied om aan die regverdige eis van God se heiligheid te voldoen.
 4. **Christus se bloed reinig die gewete om te dien:** En wat is die resultaat van hierdie drie-enige reddingsdaad? Dit reinig ons **gewete** van **dooie werke**! Net soos 'n Israeliet wat in Numeri 19 aan 'n lyk geraak het, met die as van die rooi vers gereinig moes word om weer te mag aanbid, so is ons gewete deur ons sonde en ons eie selfregverdigende pogings besmet. Christus se bloed was ons tot diep binne-in ons siel skoon en bevry ons van skuld en krampagtige selfredding, sodat ons vrygestel word vir ons ware bestemming: *"sodat ons die lewende God kan dien"*.
 
@@ -50,8 +50,8 @@ Wat is "dooie werke" in ons alledaagse lewe? Dit is nie net ooglopende sondes ni
 
 Hoor vandag die bevrydende boodskap van vers 14 se *"hoeveel te meer"*:
 
-- **Die krag van Sy bloed is sterker as die vlek van jou skuld:** Daar is geen sonde in jou verlede, geen mislukking in jou hede, en geen klag van die vyand wat bestand is teen die vlekkelose bloed van Christus wat deur die ewige Gees aangebied is nie. As God die Vader met daardie offer volkome tevrede was, wie is jy om jouself steeds te bly aankla?
-- **Gereinig om te dien, nie om te verdien nie:** Let op die volgorde aan die einde van vers 14. Ons dien nie die lewende God *sodat* ons gewete gereinig kan word nie; ons gewete word eers deur Sy bloed gereinig *sodat* ons Hom vrylik kan dien (*latreuein*)! Wanneer die swaar rugsak van skuld en selfverwyt van jou skouers afval, word diens aan God en aan jou medemens nie meer 'n swaar slawe-opdrag nie, maar 'n dankbare liefdesreaksie teenoor die lewende God.
+- **Die krag van sy bloed is sterker as die vlek van jou skuld:** Daar is geen sonde in jou verlede, geen mislukking in jou hede, en geen klag van die vyand wat bestand is teen die vlekkelose bloed van Christus wat deur die ewige Gees aangebied is nie. As God die Vader met daardie offer volkome tevrede was, wie is jy om jouself steeds te bly aankla?
+- **Gereinig om te dien, nie om te verdien nie:** Let op die volgorde aan die einde van vers 14. Ons dien nie die lewende God *sodat* ons gewete gereinig kan word nie; ons gewete word eers deur sy bloed gereinig *sodat* ons Hom vrylik kan dien (*latreuein*)! Wanneer die swaar rugsak van skuld en selfverwyt van jou skouers afval, word diens aan God en aan jou medemens nie meer 'n swaar slawe-opdrag nie, maar 'n dankbare liefdesreaksie teenoor die lewende God.
 
 ### Vrae vir Selfondersoek
 
@@ -63,6 +63,6 @@ Hoor vandag die bevrydende boodskap van vers 14 se *"hoeveel te meer"*:
 
 *Lewende en Heilige God, ek dank U vir die twee wonderlikste woorde in die evangelie: "Maar Christus!" Waar ek en al my eie godsdienstige pogings heeltemal magteloos was om die vlek van sonde van my siel af te was, het my groot Hoëpriester gekom en gedoen wat ek nooit kon doen nie.*
 
-*Here Jesus, ek buig in diepe aanbidding voor die waarde van U kosbare bloed. Dankie dat U nie met die bloed van bokke of kalwers nie, maar met U eie vlekkelose bloed eens en vir altyd in die hemelse heiligdom ingegaan het en vir my 'n ewige loskoping verkry het. Dankie dat U Uself deur die ewige Gees sonder gebrek aan die Vader aangebied het.*
+*Here Jesus, ek buig in diepe aanbidding voor die waarde van u kosbare bloed. Dankie dat U nie met die bloed van bokke of kalwers nie, maar met u eie vlekkelose bloed eens en vir altyd in die hemelse heiligdom ingegaan het en vir my 'n ewige loskoping verkry het. Dankie dat U Uself deur die ewige Gees sonder gebrek aan die Vader aangebied het.*
 
-*Ek bring vandag my gewete — met al sy ou aanklagte, sy spyt en sy vermoeiende "dooie werke" — en ek plaas dit opnuut onder die krag van U bloed. Was my binneste vandag skoon en stil. Bevry my van die slawejuk om U guns te probeer verdien, sodat ek U vandag met 'n skoon gewete, 'n ligte hart en vreugdevolle dankbaarheid as die lewende God kan aanbid en dien. Amen.*
+*Ek bring vandag my gewete — met al sy ou aanklagte, sy spyt en sy vermoeiende "dooie werke" — en ek plaas dit opnuut onder die krag van u bloed. Was my binneste vandag skoon en stil. Bevry my van die slawejuk om U guns te probeer verdien, sodat ek U vandag met 'n skoon gewete, 'n ligte hart en vreugdevolle dankbaarheid as die lewende God kan aanbid en dien. Amen.*
