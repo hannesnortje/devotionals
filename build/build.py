@@ -324,6 +324,7 @@ def load_kit(lang, verses):
             if k in s:
                 s[k] = sc_all(s[k])
         sessions.append(s)
+    sessions.sort(key=lambda s: int(s["session"]))
     return sessions
 
 
