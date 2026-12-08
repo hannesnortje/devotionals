@@ -13,6 +13,8 @@ Gister het ons die nuwe Jerusalem gesien: 'n stad sonder tempel, omdat God en di
 
 Elke leser wat sy Bybel ken, weet waar ons hierdie woorde laas gehoor het. In die heel eerste hoofstukke het 'n rivier uit Eden uitgegaan om die tuin water te gee, en in die middel van die tuin het die boom van die lewe gestaan (Genesis 2:9–10). Ná die opstand van die mens het God die grond vervloek (Genesis 3:17), en gerubs met 'n vlammende swaard het die pad na die boom van die lewe bewaak (Genesis 3:24). Van daardie dag af was die mens 'n balling uit die tuin. Die hele Bybel vertel van God se weg om die pad terug oop te maak. In Openbaring 22 word die kring gesluit: wat in Genesis gesluit is, staan nou oop – en dit is groter as die begin. Die tuin het 'n stad geword, en die boom staan in die middel van haar straat.
 
+Daar is nog 'n verhaal wat hier tot sy einde kom: die uittog. Deur die hele boek het ons dit gevolg – die trompette en die bakke soos die plae van Egipte, die lied van Moses by die see (15:3), die roep *"Gaan uit haar uit, my volk"* (18:4), en God wat sy tent by sy volk span (21:3). Maar elke uittog is op pad na 'n land. Selfs die lied van Moses aan die oewer eindig nie by die see nie, maar by die berg van God se erfdeel waar Hy sy volk sal inbring en plant (Eksodus 15:17). Nou sien Johannes die land. In die woestyn het water uit die rots gekom (Eksodus 17:6; vgl. 1 Korintiërs 10:4); hier vloei 'n rivier uit die troon. In die woestyn het die manna geval tot die dag nadat Israel van die opbrengs van die land geëet het (Josua 5:12); hier dra die boom elke maand sy vrug, want die woestyn is verby. En aan die oorwinnaar is belowe dat hy *"dit alles erf"* (21:7) – die taal van Josua, wat die land as erfdeel uitgedeel het. Maar anders as Kanaän kan hierdie land nie weer verlore gaan nie. Israel het die land onder die vloek van die verbond verloor (Deuteronomium 28); hier is daar *"geen vloek meer"* nie.
+
 Johannes leen sy beelde ook by die profete. Esegiël het water gesien wat onder die drumpel van die tempel uitvloei, al hoe dieper, tot dit 'n rivier word wat die Dooie See gesond maak; aan albei oewers groei bome wat elke maand vrug dra, en hulle blare is vir genesing (Esegiël 47:1–12). Sagaria het lewende water uit Jerusalem sien uitvloei, en belowe dat daar nooit weer 'n vloek sal wees nie (Sagaria 14:8, 11). Die eerste lesers het hierdie belofte al gehoor: aan Efese het Jesus gesê, *"Wie oorwin, aan hom sal Ek gee om te eet van die boom van die lewe, wat in die paradys van God is"* (2:7). Wat aan die begin van die boek aan een gemeente belowe is, word aan die einde aan die hele volk van God gegee.
 
 ### Insigte uit die Grieks
@@ -21,6 +23,7 @@ Johannes leen sy beelde ook by die profete. Esegiël het water gesien wat onder 
 - **Geen vloek meer nie (*pan katathema ouk estai eti* – πᾶν κατάθεμα οὐκ ἔσται ἔτι, v. 3):** Letterlik "elke vervloekte ding sal nie meer wees nie". Die vloek van Genesis 3, wat oor die grond, die werk en die verhoudings van die mens gelê het, is weg – soos Sagaria 14:11 belowe het.
 - **Hulle sal Hom dien (*latreusousin autō* – λατρεύσουσιν αὐτῷ, v. 3):** Die woord vir priesterlike diens in die heiligdom. In die stad sonder tempel is al God se knegte priesters, en hulle hele lewe is aanbidding.
 - **Hulle sal sy aangesig sien (*opsontai to prosōpon autou* – ὄψονται τὸ πρόσωπον αὐτοῦ, v. 4):** Aan Moses het God gesê dat geen mens sy aangesig kan sien en lewe nie (Eksodus 33:20). Die psalmdigters het daarna verlang (Psalm 17:15; 42:3). Nou word die diepste verlange van die Ou Testament vervul. Let ook op: *"die troon van God en van die Lam"*, maar dan *sy* knegte, *sy* aangesig, *sy* naam – die Vader en die Lam is een.
+- **Sy naam op hulle voorkoppe (*to onoma autou epi tōn metōpōn autōn* – τὸ ὄνομα αὐτοῦ ἐπὶ τῶν μετώπων αὐτῶν, v. 4):** In die woestyn het net die hoëpriester 'n goue plaat op sy voorkop gedra met die woorde "Heilig aan die HERE" (Eksodus 28:36–38). Nou dra al God se knegte sy naam. Wat by Sinai aan Israel belowe is – 'n koninkryk van priesters (Eksodus 19:6) – het die Lam deur sy bloed waargemaak (1:6; 5:10), en hier word dit voltooi: hulle dien Hom as priesters (v. 3) en regeer saam met Hom (v. 5).
 - **Vir die genesing van die nasies (*eis therapeian tōn ethnōn* – εἰς θεραπείαν τῶν ἐθνῶν, v. 2):** Dieselfde nasies wat deur Babilon verlei is (18:23), word aan die einde nie vernietig nie, maar genees.
 
 ### Teologiese Kernwaarhede
@@ -33,26 +36,29 @@ Johannes leen sy beelde ook by die profete. Esegiël het water gesien wat onder 
 
 4. **Die knegte regeer.** Die boek eindig nie met mense wat net passief geniet nie: *"hulle sal regeer tot in alle ewigheid"* – die belofte van Daniël 7:18, 27. Wat in 5:10 al begin het, in getuienis en lyding, word hier voltooi in heerlikheid.
 
+5. **Die woord van ons getuienis is die berig van die land.** Toe Israel by die grens gestaan het, het Moses twaalf verkenners gestuur (Numeri 13–14). Al twaalf het dieselfde land gesien. Tien het 'n slegte berig gebring: die reuse en die ommuurde stede, en die volk se hart het weggesmelt. Josua en Kaleb het die reuse ook gesien, maar hulle het 'n goeie berig gebring – en 'n tros druiwe so groot dat twee mans dit aan 'n paal moes dra. Die volk wou hulle stenig (Numeri 14:10). Dit is Openbaring 12:11 in die woestyn: hulle het oorwin *"deur die woord van hulle getuienis"*, en *"hulle het hulle lewe nie liefgehad nie, selfs tot die dood toe"*. Die *"lafaards"* van 21:8 is die erfgename van die tien verkenners. Die getuienis van die gemeente is die berig van die land wat ons al geproe het, want die Gees is die eerste paaiement van ons erfdeel (Efesiërs 1:14; Romeine 8:23) – ons druiwetros van Eskol.
+
 ## Praktiese Toepassing
 
-Ons leef nog oos van Eden. Die vloek is oral sigbaar: in werk wat moeisaam is, in verhoudings wat breek, in liggame wat siek word en oud word, in 'n aarde wat sug. Openbaring 22 maak nie asof dit nie so is nie, maar dit sê vir die eerste lesers – en vir ons – waarheen die verhaal op pad is. Die laaste woord oor jou lewe is nie die vloek nie, maar die boom van die lewe.
+Ons staan tussen die see en die Jordaan. Ons is deur die bloed van die Lam uit Egipte uitgelei, maar ons is nog nie in die land nie. Die woestyn is die plek van die manna wat elke dag net genoeg is, van die rots wat water gee, en van die versoeking om te mor of terug te verlang na die vleispotte van Egipte (Eksodus 16:3; vgl. Numeri 11:5) – vandag die weelde van Babilon (18:12–14). Openbaring 22 sê vir ons: Die woestyn is nie die bestemming nie. Daar is 'n land, en die Lam bring ons daar in.
 
-Daardie toekoms gooi al sy lig op vandag. Die blare van die boom is *"vir die genesing van die nasies"*. Elke keer wanneer Christene vrede bring waar daar haat was, siekes versorg, of vergewe waar dit makliker sou wees om te verwyt, wys hulle iets van daardie genesing voordat dit volledig gekom het. Jy hoef nie die wêreld te red nie, maar jy kan 'n blaar van daardie boom wees vir iemand naby jou.
+Dit bepaal ons getuienis. Elke Christen bring 'n berig: by die werk, in die gesin, by 'n siekbed, in 'n gesprek oor die nuus. Ons kan soos die tien praat – oor die reuse, oor alles wat verkeerd loop, oor hoe sterk Babilon is. Of ons kan soos Kaleb praat: Hy het die reuse gesien, maar hy het die druiwe gedra. Ons getuienis ontken nie die reuse nie, maar dit vertel van die land. Daarom kos dit iets. Josua en Kaleb is amper gestenig, en die gelowiges van 12:11 het hulle lewe nie liefgehad nie. Wie die berig van die land bring, gaan dikwels teen die stroom van die kamp in.
 
-En dan is daar die naam op die voorkop. Ons dra almal ander name wat ons probeer bepaal: die naam van ons beroep, van ons mislukkings, van wat ander van ons sê. Sommige van daardie name is swaar om te dra. Maar God se laaste woord oor sy kinders is sy eie naam. Jy behoort aan Hom, en dit sal eendag vir almal sigbaar wees.
+En ons bring die berig saam, as 'n volk op pad. Elke keer as die gemeente bymekaarkom, sing ons al die lied van die land, en by die nagmaal proe ons al van die vrug wat kom. Die blare van die boom is *"vir die genesing van die nasies"*: Ons dra die druiwe nie net vir onsself nie, maar om vir ander te wys hoe die land smaak.
 
-Lees vanaand Genesis 3:22–24 en dan Openbaring 22:1–5 na mekaar, en dank God vir die oop pad.
+'n Stap vir vandag: Lees Numeri 13:25–14:9 en dan Openbaring 22:1–5. Vertel hierdie week vir een persoon iets van die land wat jy al geproe het.
 
 ### Vrae vir Selfondersoek
 
 - Waar in jou lewe voel jy vandag die gewig van die vloek – in jou werk, jou liggaam, jou verhoudings (v. 3)? Hoe verander dit as jy weet dat dit nie die laaste woord is nie?
 - Verlang jy werklik daarna om God se aangesig te sien, of het jy meer belang by die seëninge as by Hom self (v. 4)?
 - Wie se naam dra jy in wat jy dink en doen – waaraan behoort jou hart (v. 4; vgl. 13:16)?
-- Vir wie kan jy hierdie week 'n blaar van genesing wees (v. 2)?
+- Watter berig bring ek by die werk, in my gesin en in my gesprekke – oor die reuse, of oor die land? Wat is die "druiwetros" wat ek kan wys (12:11)?
+- Waar verlang ek terug na die vleispotte van Egipte – na die gemak, die sekuriteit of die erkenning wat Babilon bied (18:4)?
 
 ## Gebed
 
-*Here God en Lam van God, uit u troon vloei die rivier van die water van die lewe. Ek aanbid U, want wat ons in Eden verloor het, het U deur die kruis weer oopgemaak. U het die vloek gedra, sodat daar eendag geen vloek meer sal wees nie.*
+*Here God en Lam van God, uit u troon vloei die rivier van die water van die lewe. Ek aanbid U, want wat ons in Eden verloor het, het U deur die kruis weer oopgemaak. U het die vloek gedra, sodat daar eendag geen vloek meer sal wees nie. Gee my die gees van Kaleb, sodat ek die reuse sien, maar die berig van die land bring, en my lewe nie meer liefhet as die getuienis van die Lam nie.*
 
 *Vergewe my dat ek so dikwels my hart aan ander dinge gee en ander name toelaat om my te definieer. Vergewe my dat ek meer na u gawes verlang as na U self. Leer my om u aangesig te soek, nou al, in u Woord en in gebed.*
 

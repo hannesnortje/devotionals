@@ -13,6 +13,8 @@ Yesterday we saw the new Jerusalem: a city without a temple, because God and the
 
 Every reader who knows the Bible knows where we last heard these words. In its very first chapters a river went out from Eden to water the garden, and in the middle of the garden stood the tree of life (Genesis 2:9–10). After humanity's rebellion God cursed the ground (Genesis 3:17), and cherubim with a flaming sword guarded the way to the tree of life (Genesis 3:24). From that day on humankind was an exile from the garden. The whole Bible tells of God's way of opening the road back. In Revelation 22 the circle closes: what was shut in Genesis now stands open – and it is greater than the beginning. The garden has become a city, and the tree stands in the middle of its street.
 
+There is another story that reaches its end here: the exodus. We have followed it through the whole book – the trumpets and the bowls like the plagues of Egypt, the song of Moses by the sea (15:3), the call *"Come out of her, my people"* (18:4), and God pitching his tent with his people (21:3). But every exodus is on its way to a land. Even the song of Moses on the shore does not end at the sea, but at the mountain of God's inheritance, where he will bring his people in and plant them (Exodus 15:17). Now John sees the land. In the wilderness water came from the rock (Exodus 17:6; cf. 1 Corinthians 10:4); here a river flows from the throne. In the wilderness the manna fell until the day after Israel ate the produce of the land (Joshua 5:12); here the tree yields its fruit each month, because the wilderness is over. And the one who conquers is promised that he *"will inherit these things"* (21:7) – the language of Joshua, who divided the land as an inheritance. But unlike Canaan, this land can never be lost again. Israel lost the land under the curse of the covenant (Deuteronomy 28); here *"there will no longer be any curse"*.
+
 John borrows his images from the prophets as well. Ezekiel saw water flowing out from under the threshold of the temple, deeper and deeper, until it became a river that made the Dead Sea fresh; on both banks grew trees that bore fruit every month, and their leaves were for healing (Ezekiel 47:1–12). Zechariah saw living water flowing out from Jerusalem and promised that there would never again be a curse (Zechariah 14:8, 11). The first readers had heard this promise before: to Ephesus Jesus had said, "To the one who conquers I will give to eat from the tree of life, which is in the paradise of God" (2:7). What was promised to one church at the beginning of the book is given to the whole people of God at its end.
 
 ### Insights from the Greek
@@ -21,6 +23,7 @@ John borrows his images from the prophets as well. Ezekiel saw water flowing out
 - **No longer any curse (*pan katathema ouk estai eti* – πᾶν κατάθεμα οὐκ ἔσται ἔτι, v. 3):** Literally "every accursed thing will be no more". The curse of Genesis 3, which lay on the ground, on human work and on human relationships, is gone – as Zechariah 14:11 promised.
 - **They will serve him (*latreusousin autō* – λατρεύσουσιν αὐτῷ, v. 3):** The word for priestly service in the sanctuary. In the city without a temple all God's servants are priests, and their whole life is worship.
 - **They will see his face (*opsontai to prosōpon autou* – ὄψονται τὸ πρόσωπον αὐτοῦ, v. 4):** God told Moses that no one can see his face and live (Exodus 33:20). The psalmists longed for it (Psalm 17:15; 42:2). Now the deepest longing of the Old Testament is fulfilled. Notice too: "the throne of God and of the Lamb", but then *his* servants, *his* face, *his* name – the Father and the Lamb are one.
+- **His name on their foreheads (*to onoma autou epi tōn metōpōn autōn* – τὸ ὄνομα αὐτοῦ ἐπὶ τῶν μετώπων αὐτῶν, v. 4):** In the wilderness only the high priest wore a gold plate on his forehead with the words "Holy to the LORD" (Exodus 28:36–38). Now all God's servants bear his name. What was promised to Israel at Sinai – a kingdom of priests (Exodus 19:6) – the Lamb has made true by his blood (1:6; 5:10), and here it is completed: they serve him as priests (v. 3) and reign with him (v. 5).
 - **For the healing of the nations (*eis therapeian tōn ethnōn* – εἰς θεραπείαν τῶν ἐθνῶν, v. 2):** The same nations that were deceived by Babylon (18:23) are in the end not destroyed but healed.
 
 ### Core Theological Truths
@@ -33,26 +36,29 @@ John borrows his images from the prophets as well. Ezekiel saw water flowing out
 
 4. **The servants reign.** The book does not end with people who merely enjoy things passively: "they will reign for ever and ever" – the promise of Daniel 7:18, 27. What already began in 5:10, in witness and suffering, is completed here in glory.
 
+5. **The word of our testimony is the report of the land.** When Israel stood at the border, Moses sent out twelve spies (Numbers 13–14). All twelve saw the same land. Ten brought a bad report: the giants and the fortified cities, and the people's hearts melted. Joshua and Caleb saw the giants too, but they brought a good report – and a cluster of grapes so large that two men had to carry it on a pole. The people wanted to stone them (Numbers 14:10). This is Revelation 12:11 in the wilderness: they conquered *"by the word of their testimony"*, and *"they did not love their life even to death"*. The *"cowardly"* of 21:8 are the heirs of the ten spies. The testimony of the church is the report of the land we have already tasted, for the Spirit is the first instalment of our inheritance (Ephesians 1:14; Romans 8:23) – our cluster of grapes from Eshcol.
+
 ## Living It Out
 
-We still live east of Eden. The curse is visible everywhere: in work that is toilsome, in relationships that break, in bodies that grow ill and old, in an earth that groans. Revelation 22 does not pretend otherwise, but it tells the first readers – and us – where the story is going. The last word over your life is not the curse but the tree of life.
+We stand between the sea and the Jordan. We have been brought out of Egypt by the blood of the Lamb, but we are not yet in the land. The wilderness is the place of the manna that is just enough each day, of the rock that gives water, and of the temptation to grumble or to long for the fleshpots of Egypt (Exodus 16:3; cf. Numbers 11:5) – today the luxury of Babylon (18:12–14). Revelation 22 tells us: the wilderness is not the destination. There is a land, and the Lamb brings us in.
 
-That future already casts its light on today. The leaves of the tree are "for the healing of the nations". Every time Christians bring peace where there was hatred, care for the sick, or forgive where it would be easier to blame, they show something of that healing before it has fully come. You do not have to save the world, but you can be a leaf of that tree for someone near you.
+This shapes our testimony. Every Christian brings a report: at work, in the family, at a sickbed, in a conversation about the news. We can speak like the ten – about the giants, about everything that is going wrong, about how strong Babylon is. Or we can speak like Caleb: he saw the giants, but he carried the grapes. Our testimony does not deny the giants, but it tells of the land. That is why it costs something. Joshua and Caleb were nearly stoned, and the believers of 12:11 did not love their life. Whoever brings the report of the land often goes against the current of the camp.
 
-And then there is the name on the forehead. We all carry other names that try to define us: the name of our job, of our failures, of what others say about us. Some of those names are heavy to carry. But God's last word over his children is his own name. You belong to him, and one day that will be plain for all to see.
+And we bring the report together, as a people on the way. Every time the church gathers, we already sing the song of the land, and at the Lord's Supper we already taste the fruit that is coming. The leaves of the tree *"are for the healing of the nations"*: we carry the grapes not only for ourselves, but to show others how the land tastes.
 
-Tonight, read Genesis 3:22–24 and then Revelation 22:1–5 one after the other, and thank God for the open way.
+A step for today: read Numbers 13:25–14:9 and then Revelation 22:1–5. This week, tell one person something of the land you have already tasted.
 
 ### Questions for Personal Reflection
 
 - Where do you feel the weight of the curse today – in your work, your body, your relationships (v. 3)? What changes when you know it is not the last word?
 - Do you really long to see God's face, or do you care more about the blessings than about him (v. 4)?
 - Whose name do you bear in what you think and do – to whom does your heart belong (v. 4; cf. 13:16)?
-- For whom can you be a leaf of healing this week (v. 2)?
+- What report do I bring at work, in my family and in my conversations – about the giants, or about the land? What is the "cluster of grapes" I can show (12:11)?
+- Where do I long back for the fleshpots of Egypt – for the comfort, the security or the recognition that Babylon offers (18:4)?
 
 ## Prayer
 
-*Lord God and Lamb of God, from your throne flows the river of the water of life. I worship you, for what we lost in Eden you have opened again through the cross. You bore the curse, so that one day there will no longer be any curse.*
+*Lord God and Lamb of God, from your throne flows the river of the water of life. I worship you, for what we lost in Eden you have opened again through the cross. You bore the curse, so that one day there will no longer be any curse. Give me the spirit of Caleb, so that I see the giants but bring the report of the land, and do not love my life more than the testimony of the Lamb.*
 
 *Forgive me that I so often give my heart to other things and let other names define me. Forgive me that I long more for your gifts than for you yourself. Teach me to seek your face, even now, in your word and in prayer.*
 
