@@ -37,7 +37,7 @@ For the churches in Asia this was a bittersweet calling. The word they had recei
 
 3. **God is not late.** The angel swears that "the mystery of God is fulfilled, as he announced the good news to his servants the prophets" (cf. Amos 3:7). The verb for "announce the good news" is the verb of the gospel. In the New Testament the mystery of God is his plan in Christ, in which the nations become heirs together with Israel (Ephesians 3:6). Habakkuk had already learnt to wait for a vision that will surely come and not delay (Habakkuk 2:3).
 
-4. **The word of God is sweet and bitter.** Sweet, because it is the word of the Lamb's victory and of God's faithfulness. Bitter, because carrying it costs something: it includes judgement on the world and suffering for the witnesses, as chapter 11 will show. So it was for Jesus too, whose word was joy for the poor and yet led him to the cross.
+4. **The word of God is sweet and bitter.** Sweet, because it is the word of the Lamb's victory and of God's faithfulness. Bitter, because carrying it costs something: it includes judgement on the world and suffering for the witnesses, as chapter 11 will show. So it was for Jesus too, whose word was joy for the poor and yet led him to the cross. This is the second weapon of our key verse: *"the word of their testimony"* (12:11). To eat it is sweet; to speak it can be bitter.
 
 ## Living It Out
 

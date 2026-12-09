@@ -37,7 +37,7 @@ Vir die gemeentes in Asië was dit 'n bittersoet roeping. Die woord wat hulle on
 
 3. **God is nie laat nie.** Die engel sweer dat *"die geheimenis van God voltooi is, soos Hy dit as goeie nuus aan sy knegte, die profete, verkondig het"* (vgl. Amos 3:7). Die werkwoord vir "as goeie nuus verkondig" is dié van die evangelie. In die Nuwe Testament is die geheimenis van God sy plan in Christus, waarin die nasies saam met Israel erfgename word (Efesiërs 3:6). Habakuk het reeds geleer om te wag op 'n visioen wat seker sal kom en nie sal talm nie (Habakuk 2:3).
 
-4. **Die woord van God is soet en bitter.** Soet, want dit is die woord van die oorwinning van die Lam en van God se trou. Bitter, want om dit te dra, kos iets: dit sluit oordeel oor die wêreld in en lyding vir die getuies, soos hoofstuk 11 sal wys. So was dit ook vir Jesus, wie se woord vreugde vir die armes was en Hom tog na die kruis gelei het.
+4. **Die woord van God is soet en bitter.** Soet, want dit is die woord van die oorwinning van die Lam en van God se trou. Bitter, want om dit te dra, kos iets: dit sluit oordeel oor die wêreld in en lyding vir die getuies, soos hoofstuk 11 sal wys. So was dit ook vir Jesus, wie se woord vreugde vir die armes was en Hom tog na die kruis gelei het. Dit is die tweede wapen van ons kernvers: *"die woord van hulle getuienis"* (12:11). Om dit te eet, is soet; om dit uit te spreek, kan bitter wees.
 
 ## Praktiese Toepassing
 

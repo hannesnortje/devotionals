@@ -37,7 +37,7 @@ Für die Gemeinden in Asien war das eine bittersüße Berufung. Das Wort, das si
 
 3. **Gott kommt nicht zu spät.** Der Engel schwört, dass „das Geheimnis Gottes vollendet ist, wie er es seinen Knechten, den Propheten, als gute Botschaft verkündet hat“ (vgl. Amos 3,7). Das Verb für „als gute Botschaft verkünden“ ist das des Evangeliums. Im Neuen Testament ist das Geheimnis Gottes sein Plan in Christus, in dem die Nationen zusammen mit Israel Miterben werden (Epheser 3,6). Schon Habakuk lernte, auf eine Schau zu warten, die gewiss kommt und nicht säumt (Habakuk 2,3).
 
-4. **Das Wort Gottes ist süß und bitter.** Süß, weil es das Wort vom Sieg des Lammes und von Gottes Treue ist. Bitter, weil es etwas kostet, es zu tragen: Es schließt Gericht über die Welt ein und Leiden für die Zeugen, wie Kapitel 11 zeigen wird. So war es auch bei Jesus, dessen Wort den Armen Freude brachte und ihn doch ans Kreuz führte.
+4. **Das Wort Gottes ist süß und bitter.** Süß, weil es das Wort vom Sieg des Lammes und von Gottes Treue ist. Bitter, weil es etwas kostet, es zu tragen: Es schließt Gericht über die Welt ein und Leiden für die Zeugen, wie Kapitel 11 zeigen wird. So war es auch bei Jesus, dessen Wort den Armen Freude brachte und ihn doch ans Kreuz führte. Das ist die zweite Waffe unseres Schlüsselverses: *„das Wort ihres Zeugnisses“* (12,11). Es zu essen ist süß; es auszusprechen kann bitter sein.
 
 ## Für das Leben heute
 
