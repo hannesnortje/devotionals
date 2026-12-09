@@ -36,7 +36,7 @@ Tauchen wir in den Reichtum der griechischen Begriffe und den theologischen Aufb
 
 ## Für das Leben heute
 
-Am Ende unserer langen Reise von achtundzwanzig Tagen durch den ganzen Hebräerbrief schenken uns diese letzten Verse drei unvergessliche Lebenslektionen für den weiteren Weg.
+Am Ende unserer langen Reise von dreißig Tagen durch den ganzen Hebräerbrief schenken uns diese letzten Verse drei unvergessliche Lebenslektionen für den weiteren Weg.
 
 Schau erstens darauf, **wie dein ganzer Alltag zum Heiligtum wird (V. 15–16)**. Manchmal denken wir, „Anbetung“ geschehe nur, wenn wir sonntags ein Lied singen, und der Rest unserer Woche sei „weltlich“. Hebräer 13,15–16 reißt diese Trennung nieder: Jedes Mal, wenn du dich mitten im Druck des Alltags entscheidest, nicht zu klagen, sondern durch Jesus ein Wort des Dankes oder des Lobes über seinem Namen auszusprechen („die Frucht der Lippen“), steigt Weihrauch zu Gottes Thron auf. Und jedes Mal, wenn du deine Zeit, dein Wissen oder deine Mittel einsetzt, um praktisch Gutes zu tun und mit anderen zu teilen (*koinōnia*), legst du ein Opfer auf den Altar, an dem der Vater tiefes Gefallen hat!
 

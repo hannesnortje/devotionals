@@ -9,7 +9,7 @@ ref: "1:1-1:4"
 
 ### Historical, Cultural and Literary Background
 
-Today we begin a journey of twenty-eight days through the letter to the Hebrews, in which we will explore the unrivalled greatness of Christ and the earnest call to persevere.
+Today we begin a journey of thirty days through the letter to the Hebrews, in which we will explore the unrivalled greatness of Christ and the earnest call to persevere.
 
 The letter to the Hebrews is one of the most masterful theological documents in the New Testament. Unlike Paul's letters, it does not open with a traditional greeting or with the name of its author. It launches straight in, like a powerful sermon speaking directly to the heart of a persecuted and discouraged congregation. The first readers were Jewish Christians (perhaps in or near Rome, cf. 13:24) who were under enormous social and physical pressure. While Judaism enjoyed Roman protection as a recognised religion (what was later called a *religio licita*), Christianity was increasingly seen as a suspect new sect. These believers were therefore tempted to return to the safe, visible rituals of the Old Testament temple service, the priesthood and the law of Moses.
 

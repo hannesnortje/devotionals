@@ -9,7 +9,7 @@ ref: "1:1-1:4"
 
 ### Historiese, Kulturele en Literêre Konteks
 
-Vandag begin ons 'n reis van agt-en-twintig dae deur die brief aan die Hebreërs, waarin ons die ongeëwenaarde grootheid van Christus en die ernstige oproep tot volharding gaan ondersoek.
+Vandag begin ons 'n reis van dertig dae deur die brief aan die Hebreërs, waarin ons die ongeëwenaarde grootheid van Christus en die ernstige oproep tot volharding gaan ondersoek.
 
 Die brief aan die Hebreërs is een van die mees meesterlike teologiese dokumente in die Nuwe Testament. Anders as Paulus se briewe begin dit nie met 'n tradisionele groet of die naam van die skrywer nie. Dit spring onmiddellik weg soos 'n kragtige preek wat direk tot die hart van 'n vervolgde en moedelose gemeente spreek. Die oorspronklike lesers was Joodse Christene (moontlik in of naby Rome, vgl. 13:24) wat onder geweldige sosiale en fisiese druk verkeer het. Terwyl Judaïsme as 'n erkende godsdiens Romeinse beskerming geniet het (wat later *religio licita* genoem is), is die Christendom toenemend as 'n verdagte nuwe sekte beskou. Hierdie gelowiges was dus in die versoeking om terug te keer na die veilige, sigbare rituele van die Ou-Testamentiese tempeldiens, die priesterskap en die wet van Moses.
 

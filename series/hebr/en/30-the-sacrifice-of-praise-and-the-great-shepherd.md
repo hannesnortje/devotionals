@@ -36,7 +36,7 @@ Let us dig into the riches of the Greek terms and the theological structure of t
 
 ## Living It Out
 
-At the end of our long journey of twenty-eight days through the whole letter to the Hebrews, these last verses leave us with three unforgettable life lessons for the road ahead.
+At the end of our long journey of thirty days through the whole letter to the Hebrews, these last verses leave us with three unforgettable life lessons for the road ahead.
 
 First, look at **how your whole everyday life becomes a sanctuary (vv. 15–16)**. Sometimes we think that "worship" only happens when we sing a song on Sunday, and that the rest of our week is "secular". But Hebrews 13:15–16 tears down that division: every time you choose, in the middle of daily pressure, not to complain but to speak through Jesus a word of thanks or praise over his name ("the fruit of lips"), incense rises to God's throne. And every time you use your time, your knowledge or your means to do practical good and to share with others (*koinōnia*), you lay on the altar a sacrifice in which the Father takes deep pleasure!
 

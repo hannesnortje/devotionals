@@ -36,7 +36,7 @@ Kom ons delf in die rykdom van die oorspronklike Griekse terme en die teologiese
 
 ## Praktiese Toepassing
 
-Aan die einde van ons lang reis van agt-en-twintig dae deur die hele brief aan die Hebreërs laat hierdie laaste verse ons met drie onvergeetlike lewenslesse vir die pad vorentoe.
+Aan die einde van ons lang reis van dertig dae deur die hele brief aan die Hebreërs laat hierdie laaste verse ons met drie onvergeetlike lewenslesse vir die pad vorentoe.
 
 Kyk eerstens na **hoe jou hele elke-dag-lewe 'n heiligdom word (verse 15–16)**. Soms dink ons dat "aanbidding" net gebeur wanneer ons Sondae 'n lied sing, en dat die res van ons week "sekulêr" is. Maar Hebreërs 13:15–16 breek daardie skeiding af: elke keer as jy te midde van jou daaglikse druk kies om nie te kla nie, maar deur Jesus 'n dankwoord of lofprysing oor sy Naam uit te spreek ("die vrug van lippe"), styg daar wierook op na God se troon. En elke keer as jy jou tyd, jou kennis of jou middele gebruik om prakties goed te doen en met ander te deel (*koinōnia*), lê jy 'n offer op die altaar neer waaraan die Vader 'n diepe behae het!
 

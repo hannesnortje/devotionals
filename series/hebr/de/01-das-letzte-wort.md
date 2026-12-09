@@ -9,7 +9,7 @@ ref: "1:1-1:4"
 
 ### Geschichtlicher, kultureller und literarischer Hintergrund
 
-Heute beginnen wir eine Reise von achtundzwanzig Tagen durch den Brief an die Hebräer. Wir werden die unvergleichliche Größe von Christus entdecken und den ernsten Ruf, im Glauben auszuharren.
+Heute beginnen wir eine Reise von dreißig Tagen durch den Brief an die Hebräer. Wir werden die unvergleichliche Größe von Christus entdecken und den ernsten Ruf, im Glauben auszuharren.
 
 Der Hebräerbrief gehört zu den meisterhaftesten theologischen Schriften des Neuen Testaments. Anders als die Briefe des Paulus beginnt er nicht mit einem herkömmlichen Gruß oder dem Namen des Verfassers. Er setzt sofort ein wie eine kraftvolle Predigt, die einer verfolgten und entmutigten Gemeinde direkt ins Herz spricht. Die ersten Leser waren jüdische Christen (vielleicht in oder bei Rom, vgl. 13,24), die unter gewaltigem gesellschaftlichem und körperlichem Druck standen. Während das Judentum als anerkannte Religion römischen Schutz genoss (was man später *religio licita* nannte), galt das Christentum zunehmend als verdächtige neue Sekte. Diese Gläubigen standen deshalb in der Versuchung, zu den sicheren, sichtbaren Ritualen des alttestamentlichen Tempeldienstes, zum Priestertum und zum Gesetz des Mose zurückzukehren.
 
