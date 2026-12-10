@@ -37,14 +37,14 @@ Smyrna zerschlägt diese falsche Theologie. Diese Gemeinde hatte **nichts** fals
 
 Vielleicht erlebst du gerade eine „Zehn-Tage-Zeit“ des Drucks. Vielleicht wirst du bei der Arbeit an den Rand gedrängt, weil du dich weigerst, mitzulügen oder Korruption schönzureden. Vielleicht fühlst du dich im Freundeskreis oder in der Familie ausgeschlossen, weil du zu biblischen Werten stehst. Oder du gehst durch ein dunkles Tal des Verlusts und hast das Gefühl, am Ende deiner Kräfte zu sein (*ptōcheia*).
 
-Hör heute die Stimme dessen, der selbst durch den Tod gegangen ist und wieder lebt: **„Fürchte nichts von dem, was du leiden wirst.“** Dein Schmerz ist nicht blind und nicht endlos. Er ist von der Hand deines Vaters abgemessen („zehn Tage“), und am Ende dieses Laufs wartet der Siegeskranz (*stephanos*) des Lebens auf dich. Was du heute um Jesu willen aufgibst, macht dich reich für die Ewigkeit. Siegen heißt nicht, dem Kampf zu entkommen, sondern treu zu bleiben – durch das Blut des Lammes, durch das Wort deines Zeugnisses und ohne dein eigenes Leben mehr zu lieben als ihn (12,11).
+Hör heute die Stimme dessen, der selbst durch den Tod gegangen ist und wieder lebt: **„Fürchte nichts von dem, was du leiden wirst.“** Dein Schmerz ist nicht blind und nicht endlos. Er ist von der Hand deines Vaters abgemessen („zehn Tage“), und am Ende dieses Laufs wartet der Siegeskranz (*stephanos*) des Lebens auf dich. Was du heute um Jesu willen aufgibst, macht dich reich für die Ewigkeit.
 
 ### Fragen zur persönlichen Besinnung
 
 - Woran misst du zurzeit, ob du „reich“ und gesegnet bist – an deinem Kontostand, an Bequemlichkeit und der Anerkennung von Menschen oder an deinem geistlichen Reichtum in Christus?
 - Wo bist du gerade versucht, den Götzen dieser Welt eine „Prise Weihrauch“ zu opfern (deinen Glauben zu verschweigen oder deine Werte zu verbiegen), nur um Konflikt, Spott oder Verlust zu vermeiden?
 - Wie verändert es deinen Blick auf deine gegenwärtige Prüfung, zu wissen, dass Gott deinem Leiden eine feste Frist („zehn Tage“) gesetzt hat und dass der Feind nicht das letzte Wort hat?
-- Jesus sagt Smyrna und Johannes: Fürchte dich nicht (1,17; 2,10). Welche Angst hält dich gerade davon ab, treu von ihm Zeugnis zu geben, und was würde es bedeuten, dein Leben nicht mehr zu lieben als ihn (12,11)?
+- Jesus sagt Smyrna und Johannes: Fürchte dich nicht (1,17; 2,10). Welche Angst hält dich gerade davon ab, treu von ihm Zeugnis zu geben, und was würde es bedeuten, dein Leben nicht mehr zu lieben als ihn?
 
 ## Gebet
 

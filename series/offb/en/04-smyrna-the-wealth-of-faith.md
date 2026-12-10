@@ -37,14 +37,14 @@ Smyrna smashes this false theology. This church had done **nothing** wrong – o
 
 Perhaps you are going through a "ten-day" season of pressure today. Maybe you are being sidelined at work because you refuse to join in the lying or to excuse corruption. Maybe you feel shut out by friends or family because you stand by biblical values. Or maybe you are walking through a dark valley of loss where you feel you have come to the very end of your strength (*ptōcheia*).
 
-Hear the voice today of the One who himself went through death and lives again: **"Do not fear anything you are about to suffer."** Your pain is not blind or endless. It has been measured out by your Father's hand ("ten days"), and at the end of this race the victor's crown (*stephanos*) of life is waiting for you. What you give up for Jesus' sake today makes you rich for eternity. To conquer does not mean escaping the struggle, but staying faithful – by the blood of the Lamb, by the word of your testimony, and without loving your own life more than him (12:11).
+Hear the voice today of the One who himself went through death and lives again: **"Do not fear anything you are about to suffer."** Your pain is not blind or endless. It has been measured out by your Father's hand ("ten days"), and at the end of this race the victor's crown (*stephanos*) of life is waiting for you. What you give up for Jesus' sake today makes you rich for eternity.
 
 ### Questions for Personal Reflection
 
 - By what do you currently measure whether you are "rich" and blessed – your bank balance, comfort and people's approval, or your spiritual wealth in Christ?
 - Where in your life are you being tempted right now to burn a "pinch of incense" to the world's idols (keeping your faith quiet or bending your values) just to avoid conflict, mockery or loss?
 - How does it change your view of your present trial to know that God has set a fixed time limit ("ten days") on your suffering and that the enemy does not have the last word?
-- Jesus says to Smyrna and to John: *"Do not be afraid"*. Which fear is keeping you from bearing faithful witness to him right now, and what would it mean not to love your life more than him (2:10; 12:11)?
+- Jesus says to Smyrna and to John: *"Do not be afraid"*. Which fear is keeping you from bearing faithful witness to him right now, and what would it mean not to love your life more than him (2:10)?
 
 ## Prayer
 

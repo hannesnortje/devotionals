@@ -37,14 +37,14 @@ Smirna breek hierdie valse teologie aan skerwe. Hierdie gemeente het **niks** ve
 
 Miskien ervaar jy vandag 'n "tien-dae"-seisoen van druk. Dalk word jy by die werk gemarginaliseer omdat jy weier om saam te lieg of korrupsie goed te praat. Dalk voel jy sosiaal uitgesluit in jou vriendekring of familie omdat jy by Bybelse waardes staan. Of dalk gaan jy deur 'n donker vallei van verlies waar jy voel jy het heeltemal aan die einde van jou kragte gekom (*ptōcheia*).
 
-Hoor vandag die stem van die Een wat self deur die dood gegaan het en weer lewe: **"Moenie bang wees vir enigiets wat jy gaan ly nie."** Jou pyn is nie blind of eindeloos nie. Dit is afgemeet deur die hand van jou Vader ("tien dae"), en aan die einde van hierdie wedloop wag die oorwinnaarskroon (*stephanos*) van die lewe op jou. Wat jy vandag ter wille van Jesus prysgee, maak jou vir die ewigheid ryk. Om te oorwin beteken nie om die stryd vry te spring nie, maar om getrou te bly – deur die bloed van die Lam, deur die woord van jou getuienis, en sonder om jou eie lewe meer lief te hê as Hom (12:11).
+Hoor vandag die stem van die Een wat self deur die dood gegaan het en weer lewe: **"Moenie bang wees vir enigiets wat jy gaan ly nie."** Jou pyn is nie blind of eindeloos nie. Dit is afgemeet deur die hand van jou Vader ("tien dae"), en aan die einde van hierdie wedloop wag die oorwinnaarskroon (*stephanos*) van die lewe op jou. Wat jy vandag ter wille van Jesus prysgee, maak jou vir die ewigheid ryk.
 
 ### Vrae vir Selfondersoek
 
 - Waarvolgens meet jy tans of jy "ryk" en geseënd is – volgens jou bankrekening, gemak en mense se goedkeuring, of volgens jou geestelike rykdom in Christus?
 - Waar in jou lewe word jy tans versoek om 'n "knippie wierook" vir die wêreld se afgode te brand (om jou geloof stil te hou of jou waardes te buig) net om konflik, spot of verlies te vermy?
 - Hoe verander dit jou perspektief op jou huidige beproewing om te weet dat God 'n vaste tydsbeperking ("tien dae") op jou lyding geplaas het en dat die vyand nie die laaste sê het nie?
-- Jesus sê vir Smirna en vir Johannes: *"Moenie bang wees nie"*. Watter vrees verhinder jou tans om getrou van Hom te getuig, en wat sou dit beteken om jou lewe nie liewer as Hom te hê nie (2:10; 12:11)?
+- Jesus sê vir Smirna en vir Johannes: *"Moenie bang wees nie"*. Watter vrees verhinder jou tans om getrou van Hom te getuig, en wat sou dit beteken om jou lewe nie liewer as Hom te hê nie (2:10)?
 
 ## Gebed
 
@@ -52,4 +52,4 @@ Hoor vandag die stem van die Een wat self deur die dood gegaan het en weer lewe:
 
 *Wanneer die lewe my verbrysel soos mirre, gee my die genade om nie bitter en opstandig te word nie, maar om die soet geur van u teenwoordigheid vry te stel. Ek bid vandag spesifiek vir my broers en susters regoor die wêreld wat ter wille van u Naam in tronke sit, hul lewensbestaan verloor en vervolging verduur – versterk hulle met u bonatuurlike moed.*
 
-*En in my eie "tien dae" van beproewing, neem my vrees weg. Maak my getrou, nie net wanneer dit maklik is nie, maar tot die heel einde toe, met my oë gevestig op die kroon van die lewe. Leer my om my lewe nie liewer as U te hê nie. Amen.*
+*En in my eie "tien dae" van beproewing, neem my vrees weg. Maak my getrou, nie net wanneer dit maklik is nie, maar tot die heel einde toe, met my oë gevestig op die kroon van die lewe. Leer my om nie my lewe liewer as U te hê nie. Amen.*
