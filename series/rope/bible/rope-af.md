@@ -305,7 +305,7 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **15** Want wat ek doen, begryp ek nie. Want wat ek wil, dit doen ek nie, maar wat ek haat, dit doen ek.
 **16** As ek dan doen wat ek nie wil nie, stem ek saam met die wet dat dit goed is.
 **17** Maar nou is dit nie meer ek wat dit doen nie, maar die sonde wat in my woon.
-**18** Want ek weet dat in my, dit is in my vlees, niks goeds woon nie. Die wil is daar by my, maar om die goeie te doen, nie.
+**18** Want ek weet dat in my, dit is in my vlees, niks goeds woon nie. Want die wil is daar by my, maar om die goeie uit te voer, is nie daar nie.
 **19** Want die goeie wat ek wil, doen ek nie, maar die kwaad wat ek nie wil nie, dit doen ek.
 **20** As ek dan doen wat ek nie wil nie, is dit nie meer ek wat dit doen nie, maar die sonde wat in my woon.
 **21** Ek vind dus hierdie wet: Wanneer ek die goeie wil doen, is die kwaad daar by my.
