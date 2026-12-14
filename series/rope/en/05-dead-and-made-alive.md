@@ -13,7 +13,7 @@ Today we begin the second part of the series. Before we look at where Calvin and
 
 The first thing they confess together stands in Ephesians 2. In chapter 1 Paul has sung of the riches of God's grace in Christ (we will return to it on day 10). Now he shows how great that grace is by describing where we come from. He does not use the language of sickness but of death. The readers in Ephesus were Gentiles who had worshipped idols, in a city known for the temple of Artemis and for sorcery (cf. Acts 19:19). But Paul includes himself and the Jews: *"Among them we too all once lived in the desires of our flesh"* (verse 3).
 
-Here the Calvinist and the Arminian stand shoulder to shoulder. No serious Calvinist or Arminian believes that we earn or contribute to our salvation. The difference between them concerns how grace reaches us and what happens when it does – not whether grace is the source. Verses 8 and 9 are non-negotiable on both sides of the Reformation.
+Here the Calvinist and the Arminian stand shoulder to shoulder. No serious Calvinist or Arminian believes that we earn or contribute to our salvation. The difference between them concerns how grace reaches us and what happens when it does – not whether grace is the source. Verses 8 and 9 are non-negotiable for both – for the Calvinist as much as the Arminian, both heirs of the Reformation.
 
 ### Insights from the Greek
 

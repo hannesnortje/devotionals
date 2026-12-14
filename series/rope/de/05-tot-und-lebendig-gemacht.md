@@ -13,7 +13,7 @@ Heute beginnen wir mit dem zweiten Teil der Reihe. Bevor wir uns ansehen, wo Cal
 
 Das Erste, was sie gemeinsam bekennen, steht in Epheser 2. Paulus hat in Kapitel 1 den Reichtum der Gnade Gottes in Christus besungen (am 10. Tag kommen wir darauf zurück). Nun zeigt er, wie groß diese Gnade ist, indem er beschreibt, woher wir kommen. Er gebraucht nicht die Sprache der Krankheit, sondern die des Todes. Die Leser in Ephesus waren Heiden, die Götzen angebetet hatten, in einer Stadt, die für den Tempel der Artemis und für Zauberei bekannt war (vgl. Apostelgeschichte 19,19). Aber Paulus schließt sich selbst und die Juden ein: *„Unter ihnen haben auch wir alle früher in den Begierden unseres Fleisches gelebt“* (Vers 3).
 
-Hier stehen der Calvinist und der Arminianer Schulter an Schulter. Kein ernsthafter Calvinist oder Arminianer glaubt, dass wir unsere Rettung verdienen oder zu ihr beitragen. Der Unterschied zwischen ihnen betrifft die Frage, wie die Gnade uns erreicht und was geschieht, wenn sie uns erreicht – nicht die Frage, ob die Gnade die Quelle ist. Die Verse 8 und 9 sind auf beiden Seiten der Reformation unverhandelbar.
+Hier stehen der Calvinist und der Arminianer Schulter an Schulter. Kein ernsthafter Calvinist oder Arminianer glaubt, dass wir unsere Rettung verdienen oder zu ihr beitragen. Der Unterschied zwischen ihnen betrifft die Frage, wie die Gnade uns erreicht und was geschieht, wenn sie uns erreicht – nicht die Frage, ob die Gnade die Quelle ist. Die Verse 8 und 9 sind für beide unverhandelbar – für den Calvinisten wie für den Arminianer, beide Erben der Reformation.
 
 ### Einsichten aus dem Griechischen
 

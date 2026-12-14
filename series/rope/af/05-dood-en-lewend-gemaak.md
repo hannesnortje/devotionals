@@ -13,7 +13,7 @@ Vandag begin ons met die tweede deel van die reeks. Voordat ons kyk waar Calvyn 
 
 Die eerste ding wat hulle saam bely, staan in Efesiërs 2. Paulus het in hoofstuk 1 die rykdom van God se genade in Christus besing (ons sal op dag 10 daarna terugkeer). Nou wys hy hoe groot daardie genade is deur te beskryf waar ons vandaan kom. Hy gebruik nie die taal van siekte nie, maar van die dood. Die lesers van Efese was heidene wat afgode aanbid het in 'n stad wat bekend was vir die tempel van Artemis en vir towery (vgl. Handelinge 19:19). Maar Paulus sluit homself en die Jode in: *"Onder hulle het ons ook almal vroeër gelewe"* (vers 3).
 
-Hier staan die Calvinis en die Arminiaan skouer aan skouer. Geen ernstige Calvinis of Arminiaan glo dat ons ons verlossing verdien of daartoe bydra nie. Die verskil tussen hulle gaan oor hoe genade ons bereik en wat gebeur wanneer dit ons bereik – nie oor die vraag of genade die bron is nie. Verse 8 en 9 is ononderhandelbaar aan albei kante van die Reformasie.
+Hier staan die Calvinis en die Arminiaan skouer aan skouer. Geen ernstige Calvinis of Arminiaan glo dat ons ons verlossing verdien of daartoe bydra nie. Die verskil tussen hulle gaan oor hoe genade ons bereik en wat gebeur wanneer dit ons bereik – nie oor die vraag of genade die bron is nie. Verse 8 en 9 is vir albei ononderhandelbaar – vir die Calvinis sowel as die Arminiaan, albei erfgename van die Reformasie.
 
 ### Insigte uit die Grieks
 
