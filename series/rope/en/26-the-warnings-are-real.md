@@ -29,14 +29,17 @@ And the same chapter that contains the sharpest warning in the New Testament end
 2. **The promises are real too.** God has sworn with an oath, and Jesus has entered as forerunner. The anchor holds.
 3. **The warnings are the means by which God secures the promises.** God keeps his people by warning them, and the warnings work. The believer who hears Hebrews 6 and is shaken into renewed seriousness – that is the warning working. That is God keeping his own.
 4. **This is Philippians 2:12–13 in practice.** The warnings are how I work out my salvation; the promises are how God works in me (day 24).
+5. **Both ends of the rope.** Hebrews 6 does not stand alone. The warnings run right through the New Testament. Peter speaks of people who escaped the corruption of the world through the knowledge of the Lord and then became entangled in it again (2 Peter 2:20). Paul tells the Galatians, whom he calls brothers, that they have fallen away from grace (Galatians 5:4). Jesus speaks of branches *in me* that are cut off and burned (John 15:2, 6). The Calvinist response – that whoever falls away was never truly saved (1 John 2:19) – fits some of these texts. But it cannot do justice to all of them without flattening them. Tomorrow, at John 10, we shall see that honesty cuts both ways. Assurance itself has two sides. The objective side lies entirely outside me, in what God has done and is doing in Christ; of this the oath and the anchor speak. The subjective side includes my own response: continuing in the faith, walking in the light, not abandoning what I have believed; of this the warnings speak.
 
 ## Living It Out
 
-The believer can never say, 'I am elect, therefore I can sin freely.' Anyone who can say that has misunderstood election so deeply that the saying itself is evidence against the claim. But neither can the believer say, 'The warnings prove that my salvation is up to me.' The warnings are addressed to me precisely as one who is kept – whose continuing in the faith is itself the work of the Spirit who sealed me.
+On day 20 we saw the two sentences a believer can never say: 'I am elect, therefore I can sin freely' and 'The warnings prove that my salvation is up to me.' Hebrews 6 shows why the second sentence does not hold either. The warnings are addressed to me precisely as one who is kept – one whose continuing in the faith is itself the work of the Spirit who sealed me.
 
 So what do you do when you read Hebrews 6 and become afraid? Do not explain the warning away, and do not be paralysed by it. Let it drive you to Christ. The believer who trembles and grasps the anchor is exactly what the warning was meant to produce.
 
 The result is the kind of believer the New Testament expects: deeply secure and deeply serious. Resting and running, both at once.
+
+The two sides of assurance each have their own work. When you doubt whether you belong to him, look to the objective side: to God's oath and to the anchor behind the curtain. Whoever looks only to his own response for assurance grows anxious (day 19). When you grow sluggish and think it does not matter how you live, listen to the subjective side: the warning is addressed to you. Whoever looks only to the anchor for earnestness grows sluggish (verses 11–12). Rest comes from the one side, wakefulness from the other, and the believer needs both.
 
 A step for today: Read Hebrews 6:4–6 and 6:17–20 one after the other. Let the first make you serious, and the second give you rest. Thank God that your anchor is not in you, but in Christ.
 
@@ -44,6 +47,7 @@ A step for today: Read Hebrews 6:4–6 and 6:17–20 one after the other. Let th
 
 - **The warning:** How do I respond to the sharp warnings of Scripture – with paralysis, by explaining them away, or with a seriousness that drives me to Christ?
 - **Tasting or eating:** Is there a danger that I have only "tasted" the things of God, without their really changing my life (verses 4–5)?
+- **Which side?** When I doubt, do I seek assurance in my own response, or in God's oath and the anchor? And where do I need the warnings to shake me awake?
 - **The anchor:** Where is my anchor – in my own feeling of certainty, or behind the curtain, where Jesus is (verses 19–20)?
 - **Eagerness:** Where have I grown sluggish, and where is God calling me to new eagerness for the full assurance of hope (verses 11–12)?
 
