@@ -29,6 +29,7 @@ In 'n land waar skaapwagters in die nag hulle kudde teen wolwe, jakkalse en diew
 2. **Die Calvinis: vir sy skape, en Hy verloor nie een nie.** Christus se dood het die redding van sy volk verseker. Die Herder wat sy lewe aflê, is dieselfde Herder wat nie een van sy skape verloor nie (verse 27–29, dag 27). Wat Hy gekoop het, kry Hy.
 3. **Die Arminiaan: vir die skape, en vir die wêreld.** Christus het vir sy skape gesterf, maar die Skrif sê ook dat Hy vir die hele wêreld gesterf het (1 Johannes 2:2, môre). Sy dood is genoegsaam vir almal en word toegepas op elkeen wat glo.
 4. **Albei bely: Hy het dit vrywillig gedoen.** Die kruis is die vrye liefde van die Seun, in gehoorsaamheid aan die Vader (vers 18). Daar is geen dwang nie, net liefde.
+5. **Albei ente van die tou.** Die sterkste Calvinistiese argument kom van John Owen (1647). As Christus vir al die sondes van alle mense betaal het, ook vir die sonde van ongeloof, moet almal gered word. As Hy net vir sommige van hulle sondes betaal het, kan niemand gered word nie. Dus moet Hy vir al die sondes van sommige mense betaal het: die uitverkorenes. Dit is 'n skerp argument, maar dit veronderstel dat die versoening soos 'n handelstransaksie werk: 'n vaste bedrag vir 'n vaste lys sondes, van een rekening na 'n ander oorgedra. Die Skrif gebruik ryker beelde – losprys, offer, versoening, die herder wat sy lewe aflê – en in elkeen moet sy werk deur geloof ontvang word. Ongeloof is nie 'n sonde waarvoor Christus vergeet het om te sterf nie; dit is die sonde wat weier om te aanvaar wat Christus vir ons gedoen het. So hou Johannes 10 albei ente vas. God se ent: die Herder lê sy lewe *"uit eie beweging"* af, en sy dood bereik werklik iets (vers 18). Die mens se ent: die skape sal *"na my stem luister"* (vers 16); wat Hy gee, word ontvang deur dié wat Hom volg.
 
 ## Praktiese Toepassing
 
@@ -38,11 +39,14 @@ Hierdie teks troos ook in die nag. Huurlinge vlug wanneer die wolf kom. Mense wa
 
 En dit stuur ons uit. *"Ek het ook ander skape wat nie uit hierdie kraal is nie."* Die Calvinis gaan uit omdat Christus sy skape onder die nasies het wat Hy deur ons stem sal roep. Die Arminiaan gaan uit omdat Christus vir almal gesterf het en elkeen genooi moet word. Albei gaan uit. Die kerk wat oor die versoening stry, maar nie meer uitgaan nie, het die Herder se hart vergeet.
 
+Die handelsmodel van die versoening kan ook ons eie geloof bederf, aan albei kante. Wie die kruis net as 'n betaling vir 'n lys sondes sien, kan maklik dink: 'My rekening is vereffen; nou maak my lewe nie meer saak nie.' Maar die Herder sterf nie net vir 'n skuld nie; Hy sterf vir skape wat Hy ken, en skape volg hulle herder. Wie die kruis net as 'n aanbod sien wat hy moet aktiveer, kan maklik dink: 'Dit hang alles van my af.' Maar die Herder het sy lewe *uit eie beweging* afgelê, voordat enige skaap Hom gevolg het. Johannes 10 gee ons nie 'n boekhouding nie, maar 'n Herder – een wat ons ken, ons soek, vir ons sterf en ons roep.
+
 'n Stap vir vandag: Lees Psalm 23 in die lig van Johannes 10. Dank die goeie Herder vir een bepaalde manier waarop Hy jou deur 'n donker dal gelei het.
 
 ### Vrae vir Selfondersoek
 
 - **Geken:** Glo ek dat die goeie Herder my persoonlik ken (vers 14), of voel ek soos 'n getal in 'n groot kudde?
+- **Rekening of Herder?** Dink jy meer aan die kruis as 'n rekening wat vereffen is, of as 'n Herder wat sy lewe vir jou afgelê het en jou nou roep om Hom te volg? Wat verander dit aan die manier waarop jy lewe (verse 11 en 16)?
 - **Huurlinge:** Waar het ek al ervaar dat mense wat ek vertrou het, gevlug het toe die wolf kom? Hoe is die goeie Herder anders (verse 12–13)?
 - **Ander skape:** Wie is die "ander skape" in my omgewing – mense buite my kraal vir wie die Herder ook sorg (vers 16)?
 - **Albei kante:** Waarom dink jy is dit juis hierdie punt waaroor Calviniste self die meeste verskil?

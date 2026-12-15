@@ -29,6 +29,7 @@ In einem Land, in dem Hirten ihre Herde nachts gegen Wölfe, Schakale und Diebe 
 2. **Der Calvinist: für seine Schafe, und er verliert keines.** Christi Tod hat die Rettung seines Volkes gesichert. Der Hirte, der sein Leben hingibt, ist derselbe Hirte, der keines seiner Schafe verliert (Verse 27–29, 27. Tag). Was er erkauft hat, bekommt er.
 3. **Der Arminianer: für die Schafe, und für die Welt.** Christus ist für seine Schafe gestorben, aber die Schrift sagt auch, dass er für die ganze Welt gestorben ist (1. Johannes 2,2, morgen). Sein Tod reicht für alle aus und wird jedem zugewendet, der glaubt.
 4. **Beide bekennen: Er hat es freiwillig getan.** Das Kreuz ist die freie Liebe des Sohnes, im Gehorsam gegenüber dem Vater (Vers 18). Da ist kein Zwang, nur Liebe.
+5. **Beide Enden des Seils.** Das stärkste calvinistische Argument stammt von John Owen (1647). Hat Christus für alle Sünden aller Menschen bezahlt, auch für die Sünde des Unglaubens, dann müssen alle gerettet werden. Hat er nur für einige ihrer Sünden bezahlt, dann kann niemand gerettet werden. Also muss er für alle Sünden einiger Menschen bezahlt haben: der Erwählten. Das ist ein scharfes Argument, aber es setzt voraus, dass die Versöhnung wie ein Handelsgeschäft funktioniert: ein fester Betrag für eine feste Liste von Sünden, von einem Konto auf ein anderes übertragen. Die Schrift gebraucht reichere Bilder – Lösegeld, Opfer, Sühne, den Hirten, der sein Leben hingibt –, und in jedem muss sein Werk durch Glauben empfangen werden. Der Unglaube ist keine Sünde, für die Christus zu sterben vergessen hat; er ist die Sünde, die sich weigert anzunehmen, was Christus für uns getan hat. So hält Johannes 10 beide Enden fest. Gottes Ende: Der Hirte gibt sein Leben *„von mir aus hin“*, wie er sagt, und sein Tod bewirkt wirklich etwas (Vers 18). Das Ende des Menschen: Die Schafe *„werden auf meine Stimme hören“* (Vers 16); was er gibt, wird von denen empfangen, die ihm folgen.
 
 ## Für das Leben heute
 
@@ -38,11 +39,14 @@ Dieser Text tröstet auch in der Nacht. Mietlinge fliehen, wenn der Wolf kommt. 
 
 Und er sendet uns. *„Ich habe noch andere Schafe, die nicht aus diesem Hof sind.“* Der Calvinist geht hinaus, weil Christus seine Schafe unter den Völkern hat, die er durch unsere Stimme rufen wird. Der Arminianer geht hinaus, weil Christus für alle gestorben ist und jeder eingeladen werden muss. Beide gehen hinaus. Die Kirche, die über die Versöhnung streitet, aber nicht mehr hinausgeht, hat das Herz des Hirten vergessen.
 
+Das Handelsmodell der Versöhnung kann auch unseren eigenen Glauben verderben, auf beiden Seiten. Wer im Kreuz nur eine Bezahlung für eine Liste von Sünden sieht, kann leicht denken: ‚Mein Konto ist ausgeglichen; jetzt spielt mein Leben keine Rolle mehr.‘ Aber der Hirte stirbt nicht nur für eine Schuld; er stirbt für Schafe, die er kennt, und Schafe folgen ihrem Hirten. Wer im Kreuz nur ein Angebot sieht, das er aktivieren muss, kann leicht denken: ‚Alles hängt von mir ab.‘ Aber der Hirte hat sein Leben von sich aus hingegeben, bevor irgendein Schaf ihm gefolgt ist. Johannes 10 gibt uns keine Buchhaltung, sondern einen Hirten – einen, der uns kennt, uns sucht, für uns stirbt und uns ruft.
+
 Ein Schritt für heute: Lies Psalm 23 im Licht von Johannes 10. Danke dem guten Hirten für eine bestimmte Weise, wie er dich durch ein finsteres Tal geführt hat.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Gekannt:** Glaube ich, dass der gute Hirte mich persönlich kennt (Vers 14), oder fühle ich mich wie eine Nummer in einer großen Herde?
+- **Konto oder Hirte?** Denkst du beim Kreuz eher an ein Konto, das ausgeglichen ist, oder an einen Hirten, der sein Leben für dich hingegeben hat und dich nun ruft, ihm zu folgen? Was verändert das an der Art, wie du lebst (Verse 11 und 16)?
 - **Mietlinge:** Wo habe ich erlebt, dass Menschen, denen ich vertraut habe, geflohen sind, als der Wolf kam? Wie ist der gute Hirte anders (Verse 12–13)?
 - **Andere Schafe:** Wer sind die „anderen Schafe“ in meiner Umgebung – Menschen außerhalb meines Hofes, für die der Hirte auch sorgt (Vers 16)?
 - **Beide Seiten:** Warum ist es wohl gerade dieser Punkt, über den Calvinisten selbst am meisten uneins sind?

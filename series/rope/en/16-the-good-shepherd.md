@@ -29,6 +29,7 @@ In a land where shepherds had to protect their flock at night against wolves, ja
 2. **The Calvinist: for his sheep, and he loses none.** Christ's death secured the salvation of his people. The Shepherd who lays down his life is the same Shepherd who loses none of his sheep (verses 27–29, day 27). What he has bought, he receives.
 3. **The Arminian: for the sheep, and for the world.** Christ died for his sheep, but Scripture also says that he died for the whole world (1 John 2:2, tomorrow). His death is sufficient for all and is applied to everyone who believes.
 4. **Both confess: he did it freely.** The cross is the free love of the Son, in obedience to the Father (verse 18). There is no compulsion, only love.
+5. **Both ends of the rope.** The strongest Calvinist argument comes from John Owen (1647). If Christ paid for all the sins of all people, including the sin of unbelief, all must be saved. If he paid for only some of their sins, no one can be saved. So he must have paid for all the sins of some people: the elect. It is a sharp argument, but it assumes that the atonement works like a commercial transaction: a fixed sum for a fixed list of sins, transferred from one account to another. Scripture uses richer pictures – ransom, sacrifice, atonement, the shepherd who lays down his life – and in every one of them his work must be received by faith. Unbelief is not a sin Christ forgot to die for; it is the sin that refuses to accept what Christ has done for us. So John 10 holds both ends. God's end: the Shepherd lays down his life *"of my own accord"*, as he says, and his death truly accomplishes something (verse 18). The human end: the sheep *"will listen to my voice"* (verse 16); what he gives is received by those who follow him.
 
 ## Living It Out
 
@@ -38,11 +39,14 @@ This text also comforts in the night. Hired hands flee when the wolf comes. Peop
 
 And it sends us out. *"I have other sheep that are not of this fold."* The Calvinist goes out because Christ has his sheep among the nations, whom he will call through our voice. The Arminian goes out because Christ died for all and everyone must be invited. Both go out. The church that argues about the atonement but no longer goes out has forgotten the Shepherd's heart.
 
+The commercial model of the atonement can spoil our own faith too, on both sides. Whoever sees the cross only as payment for a list of sins can easily think: 'My account is settled; now my life no longer matters.' But the Shepherd does not die merely for a debt; he dies for sheep he knows, and sheep follow their shepherd. Whoever sees the cross only as an offer he must activate can easily think: 'It all depends on me.' But the Shepherd laid down his life of his own accord, before any sheep had followed him. John 10 does not give us a ledger, but a Shepherd – one who knows us, seeks us, dies for us and calls us.
+
 A step for today: Read Psalm 23 in the light of John 10. Thank the good Shepherd for one particular way in which he has led you through a dark valley.
 
 ### Questions for Personal Reflection
 
 - **Known:** Do I believe that the good Shepherd knows me personally (verse 14), or do I feel like a number in a large flock?
+- **Account or Shepherd?** Do you think of the cross more as an account that has been settled, or as a Shepherd who laid down his life for you and now calls you to follow him? What does that change in the way you live (verses 11 and 16)?
 - **Hired hands:** Where have I experienced people I trusted fleeing when the wolf came? How is the good Shepherd different (verses 12–13)?
 - **Other sheep:** Who are the "other sheep" around me – people outside my fold for whom the Shepherd also cares (verse 16)?
 - **Both sides:** Why do you think it is precisely this point on which Calvinists themselves are most divided?
