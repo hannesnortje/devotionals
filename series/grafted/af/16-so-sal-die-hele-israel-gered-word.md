@@ -29,6 +29,7 @@ Die bekendste en mees bespreekte sin is vers 26: *"en so sal die hele Israel ger
 2. **Vyande en geliefdes tegelyk.** *"Wat die evangelie betref, is hulle vyande ter wille van julle; maar wat die uitverkiesing betref, is hulle geliefdes ter wille van die vaders."* Die twee staan saam. "Geliefdes" beteken nie dat die volk in sy ongeloof reeds in die verbond staan nie; in dieselfde vers noem Paulus hulle vyande wat die evangelie betref. Dit beteken dat God sy voorneme met die volk waaruit die Messias gekom het, nie teruggetrek het nie, en dat die deur terug oopstaan.
 3. **God se gawes en roeping is onherroeplik.** Die belofte aan die huis van Israel, die belofte van Jeremia 31 waarmee hierdie reeks begin het, is nie aan 'n ander volk oorgedra nie. Dit bly Israel s'n, en die nasies deel daarin slegs deur ingeënt te word in die boom waarvan daardie belofte die wortel is.
 4. **Uiteindelik is alles barmhartigheid.** Jood en heiden staan albei as ongehoorsames voor God, en albei word deur barmhartigheid gered. Niemand het iets om op te roem nie. Daarom eindig Paulus se argument nie met 'n diagram nie, maar met aanbidding: *"O diepte van die rykdom en wysheid en kennis van God!"*
+5. **Een volk – nie vervang nie, en nie twee nie.** Vers 26 word deur albei dwalings as bewys gebruik. Die dispensasionalisme lees dit as 'n tydsvolgorde: eers die volle getal van die nasies, dan die wegraping, en *daarna* 'n tweede program waarin God die nasie Israel red. Maar Paulus sê *en so*, op hierdie manier, nie "daarna" nie. En die verbond waarna hy verwys, is nie 'n tweede verbond vir 'n later tyd nie: *"En dit is my verbond met hulle, wanneer Ek hulle sondes wegneem"* (vers 27) is die taal van Jeremia 31:34, die nuwe verbond waarmee hierdie reeks begin het. Die vervangingsteologie lees "die hele Israel" weer as die kerk sónder die Joodse volk. Maar ook dit is nie wat Paulus sê nie: dieselfde gedeelte noem die Joodse volk *"geliefdes ter wille van die vaders"* (vers 28), en sê dat God se genadegawes en roeping *onherroeplik* is (vers 29). Die hele Israel is nie die kerk in Israel se plek nie, en ook nie Israel langs die kerk nie. Dit is die een boom, met sy natuurlike takke wat weer ingeënt word, saam met die wilde takke wat God genadig daarby gevoeg het.
 
 ## Praktiese Toepassing
 
@@ -38,10 +39,13 @@ Paulus se woorde oor Israel vra ook iets van ons houding. As die Joodse volk *"g
 
 En dan is daar die troos van vers 32: God sluit almal in ongehoorsaamheid in *"sodat Hy oor almal barmhartig kan wees"*. Dit is nie 'n belofte dat almal outomaties gered word nie, maar dit wys wat God se hart is. Sy laaste woord oor ons ongehoorsaamheid is barmhartigheid. As jy vandag swaar dra aan jou eie mislukkings, hoor dit: God het jou nie ingesluit om jou te verwerp nie, maar om Hom oor jou te ontferm.
 
+Romeine 11 eindig nie met 'n profetiese kaart nie, maar met 'n lofsang. Dit is 'n les vir ons. Wie oor Israel en die kerk praat, word maklik 'n kenner wat presies weet wie wanneer wat sal ontvang. Albei dwalings het hulle kaarte: die een met twee kolomme, die ander met een kolom waaruit Israel uitgevee is. Paulus het geen kaart nie. Hy weet net dat God nie spyt is oor sy roeping nie, dat almal deur barmhartigheid gered word, en dat sy weë onnaspeurlik is. Waar ons hart klop vir die volle volk van God, Jood en heiden saam, sal ons ook eindig waar Paulus eindig: in aanbidding.
+
 'n Stap vir vandag: lees verse 33–36 stadig hardop as jou eie gebed. Bid dit veral oor 'n vraag in jou lewe waarop jy nog nie 'n antwoord het nie.
 
 ### Vrae vir Selfondersoek
 
+- **Daarna of so?** Het jy geleer dat God eers die kerk klaarmaak en daarna weer met Israel begin – of dat "die hele Israel" net die kerk is? Wat sê die woordjie *so* en die belofte van die nuwe verbond in vers 27 vir jou?
 - **Wys in eie oë:** Is daar maniere waarop jy dink dat jy God se planne beter verstaan as ander, selfs beter as die Joodse volk (vers 25)?
 - **Geliefdes:** Hoe sou jou houding teenoor Joodse mense verander as jy hulle sien as *"geliefdes ter wille van die vaders"* (vers 28)?
 - **Barmhartigheid:** Waar in jou lewe het jy God se barmhartigheid nodig, juis in jou ongehoorsaamheid (vers 32)?

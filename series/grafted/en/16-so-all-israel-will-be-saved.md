@@ -29,6 +29,7 @@ The best-known and most discussed sentence is verse 26: *"and so all Israel will
 2. **Enemies and beloved at once.** *"As regards the gospel, they are enemies for your sake; but as regards election, they are beloved for the sake of the fathers."* The two stand together. "Beloved" does not mean that the people in their unbelief already stand within the covenant; in the same verse Paul calls them enemies as regards the gospel. It means that God has not withdrawn his purpose for the people from whom the Messiah came, and that the door back stands open.
 3. **God's gifts and calling are irrevocable.** The promise to the house of Israel, the promise of Jeremiah 31 with which this series began, has not been transferred to another people. It remains Israel's, and the nations share in it only by being grafted into the tree whose root is that promise.
 4. **In the end everything is mercy.** Jew and Gentile both stand before God as disobedient, and both are saved by mercy. No one has anything to boast about. That is why Paul's argument ends not with a diagram but with worship: *"O the depth of the riches and wisdom and knowledge of God!"*
+5. **One people – not replaced, and not two.** Verse 26 is used by both errors as proof. Dispensationalism reads it as a sequence in time: first the full number of the nations, then the rapture, and *afterwards* a second programme in which God saves the nation of Israel. But Paul says *and so*, in this way, not "afterwards". And the covenant he refers to is not a second covenant for a later time: *"And this is my covenant with them, when I take away their sins"* (verse 27) is the language of Jeremiah 31:34, the new covenant with which this series began. Replacement theology, for its part, reads "all Israel" as the church without the Jewish people. But that is not what Paul says either: the same passage calls the Jewish people *"beloved for the sake of the fathers"* (verse 28), and says that God's gifts and calling are *irrevocable* (verse 29). All Israel is not the church in Israel's place, nor Israel beside the church. It is the one tree, with its natural branches grafted in again, together with the wild branches God has graciously added.
 
 ## Living It Out
 
@@ -38,10 +39,13 @@ Paul's words about Israel also challenge our attitude. If the Jewish people are 
 
 And then there is the comfort of verse 32: God shuts up all in disobedience *"so that he may have mercy on all"*. That is not a promise that everyone is automatically saved, but it shows what God's heart is like. His last word about our disobedience is mercy. If you are weighed down today by your own failures, hear this: God did not shut you up in order to reject you, but in order to have mercy on you.
 
+Romans 11 does not end with a prophetic chart, but with a hymn of praise. That is a lesson for us. Whoever talks about Israel and the church easily becomes an expert who knows exactly who will receive what and when. Both errors have their charts: one with two columns, the other with one column from which Israel has been erased. Paul has no chart. He knows only that God does not regret his calling, that all are saved by mercy, and that his ways are inscrutable. Where our hearts beat for the whole people of God, Jew and Gentile together, we too will end where Paul ends: in worship.
+
 A step for today: read verses 33–36 slowly aloud as your own prayer. Pray them especially over a question in your life to which you do not yet have an answer.
 
 ### Questions for Personal Reflection
 
+- **Afterwards or so?** Were you taught that God first finishes with the church and then begins again with Israel – or that "all Israel" is only the church? What does the little word *so* and the promise of the new covenant in verse 27 say to you?
 - **Wise in your own eyes:** Are there ways in which you think you understand God's plans better than others, even better than the Jewish people (verse 25)?
 - **Beloved:** How would your attitude towards Jewish people change if you saw them as *"beloved for the sake of the fathers"* (verse 28)?
 - **Mercy:** Where in your life do you need God's mercy, precisely in your disobedience (verse 32)?
