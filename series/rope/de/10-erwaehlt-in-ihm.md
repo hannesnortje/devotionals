@@ -29,6 +29,7 @@ Achte darauf, wie die Schrift selbst von der Erwählung spricht: immer zu Gläub
 2. **Die Erwählung ist ein Trost, kein Zahlungsmittel.** Sie soll dem Gläubigen sagen: ‚Du hast dich nicht selbst gerettet; du wirst in Christus gehalten.‘ Sie soll nicht dazu dienen, Menschen zu sortieren oder auf andere herabzusehen.
 3. **Draußen verkündigen wir den allgemeinen Ruf; drinnen staunen wir über die besondere Liebe.** Der Welt sagen wir: Komm zu Christus. Dem Gläubigen sagen wir: Du bist in ihm erwählt vor der Grundlegung der Welt.
 4. **Die Erwählung führt zum Lob.** Paulus endet nicht in einer Debatte, sondern in Anbetung: *„zum Lob seiner Herrlichkeit“*. Wer über die Erwählung redet, ohne Gott zu preisen, hat den Ton des Textes verfehlt.
+5. **Beide Enden des Seils.** Die Worte *in ihm* stehen an beiden Enden dieses langen Satzes. Gottes Ende: *„wie er uns in ihm erwählt hat vor der Grundlegung der Welt“* (Vers 4). Das Ende des Menschen: *„In ihm seid auch ihr, nachdem ihr das Wort der Wahrheit … gehört und an ihn geglaubt habt, versiegelt worden“* (Vers 13). Derselbe Christus, in dem Gott uns erwählt hat, ist der Christus, an den wir glauben. Und das Ziel der Erwählung ist ein Leben: *„damit wir heilig und untadelig vor ihm seien“* (Vers 4). Wer das Ende des Menschen loslässt, macht aus der Erwählung einen Freifahrschein: ‚Ich bin erwählt, also spielt mein Leben keine Rolle.‘ Aber Gott erwählt uns gerade, damit wir heilig sind. Wer Gottes Ende loslässt, macht den Glauben zum eigentlichen Angelpunkt und Gottes Erwählung nur zu einem Stempel auf das, was wir schon entschieden haben. Aber Paulus beginnt bei Gottes Erwählung *„vor der Grundlegung der Welt“*, nicht bei unserer Entscheidung. Epheser 1 bindet die beiden Enden an eine Person: Christus.
 
 ## Für das Leben heute
 
@@ -38,11 +39,14 @@ Epheser 1 bringt die Erwählung dorthin zurück, wo sie hingehört: in Christus,
 
 Und gebrauche die Erwählung nie als Waffe gegen andere. Sie ist eine Lehre für die Innenseite: um dich dankbar und demütig zu machen, nicht um dich auf andere herabsehen zu lassen. Nach außen haben wir nur eine Botschaft: Komm zu Christus. Für alle.
 
+Die Frage ‚Bin ich erwählt?‘ hat schon viele Menschen wach gehalten. Epheser 1 gibt eine einfache Antwort: Schau nicht auf eine geheime Liste; schau auf Christus. Wenn du ihn gehört hast und an ihn glaubst, bist du *in ihm* – und *in ihm* hat Gott sein Volk erwählt. Das ist kein mechanischer Schluss, sondern die Art, wie Paulus selbst mit Gläubigen redet. Und wenn du *in ihm* bist, wirst du dich danach sehnen zu werden, wozu er dich erwählt hat: heilig, in Liebe. Die Erwählung wird nicht geprüft, indem man in den Himmel hineinschaut, sondern indem man auf Christus schaut und in ihm lebt.
+
 Ein Schritt für heute: Lies die Verse 3–14 laut, als Lobgesang. Jedes Mal, wenn du „in ihm“ oder „in Christus“ liest, halte inne und sag: ‚Danke, Herr.‘
 
 ### Fragen zur persönlichen Besinnung
 
 - **Angst oder Ruhe:** Hat dich die Lehre von der Erwählung schon einmal ängstlich gemacht? Was verändert es, wenn du weißt, dass Gott dich *in ihm* erwählt hat (Vers 4)?
+- **In ihm:** Wo suchst du die Gewissheit, dass du zu Gott gehörst: in einem Gefühl, in einer Entscheidung, die du einmal getroffen hast, oder in Christus selbst? Und führt das Wissen, dass du erwählt bist, zu einem heiligen Leben oder zur Bequemlichkeit (Verse 4 und 13)?
 - **Stolz:** Gab es Zeiten, in denen du die Erwählung benutzt hast, um auf andere herabzusehen?
 - **Kind:** Denkst du an Gottes Wahl als einen kalten Verwaltungsakt oder als die Entscheidung eines Vaters, dich anzunehmen (Vers 5)?
 - **Lob:** Führt dein Nachdenken über Gottes Souveränität dich zur Anbetung oder nur zur Debatte (Verse 6, 12, 14)?

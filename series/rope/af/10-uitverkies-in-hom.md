@@ -29,6 +29,7 @@ Let op hoe die Skrif self van die uitverkiesing praat: altyd met gelowiges, en a
 2. **Die uitverkiesing is 'n troos, nie 'n betaalmiddel nie.** Dit is bedoel om die gelowige te sê: 'Jy het jouself nie gered nie; jy word in Christus vasgehou.' Dit is nie bedoel om mense te sorteer of om op ander neer te kyk nie.
 3. **Buite verkondig ons die algemene roeping; binne verwonder ons ons oor die besondere liefde.** Aan die wêreld sê ons: Kom na Christus. Aan die gelowige sê ons: Jy is in Hom gekies voor die grondlegging van die wêreld.
 4. **Die uitverkiesing lei tot lof.** Paulus eindig nie in 'n debat nie, maar in aanbidding: *"tot lof van sy heerlikheid"*. Wie oor die uitverkiesing praat sonder om God te prys, het die toon van die teks gemis.
+5. **Albei ente van die tou.** Die woorde *in Hom* staan aan albei ente van hierdie lang sin. God se ent: *"soos Hy ons in Hom uitverkies het voor die grondlegging van die wêreld"* (vers 4). Die mens se ent: *"In Hom is julle ook, nadat julle die woord van die waarheid … gehoor en in Hom geglo het, verseël"* (vers 13). Dieselfde Christus in wie God ons gekies het, is die Christus in wie ons glo. En die doel van die keuse is 'n lewe: *"sodat ons heilig en sonder gebrek voor Hom kan wees"* (vers 4). Wie die mens se ent los, maak van die uitverkiesing 'n vrypas: 'Ek is gekies, dus maak my lewe nie saak nie.' Maar God kies ons juis om heilig te wees. Wie God se ent los, maak van die geloof die eintlike skarnier en van God se keuse net 'n stempel op wat ons reeds besluit het. Maar Paulus begin by God se keuse *"voor die grondlegging van die wêreld"*, nie by ons besluit nie. Efesiërs 1 bind die twee ente aan een Persoon vas: Christus.
 
 ## Praktiese Toepassing
 
@@ -38,11 +39,14 @@ Efesiërs 1 bring die uitverkiesing terug na waar dit hoort: in Christus, in die
 
 En gebruik die uitverkiesing nooit as wapen teen ander nie. Dit is 'n leer vir die binnekant: om jou dankbaar en nederig te maak, nie om jou te laat neersien op ander nie. Na buite het ons net een boodskap: Kom na Christus. Vir almal.
 
+Die vraag 'Is ek uitverkies?' het al baie mense wakker gehou. Efesiërs 1 gee 'n eenvoudige antwoord: Moenie na 'n geheime lys kyk nie; kyk na Christus. As jy Hom gehoor het en in Hom glo, is jy *in Hom* – en *in Hom* het God sy volk gekies. Dit is nie 'n meganiese sluitsom nie, maar die manier waarop Paulus self met gelowiges praat. En as jy *in Hom* is, sal jy verlang om te word waarvoor Hy jou gekies het: heilig, in liefde. Die uitverkiesing word nie getoets deur in die hemel in te kyk nie, maar deur na Christus te kyk en in Hom te lewe.
+
 'n Stap vir vandag: Lees verse 3–14 hardop, as 'n lofsang. Elke keer as jy "in Hom" of "in Christus" lees, stop en sê: 'Dankie, Here.'
 
 ### Vrae vir Selfondersoek
 
 - **Angs of rus:** Het die leer van die uitverkiesing jou al angstig gemaak? Wat verander dit as jy weet dat God jou *in Hom* gekies het (vers 4)?
+- **In Hom:** Waar soek jy die sekerheid dat jy aan God behoort: in 'n gevoel, in 'n besluit wat jy eens geneem het, of in Christus self? En lei die wete dat jy gekies is, tot 'n heilige lewe, of tot gemaksug (verse 4 en 13)?
 - **Trots:** Was daar al tye dat jy die uitverkiesing gebruik het om op ander neer te kyk?
 - **Kind:** Dink jy aan God se keuse as 'n koue administratiewe besluit, of as die besluit van 'n Vader om jou aan te neem (vers 5)?
 - **Lof:** Lei jou nadenke oor God se soewereiniteit jou tot aanbidding, of net tot debat (verse 6, 12, 14)?

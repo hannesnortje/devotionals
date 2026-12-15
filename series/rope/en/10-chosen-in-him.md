@@ -29,6 +29,7 @@ Notice how Scripture itself speaks of election: always to believers, and always 
 2. **Election is a comfort, not a currency.** It is meant to tell the believer: 'You did not save yourself; you are held in Christ.' It is not meant for sorting people or looking down on others.
 3. **Outside, we preach the universal call; inside, we marvel at the particular love.** To the world we say: Come to Christ. To the believer we say: You were chosen in him before the foundation of the world.
 4. **Election leads to praise.** Paul does not end in a debate, but in worship: *"to the praise of his glory"*. Whoever talks about election without praising God has missed the tone of the text.
+5. **Both ends of the rope.** The words *in him* stand at both ends of this long sentence. God's end: *"just as he chose us in him before the foundation of the world"* (verse 4). The human end: *"In him you also, when you had heard the word of truth … and had believed in him, were sealed"* (verse 13). The same Christ in whom God chose us is the Christ in whom we believe. And the purpose of the choice is a life: *"that we should be holy and blameless before him"* (verse 4). Whoever lets go of the human end turns election into a free pass: 'I am chosen, so my life does not matter.' But God chooses us precisely to be holy. Whoever lets go of God's end turns faith into the real hinge and God's choice into a mere stamp on what we have already decided. But Paul begins with God's choice *"before the foundation of the world"*, not with our decision. Ephesians 1 ties both ends to one Person: Christ.
 
 ## Living It Out
 
@@ -38,11 +39,14 @@ Ephesians 1 brings election back to where it belongs: in Christ, in the church, 
 
 And never use election as a weapon against others. It is a doctrine for the inside: to make you grateful and humble, not to make you look down on others. Towards the outside we have only one message: Come to Christ. For everyone.
 
+The question 'Am I chosen?' has kept many people awake. Ephesians 1 gives a simple answer: Do not look at a secret list; look at Christ. If you have heard him and believe in him, you are *in him* – and *in him* God has chosen his people. This is not a mechanical deduction, but the way Paul himself speaks with believers. And if you are *in him*, you will long to become what he chose you for: holy, in love. Election is not tested by looking into heaven, but by looking to Christ and living in him.
+
 A step for today: Read verses 3–14 aloud, as a hymn of praise. Every time you read "in him" or "in Christ", pause and say: 'Thank you, Lord.'
 
 ### Questions for Personal Reflection
 
 - **Anxiety or rest:** Has the doctrine of election ever made you anxious? What changes when you know that God chose you *in him* (verse 4)?
+- **In him:** Where do you look for the certainty that you belong to God: in a feeling, in a decision you once made, or in Christ himself? And does knowing that you are chosen lead you to a holy life, or to complacency (verses 4 and 13)?
 - **Pride:** Have there been times when you used election to look down on others?
 - **Child:** Do you think of God's choice as a cold administrative decision, or as the decision of a Father to adopt you (verse 5)?
 - **Praise:** Does your reflection on God's sovereignty lead you to worship, or only to debate (verses 6, 12, 14)?
