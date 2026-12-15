@@ -30,6 +30,7 @@ And precisely at that time, in chapters known as the "Book of Consolation" (Jere
 2. **The atonement reaches further than my faith.** I believe in total depravity, and I believe it about myself. My will is bent, my affections disordered – and my thinking too. My logic is fallen; my theology might be fallen. Even my faith, on a bad day, is a small and stuttering thing. If my assurance depended on the quality of my faith, I would have no assurance at all.
 3. **Christ died for all my sins – including my unbelief.** His blood is sufficient for my flickering faith, my possibly impaired theology, my failures to trust him as I should. I am not held to Christ by the firmness of my grip on the gospel, but by his grip on me.
 4. **Faith still matters.** This does not make faith unimportant; faith is the means by which the atonement is applied to me, and a dead faith is no faith at all. But the quality of my faith does not determine the sufficiency of his atonement.
+5. **Both ends of the rope.** Here the whole argument of this series comes home to the heart. On day 16 we met John Owen's double-payment argument: did Christ pay for all our sins, or only for some? That is the point at which Calvinism is most logically embarrassed. But what neither system can quite say cleanly, the antinomy can: Christ died for every one of my sins, including the weakness of my faith. This is not the final refusal of day 16, but the flickering faith of someone who has fled to Christ and still cannot believe firmly enough. So the point of greatest logical embarrassment becomes the believer's deepest comfort. God's end of the rope: the atonement reaches further than my faith reaches. The human end: faith remains the means by which it becomes mine (truth 4). The covenant holds both, for it is God himself who promises: *"I will put my law within them and write it on their heart"*.
 
 ## Living It Out
 
@@ -39,12 +40,15 @@ Every time we take the cup at the Lord's Supper, we are reminded: my standing wi
 
 And remember: as you read this, he is praying for you. Jesus told Peter that he had prayed for him, that his faith might not fail (Luke 22:32) – and that night Peter denied him three times. The Advocate did not stop praying.
 
+This changes what you do with your doubt. The natural reaction is to fix your faith first before you come to Christ: you want to feel sure again first, to answer the questions first, to believe more strongly first. But then you turn your faith into an achievement again. The covenant invites you to bring the doubt itself to the cross, together with all your other weaknesses. Your flickering faith is no proof that you stand outside the covenant. It is precisely something for which the blood of the covenant is enough.
+
 A step for today: Read Jeremiah 31:33–34 and count how many times God says "I will". Thank him for each one.
 
 ### Questions for Personal Reflection
 
 - **Contract or covenant:** Do I think of my relationship with God as a contract I must keep from my side, or as a covenant in which God does the verbs?
 - **My faith:** Do I look at the quality of my own faith to know whether I am saved, or do I look at Christ?
+- **My doubt:** Where do I take my doubt? Do I try to fix my faith first before I go to Christ, or do I bring the doubt itself to him?
 - **The Lord's Supper:** How does knowing that the cup is the new covenant in his blood change the way I come to the Lord's Supper?
 - **His prayer:** What does it mean for me today that Christ always lives to intercede for me (Hebrews 7:25)?
 

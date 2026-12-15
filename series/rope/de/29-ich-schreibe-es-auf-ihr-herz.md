@@ -30,6 +30,7 @@ Und gerade in dieser Zeit, in Kapiteln, die man das „Trostbuch“ nennt (Jerem
 2. **Die Versöhnung reicht weiter als mein Glaube.** Ich glaube an die völlige Verdorbenheit, und ich glaube sie auch von mir selbst. Mein Wille ist verbogen, meine Neigungen sind in Unordnung, und mein Denken auch. Meine Logik ist gefallen; meine Theologie kann gefallen sein. Selbst mein Glaube ist an einem schlechten Tag klein und stockend. Hinge meine Gewissheit von der Qualität meines Glaubens ab, hätte ich keine Gewissheit.
 3. **Christus ist für alle meine Sünden gestorben – auch für meinen Unglauben.** Sein Blut reicht für meinen flackernden Glauben, meine vielleicht fehlerhafte Theologie, mein Versagen, ihm zu vertrauen, wie ich sollte. Ich werde nicht durch die Stärke meines Griffs um das Evangelium an Christus festgehalten, sondern durch seinen Griff um mich.
 4. **Der Glaube bleibt wichtig.** Das macht den Glauben nicht unwichtig; der Glaube ist das Mittel, durch das die Versöhnung mir zugeeignet wird, und ein toter Glaube ist kein Glaube. Aber die Qualität meines Glaubens bestimmt nicht die Genugsamkeit seiner Versöhnung.
+5. **Beide Enden des Seils.** Hier kommt das ganze Argument dieser Reihe im Herzen an. Am 16. Tag sind wir John Owens Argument der doppelten Bezahlung begegnet: Hat Christus für alle unsere Sünden bezahlt oder nur für einige? Das ist der Punkt, an dem der Calvinismus logisch am meisten in Verlegenheit gerät. Aber was keines der beiden Systeme ganz sauber sagen kann, kann die Antinomie sagen: Christus ist für jede einzelne meiner Sünden gestorben, auch für die Schwachheit meines Glaubens. Das ist nicht die endgültige Weigerung vom 16. Tag, sondern der flackernde Glaube von jemandem, der zu Christus geflohen ist und doch nicht fest genug glauben kann. So wird der Punkt der größten logischen Verlegenheit zum tiefsten Trost des Gläubigen. Gottes Ende des Seils: Die Versöhnung reicht weiter, als mein Glaube reicht. Das Ende des Menschen: Der Glaube bleibt das Mittel, durch das sie mir zu eigen wird (Wahrheit 4). Der Bund hält beides fest, denn Gott selbst verheißt: *„Ich lege mein Gesetz in ihr Inneres und schreibe es auf ihr Herz“*.
 
 ## Für das Leben heute
 
@@ -39,12 +40,15 @@ Jedes Mal, wenn wir beim Abendmahl den Becher nehmen, werden wir daran erinnert:
 
 Und denk daran: Während du dies liest, betet er für dich. Jesus hat Petrus gesagt, dass er für ihn gebetet hat, damit sein Glaube nicht aufhöre (Lukas 22,32) – und Petrus hat ihn in jener Nacht dreimal verleugnet. Der Fürsprecher hat nicht aufgehört zu beten.
 
+Das verändert, was du mit deinem Zweifel tust. Die natürliche Reaktion ist, erst deinen Glauben in Ordnung zu bringen, bevor du zu Christus gehst: Du willst dich erst wieder sicher fühlen, erst die Fragen beantworten, erst stärker glauben. Aber dann machst du deinen Glauben wieder zu einer Leistung. Der Bund lädt dich ein, den Zweifel selbst zum Kreuz zu bringen, zusammen mit all deinen anderen Schwächen. Dein flackernder Glaube ist kein Beweis, dass du außerhalb des Bundes stehst. Gerade für ihn reicht das Blut des Bundes aus.
+
 Ein Schritt für heute: Lies Jeremia 31,33–34 und zähle, wie oft Gott „ich“ sagt. Danke ihm für jedes Mal.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Vertrag oder Bund:** Denke ich an meine Beziehung zu Gott als einen Vertrag, den ich von meiner Seite erfüllen muss, oder als einen Bund, in dem Gott die Verben tut?
 - **Mein Glaube:** Schaue ich auf die Qualität meines eigenen Glaubens, um zu wissen, ob ich gerettet bin, oder schaue ich auf Christus?
+- **Mein Zweifel:** Wohin bringe ich meinen Zweifel? Versuche ich erst, meinen Glauben in Ordnung zu bringen, bevor ich zu Christus gehe, oder bringe ich den Zweifel selbst zu ihm?
 - **Das Abendmahl:** Wie verändert das Wissen, dass der Becher der neue Bund in seinem Blut ist, die Art, wie ich zum Abendmahl gehe?
 - **Sein Gebet:** Was bedeutet es mir heute, dass Christus allezeit lebt, um für mich einzutreten (Hebräer 7,25)?
 

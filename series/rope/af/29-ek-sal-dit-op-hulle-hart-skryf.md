@@ -30,6 +30,7 @@ En juis in daardie tyd, in hoofstukke wat die "Boek van Troos" genoem word (Jere
 2. **Die versoening reik verder as my geloof.** Ek glo in die totale verdorwenheid, en ek glo dit ook van myself. My wil is gebuig, my liefdes is versteur, en my denke ook. My logika is gevalle; my teologie kan gevalle wees. Selfs my geloof is op 'n slegte dag klein en hakkelend. As my sekerheid afhang van die gehalte van my geloof, sou ek geen sekerheid hê nie.
 3. **Christus het gesterf vir al my sondes – ook vir my ongeloof.** Sy bloed is genoegsaam vir my flikkerende geloof, my moontlik gebrekkige teologie, my mislukkings om Hom te vertrou soos ek moet. Ek word nie aan Christus vasgehou deur die sterkte van my greep op die evangelie nie, maar deur sy greep op my.
 4. **Geloof bly belangrik.** Dit maak geloof nie onbelangrik nie; geloof is die middel waardeur die versoening op my toegepas word, en 'n dooie geloof is geen geloof nie. Maar die gehalte van my geloof bepaal nie die genoegsaamheid van sy versoening nie.
+5. **Albei ente van die tou.** Hier kom die hele argument van hierdie reeks by die hart tuis. Op dag 16 het ons John Owen se argument van die dubbele betaling teëgekom: het Christus vir al ons sondes betaal, of net vir sommige? Dit is die punt waar Calvinisme logies die meeste in die verleentheid is. Maar wat geeneen van die twee stelsels heeltemal skoon kan sê nie, kan die antinomie sê: Christus het vir elkeen van my sondes gesterf, ook vir die swakheid van my geloof. Dit is nie die finale weiering van dag 16 nie, maar die flikkerende geloof van iemand wat na Christus gevlug het en tog nie vas genoeg kan glo nie. So word die punt van die grootste logiese verleentheid die gelowige se diepste troos. God se ent van die tou: die versoening reik verder as wat my geloof reik. Die mens se ent: geloof bly die middel waardeur dit my s'n word (waarheid 4). Die verbond hou albei vas, want dit is God self wat belowe: *"Ek sal my wet binne-in hulle gee en dit op hulle hart skryf"*.
 
 ## Praktiese Toepassing
 
@@ -39,12 +40,15 @@ Elke keer as ons die beker by die nagmaal neem, word ons daaraan herinner: My pl
 
 En onthou: Terwyl jy dit lees, bid Hy vir jou. Jesus het vir Petrus gesê dat Hy vir hom gebid het dat sy geloof nie sal ophou nie (Lukas 22:32) – en Petrus het Hom daardie nag drie keer verloën. Die Voorspraak het nie opgehou bid nie.
 
+Dit verander wat jy met jou twyfel doen. Die natuurlike reaksie is om eers jou geloof reg te maak voordat jy na Christus toe gaan: jy wil eers weer seker voel, eers die vrae beantwoord, eers sterker glo. Maar dan maak jy van jou geloof weer 'n prestasie. Die verbond nooi jou uit om die twyfel self na die kruis te bring, saam met al jou ander swakhede. Jou flikkerende geloof is nie 'n bewys dat jy buite die verbond staan nie. Dit is juis iets waarvoor die bloed van die verbond genoeg is.
+
 'n Stap vir vandag: Lees Jeremia 31:33–34 en tel die kere wat God "Ek sal" sê. Dank Hom vir elkeen.
 
 ### Vrae vir Selfondersoek
 
 - **Kontrak of verbond:** Dink ek aan my verhouding met God as 'n kontrak wat ek van my kant moet nakom, of as 'n verbond waarin God die werkwoorde doen?
 - **My geloof:** Kyk ek na die gehalte van my eie geloof om te weet of ek gered is, of kyk ek na Christus?
+- **My twyfel:** Waarheen neem ek my twyfel? Probeer ek eers my geloof regmaak voordat ek na Christus gaan, of bring ek die twyfel self na Hom?
 - **Die nagmaal:** Hoe beïnvloed die wete dat die beker die nuwe verbond in sy bloed is, die manier waarop ek die nagmaal gebruik?
 - **Sy gebed:** Wat beteken dit vir my vandag dat Christus altyd lewe om vir my in te tree (Hebreërs 7:25)?
 
