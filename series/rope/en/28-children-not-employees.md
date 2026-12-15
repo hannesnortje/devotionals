@@ -29,6 +29,7 @@ Luke 15 tells the same thing as a story. A younger son demanded his inheritance 
 2. **Christ is our brother.** He is not ashamed to call us brothers and sisters (Hebrews 2:11). He is the firstborn among many brothers (Romans 8:29, day 8), and I am one of the many.
 3. **There are two ways of not living like a child.** The younger son ran away; the elder son stayed, but like an employee. Both missed the father's heart. The danger is not only licentiousness, but also legalism.
 4. **Hope makes pure.** *"And everyone who has this hope in him purifies himself, just as he is pure"* (1 John 3:3). Assurance does not lead to carelessness, but to holiness (cf. day 20).
+5. **Both ends of the rope.** Where does the believer look for assurance? Each of the two traditions has its own trap. One is anxious introspection: 'Do I have the marks of the elect?' The other is casual self-confidence: 'I made my decision, so I am safe.' The first looks for assurance in the depths of my own heart, the second in a moment of my past. The family shows another way. A child does not know he is a child by analysing his own heart or thinking back to the day of his birth, but because his father calls him his child. The son in the far country had nothing to show – no marks and no good decision, only a rehearsed speech. Yet the father says: *"this son of mine"*. Assurance rests on the Father's fatherhood, and on Christ, the Brother who is not ashamed to call us his brothers.
 
 ## Living It Out
 
@@ -38,6 +39,8 @@ Other believers live like the younger son on the way home: with a rehearsed spee
 
 When the question "Am I really his?" comes back in the night, go back to the family. You are born of God, and the Spirit himself bears witness with your spirit that you are a child of God (Romans 8:16). A child does not have to earn his place in the house every morning.
 
+This does not mean that the fruit in your life or the day of your conversion count for nothing. The date in the front of your Bible and the growth others see in you are both good witnesses. But both are weak foundations. On a bad day the fruit looks thin, and the memory of the decision fades. Do not build on the witnesses, then, but on the One to whom they bear witness. The father did not stand at the gate to check the son's marks or ask about his decision. He ran.
+
 A step for today: Begin your prayer today with the word "Father", and stay quietly with it for a while. Thank him that you are not an employee in his house, but a child.
 
 ### Questions for Personal Reflection
@@ -45,6 +48,7 @@ A step for today: Begin your prayer today with the word "Father", and stay quiet
 - **Child or employee:** Do I live like the elder son – faithful, but without joy and unsure of the Father's love (verse 29)?
 - **The speech:** Do I have a "speech" ready when I come to God after a failure, as if I had to earn my place back (verse 21)?
 - **The running:** Can I imagine God running towards me (verse 20)?
+- **What do I point to?** When I have to say why I am sure, do I point to my own heart, to a decision I once made, or to the Father who calls me his child?
 - **The hope:** How does knowing that I am God's child lead me to purify myself (1 John 3:3)?
 
 ## Prayer

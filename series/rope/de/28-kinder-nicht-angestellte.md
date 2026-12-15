@@ -29,6 +29,7 @@ Lukas 15 erzählt dasselbe in einer Geschichte. Ein jüngerer Sohn hat sein Erbt
 2. **Christus ist unser Bruder.** Er schämt sich nicht, uns Brüder und Schwestern zu nennen (Hebräer 2,11). Er ist der Erstgeborene unter vielen Brüdern (Römer 8,29, 8. Tag), und ich bin einer der vielen.
 3. **Es gibt zwei Arten, nicht wie ein Kind zu leben.** Der jüngere Sohn ist weggelaufen; der ältere Sohn ist geblieben, aber wie ein Angestellter. Beide haben das Herz des Vaters verfehlt. Die Gefahr ist nicht nur Zügellosigkeit, sondern auch Gesetzlichkeit.
 4. **Die Hoffnung macht rein.** *„Und jeder, der diese Hoffnung auf ihn hat, reinigt sich selbst, wie er rein ist“* (1. Johannes 3,3). Gewissheit führt nicht zu Sorglosigkeit, sondern zu Heiligkeit (vgl. 20. Tag).
+5. **Beide Enden des Seils.** Wo sucht der Gläubige seine Gewissheit? Jede der beiden Traditionen hat ihre eigene Falle. Die eine ist die ängstliche Selbstprüfung: ‚Habe ich die Kennzeichen der Erwählten?‘ Die andere ist das bequeme Selbstvertrauen: ‚Ich habe meine Entscheidung getroffen, also bin ich sicher.‘ Die erste sucht die Gewissheit in der Tiefe des eigenen Herzens, die zweite in einem Augenblick der eigenen Vergangenheit. Die Familie zeigt einen anderen Weg. Ein Kind weiß nicht dadurch, dass es ein Kind ist, dass es sein eigenes Herz zergliedert oder an den Tag seiner Geburt zurückdenkt, sondern weil sein Vater es sein Kind nennt. Der Sohn im fernen Land hatte nichts vorzuweisen – keine Kennzeichen und keine gute Entscheidung, nur eine eingeübte Rede. Doch der Vater sagt: *„dieser mein Sohn“*. Die Gewissheit ruht auf der Vaterschaft des Vaters und auf Christus, dem Bruder, der sich nicht schämt, uns seine Brüder zu nennen.
 
 ## Für das Leben heute
 
@@ -38,6 +39,8 @@ Andere Gläubige leben wie der jüngere Sohn auf dem Rückweg: mit einer eingeü
 
 Wenn die Frage „Gehöre ich wirklich ihm?“ in der Nacht zurückkommt, geh zurück zur Familie. Du bist aus Gott geboren, und der Geist selbst bezeugt deinem Geist, dass du ein Kind Gottes bist (Römer 8,16). Ein Kind muss sich nicht jeden Morgen seinen Platz im Haus verdienen.
 
+Das bedeutet nicht, dass die Frucht in deinem Leben oder der Tag deiner Bekehrung nichts wert wären. Das Datum vorn in deiner Bibel und das Wachstum, das andere an dir sehen, sind beide gute Zeugen. Aber beide sind schwache Fundamente. An einem schlechten Tag scheint die Frucht gering, und die Erinnerung an die Entscheidung verblasst. Bau dann nicht auf die Zeugen, sondern auf den, von dem sie zeugen. Der Vater stand nicht am Tor, um die Kennzeichen des Sohnes zu prüfen oder nach seiner Entscheidung zu fragen. Er lief.
+
 Ein Schritt für heute: Beginne dein Gebet heute mit dem Wort „Vater“ und bleib eine Weile still dabei. Danke ihm, dass du kein Angestellter in seinem Haus bist, sondern ein Kind.
 
 ### Fragen zur persönlichen Besinnung
@@ -45,6 +48,7 @@ Ein Schritt für heute: Beginne dein Gebet heute mit dem Wort „Vater“ und bl
 - **Kind oder Angestellter:** Lebe ich wie der ältere Sohn – treu, aber ohne Freude und unsicher in der Liebe des Vaters (Vers 29)?
 - **Die Rede:** Habe ich eine „Rede“ bereit, wenn ich nach einem Versagen zu Gott komme, als müsste ich mir meinen Platz zurückverdienen (Vers 21)?
 - **Das Laufen:** Kann ich mir vorstellen, dass Gott mir entgegenläuft (Vers 20)?
+- **Worauf zeige ich?** Wenn ich sagen soll, warum ich gewiss bin, zeige ich dann auf mein eigenes Herz, auf eine Entscheidung, die ich einmal getroffen habe, oder auf den Vater, der mich sein Kind nennt?
 - **Die Hoffnung:** Wie führt mich das Wissen, dass ich Gottes Kind bin, dazu, mich zu reinigen (1. Johannes 3,3)?
 
 ## Gebet

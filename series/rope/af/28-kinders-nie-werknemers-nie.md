@@ -29,6 +29,7 @@ Lukas 15 vertel dieselfde in 'n verhaal. 'n Jongste seun het sy erfdeel opgeëis
 2. **Christus is ons broer.** Hy skaam Hom nie om ons broers en susters te noem nie (Hebreërs 2:11). Hy is die eersgeborene onder baie broers (Romeine 8:29, dag 8), en ek is een van die baie.
 3. **Daar is twee maniere om nie soos 'n kind te leef nie.** Die jongste seun het weggeloop; die oudste seun het gebly, maar soos 'n werknemer. Albei het die vader se hart misgekyk. Die gevaar is nie net losbandigheid nie, maar ook wettisisme.
 4. **Die hoop maak rein.** *"En elkeen wat hierdie hoop op Hom het, reinig homself, net soos Hy rein is"* (1 Johannes 3:3). Sekerheid lei nie tot sorgeloosheid nie, maar tot heiligheid (vgl. dag 20).
+5. **Albei ente van die tou.** Waar soek die gelowige sy sekerheid? Elkeen van die twee tradisies het sy eie valstrik. Die een is die angstige selfondersoek: 'Het ek die kenmerke van die uitverkorenes?' Die ander is die gemaklike selfvertroue: 'Ek het my besluit geneem, daarom is ek veilig.' Die eerste soek die sekerheid in die diepte van my eie hart, die tweede in 'n oomblik in my verlede. Die familie wys 'n ander weg. 'n Kind weet nie dat hy 'n kind is deur sy eie hart te ontleed of deur aan die dag van sy geboorte terug te dink nie, maar omdat sy vader hom sy kind noem. Die seun in die ver land het niks gehad om op te wys nie – geen kenmerke en geen goeie besluit nie, net 'n ingeoefende toespraak. Tog sê die vader: *"hierdie seun van my"*. Die sekerheid rus op die Vader se vaderskap, en op Christus, die Broer wat Hom nie skaam om ons sy broers te noem nie.
 
 ## Praktiese Toepassing
 
@@ -38,6 +39,8 @@ Ander gelowiges leef soos die jongste seun op pad terug: met 'n ingeoefende toes
 
 Wanneer die vraag "Is ek werklik syne?" in die nag terugkom, gaan terug na die familie. Jy is gebore uit God, en die Gees self getuig saam met jou gees dat jy 'n kind van God is (Romeine 8:16). 'n Kind hoef nie elke oggend sy plek in die huis te verdien nie.
 
+Dit beteken nie dat die vrug in jou lewe of die dag van jou bekering niks werd is nie. Die datum voor in jou Bybel en die groei wat ander in jou raaksien, is albei goeie getuies. Maar albei is swak fondamente. Op 'n slegte dag lyk die vrug min, en die herinnering aan die besluit word dof. Moet dan nie op die getuies bou nie, maar op Hom van wie hulle getuig. Die vader het nie by die hek gestaan om die seun se kenmerke na te gaan of na sy besluit te vra nie. Hy het gehardloop.
+
 'n Stap vir vandag: Begin jou gebed vandag met die woord "Vader" en bly 'n rukkie stil daarby. Dank Hom dat jy nie 'n werknemer in sy huis is nie, maar 'n kind.
 
 ### Vrae vir Selfondersoek
@@ -45,6 +48,7 @@ Wanneer die vraag "Is ek werklik syne?" in die nag terugkom, gaan terug na die f
 - **Kind of werknemer:** Leef ek soos die oudste seun – getrou, maar sonder vreugde, en onseker van die Vader se liefde (vers 29)?
 - **Die toespraak:** Het ek 'n "toespraak" gereed wanneer ek na God toe kom ná 'n mislukking, asof ek my plek terug moet verdien (vers 21)?
 - **Die hardloop:** Kan ek my voorstel dat God na my toe hardloop (vers 20)?
+- **Waarna wys ek?** Wanneer ek moet sê waarom ek seker is, wys ek na my eie hart, na 'n besluit wat ek eens geneem het, of na die Vader wat my sy kind noem?
 - **Die hoop:** Hoe lei die wete dat ek God se kind is, my daartoe om myself te reinig (1 Johannes 3:3)?
 
 ## Gebed
