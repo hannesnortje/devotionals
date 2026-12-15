@@ -30,6 +30,7 @@ Dann folgt das Nachspiel in Jerusalem (11,1–18). Die Nachricht ist Petrus vora
 2. **Eingliederung, nicht Parallelität.** Derselbe Geist, *„genauso wie auf uns am Anfang“*, *„die gleiche Gabe … wie auch uns“*. Die Logik der Geschichte ist nicht, dass Gott neben Israel ein zweites Volk mit einer zweiten Gabe beginnt. Die Nationen werden in die Wirklichkeit eingegliedert, die schon besteht.
 3. **„Auch“ ist das Schlüsselwort.** Das Fazit in Jerusalem lautet: *„Dann hat Gott also auch den Nationen die Umkehr zum Leben gegeben!“* Die Umkehr zum Leben war etwas, das die jüdischen Gläubigen schon hatten. Jetzt werden die Nationen zu demselben Leben zugelassen. Keine andere Rettung auf einer anderen Spur, sondern die eine Rettung, nun auch für die Nationen offen.
 4. **Wen Gott annimmt, den müssen wir am Tisch aufnehmen.** Der Einwand in Jerusalem war das gemeinsame Essen. Gottes Antwort ist, dass derselbe Geist denselben Tisch schafft. Wer die gleiche Gabe empfangen hat, kann nicht länger als unrein vom Tisch ferngehalten werden.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** In Cäsarea fallen beide Irrwege. Gegen den Dispensationalismus: Gott beginnt kein zweites Pfingsten für ein zweites Volk. Der Geist kommt *„genauso wie auf uns am Anfang“* (11,15), und es ist *„die gleiche Gabe“* (11,17). Hätte Gott hier eine eigene Kirche der Nationen gründen wollen, hätte er ihnen einen eigenen Anfang gegeben; stattdessen zieht er sie in den einen hinein, der schon geschehen ist. Gegen die Ersatztheologie: Die Nationen treten nicht an die Stelle der jüdischen Gläubigen. Sie werden durch einen jüdischen Apostel, vor sechs jüdischen Zeugen, einer Gemeinschaft eingegliedert, die in Jerusalem begonnen hat, und die Gemeinde in Jerusalem beurteilt die Sache. Das Schlusswort der Geschichte ist *auch*, nicht „an Stelle von“ (11,18).
 
 ## Für das Leben heute
 
@@ -39,6 +40,8 @@ Achte auch darauf, wie Petrus den Konflikt in Jerusalem angeht. Er wird nicht zo
 
 Denk auch an das Wort *„gleich“*. Wenn du nicht jüdischer Herkunft bist, hast du keinen Geist zweiter Klasse empfangen und auch keinen geringeren Platz in Gottes Haushalt. Du hast *die gleiche Gabe* empfangen wie Petrus und die ersten Jünger. Und wenn du jüdischer Herkunft bist, bedeutet das, dass die Heiden neben dir keine Eindringlinge sind, sondern Geschwister, die am selben Tisch sitzen.
 
+Beide Irrwege leben bis heute. Wer meint, Gott habe zwei Völker mit zwei Plänen, muss in Cäsarea innehalten: Gott hat die Nationen nicht auf ein eigenes Gleis gesetzt, sondern an denselben Tisch. Und wer meint, die Kirche habe Israel ersetzt, muss sich erinnern, wer an diesem Tisch saß. Die ersten Gläubigen waren alle Juden, und die Nationen kamen als Gäste herein, die zur Familie wurden. Wir haben nicht Israels Platz eingenommen; wir haben einen Platz bei Israels Messias bekommen.
+
 Ein Schritt für heute: Denk an einen Gläubigen aus einer anderen Kultur oder einem anderen Hintergrund als du, und danke Gott ausdrücklich, dass dieser Mensch denselben Geist empfangen hat wie du.
 
 ### Fragen zur persönlichen Besinnung
@@ -46,6 +49,7 @@ Ein Schritt für heute: Denk an einen Gläubigen aus einer anderen Kultur oder e
 - **Gott im Weg:** Gibt es Menschen oder Gruppen, die du, und sei es nur in deiner Haltung, daran *„hinderst“*, volle Glieder des Volkes Gottes zu sein (11,17)?
 - **Tischgemeinschaft:** Mit wem würdest du leicht zusammen beten, aber nicht leicht zusammen essen (11,3)? Was sagt das über dein Herz?
 - **Konflikt:** Wie gehst du mit Kritik aus der Gemeinde um: mit Verteidigung, oder wie Petrus, indem du ehrlich erzählst, was Gott getan hat (11,4)?
+- **Ein Volk:** Siehst du die Kirche als ein zweites Volk neben Israel oder als ein neues Volk an Israels Stelle? Wie passen diese beiden Sichtweisen zu *„die gleiche Gabe … wie auch uns“* (11,17)?
 - **Die gleiche Gabe:** Lebst du mit der Gewissheit, dass Gott dir *„die gleiche Gabe“* gegeben hat, ohne dich als Christ zweiter Klasse zu fühlen (11,17)?
 
 ## Gebet

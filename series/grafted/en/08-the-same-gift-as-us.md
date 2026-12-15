@@ -30,6 +30,7 @@ Then comes the aftermath in Jerusalem (11:1–18). The news has run ahead of Pet
 2. **Incorporation, not parallelism.** The same Spirit, *"just as on us at the beginning"*, *"the same gift as he gave us"*. The logic of the story is not that God starts a second people with a second gift alongside Israel. The nations are incorporated into the reality that already exists.
 3. **"As well" is the key word.** The conclusion in Jerusalem is: *"Then God has given repentance unto life to the nations as well!"* Repentance unto life was something the Jewish believers already had. Now the nations are admitted to the same life. Not a different salvation on a different track, but the one salvation, now open to the nations as well.
 4. **Those whom God accepts, we must welcome at the table.** The objection in Jerusalem was the shared meal. God's answer is that the same Spirit creates the same table. Those who have received the same gift can no longer be kept from the table as unclean.
+5. **One people – not replaced, and not two.** In Caesarea both errors fall. Against dispensationalism: God does not begin a second Pentecost for a second people. The Spirit comes *"just as on us at the beginning"* (11:15), and it is *"the same gift"* (11:17). Had God wanted to found a separate church of the nations here, he would have given them a beginning of their own; instead he draws them into the one that has already taken place. Against replacement theology: the nations do not come in the place of the Jewish believers. They are incorporated, through a Jewish apostle and before six Jewish witnesses, into a community that began in Jerusalem, and the church in Jerusalem judges the matter. The last word of the story is *also*, not "instead of" (11:18).
 
 ## Living It Out
 
@@ -39,6 +40,8 @@ Notice too how Peter handles the conflict in Jerusalem. He does not get angry, h
 
 Think also of the word *"same"*. If you are not of Jewish descent, you have not received a second-class Spirit, nor a lesser place in God's household. You have received *the same gift* as Peter and the first disciples. And if you are of Jewish descent, it means that the Gentiles beside you are not intruders, but brothers and sisters sitting at the same table.
 
+Both errors are still alive today. Whoever thinks that God has two peoples with two plans must stop in Caesarea: God did not put the nations on a track of their own, but at the same table. And whoever thinks that the church has replaced Israel must remember who sat at that table. The first believers were all Jews, and the nations came in as guests who became family. We have not taken Israel's place; we have been given a place with Israel's Messiah.
+
 A step for today: think of a believer from a different culture or background from yours, and thank God explicitly that this person has received the same Spirit as you.
 
 ### Questions for Personal Reflection
@@ -46,6 +49,7 @@ A step for today: think of a believer from a different culture or background fro
 - **In God's way:** Are there people or groups whom you, even if only in your attitude, *"hinder"* from being full members of God's people (11:17)?
 - **Table fellowship:** With whom would you easily pray, but not easily eat (11:3)? What does that say about your heart?
 - **Conflict:** How do you handle criticism from within the church: by defending yourself, or like Peter, by honestly telling what God has done (11:4)?
+- **One people:** Do you see the church as a second people beside Israel, or as a new people in Israel's place? How do these two views fit with *"the same gift as he gave us"* (11:17)?
 - **The same gift:** Do you live with the assurance that God has given you *"the same gift"*, without feeling second-class (11:17)?
 
 ## Prayer

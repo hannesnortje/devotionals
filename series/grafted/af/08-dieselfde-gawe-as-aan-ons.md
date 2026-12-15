@@ -30,6 +30,7 @@ Dan volg die nadraai in Jerusalem (11:1–18). Die nuus het Petrus vooruitgeloop
 2. **Inlywing, nie parallelisme nie.** Dieselfde Gees, *"net soos op ons in die begin"*, *"dieselfde gawe … as aan ons"*. Die logika van die verhaal is nie dat God naas Israel 'n tweede volk met 'n tweede gawe begin nie. Die nasies word ingelyf by die werklikheid wat reeds bestaan.
 3. **"Ook" is die sleutelwoord.** Die slotsom in Jerusalem is: *"Dan het God ook aan die nasies die bekering tot die lewe gegee!"* Die bekering tot die lewe was iets wat die Joodse gelowiges reeds gehad het. Nou word die nasies by dieselfde lewe ingelaat. Nie 'n ander redding op 'n ander spoor nie, maar die een redding, nou ook vir die nasies oop.
 4. **Wie God aanvaar, moet ons aan tafel ontvang.** Die beswaar in Jerusalem was die gemeenskaplike ete. God se antwoord is dat dieselfde Gees dieselfde tafel skep. Wie dieselfde gawe ontvang het, kan nie langer as onrein van die tafel geweer word nie.
+5. **Een volk – nie vervang nie, en nie twee nie.** In Sesarea val albei dwalings. Teen die dispensasionalisme: God begin nie 'n tweede Pinkster vir 'n tweede volk nie. Die Gees kom *"net soos op ons in die begin"* (11:15), en dit is *"dieselfde gawe"* (11:17). As God hier 'n aparte kerk van die nasies wou stig, sou Hy hulle 'n eie begin gegee het; in plaas daarvan trek Hy hulle in by die een wat reeds plaasgevind het. Teen die vervangingsteologie: die nasies kom nie in die plek van die Joodse gelowiges nie. Hulle word deur 'n Joodse apostel, voor ses Joodse getuies, ingelyf by 'n gemeenskap wat in Jerusalem begin het, en die gemeente in Jerusalem beoordeel die saak. Die slotwoord van die verhaal is *ook*, nie "in plaas van" nie (11:18).
 
 ## Praktiese Toepassing
 
@@ -39,6 +40,8 @@ Let ook op hoe Petrus die konflik in Jerusalem hanteer. Hy raak nie kwaad nie, h
 
 Dink ook aan die woord *"dieselfde"*. As jy nie van Joodse afkoms is nie, het jy nie 'n tweedeklas-Gees ontvang nie, en ook nie 'n mindere plek in God se huishouding nie. Jy het *dieselfde gawe* ontvang as Petrus en die eerste dissipels. En as jy wel van Joodse afkoms is, beteken dit dat die heidene langs jou nie indringers is nie, maar broers en susters wat by dieselfde tafel sit.
 
+Albei dwalings leef vandag nog. Wie dink dat God twee volke met twee planne het, moet in Sesarea stilstaan: God het die nasies nie op 'n eie spoor gesit nie, maar aan dieselfde tafel. En wie dink dat die kerk Israel vervang het, moet onthou wie aan daardie tafel gesit het. Die eerste gelowiges was almal Jode, en die nasies het as gaste ingekom wat familie geword het. Ons het nie Israel se plek ingeneem nie; ons het 'n plek by Israel se Messias gekry.
+
 'n Stap vir vandag: dink aan 'n gelowige uit 'n ander kultuur of agtergrond as jy, en dank God uitdruklik dat daardie persoon dieselfde Gees ontvang het as jy.
 
 ### Vrae vir Selfondersoek
@@ -46,6 +49,7 @@ Dink ook aan die woord *"dieselfde"*. As jy nie van Joodse afkoms is nie, het jy
 - **In die pad van God:** Is daar mense of groepe wat jy, al is dit net in jou houding, *"keer"* om volle deel van God se volk te wees (11:17)?
 - **Tafelgemeenskap:** Met wie sal jy maklik saam bid, maar nie maklik saam eet nie (11:3)? Wat sê dit oor jou hart?
 - **Konflik:** Hoe hanteer jy kritiek uit die gemeente: met verdediging, of soos Petrus deur eerlik te vertel wat God gedoen het (11:4)?
+- **Een volk:** Dink jy aan die kerk as 'n tweede volk langs Israel, of as 'n nuwe volk in Israel se plek? Hoe pas dié twee sienings by *"dieselfde gawe … as aan ons"* (11:17)?
 - **Dieselfde gawe:** Leef jy met die versekering dat God jou *"dieselfde gawe"* gegee het, sonder om tweedeklas te voel (11:17)?
 
 ## Gebed
