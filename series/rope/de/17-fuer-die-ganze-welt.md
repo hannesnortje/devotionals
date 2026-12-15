@@ -28,6 +28,7 @@ Petrus schreibt seinen zweiten Brief kurz vor seinem Tod (1,14) und warnt vor fa
 2. **Der Arminianer: für die ganze Welt.** Christus ist für jeden Menschen gestorben. Das Wasser im Brunnen ist wirklich für jeden da, der Durst hat. Wer verloren geht, geht nicht verloren, weil kein Wasser da war, sondern weil er nicht trinken wollte.
 3. **Der Calvinist: ausreichend für alle, wirksam für die Erwählten.** Das Kreuz hat unendlichen Wert, genug für die ganze Welt. Aber Gott hat es dazu bestimmt, die Rettung seines Volkes wirklich zu sichern, und er wird nicht scheitern.
 4. **Beide predigen: Komm.** Das Evangelium wird jedem Menschen angeboten. Calvinisten wie Spurgeon und Arminianer wie Wesley haben beide den Menschen vor sich gesagt: Christus ist für Sünder gestorben; komm zu ihm.
+5. **Beide Enden des Seils.** Hier liegt, nach dem Urteil dieser Reihe, der am stärksten angespannte Punkt von Dordrecht. Wenn Christus in keinem Sinn für die Nicht-Erwählten gestorben ist, müssen Texte wie 1. Johannes 2,2 und 1. Timotheus 2,6 stark eingeschränkt werden. Und 2. Petrus 2,1 spricht von falschen Lehrern, die *„sogar den Herrscher verleugnen, der sie erkauft hat“*: Die Erkauften gehen verloren! Calvinisten antworten gewöhnlich, das Kreuz sei hinreichend für alle, aber wirksam nur für die Erwählten – eine Unterscheidung, die Dordrecht selbst nicht klar trifft, sondern die sich erst später im reformierten Denken entwickelt hat. Um die Prüfung zu bestehen, braucht es Einfallsreichtum; die Frage ist nur, wie viel davon Auslegung ist und wie viel Hineinlesen. Der Punkt ist in seinem eigenen Rahmen schlüssig, aber er besteht die Prüfung der Schrift nicht sauber, nicht einmal nach calvinistischen Maßstäben – und darum lehnen ihn so viele Calvinisten ab. Doch die universale Lesart löst das Ende des Menschen nicht: Das Wasser im Brunnen rettet niemanden, der sich weigert zu trinken. Und sie löst auch nicht das Ende Gottes: Das Opfer *„für die der ganzen Welt“* ist Gottes Gabe, nicht unsere Leistung.
 
 ## Für das Leben heute
 
@@ -37,6 +38,8 @@ Die Worte *„aber nicht nur für die unseren“* machen uns auch demütig. Die 
 
 Und 2. Petrus 2,1 ist eine Warnung. Es ist möglich, nahe bei der Wahrheit zu sein, sie sogar zu lehren, und doch den Herrscher zu verleugnen. Wie die beiden Seiten den Vers auch lesen, er ruft uns auf, Gottes Gnade nicht zu missbrauchen.
 
+Das Zeugnis der Geschichte lebt hier auf der Kanzel. Die begrenzte Sühne gerät in Schwierigkeiten, sobald ein Prediger vor einer gemischten Gemeinde steht und sagt: ‚Christus ist für dich gestorben; glaube und werde gerettet.‘ Calvinistische Prediger haben dieses Unbehagen vier Jahrhunderte lang gespürt. Spurgeon predigte schlicht: *Wer will, darf kommen*. Andere haben das Angebot verkleinert zu: ‚Christus ist für Sünder gestorben; wenn du ein Sünder bist, glaube.‘ Die Hyper-Calvinisten wollten das Angebot gar nicht machen. Das Muster sagt etwas: Die Lehre wird in Seminaren und Bekenntnissen verteidigt, aber selten den Verlorenen gepredigt. Für uns bedeutet das Freiheit. Du darfst jedem Menschen sagen: Christus ist die Sühnung für deine Sünden; komm zu ihm. Und du musst auch den Ernst von 2. Petrus aussprechen: Den Herrscher zu verleugnen, der dich erkauft hat, heißt verloren zu gehen.
+
 Ein Schritt für heute: Gibt es eine Sünde, die du noch nicht zum Fürsprecher gebracht hast? Bekenne sie heute, und danke ihm, dass er die Sühnung für deine Sünden ist.
 
 ### Fragen zur persönlichen Besinnung
@@ -44,6 +47,7 @@ Ein Schritt für heute: Gibt es eine Sünde, die du noch nicht zum Fürsprecher 
 - **Der Fürsprecher:** Wenn ich sündige, laufe ich zu Christus hin oder von ihm weg (1. Johannes 2,1)?
 - **Die ganze Welt:** Wie beeinflussen die Worte „nicht nur für die unseren“ die Art, wie ich Menschen außerhalb der Kirche sehe (Vers 2)?
 - **Der Brunnen:** Gibt es jemanden, dem ich sagen sollte: Das Wasser ist da; komm und trink?
+- **Kann ich das sagen?** Kannst du mit Freimut zu jedem Menschen sagen: ‚Christus ist für dich gestorben‘? Welchen Unterschied macht es für dein Zeugnis, dass Christus die Sühnung ist *„auch für die der ganzen Welt“* – und dass der Herrscher auch die erkauft hat, die ihn verleugnen (1. Johannes 2,2; 2. Petrus 2,1)?
 - **Warnung:** Wo bin ich in Gefahr, nahe bei der Wahrheit zu leben, aber den Herrscher mit meinen Taten zu verleugnen (2. Petrus 2,1)?
 
 ## Gebet

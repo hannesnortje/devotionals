@@ -28,6 +28,7 @@ Petrus skryf sy tweede brief kort voor sy dood (1:14) en waarsku teen valse lera
 2. **Die Arminiaan: vir die hele wêreld.** Christus het vir elke mens gesterf. Die water in die put is werklik daar vir elkeen wat dors is. Wie verlore gaan, gaan nie verlore omdat daar geen water was nie, maar omdat hy nie wou drink nie.
 3. **Die Calvinis: genoegsaam vir almal, doeltreffend vir die uitverkorenes.** Die kruis het oneindige waarde, genoeg vir die hele wêreld. Maar God het dit bedoel om die redding van sy volk werklik te verseker, en Hy sal nie misluk nie.
 4. **Albei preek: Kom.** Die evangelie word aan elke mens aangebied. Calviniste soos Spurgeon en Arminiane soos Wesley het albei vir die mense voor hulle gesê: Christus het vir sondaars gesterf; kom na Hom toe.
+5. **Albei ente van die tou.** Hier lê, na die oordeel van hierdie reeks, Dordrecht se mees gespanne punt. As Christus in geen sin vir die nie-uitverkorenes gesterf het nie, moet tekste soos 1 Johannes 2:2 en 1 Timoteus 2:6 swaar gekwalifiseer word. En 2 Petrus 2:1 praat van valse leraars wat *"selfs die Heerser wat hulle gekoop het, verloën"*: die gekooptes gaan verlore! Calviniste antwoord gewoonlik dat die kruis genoegsaam is vir almal, maar doeltreffend net vir die uitverkorenes – 'n onderskeid wat Dordrecht self nie duidelik maak nie, maar wat later in die Gereformeerde denke ontwikkel is. Om die toets te slaag, vra dit kreatiwiteit; die vraag is net hoeveel daarvan uitleg is en hoeveel inlees. Die punt is samehangend binne sy eie raamwerk, maar dit slaag nie die toets van die Skrif skoon nie, selfs nie volgens Calvinistiese maatstawwe nie – en daarom verwerp so baie Calviniste dit. Tog los die universele lesing nie die mens se ent nie: die water in die put red niemand wat weier om te drink nie. En dit los ook nie God se ent nie: die offer vir *"die hele wêreld"* is Gód se gawe, nie ons prestasie nie.
 
 ## Praktiese Toepassing
 
@@ -37,6 +38,8 @@ Die woorde *"nie net vir ons s'n nie"* maak ons ook nederig. Die versoening is n
 
 En 2 Petrus 2:1 is 'n waarskuwing. Dit is moontlik om naby die waarheid te wees, selfs om dit te leer, en tog die Heerser te verloën. Hoe die twee kante die vers ook al lees, dit roep ons op om nie die genade van God te misbruik nie.
 
+Die getuienis van die geskiedenis lewe hier op die kansel. Beperkte versoening kom in die moeilikheid sodra 'n prediker voor 'n gemengde gemeente staan en sê: 'Christus het vir jou gesterf; glo en word gered.' Calvinistiese predikers het hierdie ongemak vier eeue lank gevoel. Spurgeon het eenvoudig gepreek: *wie wil, mag kom*. Ander het die aanbod verklein tot: 'Christus het vir sondaars gesterf; as jy 'n sondaar is, glo.' Die hiper-Calviniste wou die aanbod glad nie doen nie. Die patroon sê iets: die leer word in seminaries en belydenisse verdedig, maar selde aan die verlorenes gepreek. Vir ons beteken dit vryheid. Jy mag vir enige mens sê: Christus is die versoening vir jou sondes; kom na Hom toe. En jy moet ook die erns van 2 Petrus stel: om die Heerser wat jou gekoop het, te verloën, is om verlore te gaan.
+
 'n Stap vir vandag: Is daar 'n sonde wat jy nog nie by die Voorspraak gebring het nie? Bely dit vandag, en dank Hom dat Hy die versoening vir jou sondes is.
 
 ### Vrae vir Selfondersoek
@@ -44,6 +47,7 @@ En 2 Petrus 2:1 is 'n waarskuwing. Dit is moontlik om naby die waarheid te wees,
 - **Die Voorspraak:** Wanneer ek sondig, hardloop ek na Christus toe, of weg van Hom af (1 Johannes 2:1)?
 - **Die hele wêreld:** Hoe beïnvloed die woorde "nie net vir ons s'n nie" die manier waarop ek na mense buite die kerk kyk (vers 2)?
 - **Die put:** Is daar iemand vir wie ek moet sê: Die water is daar; kom drink?
+- **Kan ek dit sê?** Kan jy met vrymoedigheid vir enige mens sê: 'Christus het vir jou gesterf'? Watter verskil maak dit vir jou getuienis dat Christus die versoening is *"vir dié van die hele wêreld"* – en dat die Heerser ook dié gekoop het wat Hom verloën (1 Johannes 2:2; 2 Petrus 2:1)?
 - **Waarskuwing:** Waar is ek in gevaar om naby die waarheid te leef, maar die Heerser in my dade te verloën (2 Petrus 2:1)?
 
 ## Gebed

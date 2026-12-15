@@ -28,6 +28,7 @@ Peter writes his second letter shortly before his death (1:14) and warns against
 2. **The Arminian: for the whole world.** Christ died for every person. The water in the well is truly there for everyone who is thirsty. Whoever is lost is not lost because there was no water, but because he would not drink.
 3. **The Calvinist: sufficient for all, efficient for the elect.** The cross has infinite worth, enough for the whole world. But God intended it to truly secure the salvation of his people, and he will not fail.
 4. **Both preach: come.** The gospel is offered to every person. Calvinists like Spurgeon and Arminians like Wesley both said to the people before them: Christ died for sinners; come to him.
+5. **Both ends of the rope.** Here, in the judgement of this series, lies Dort's most strained point. If Christ died in no sense for the non-elect, texts such as 1 John 2:2 and 1 Timothy 2:6 must be heavily qualified. And 2 Peter 2:1 speaks of false teachers *"even denying the Master who bought them"*: the bought are perishing! Calvinists usually answer that the cross is sufficient for all but efficient only for the elect – a distinction not clearly made at Dort itself, but developed later in Reformed thought. Passing the test takes creativity; the only question is how much of it is exegesis and how much eisegesis. The point is coherent within its own framework, but it does not pass the test of Scripture cleanly, not even by Calvinist lights – and that is why so many Calvinists reject it. Yet the universal reading does not let go of the human end: the water in the well saves no one who refuses to drink. Nor does it let go of God's end: the sacrifice *"for those of the whole world"* is God's gift, not our achievement.
 
 ## Living It Out
 
@@ -37,6 +38,8 @@ The words *"not for ours only"* also make us humble. The atonement is not our po
 
 And 2 Peter 2:1 is a warning. It is possible to be close to the truth, even to teach it, and yet to deny the Master. However the two sides read the verse, it calls us not to misuse God's grace.
 
+The witness of history lives here in the pulpit. Limited atonement runs into trouble the moment a preacher stands before a mixed congregation and says: 'Christ died for you; believe and be saved.' Calvinist preachers have felt this unease for four centuries. Spurgeon simply preached: *whosoever will may come*. Others shrank the offer to: 'Christ died for sinners; if you are a sinner, believe.' The hyper-Calvinists would not make the offer at all. The pattern says something: the doctrine is defended in seminaries and confessions but rarely preached to the lost. For us this means freedom. You may say to anyone: Christ is the atoning sacrifice for your sins; come to him. And you must also state the seriousness of 2 Peter: to deny the Master who bought you is to perish.
+
 A step for today: Is there a sin you have not yet brought to the Advocate? Confess it today, and thank him that he is the atoning sacrifice for your sins.
 
 ### Questions for Personal Reflection
@@ -44,6 +47,7 @@ A step for today: Is there a sin you have not yet brought to the Advocate? Confe
 - **The Advocate:** When I sin, do I run to Christ or away from him (1 John 2:1)?
 - **The whole world:** How do the words "not for ours only" affect the way I see people outside the church (verse 2)?
 - **The well:** Is there someone to whom I should say: the water is there; come and drink?
+- **Can I say it?** Can you say to anyone with confidence: 'Christ died for you'? What difference does it make to your witness that Christ is the atoning sacrifice *"also for those of the whole world"* – and that the Master also bought those who deny him (1 John 2:2; 2 Peter 2:1)?
 - **Warning:** Where am I in danger of living close to the truth while denying the Master by my deeds (2 Peter 2:1)?
 
 ## Prayer
