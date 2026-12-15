@@ -15,7 +15,7 @@ Augustinus von Hippo führte vor seiner Bekehrung ein wildes Leben. In seinen *B
 
 Pelagius, ein britischer Mönch, der für seine Disziplin bekannt war, war entsetzt über die laxe Moral, die er in Rom antraf. Für ihn klang Augustins Gebet wie eine Marionette, die mit ihrem Puppenspieler redet. Wenn Gott uns erst die Fähigkeit zum Gehorsam geben muss, wie kann es dann unsere Schuld sein, wenn wir ungehorsam sind? Er lehrte, dass Adams Sünde nur ein schlechtes Beispiel war, keine Krankheit, die auf uns übertragen wurde. Wenn Gott gebietet, dass wir heilig sein sollen, müssen wir es aus eigener Kraft können. Gnade war für ihn guter Rat, wie das Gesetz oder das Vorbild Jesu, eher als eine notwendige Rettung. Augustinus antwortete, dass Pelagius Christus überflüssig mache: Wenn wir uns selbst retten können, warum musste Jesus sterben? Die Synode von Karthago verurteilte die Lehre des Pelagius im Jahr 418 n. Chr.
 
-Doch die Spannung verschwand nicht. Sie tauchte immer wieder auf, mit großer Wucht in der Reformation, und nach Calvins Tod im Streit zwischen seinen Nachfolgern und Arminius. Dieselbe Schrift, dieselbe Frage, dieselbe Pattsituation, nur mit schärferen Namen. Diese Reihe wählt kein Lager. Wir werden beide Seiten ernst nehmen, sehen, was sie gemeinsam bekennen, die eine Frage finden, in der sie wirklich verschieden sind, und dann sehen, wie die Bibel selbst beide Enden des Seils festhält.
+Doch die Spannung verschwand nicht. Sie tauchte immer wieder auf, mit großer Wucht in der Reformation, und nach Calvins Tod im Streit zwischen seinen Nachfolgern und Arminius. Dieselbe Schrift, dieselbe Frage, dieselbe Pattsituation, nur mit schärferen Namen. Diese Reihe wählt kein Lager. Wir werden beide Seiten ernst nehmen, sehen, was sie gemeinsam bekennen, die eine Frage finden, in der sie wirklich verschieden sind, und dann sehen, wie die Bibel selbst beide Enden des Seils festhält. Dieses Ziel hat einen Namen: *Antinomie*. Das ist das Wort für zwei Wahrheiten, die beide klar gelehrt werden, die wir nicht miteinander versöhnen können und die einander doch nicht widersprechen. Paulus nennt so etwas schlicht ein Geheimnis. Die Überzeugung hinter dieser Reihe ist, dass die tiefste Treue zur Schrift in dieser Frage nicht darin besteht, eine Seite zu wählen, sondern beide Seiten dort festzuhalten, wo die Schrift selbst beide festhält. Das ist keine intellektuelle Feigheit. Es ist die strengste Position, die uns zur Verfügung steht, und zugleich die seelsorglich wahrhaftigste. Wie bei jemandem, der ein Seil an beiden Enden festhält: Lässt du ein Ende los, fällt das Seil nicht still herunter; es schwingt zur anderen Seite.
 
 Wir beginnen bei Hesekiel, denn dieser Prophet hat Augustins Gebet schon Jahrhunderte vor ihm gebetet. Das Volk war im Exil, gerade weil es Gottes Gebote nicht gehalten hatte. Und Gott gebietet nicht nur aufs Neue. Er verheißt, selbst zu geben, was er gebietet.
 
@@ -32,6 +32,7 @@ Wir beginnen bei Hesekiel, denn dieser Prophet hat Augustins Gebet schon Jahrhun
 2. **Gnade ist nicht nur guter Rat.** Pelagius unterschätzte den Ernst der Sünde. Wenn Gnade nur ein Vorbild ist, dem wir nacheifern sollen, brauchen wir keinen Erlöser, nur einen besseren Trainer. Hesekiel verheißt keinen besseren Trainer, sondern ein neues Herz und Gottes eigenen Geist.
 3. **Gott gebietet und gibt.** Gott zieht seine Gebote nicht zurück, weil wir sie nicht halten können. Er gebietet weiterhin, und er gibt, was er gebietet. Das ist das Herz von Augustins Gebet und das Herz des neuen Bundes.
 4. **Gottes Wirken und unser Tun sind beide wirklich.** In Vers 27 handelt Gott und handelt das Volk, mit demselben Verb. Wir sind keine Marionetten, und wir sind nicht unsere eigenen Retter. Diese Spannung wird uns die nächsten dreißig Tage begleiten.
+5. **Beide Enden des Seils.** Ezechiel 36 hält beide Enden in einem Vers fest. Gottes Ende: *„ich werde bewirken, dass ihr nach meinen Ordnungen lebt“*. Das Ende des Menschen: Es ist das Volk selbst, das *„meine Rechte bewahrt und tut“*. Wer Gottes Ende loslässt, landet bei Pelagius: Gnade wird zu gutem Rat und der Mensch zu seinem eigenen Retter. Wer das Ende des Menschen loslässt, landet bei einem Fatalismus, in dem der Mensch eine Puppe ist und Gottes Gebote nur Theater sind. Ezechiel lässt keines der beiden los, und er erklärt auch nicht, wie sie zusammengehen. Das ist die Antinomie: kein Widerspruch in Gott, sondern eine Grenze unseres Verstandes.
 
 ## Für das Leben heute
 
@@ -41,6 +42,8 @@ Aber Augustinus sah die tiefere Wahrheit. Wer jemals ehrlich versucht hat, sich 
 
 Beide Enden des Seils werden hier festgehalten. Du kannst Gottes Gebote nicht mit ‚Ich kann nicht‘ abtun, und du kannst sie auch nicht aus eigener Kraft erfüllen. Du stehst vor Gott mit einem Auftrag in der einen Hand und einer leeren Hand in der anderen. Und gerade diese leere Hand ist die Hand, die Gott füllt.
 
+Die meisten von uns neigen von Natur aus dazu, ein Ende fester zu halten als das andere. Manche sind vorsichtig, nachdenklich, sich ihrer eigenen Schwäche bewusst: Sie halten Gottes Ende fest und werden leicht passiv – ‚Wenn Gott will, wird es geschehen.‘ Andere sind aktiv, getrieben, gewohnt, Dinge selbst in Ordnung zu bringen: Sie halten das Ende des Menschen fest und werden leicht müde oder stolz – ‚Wenn ich mich nur mehr anstrenge.‘ Beide brauchen das andere Ende. Der Vorsichtige muss hören, dass Gottes Gebote wirklich ihm gelten; der Getriebene muss hören, dass er nichts hat, was er nicht empfangen hat. Diese Reihe will dir helfen, das Ende, das du gewöhnlich loslässt, wieder aufzuheben.
+
 Ein Schritt für heute: Wähle ein Gebot aus der Bibel, mit dem du ringst – jemandem zu vergeben, ehrlich zu sein, dir keine Sorgen zu machen. Tu es nicht ab, und versuche auch nicht, es einfach härter zu tun. Bete darüber Augustins Gebet: ‚Gib, was du befiehlst, und befiehl, was du willst.‘
 
 ### Fragen zur persönlichen Besinnung
@@ -48,7 +51,7 @@ Ein Schritt für heute: Wähle ein Gebot aus der Bibel, mit dem du ringst – je
 - **Ausrede oder Vorsatz?** Gibt es einen Bereich, in dem du sagst ‚Ich kann nicht anders‘, und in dem du dich eigentlich nicht ändern willst? Oder einen Bereich, in dem du es seit Jahren aus eigener Kraft versuchst und müde geworden bist (Vers 27)?
 - **Rat oder Rettung?** Siehst du Gnade manchmal als guten Rat, dem du folgen musst, statt als Gottes Kraft, die in dir wirkt?
 - **Ein Herz aus Stein:** Wo ist dein Herz kalt oder hart geworden? Was würde es bedeuten, Gott zu bitten, den Stein wegzunehmen, statt selbst zu versuchen, ihn weich zu machen (Vers 26)?
-- **Das Seil:** Welche Seite der Spannung zieht dich am stärksten: Gottes souveränes Wirken oder deine eigene Verantwortung? Warum?
+- **Das Seil:** Welche Seite der Spannung zieht dich am stärksten: Gottes souveränes Wirken oder deine eigene Verantwortung? Warum? Und welches Ende lässt du gern los, wenn es schwer wird?
 
 ## Gebet
 

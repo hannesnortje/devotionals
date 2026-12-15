@@ -15,7 +15,7 @@ Before his conversion, Augustine of Hippo lived a wild life. In his *Confessions
 
 Pelagius, a British monk known for his discipline, was shocked by the lax morals he found in Rome. To him Augustine's prayer sounded like a puppet talking to its puppeteer. If God has to give us the ability to obey, how can it be our fault when we disobey? He taught that Adam's sin was only a bad example, not a disease passed on to us. If God commands us to be holy, we must be able to be holy by our own effort. Grace, for him, was good advice, like the law or the example of Jesus, rather than a necessary rescue. Augustine answered that Pelagius made Christ unnecessary: if we can save ourselves, why did Jesus need to die? The Council of Carthage condemned the teaching of Pelagius in AD 418.
 
-But the tension did not go away. It resurfaced again and again, with great force at the Reformation, and after Calvin's death in the dispute between his followers and Arminius. The same Scriptures, the same question, the same impasse, only with sharper names. This series does not choose a camp. We will take both sides seriously, see what they confess together, find the one question on which they truly differ, and then see how the Bible itself holds both ends of the rope.
+But the tension did not go away. It resurfaced again and again, with great force at the Reformation, and after Calvin's death in the dispute between his followers and Arminius. The same Scriptures, the same question, the same impasse, only with sharper names. This series does not choose a camp. We will take both sides seriously, see what they confess together, find the one question on which they truly differ, and then see how the Bible itself holds both ends of the rope. That destination has a name: *antinomy*. It is the word for two truths that are both clearly taught, that we cannot reconcile with each other, and that nevertheless do not contradict each other. Paul simply calls such a thing a mystery. The conviction behind this series is that the deepest faithfulness to Scripture on this question lies not in choosing a side, but in holding both sides where Scripture itself holds both. This is not intellectual cowardice. It is the most rigorous position available to us, and also the most pastorally truthful. Like someone holding a rope at both ends: if you let go of one end, the rope does not simply drop; it swings to the other side.
 
 We begin with Ezekiel, because this prophet prayed Augustine's prayer centuries before him. The people were in exile precisely because they had not kept God's commandments. And God does not simply command again. He promises to give what he commands.
 
@@ -32,6 +32,7 @@ We begin with Ezekiel, because this prophet prayed Augustine's prayer centuries 
 2. **Grace is not just good advice.** Pelagius underestimated the seriousness of sin. If grace is only an example for us to follow, we do not need a Redeemer, only a better coach. Ezekiel does not promise a better coach, but a new heart and God's own Spirit.
 3. **God commands and gives.** God does not withdraw his commandments because we cannot keep them. He still commands, and he gives what he commands. That is the heart of Augustine's prayer, and the heart of the new covenant.
 4. **God's work and our doing are both real.** In verse 27 God acts and the people act, with the same verb. We are not puppets, and we are not our own saviours. This tension will accompany us for the next thirty days.
+5. **Both ends of the rope.** Ezekiel 36 holds both ends in one verse. God's end: *"I will cause you to walk in my statutes"*. The human end: the people will *"keep my ordinances and do them"*. Whoever lets go of God's end ends up with Pelagius: grace becomes good advice, and man his own saviour. Whoever lets go of the human end ends up with a fatalism in which man is a puppet and God's commands mere theatre. Ezekiel lets go of neither, and he does not explain how they fit together either. That is the antinomy: not a contradiction in God, but a limit of our understanding.
 
 ## Living It Out
 
@@ -41,6 +42,8 @@ But Augustine saw the deeper truth. Anyone who has ever honestly tried to change
 
 Both ends of the rope are held here. You cannot dismiss God's commands with 'I can't,' and you cannot fulfil them in your own strength either. You stand before God with a command in one hand and an empty hand in the other. And it is precisely that empty hand that God fills.
 
+Most of us are naturally inclined to hold one end more tightly than the other. Some are cautious, thoughtful, aware of their own weakness: they hold God's end and can easily become passive – 'If God wills, it will happen.' Others are active, driven, used to fixing things themselves: they hold the human end and can easily become tired or proud – 'If only I try harder.' Both need the other end. The cautious person needs to hear that God's commands are really meant for him; the driven person needs to hear that he has nothing he has not received. This series wants to help you pick up again the end you usually let go.
+
 A step for today: Choose one command from the Bible that you struggle with – to forgive someone, to be honest, not to worry. Do not dismiss it, and do not simply try harder. Pray Augustine's prayer over it: 'Give what You command, and command what You will.'
 
 ### Questions for Personal Reflection
@@ -48,7 +51,7 @@ A step for today: Choose one command from the Bible that you struggle with – t
 - **Excuse or resolution?** Is there an area where you say 'I can't help it', and where you do not really want to change? Or an area where you have been trying for years in your own strength and have grown weary (verse 27)?
 - **Advice or rescue?** Do you sometimes see grace as good advice you must follow, rather than God's power at work in you?
 - **A heart of stone:** Where has your heart grown cold or hard? What would it mean to ask God to take the stone away, rather than trying to soften it yourself (verse 26)?
-- **The rope:** Which side of the tension pulls you most strongly: God's sovereign work or your own responsibility? Why?
+- **The rope:** Which side of the tension pulls you most strongly: God's sovereign work or your own responsibility? Why? And which end do you tend to let go of when things get hard?
 
 ## Prayer
 

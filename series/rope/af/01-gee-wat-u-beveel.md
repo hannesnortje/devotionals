@@ -15,7 +15,7 @@ Augustinus van Hippo het voor sy bekering 'n wilde lewe gelei. In sy *Belydeniss
 
 Pelagius, 'n Britse monnik wat bekend was vir sy dissipline, was geskok deur die slap sedes wat hy in Rome aangetref het. Vir hom het Augustinus se gebed geklink na 'n pop wat met sy poppespeler praat. As God ons eers die vermoë moet gee om gehoorsaam te wees, hoe kan dit ons skuld wees as ons ongehoorsaam is? Hy het geleer dat Adam se sonde net 'n slegte voorbeeld was, nie 'n siekte wat op ons oorgedra is nie. As God beveel dat ons heilig moet wees, moet ons dit uit eie krag kan doen. Genade was vir hom goeie raad, soos die wet of die voorbeeld van Jesus, eerder as 'n noodsaaklike redding. Augustinus het geantwoord dat Pelagius Christus onnodig maak: As ons onsself kan red, waarom moes Jesus sterf? Die Sinode van Kartago het Pelagius se leer in 418 n.C. veroordeel.
 
-Maar die spanning het nie verdwyn nie. Dit het telkens weer opgeduik, by die Reformasie met groot krag, en ná Calvyn se dood in die stryd tussen sy navolgers en Arminius. Dit is dieselfde Skrif, dieselfde vraag en dieselfde dooie punt, net met skerper name. Hierdie reeks kies nie 'n kamp nie. Ons gaan albei kante ernstig neem, kyk wat hulle saam bely, die een vraag vind waaroor hulle werklik verskil, en dan sien hoe die Bybel self albei ente van die tou vashou.
+Maar die spanning het nie verdwyn nie. Dit het telkens weer opgeduik, by die Reformasie met groot krag, en ná Calvyn se dood in die stryd tussen sy navolgers en Arminius. Dit is dieselfde Skrif, dieselfde vraag en dieselfde dooie punt, net met skerper name. Hierdie reeks kies nie 'n kamp nie. Ons gaan albei kante ernstig neem, kyk wat hulle saam bely, die een vraag vind waaroor hulle werklik verskil, en dan sien hoe die Bybel self albei ente van die tou vashou. Daardie bestemming het 'n naam: *antinomie*. Dit is die woord vir twee waarhede wat albei duidelik geleer word, wat ons nie met mekaar kan versoen nie, en wat mekaar tog nie weerspreek nie. Paulus noem so iets eenvoudig 'n geheimenis. Die oortuiging agter hierdie reeks is dat die diepste getrouheid aan die Skrif oor hierdie vraag nie lê in die keuse van 'n kant nie, maar daarin dat ons albei kante vashou waar die Skrif self albei vashou. Dit is nie intellektuele lafhartigheid nie. Dit is die deeglikste posisie wat vir ons beskikbaar is, en ook die pastoraal eerlikste. Soos iemand wat 'n tou aan albei ente vashou: los jy een ent, val die tou nie stil neer nie; dit swaai na die ander kant toe.
 
 Ons begin by Esegiël, want dié profeet het Augustinus se gebed eeue voor hom al gebid. Die volk was in ballingskap, juis omdat hulle God se gebooie nie gehou het nie. En God beveel nie net weer nie. Hy belowe om self te gee wat Hy beveel.
 
@@ -32,6 +32,7 @@ Ons begin by Esegiël, want dié profeet het Augustinus se gebed eeue voor hom a
 2. **Genade is nie net goeie raad nie.** Pelagius het die erns van die sonde onderskat. As genade net 'n voorbeeld is wat ons moet navolg, het ons nie 'n Verlosser nodig nie, net 'n beter afrigter. Esegiël belowe nie 'n beter afrigter nie, maar 'n nuwe hart en God se eie Gees.
 3. **God beveel én gee.** God trek sy gebooie nie terug omdat ons dit nie kan hou nie. Hy beveel steeds, en Hy gee wat Hy beveel. Dit is die hart van Augustinus se gebed, en die hart van die nuwe verbond.
 4. **God se werk en ons werk is albei werklik.** In vers 27 doen God en doen die volk, met dieselfde werkwoord. Ons is nie poppe nie, en ons is nie ons eie redders nie. Hierdie spanning gaan ons die volgende dertig dae vergesel.
+5. **Albei ente van die tou.** Esegiël 36 hou albei ente in een vers vas. God se ent: *"Ek sal maak dat julle volgens my voorskrifte lewe"*. Die mens se ent: die volk sal *"my verordeninge nakom en uitvoer"*. Wie God se ent los, eindig by Pelagius: genade word goeie raad, en die mens sy eie verlosser. Wie die mens se ent los, eindig by 'n fatalisme waarin die mens 'n pop is en God se gebooie net toneelspel. Esegiël los nie een van die twee nie, en hy verduidelik ook nie hoe hulle saamgaan nie. Dit is die antinomie: nie 'n teenstrydigheid in God nie, maar 'n grens van ons verstand.
 
 ## Praktiese Toepassing
 
@@ -41,6 +42,8 @@ Maar Augustinus het die dieper waarheid gesien. Wie al ooit eerlik probeer het o
 
 Albei ente van die tou word hier vasgehou. Jy kan nie God se opdragte afmaak met 'Ek kan nie' nie, en jy kan dit ook nie uit eie krag doen nie. Jy staan voor God met 'n opdrag in die een hand en 'n leë hand in die ander. En juis daardie leë hand is die hand wat God vul.
 
+Die meeste van ons is van nature geneig om een ent stywer vas te hou as die ander. Party is versigtig, nadenkend, bewus van hulle eie swakheid: hulle hou God se ent vas en kan maklik passief word – 'As God wil, sal dit gebeur.' Ander is aktief, gedrewe, gewoond om dinge self reg te maak: hulle hou die mens se ent vas en kan maklik moeg of trots word – 'As ek net harder probeer.' Albei het die ander ent nodig. Die versigtige mens moet hoor dat God se gebooie werklik vir hom bedoel is; die gedrewe mens moet hoor dat hy niks het wat hy nie ontvang het nie. Hierdie reeks wil jou help om die ent wat jy gewoonlik los, weer op te tel.
+
 'n Stap vir vandag: Kies een opdrag uit die Bybel waarmee jy sukkel – om iemand te vergewe, om eerlik te wees, om jou nie te bekommer nie. Moenie dit afmaak nie, en moenie probeer om dit net harder te doen nie. Bid Augustinus se gebed daaroor: 'Gee wat U beveel, en beveel wat U wil.'
 
 ### Vrae vir Selfondersoek
@@ -48,7 +51,7 @@ Albei ente van die tou word hier vasgehou. Jy kan nie God se opdragte afmaak met
 - **Verskoning of voorneme?** Is daar 'n gebied waar jy sê 'Ek kan nie anders nie', en waar jy eintlik nie wil verander nie? Of 'n gebied waar jy al jare in eie krag probeer en moeg geword het (vers 27)?
 - **Raad of redding?** Sien jy genade soms as goeie raad wat jy moet navolg, eerder as God se krag wat in jou werk?
 - **'n Hart van klip:** Waar het jou hart koud of hard geword? Wat sou dit beteken om God te vra om die klip weg te neem, eerder as om dit self te probeer versag (vers 26)?
-- **Die tou:** Watter kant van die spanning trek jou die sterkste: God se soewereine werk of jou eie verantwoordelikheid? Waarom?
+- **Die tou:** Watter kant van die spanning trek jou die sterkste: God se soewereine werk of jou eie verantwoordelikheid? Waarom? En watter ent is jy geneig om te los wanneer dit moeilik word?
 
 ## Gebed
 
