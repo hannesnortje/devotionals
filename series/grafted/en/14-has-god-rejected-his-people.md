@@ -29,6 +29,7 @@ The first question of chapter 11 is direct: *"Has God rejected his people? By no
 2. **The remnant is the true line of Israel.** Paul's primary category for Israel in these chapters is not the nation as a whole, but the remnant. The true line of Israel runs through this believing remnant: those who, like Paul, entered the new covenant by faith. The remnant is the pledge that the hardening is neither total nor final.
 3. **The remnant exists by grace, not by works.** *"And if by grace, then it is no longer from works, otherwise grace would no longer be grace."* Even the faithful Jews were not left because they were better, but because God chose them by grace. Descent saves no one; only faith grafts a person into the tree.
 4. **Hardening is not the last word.** *"The rest were hardened"*. That is a serious judgement, and Paul quotes Moses, Isaiah and David to describe it. But the story does not end here. The following verses will show that God uses even the hardening to save the nations, and that the door back to the tree remains open.
+5. **One people – not replaced, and not two.** Against dispensationalism: Paul does not say that God has suspended his work with Israel until after the church age. He says: *"So too at the present time there is a remnant"* (verse 5). In the very time that classic dispensationalism calls the "parenthesis", God is at work in Israel through a believing remnant, and Paul himself is the proof. The Jewish believers in the church are not an exception within a church of the nations; they are Israel's remnant, the stock into which the nations are later grafted (day 15). Against replacement theology: that view often makes the church the "true Israel" and the remnant. But Paul does not call the church of the nations the remnant. He names himself: *"I myself am also an Israelite, of the offspring of Abraham, of the tribe of Benjamin"* (verse 1). The remnant is Israel that believes, not a new people that takes over Israel's name.
 
 ## Living It Out
 
@@ -38,12 +39,15 @@ The passage also warns us against a dangerous conclusion: that God is finished w
 
 At the same time Paul reminds us that no descent, not even a Christian one, saves anyone. Growing up in a believing home, being a member of a church, knowing the right traditions: none of it makes someone part of the remnant. Only grace, received through faith.
 
+Elijah thought he was alone, and God answered him with seven thousand. That is a comfort for every lonely believer, but it also says something about how we look at Israel. God has always had a remnant in Israel, also today. There are Jewish people who know Jesus as the Messiah and follow him, often at great cost. Whoever believes that God is finished with Israel does not see them. Whoever believes that God will only work with Israel again after the church age does not know where to place them. Paul would say: they are the proof that God has not rejected his people, and they belong at the heart of the church.
+
 A step for today: pray for Jewish people in your country or area, and pray that God will take away the hardening and that they will recognise their Messiah.
 
 ### Questions for Personal Reflection
 
 - **Alone?** Do you sometimes feel like Elijah, as if you alone were left (verse 3)? What does God's answer mean for you?
 - **Rejected?** Have you ever thought or heard that God is finished with the Jewish people? How does Paul's *"By no means!"* answer that (verse 1)?
+- **The remnant today:** Do you know Jewish believers, or have you ever prayed for the Jewish people who follow Jesus today? What does it mean to you that God has a remnant *"at the present time"* (verse 5)?
 - **Grace, not descent:** Do you rely in any way on your background, your church or your tradition, rather than on grace alone (verse 6)?
 - **Hardening:** Are there areas where your own heart has become dulled or hardened towards God (verse 7)?
 

@@ -29,6 +29,7 @@ Die erste Frage von Kapitel 11 ist direkt: *„Hat Gott sein Volk verstoßen? Au
 2. **Der Rest ist die wahre Linie Israels.** Die Hauptkategorie des Paulus für Israel in diesen Kapiteln ist nicht das Volk als Ganzes, sondern der Rest. Die wahre Linie Israels verläuft durch diesen glaubenden Rest: diejenigen, die wie Paulus durch Glauben in den neuen Bund eingetreten sind. Der Rest ist das Unterpfand dafür, dass die Verstockung weder vollständig noch endgültig ist.
 3. **Der Rest besteht aus Gnade, nicht aus Werken.** *„Wenn aber aus Gnade, dann nicht mehr aus Werken, sonst ist die Gnade nicht mehr Gnade.“* Selbst die treuen Juden sind nicht übrig geblieben, weil sie besser waren, sondern weil Gott sie aus Gnade erwählt hat. Abstammung rettet niemanden; nur der Glaube pfropft einen Menschen in den Baum ein.
 4. **Verstockung ist nicht das letzte Wort.** *„Die Übrigen wurden verstockt“*. Das ist ein ernstes Urteil, und Paulus zitiert Mose, Jesaja und David, um es zu beschreiben. Aber die Geschichte endet nicht hier. Die folgenden Verse werden zeigen, dass Gott selbst die Verstockung gebraucht, um die Nationen zu retten, und dass die Tür zurück zum Baum offen bleibt.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Gegen den Dispensationalismus: Paulus sagt nicht, dass Gott sein Handeln mit Israel bis nach dem Zeitalter der Kirche ausgesetzt hat. Er sagt: *„So ist nun auch in der jetzigen Zeit ein Rest entstanden“* (Vers 5). Genau in der Zeit, die der klassische Dispensationalismus die „Parenthese“ nennt, wirkt Gott an Israel durch einen glaubenden Rest, und Paulus selbst ist der Beweis. Die jüdischen Gläubigen in der Gemeinde sind keine Ausnahme in einer Kirche der Nationen; sie sind Israels Rest, der Stamm, in den die Nationen später eingepfropft werden (Tag 15). Gegen die Ersatztheologie: Diese Sicht macht die Kirche oft zum „wahren Israel“ und zum Rest. Aber Paulus nennt nicht die Kirche der Nationen den Rest. Er nennt sich selbst: *„ich bin selbst auch ein Israelit, aus der Nachkommenschaft Abrahams, aus dem Stamm Benjamin“* (Vers 1). Der Rest ist Israel, das glaubt, nicht ein neues Volk, das Israels Namen übernimmt.
 
 ## Für das Leben heute
 
@@ -38,12 +39,15 @@ Der Abschnitt warnt uns auch vor einer gefährlichen Schlussfolgerung: dass Gott
 
 Gleichzeitig erinnert uns Paulus daran, dass keine Abstammung, auch keine christliche, jemanden rettet. In einem gläubigen Elternhaus aufzuwachsen, Mitglied einer Gemeinde zu sein, die richtigen Traditionen zu kennen: Nichts davon macht jemanden zum Teil des Restes. Nur Gnade, empfangen durch Glauben.
 
+Elia meinte, er sei allein, und Gott antwortete ihm mit siebentausend. Das ist ein Trost für jeden einsamen Gläubigen, aber es sagt auch etwas darüber, wie wir auf Israel blicken. Gott hat in Israel immer einen Rest, auch heute. Es gibt Juden, die Jesus als den Messias kennen und ihm folgen, oft unter hohen Kosten. Wer glaubt, Gott sei mit Israel fertig, übersieht sie. Wer glaubt, Gott werde erst nach dem Zeitalter der Kirche wieder an Israel wirken, weiß nicht, wo er sie einordnen soll. Paulus würde sagen: Sie sind der Beweis, dass Gott sein Volk nicht verstoßen hat, und sie gehören mitten in die Gemeinde.
+
 Ein Schritt für heute: Bete für jüdische Menschen in deinem Land oder deiner Umgebung, und bete, dass Gott die Verstockung wegnimmt und sie ihren Messias erkennen.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Allein?** Fühlst du dich manchmal wie Elia, als wärst du allein übrig geblieben (Vers 3)? Was bedeutet Gottes Antwort für dich?
 - **Verstoßen?** Hast du schon einmal gedacht oder gehört, dass Gott mit dem jüdischen Volk fertig sei? Wie antwortet das *„Auf keinen Fall!“* des Paulus darauf (Vers 1)?
+- **Der Rest heute:** Kennst du jüdische Gläubige, oder hast du schon für die Juden gebetet, die heute Jesus folgen? Was bedeutet es dir, dass Gott *„in der jetzigen Zeit“* einen Rest hat (Vers 5)?
 - **Gnade, nicht Abstammung:** Vertraust du in irgendeiner Weise auf deinen Hintergrund, deine Kirche oder deine Tradition statt auf Gnade allein (Vers 6)?
 - **Verstockung:** Gibt es Bereiche, in denen dein eigenes Herz gegenüber Gott abgestumpft oder verhärtet ist (Vers 7)?
 

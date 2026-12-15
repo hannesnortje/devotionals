@@ -29,6 +29,7 @@ Die eerste vraag van hoofstuk 11 is direk: *"Het God sy volk verstoot? Beslis ni
 2. **Die oorblyfsel is die ware lyn van Israel.** Paulus se hoofkategorie vir Israel in hierdie hoofstukke is nie die volk as geheel nie, maar die oorblyfsel. Die ware lyn van Israel loop deur hierdie gelowige oorblyfsel: diegene wat, soos Paulus, deur geloof die nuwe verbond binnegegaan het. Die oorblyfsel is die waarborg dat die verharding nie volkome en ook nie finaal is nie.
 3. **Die oorblyfsel bestaan uit genade, nie uit werke nie.** *"En as dit uit genade is, is dit nie meer uit werke nie, anders is genade nie meer genade nie."* Selfs die getroue Jode is nie oorgebly omdat hulle beter was nie, maar omdat God hulle uit genade uitgekies het. Afkoms red niemand nie; slegs geloof ent 'n mens op die boom in.
 4. **Verharding is nie die laaste woord nie.** Die ander *"is verhard"*. Dit is 'n ernstige oordeel, en Paulus haal Moses, Jesaja en Dawid aan om dit te beskryf. Maar die verhaal eindig nie hier nie. Die volgende verse sal wys dat God selfs die verharding gebruik om die nasies te red, en dat die deur terug na die boom oop bly.
+5. **Een volk – nie vervang nie, en nie twee nie.** Teen die dispensasionalisme: Paulus sê nie dat God sy werk met Israel opgeskort het tot ná die kerkeeu nie. Hy sê: *"So is daar dan ook in die huidige tyd 'n oorblyfsel"* (vers 5). In die einste tyd wat die klassieke dispensasionalisme die "parentese" noem, werk God aan Israel deur 'n gelowige oorblyfsel, en Paulus self is die bewys. Die Joodse gelowiges in die gemeente is nie 'n uitsondering in 'n kerk van die nasies nie; hulle is Israel se oorblyfsel, die stam waaraan die nasies later ingeënt word (dag 15). Teen die vervangingsteologie: dié siening maak dikwels van die kerk die "ware Israel" en die oorblyfsel. Maar Paulus noem nie die kerk van die nasies die oorblyfsel nie. Hy noem homself: *"ek is self ook 'n Israeliet, uit die nageslag van Abraham, uit die stam van Benjamin"* (vers 1). Die oorblyfsel is Israel wat glo, nie 'n nuwe volk wat Israel se naam oorneem nie.
 
 ## Praktiese Toepassing
 
@@ -38,12 +39,15 @@ Die gedeelte waarsku ons ook teen 'n gevaarlike gevolgtrekking: dat God klaar is
 
 Terselfdertyd herinner Paulus ons dat geen afkoms, ook nie 'n Christelike afkoms nie, iemand red nie. Om in 'n gelowige huis groot te word, om lidmaat van 'n gemeente te wees, om die regte tradisies te ken: niks daarvan maak iemand deel van die oorblyfsel nie. Net genade, ontvang deur geloof.
 
+Elia het gedink hy is alleen, en God het hom geantwoord met seweduisend. Dit is 'n troos vir elke eensame gelowige, maar dit sê ook iets oor hoe ons na Israel kyk. God het nog altyd 'n oorblyfsel in Israel, ook vandag. Daar is Joodse mense wat Jesus as die Messias ken en Hom volg, dikwels ten duurste. Wie glo dat God klaar is met Israel, sien hulle nie raak nie. Wie glo dat God eers ná die kerkeeu weer met Israel gaan werk, weet nie waar om hulle te plaas nie. Paulus sou sê: hulle is die bewys dat God sy volk nie verstoot het nie, en hulle hoort in die middel van die gemeente.
+
 'n Stap vir vandag: bid vir Joodse mense in jou land of omgewing, en bid dat God die verharding sal wegneem en dat hulle hul Messias sal herken.
 
 ### Vrae vir Selfondersoek
 
 - **Alleen?** Voel jy soms soos Elia, asof jy alleen oorgebly het (vers 3)? Wat beteken God se antwoord vir jou?
 - **Verstoot?** Het jy al ooit gedink of gehoor dat God klaar is met die Joodse volk? Hoe antwoord Paulus se *"Beslis nie!"* daarop (vers 1)?
+- **Die oorblyfsel vandag:** Ken jy Joodse gelowiges, of het jy al gebid vir die Joodse mense wat vandag Jesus volg? Wat beteken dit vir jou dat God *"in die huidige tyd"* 'n oorblyfsel het (vers 5)?
 - **Genade, nie afkoms nie:** Vertrou jy enigsins op jou agtergrond, jou kerk of jou tradisie, eerder as op genade alleen (vers 6)?
 - **Verharding:** Is daar gebiede waar jou eie hart afgestomp of verhard geraak het teenoor God (vers 7)?
 
