@@ -29,6 +29,7 @@ They had walked with him, eaten his bread, heard his voice – and they turned b
 2. **The Calvinist: they were never truly his.** Whoever the Father gives to the Son comes and stays (6:37, 39). Whoever leaves shows by it that he was never truly given. The human refusal is real and culpable, but it shows that the Father's effectual drawing was not upon them.
 3. **The Arminian: they resisted real grace.** They heard Jesus, saw his signs and followed him. The Father drew them, and they turned back. The text calls them disciples, and their leaving was a real decision against Christ.
 4. **Both hear Peter's answer.** *"Lord, to whom shall we go? You have words of eternal life"*. The true disciple stays not because he understands everything, but because there is no one else.
+5. **Both ends of the rope.** John 6 is often called the Calvinist citadel, yet the same discourse holds both ends. In verse 65 Jesus says *"that no one can come to me unless it has been given to him by the Father"* – and two verses later he asks the twelve: *"Do you also want to go away?"* That is no sham question. The many who turned back refused Christ himself, and their no was truly their own. But Peter's yes is not his own achievement either: he could come only because it had been given to him. The glory lies in the giving, not in the receiving. Why did Peter stay while the others turned back? The text does not say, and this series does not try to explain it: some mysteries are mysteries because they should remain so. Whoever hears only verse 65 turns Jesus' question into play-acting. Whoever hears only verse 67 turns Peter's decision to stay into his own merit.
 
 ## Living It Out
 
@@ -38,6 +39,8 @@ Peter's answer is not, 'We understand everything.' It is: *"Lord, to whom shall 
 
 This passage also warns. Judas did not go away. He kept walking with them, and yet his heart was already elsewhere (verses 70–71). Staying with the church outwardly is not the same as staying with Jesus. And it gives us hope for those who have gone away. We do not know what God will yet do with them. The Calvinist prays that God will draw them if they are his; the Arminian prays that they will turn back again. Both pray.
 
+Every parent praying for a child who has walked away knows this chapter from the inside. Here lies the temptation to let go of one end of the rope. Some quickly stick on a label: 'He was never really saved' – and the door quietly closes. Others think everything now depends on the right words at the right moment – and prayer becomes a strategy. Holding both ends means: you plead with the one who has gone, because his no is real and he can still turn back; and you plead with the Father, because no one comes unless it is given to him. The same holds for your own heart when a "hard word" makes you waver. You answer with Peter: *"Lord, to whom shall we go?"* – and you know that your perseverance does not rest on your grip on him, but on the Father who gives.
+
 A step for today: Think of a "hard word" in your life at the moment. Bring it to Jesus with Peter's words: 'Lord, to whom shall I go?'
 
 ### Questions for Personal Reflection
@@ -45,6 +48,7 @@ A step for today: Think of a "hard word" in your life at the moment. Bring it to
 - **A hard word:** Which "hard word" of Jesus or which difficult situation is testing my discipleship at the moment (verse 60)?
 - **Turning back:** Is there something "behind" me – an old life, an old habit – that is pulling me back (verse 66)?
 - **Staying without understanding:** Can I stay with Jesus even when I do not understand him (verse 68)?
+- **Why I stay:** If I am still with Jesus today, do I put it down to my own steadfastness, or to the Father who gave me to the Son (verses 65, 67–69)?
 - **Those who have gone:** For which people who have gone away should I pray today?
 
 ## Prayer

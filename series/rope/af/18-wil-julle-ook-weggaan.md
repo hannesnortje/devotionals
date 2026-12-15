@@ -29,6 +29,7 @@ Hulle het saam met Hom geloop, sy brood geëet, sy stem gehoor – en hulle het 
 2. **Die Calvinis: hulle was nooit regtig van Hom nie.** Wie die Vader aan die Seun gee, kom en bly (6:37, 39). Wie weggaan, wys daarmee dat hulle nooit werklik gegee was nie. Die mens se weiering is werklik en skuldig, maar dit bewys dat die Vader se kragtige trek nie by hulle was nie.
 3. **Die Arminiaan: hulle het werklike genade weerstaan.** Hulle het Jesus gehoor, sy tekens gesien en Hom gevolg. Die Vader het hulle getrek, en hulle het teruggegaan. Die teks noem hulle dissipels, en hulle weggaan was 'n werklike keuse teen Christus.
 4. **Albei hoor Petrus se antwoord.** *"Here, na wie toe sal ons gaan? U het woorde van die ewige lewe"*. Die ware dissipel bly nie omdat hy alles verstaan nie, maar omdat daar niemand anders is nie.
+5. **Albei ente van die tou.** Johannes 6 word dikwels die vesting van die Calviniste genoem, maar dieselfde toespraak hou albei ente vas. In vers 65 sê Jesus *"dat niemand na My toe kan kom as dit nie deur die Vader aan hom gegee is nie"* – en twee verse later vra Hy die twaalf: *"Wil julle ook weggaan?"* Dit is nie 'n skynvraag nie. Die baie wat teruggegaan het, het self vir Christus geweier, en hulle nee was werklik hulle s'n. Maar Petrus se ja is ook nie sy eie prestasie nie: hy kon net kom omdat dit aan hom gegee is. Die eer lê in die gee, nie in die ontvang nie. Waarom het Petrus gebly en die ander teruggegaan? Die teks sê dit nie, en hierdie reeks probeer dit ook nie verklaar nie: sommige geheimenisse is geheimenisse omdat dit so moet bly. Wie net vers 65 hoor, maak van Jesus se vraag 'n toneelspel. Wie net vers 67 hoor, maak van Petrus se besluit om te bly 'n eie verdienste.
 
 ## Praktiese Toepassing
 
@@ -38,6 +39,8 @@ Petrus se antwoord is nie: 'Ons verstaan alles' nie. Dit is: *"Here, na wie toe 
 
 Hierdie gedeelte waarsku ook. Judas het nie weggegaan nie. Hy het bly saamloop, en tog was sy hart reeds elders (verse 70–71). Om fisies by die kerk te bly, is nie dieselfde as om by Jesus te bly nie. En dit gee ons hoop vir dié wat weggegaan het. Ons weet nie wat God nog met hulle gaan doen nie. Die Calvinis bid dat God hulle sal trek as hulle syne is; die Arminiaan bid dat hulle weer sal terugdraai. Albei bid.
 
+Elke ouer wat bid vir 'n kind wat weggegaan het, ken hierdie hoofstuk van binne. Hier lê die versoeking om een ent van die tou te los. Die een plak vinnig 'n etiket op: 'Hy was nooit regtig gered nie' – en die deur gaan stil-stil toe. Die ander dink dat alles nou van die regte woorde en die regte oomblik afhang – en die gebed word 'n strategie. Om albei ente vas te hou, beteken: jy pleit by die een wat weg is, want sy nee is werklik en hy kan nog omdraai; en jy pleit by die Vader, want niemand kom as dit nie aan hom gegee word nie. Dieselfde geld vir jou eie hart wanneer 'n "harde woord" jou laat wankel. Jy antwoord saam met Petrus: *"Here, na wie toe sal ons gaan?"* – en jy weet dat jou volharding nie op jou greep op Hom rus nie, maar op die Vader wat gee.
+
 'n Stap vir vandag: Dink aan 'n "harde woord" in jou lewe op die oomblik. Bring dit na Jesus met Petrus se woorde: 'Here, na wie toe sal ek gaan?'
 
 ### Vrae vir Selfondersoek
@@ -45,6 +48,7 @@ Hierdie gedeelte waarsku ook. Judas het nie weggegaan nie. Hy het bly saamloop, 
 - **'n Harde woord:** Watter "harde woord" van Jesus of watter moeilike situasie toets op die oomblik my volgelingskap (vers 60)?
 - **Teruggaan:** Is daar iets "agter" my – 'n ou lewe, 'n ou gewoonte – wat my terugtrek (vers 66)?
 - **Bly sonder om te verstaan:** Kan ek by Jesus bly selfs wanneer ek Hom nie verstaan nie (vers 68)?
+- **Waarom ek bly:** As ek vandag nog by Jesus is, skryf ek dit toe aan my eie standvastigheid, of aan die Vader wat my aan die Seun gegee het (verse 65, 67–69)?
 - **Dié wat weg is:** Vir watter mense wat weggegaan het, moet ek vandag bid?
 
 ## Gebed
