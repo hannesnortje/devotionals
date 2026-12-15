@@ -29,6 +29,7 @@ Romeine 14 neem ons van die hoogtes van die geheimenis na die tafel en die kalen
 2. **Een liggaam, twee leefwyses.** Paulus se uitspraak in Romeine 14 is nie dat die Joodse gelowige sy voorvaderlike gebruike moet prysgee nie, en ook nie dat die heiden dit moet aanneem nie, maar *"Elkeen moet in sy eie gedagtes ten volle oortuig wees."* Tradisionele Joodse onderhouding bly heeltemal welkom in die gemeente; dit word net nie op die heiden afgedwing nie. Dit is die geleefde vorm van die besluit van Handelinge 15.
 3. **Moenie verag nie, moenie oordeel nie.** Die 'sterkes' is in gevaar om die 'swakkes' te verag; die 'swakkes' is in gevaar om die 'sterkes' te oordeel. Paulus verbied albei. *"Wie is jy om 'n ander se huiskneg te oordeel?"* Elke gelowige behoort aan die Here, en Hy is magtig om hom te laat staan.
 4. **Ons behoort almal aan die Here.** *"Of ons dan lewe of sterf, ons behoort aan die Here."* Die eenheid van die gemeente lê nie in eenvormige gebruike nie, maar daarin dat almal aan dieselfde Here behoort en voor dieselfde regterstoel sal staan.
+5. **Een volk – nie vervang nie, en nie twee nie.** Hier staan die woord waaraan die dispensasionalisme sy naam ontleen. Die King James-vertaling gee *oikonomia* in Efesiërs 3:2 weer met "dispensation", en Darby en Scofield het die woord gebruik vir 'n tydperk in die geskiedenis waarin God op 'n bepaalde manier met die mens handel. Maar by Paulus is die *oikonomia* sy opdrag as huisbestuurder: om die nasies by die huishouding in te bring. En die klassieke dispensasionalisme lees vers 5 asof die kerk in die Ou Testament glad nie bekend was nie. Paulus sê egter dat die geheimenis in ander geslagte nie bekendgemaak is *soos dit nou* geopenbaar is nie – nie so duidelik nie, nie dat dit glad nie bekend was nie. En die inhoud van die geheimenis is juis *saam met*: *"dat die nasies mede-erfgename is, medelede van die liggaam en mededeelgenote van die belofte"* (vers 6). Romeine 14 wys hoe dit in die praktyk lyk, en dit weerspreek die vervangingsteologie: Joodse gelowiges wat die sabbat en die spysvoorskrifte hou, word nie gevra om daarmee op te hou nie. Hulle staan langs die gelowiges uit die nasies, en albei behoort aan die Here.
 
 ## Praktiese Toepassing
 
@@ -38,11 +39,14 @@ Dit beteken nie dat niks saak maak nie. Paulus sou nooit gesê het dat elkeen ma
 
 Vir die verhouding tussen Joodse en heidense gelowiges vandag het dit 'n duidelike boodskap. Messiaanse Jode wat die sabbat en die feeste onderhou, hoef nie deur ander Christene as "swak" of "wetties" beskou te word nie. En hulle hoef nie van heidense gelowiges te verwag om hulle gebruike oor te neem nie. Albei is mede-erfgename, medelede, mededeelgenote. Albei behoort aan die Here.
 
+Woorde kan ons denke vorm sonder dat ons dit agterkom. Wie gewoond is om van "die bedeling van die kerk" en "die bedeling van Israel" te praat, sien maklik twee tydperke en twee volke waar Paulus een huishouding sien. Wie gewoond is om van die kerk as "die nuwe Israel" te praat, sien maklik een volk waarin die ou Israel verdwyn het. Paulus se woorde is beter: *mede*-erfgename, *mede*lede, *mede*deelgenote. Daar is nie 'n kerk sonder Israel nie, en ook nie 'n Israel sonder die nasies nie. Daar is een huis, en ons is almal huisgenote wat aan dieselfde Here behoort.
+
 'n Stap vir vandag: dink aan 'n gelowige wat oor 'n saak van gewete anders as jy dink of leef. Bid vir daardie persoon op die naam, en dank God dat hy of sy ook aan die Here behoort.
 
 ### Vrae vir Selfondersoek
 
 - **Saam met:** Hoe verander dit jou siening van jouself as jy besef dat ons *"mede-erfgename"* is, saam met Israel, en nie die eienaar van 'n eie erfenis nie (Efesiërs 3:6)?
+- **Bedeling of huishouding?** Watter woorde gebruik jy vir die kerk en Israel: "twee bedelings", "die nuwe Israel", of "mede-erfgename"? Hoe vorm daardie woorde jou denke oor die Joodse volk (Efesiërs 3:6)?
 - **Verag of oordeel:** Is jy meer geneig om ander te verag (omdat hulle te streng is) of om hulle te oordeel (omdat hulle te los is) (Romeine 14:3)?
 - **Gewete:** Oor watter sake laat jy ander gelowiges die vryheid om in hulle eie gewete oortuig te wees, en oor watter nie (Romeine 14:5)?
 - **Rekenskap:** Wat verander in jou houding as jy onthou dat jy self voor God se regterstoel sal staan, nie as regter nie, maar as een wat rekenskap gee (Romeine 14:10–12)?

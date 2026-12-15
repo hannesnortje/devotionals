@@ -29,6 +29,7 @@ Romans 14 takes us from the heights of the mystery to the table and the calendar
 2. **One body, two ways of life.** Paul's ruling in Romans 14 is not that the Jewish believer must give up his ancestral practice, nor that the Gentile must adopt it, but: *"Each one should be fully convinced in his own mind."* Traditional Jewish observance remains entirely welcome in the church; it is simply not imposed on the Gentile. This is the lived form of the decision of Acts 15.
 3. **Do not despise, do not judge.** The 'strong' are in danger of despising the 'weak'; the 'weak' are in danger of judging the 'strong'. Paul forbids both. *"Who are you to judge another's household servant?"* Every believer belongs to the Lord, and he is able to make him stand.
 4. **We all belong to the Lord.** *"So whether we live or die, we belong to the Lord."* The unity of the church does not lie in uniform customs, but in the fact that all belong to the same Lord and will stand before the same judgement seat.
+5. **One people – not replaced, and not two.** Here stands the word from which dispensationalism takes its name. The King James Version renders *oikonomia* in Ephesians 3:2 as "dispensation", and Darby and Scofield used the word for a period of history in which God deals with humanity in a particular way. But for Paul the *oikonomia* is his task as steward of a household: to bring the nations into the household. And classic dispensationalism reads verse 5 as if the church were not known at all in the Old Testament. But Paul says that the mystery was not made known in other generations *as it has now* been revealed – not as clearly, not that it was unknown altogether. And the content of the mystery is precisely *together with*: *"that the nations are fellow heirs, members of the same body and partakers of the promise"* (verse 6). Romans 14 shows what this looks like in practice, and it contradicts replacement theology: Jewish believers who keep the Sabbath and the food laws are not asked to stop. They stand beside the believers from the nations, and both belong to the Lord.
 
 ## Living It Out
 
@@ -38,11 +39,14 @@ That does not mean nothing matters. Paul would never have said that everyone may
 
 For the relationship between Jewish and Gentile believers today this has a clear message. Messianic Jews who keep the Sabbath and the festivals need not be regarded by other Christians as "weak" or "legalistic". And they need not expect Gentile believers to adopt their customs. Both are fellow heirs, fellow members, partakers. Both belong to the Lord.
 
+Words can shape our thinking without our noticing. Whoever is used to speaking of "the dispensation of the church" and "the dispensation of Israel" easily sees two eras and two peoples where Paul sees one household. Whoever is used to speaking of the church as "the new Israel" easily sees one people in which the old Israel has disappeared. Paul's words are better: *fellow* heirs, *fellow* members, *fellow* partakers. There is no church without Israel, and no Israel without the nations. There is one house, and we are all members of the household who belong to the same Lord.
+
 A step for today: think of a believer who thinks or lives differently from you on a matter of conscience. Pray for that person by name, and thank God that he or she also belongs to the Lord.
 
 ### Questions for Personal Reflection
 
 - **Together with:** How does it change the way you see yourself when you realise that we are *"fellow heirs"*, together with Israel, and not the owners of an inheritance of our own (Ephesians 3:6)?
+- **Dispensation or household?** Which words do you use for the church and Israel: "two dispensations", "the new Israel" or "fellow heirs"? How do those words shape your thinking about the Jewish people (Ephesians 3:6)?
 - **Despise or judge:** Are you more inclined to despise others (because they are too strict) or to judge them (because they are too lax) (Romans 14:3)?
 - **Conscience:** On which matters do you allow other believers the freedom to be convinced in their own conscience, and on which not (Romans 14:5)?
 - **Account:** What changes in your attitude when you remember that you yourself will stand before God's judgement seat, not as judge, but as one who gives account (Romans 14:10–12)?
