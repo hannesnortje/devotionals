@@ -89,9 +89,35 @@
   function paintTicks(root, slug) {
     var p = prog(state, slug);
     root.querySelectorAll('li[data-day]').forEach(function (li) {
-      li.classList.toggle('read', p.read.indexOf(+li.getAttribute('data-day')) > -1);
+      var on = p.read.indexOf(+li.getAttribute('data-day')) > -1;
+      li.classList.toggle('read', on);
+      var b = li.querySelector('[data-tick]'); if (b) b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
   }
+  // mark a day read / unread (day button and the ticks in the lists)
+  var paintDayBtn = null;
+  function toggleRead(slug, day) {
+    var p = prog(state, slug), i = p.read.indexOf(day);
+    if (i > -1) { p.read.splice(i, 1); if (p.last && p.last.day === day) p.last = null; }
+    else { p.read.push(day); p.last = { day: day, date: today() }; }
+    save(state);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-tick]');
+    if (!b) return;
+    e.preventDefault();
+    var li = b.closest('li[data-day]'), host = b.closest('[data-series-days]');
+    var slug = host ? host.getAttribute('data-series-days') : DEV.series;
+    if (!li || !slug) return;
+    toggleRead(slug, +li.getAttribute('data-day'));
+    document.querySelectorAll('[data-series-days="' + slug + '"]').forEach(function (r) { paintTicks(r, slug); });
+    if (slug === DEV.series) {
+      var l = document.querySelector('.days'); if (l) paintTicks(l, slug);
+      paintProgress(document.querySelector('.plan .progress'), slug);
+      if (paintDayBtn) paintDayBtn();
+    }
+    if (typeof paintDrawer === 'function') paintDrawer();
+  });
   function paintProgress(el, slug) {
     if (!el) return;
     var n = prog(state, slug).read.length, T = total(slug) || 10;
@@ -121,11 +147,9 @@
       if (note) note.hidden = !on;
     };
     btn.addEventListener('click', function () {
-      var p = prog(state, DEV.series), i = p.read.indexOf(day);
-      if (i > -1) { p.read.splice(i, 1); if (p.last && p.last.day === day) p.last = null; }
-      else { p.read.push(day); p.last = { day: day, date: today() }; }
-      save(state); paint(); paintDrawer();
+      toggleRead(DEV.series, day); paint(); paintDrawer();
     });
+    paintDayBtn = paint;
     paint();
   }
 

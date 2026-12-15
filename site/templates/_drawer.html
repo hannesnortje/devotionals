@@ -17,7 +17,7 @@
     <h2>{{ t.this_series }} · {{ t.series_title }}</h2>
     <ol class="drawer-days" data-series-days="{{ series }}">
       {% for x in days %}
-      <li data-day="{{ x.n }}"{% if d and d.n == x.n %} aria-current="page"{% endif %}><a href="{{ x.slug }}.html"><span class="dn">{{ x.n }}</span><span class="dt">{{ x.title }}</span><span class="tick" aria-hidden="true"></span></a></li>
+      <li data-day="{{ x.n }}"{% if d and d.n == x.n %} aria-current="page"{% endif %}><a href="{{ x.slug }}.html"><span class="dn">{{ x.n }}</span><span class="dt">{{ x.title }}</span></a><button class="tick-btn" type="button" data-tick aria-pressed="false" aria-label="{{ t.day }} {{ x.n }} – {{ t.is_read }}"><span class="tick" aria-hidden="true"></span></button></li>
       {% endfor %}
     </ol>
     <ul class="drawer-links small">

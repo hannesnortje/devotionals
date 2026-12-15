@@ -33,8 +33,8 @@
       <a href="{{ d.slug }}.html">
         <span class="num">{{ d.n }}</span>
         <span class="txt"><span class="ttl">{{ d.title }}</span><span class="ref">{{ d.ref_label }}</span></span>
-        <span class="tick" aria-hidden="true"></span>
       </a>
+      <button class="tick-btn" type="button" data-tick aria-pressed="false" aria-label="{{ t.day }} {{ d.n }} – {{ t.is_read }}"><span class="tick" aria-hidden="true"></span></button>
     </li>
     {% endfor %}
   </ol>
