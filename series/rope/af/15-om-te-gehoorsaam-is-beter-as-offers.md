@@ -28,6 +28,7 @@ Saul se opdrag was duidelik: Hy moes die Amalekiete onder die banvloek bring, di
 2. **Die Calvinis lees hulle so:** Saul en Judas was nooit tot die ewige lewe uitverkies nie; hulle was uitverkies vir 'n amp. Hulle val bewys dus nie dat ware uitverkorenes verlore kan gaan nie. Jesus het Judas se verraad vooruit geken (Johannes 6:64, 70), en God het selfs sy verraad in sy plan opgeneem.
 3. **Die Arminiaan lees hulle so:** Saul en Judas wys dat God se keuse die mens se antwoord nie uitskakel nie. God het Saul gekies, en Saul het God verwerp; God het Saul daarop verwerp. Die mens se gehoorsaamheid en ongehoorsaamheid maak 'n werklike verskil.
 4. **Albei sê:** Om deur God gekies en gebruik te word, is geen waarborg dat jou hart reg is nie. Godsdienstige taal kan ongehoorsaamheid bedek. God soek nie offers nie, maar 'n luisterende hart.
+5. **Albei ente van die tou.** Vers 23 is gebou soos 'n spieël: *"Omdat jy die woord van die HERE verwerp het, het Hy jou as koning verwerp"*. Die mens se ent: Saul het werklik gekies, en sy keuse het werklike gevolge gehad. God reageer op hom; Hy het *berou* dat Hy hom koning gemaak het (vers 11). God se ent: dieselfde hoofstuk sê: *"En ook lieg die Roem van Israel nie en kry Hy nie berou nie, want Hy is nie 'n mens dat Hy berou sou kry nie"* (vers 29). God is werklik betrokke by die keuses van mense, en Hy bly tog die God wie se raad nie wankel nie. Hoe die twee saamgaan, verduidelik die verteller nie; hy hou albei vas, twee keer in een hoofstuk. Ons kom op dag 23 terug by hierdie antinomie. Vandag is die les eenvoudiger: God se keuse vir 'n amp het Saul nie van sy verantwoordelikheid ontslaan nie, en Saul se ongehoorsaamheid het God se raad nie omvergewerp nie.
 
 ## Praktiese Toepassing
 
@@ -37,12 +38,15 @@ Let ook op Saul se patroon. Hy doen half wat God sê, bou vir homself 'n gedenkt
 
 Die tou het twee kante. God kies, en God se keuse is groot genade. En die mens antwoord, en sy antwoord tel. Wie uitverkies is vir 'n taak, moet dit met vrees en bewing doen (Filippense 2:12, dag 24), nie omdat God onbetroubaar is nie, maar omdat ons harte dit is.
 
+Saul se verhaal kan op twee maniere verkeerd gebruik word. Die een sê: 'God het my geroep en gebruik; ek is dus veilig, wat ek ook al doen.' Maar Saul was ook geroep en gebruik, en sy roeping het sy hart nie beskerm nie. Die ander sê: 'Ek het misluk soos Saul; dalk het God my ook verwerp.' Maar Saul is nie verwerp omdat hy gestruikel het nie; hy is verwerp omdat hy die woord van die HERE verwerp het en, toe hy gekonfronteer is, die skuld op ander geskuif het. Dawid het later swaarder gesondig as Saul, maar hy het nie verskonings gesoek nie; hy het gesê: 'Ek het teen die HERE gesondig' (2 Samuel 12:13). Die verskil tussen die twee konings is nie die grootte van hulle sonde nie, maar of hulle luister wanneer God praat.
+
 'n Stap vir vandag: Dink aan die rol wat jy in God se werk het, groot of klein. Vra die HERE: 'Is daar 'n plek waar ek offers bring in plaas daarvan om te luister?'
 
 ### Vrae vir Selfondersoek
 
 - **Amp en hart:** Waar is ek in gevaar om my rol in die kerk te verwar met die toestand van my hart?
 - **Halwe gehoorsaamheid:** Is daar 'n opdrag van God wat ek net half uitgevoer het, en wat ek met goeie redes regverdig (verse 20–21)?
+- **Saul of Dawid?** Wanneer God jou met 'n sonde konfronteer – deur sy woord, deur 'n vriend, deur jou gewete – skuif jy die skuld af soos Saul, of erken jy dit soos Dawid? En as jy gestruikel het: glo jy dat die deur vir jou nog oop is (verse 20–23)?
 - **Gedenktekens:** Watter "gedenkteken" bou ek vir myself in plaas van vir God (vers 12)?
 - **Luister:** Wat beteken dit vir my om na die stem van God te luister in plaas daarvan om net offers te bring (vers 22)?
 
