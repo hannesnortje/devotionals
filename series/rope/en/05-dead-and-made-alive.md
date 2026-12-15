@@ -29,10 +29,13 @@ Here the Calvinist and the Arminian stand shoulder to shoulder. No serious Calvi
 2. **Both sides confess: grace alone, faith alone, Christ alone.** We do not earn our salvation, and we contribute nothing to it. The dispute between Calvinism and Arminianism is not about whether grace is the source.
 3. **Grace begins with God's character.** *"But God, who is rich in mercy"* (verse 4) – this is the turning point of the chapter. God did not wait until we were alive; he loved us when we were dead.
 4. **Grace leads to good works.** We are not saved by works but for works. Good works are not the root of the tree but its fruit.
+5. **Both ends of the rope.** Ephesians 2 pulls hard on God's end: we were dead, God made us alive, and everything is *"the gift of God"* (verse 8). But the human end is not missing. We are saved *through faith*, and it is truly our faith: it is we who believe, not God believing in our place. And the chapter ends with a task: God prepared good works beforehand, *"so that we should walk in them"* (verse 10). The gift does not switch us off; it makes us alive so that we can walk. The Calvinist and the Arminian explain differently how a dead person comes to faith – the one through a regeneration that precedes faith, the other through a prevenient grace that frees the will – but both hold these two ends: faith is ours, and it is not our merit.
 
 ## Living It Out
 
 It is easy to get stuck in a debate about Calvinism and Arminianism and forget how much we share. There are believers who no longer regard one another as brothers and sisters because they differ over election. Ephesians 2 calls us back to the centre: we were dead, and God made us alive. Whoever confesses this stands on the same ground.
+
+Ephesians 2 can be misused in two ways, and both let go of an end of the rope. One says: 'Dead people can do nothing, so I'll just wait.' But Paul writes to living people, and he tells them that they must walk. The other turns faith into an achievement: 'I am saved because I chose rightly.' But then we do have something to boast about after all, and that is exactly what verse 9 excludes. Faith is like an empty hand that takes a gift. The hand really takes – but no one boasts of his hand when he has received a gift.
 
 This passage is also a remedy against pride. If you are saved, it is not because you were cleverer, better or more religious than others. *"So that no one may boast"* (verse 9). This applies to our theology too. Whoever is proud of his correct doctrine of grace has not yet quite understood grace itself.
 
@@ -44,6 +47,7 @@ A step for today: Think of a believer with whom you differ on a point of doctrin
 
 - **Dead or ill?** Do you think of yourself before your conversion as someone who just needed a little help, or as someone who was dead (verse 1)?
 - **Boasting:** Is there a quiet pride in you – in your faith, your knowledge, your correct theology – that verse 9 addresses?
+- **Hand or achievement?** Do you think of your faith as the empty hand that receives God's gift, or as the choice that sets you apart from others? And if you know that God has given everything, do you walk in the good works he has prepared for you (verses 8–10)?
 - **Rest:** Do you live from the certainty that you are saved, or are you still trying to earn God's favour (verse 8)?
 - **His work of art:** What good works has God prepared for you to walk in today (verse 10)?
 

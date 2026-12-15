@@ -29,10 +29,13 @@ Hier stehen der Calvinist und der Arminianer Schulter an Schulter. Kein ernsthaf
 2. **Beide Seiten bekennen: allein Gnade, allein Glaube, allein Christus.** Wir verdienen unsere Rettung nicht, und wir tragen nichts zu ihr bei. Der Streit zwischen Calvinismus und Arminianismus geht nicht um die Frage, ob die Gnade die Quelle ist.
 3. **Gnade beginnt bei Gottes Wesen.** *„Gott aber, der reich ist an Erbarmen“* (Vers 4) – das ist der Wendepunkt des Kapitels. Gott hat nicht gewartet, bis wir lebendig waren; er hat uns geliebt, als wir tot waren.
 4. **Gnade führt zu guten Werken.** Wir werden nicht durch Werke gerettet, sondern zu Werken. Die guten Werke sind nicht die Wurzel des Baumes, sondern seine Früchte.
+5. **Beide Enden des Seils.** Epheser 2 zieht kräftig an Gottes Ende: Wir waren tot, Gott hat uns lebendig gemacht, und alles ist *„Gottes Gabe“* (Vers 8). Aber das Ende des Menschen fehlt nicht. Wir werden gerettet *durch Glauben*, und es ist wirklich unser Glaube: Wir sind es, die glauben, nicht Gott, der an unserer Stelle glaubt. Und das Kapitel endet mit einem Auftrag: Gott hat gute Werke im Voraus bereitet, *„damit wir in ihnen wandeln“* (Vers 10). Die Gabe schaltet uns nicht aus; sie macht uns lebendig, damit wir gehen können. Der Calvinist und der Arminianer erklären verschieden, wie ein toter Mensch zum Glauben kommt – der eine durch eine Wiedergeburt, die dem Glauben vorausgeht, der andere durch eine zuvorkommende Gnade, die den Willen frei macht –, aber beide halten diese zwei Enden fest: Der Glaube ist unserer, und er ist nicht unser Verdienst.
 
 ## Für das Leben heute
 
 Es ist leicht, sich in einer Debatte über Calvinismus und Arminianismus festzufahren und zu vergessen, wie viel wir gemeinsam haben. Es gibt Gläubige, die einander nicht mehr als Geschwister ansehen, weil sie über die Erwählung verschiedener Meinung sind. Epheser 2 ruft uns zur Mitte zurück: Wir waren tot, und Gott hat uns lebendig gemacht. Wer das bekennt, steht auf demselben Boden.
+
+Epheser 2 kann auf zwei Arten missbraucht werden, und beide lassen ein Ende des Seils los. Die eine sagt: ‚Tote können nichts tun, also warte ich eben.‘ Aber Paulus schreibt an lebendige Menschen, und er sagt ihnen, dass sie wandeln sollen. Die andere macht den Glauben zu einer Leistung: ‚Ich bin gerettet, weil ich richtig gewählt habe.‘ Aber dann haben wir doch etwas, worauf wir uns rühmen können, und genau das schließt Vers 9 aus. Der Glaube ist wie eine leere Hand, die ein Geschenk nimmt. Die Hand nimmt wirklich – aber niemand rühmt sich seiner Hand, wenn er ein Geschenk empfangen hat.
 
 Dieser Abschnitt ist auch ein Mittel gegen Stolz. Wenn du gerettet bist, dann nicht, weil du klüger, besser oder frommer warst als andere. *„Damit sich niemand rühme“* (Vers 9). Das gilt auch für unsere Theologie. Wer stolz ist auf seine korrekte Gnadenlehre, hat die Gnade selbst noch nicht ganz verstanden.
 
@@ -44,6 +47,7 @@ Ein Schritt für heute: Denk an einen Gläubigen, mit dem du in einer Lehrfrage 
 
 - **Tot oder krank?** Denkst du an dich vor deiner Bekehrung als jemanden, der nur ein bisschen Hilfe brauchte, oder als jemanden, der tot war (Vers 1)?
 - **Ruhm:** Gibt es in dir einen stillen Stolz – auf deinen Glauben, dein Wissen, deine korrekte Theologie –, den Vers 9 anspricht?
+- **Hand oder Leistung?** Denkst du an deinen Glauben als die leere Hand, die Gottes Geschenk empfängt, oder als die Wahl, die dich von anderen unterscheidet? Und wenn du weißt, dass Gott alles gegeben hat, wandelst du dann in den guten Werken, die er für dich bereitet hat (Verse 8–10)?
 - **Ruhe:** Lebst du aus der Gewissheit, dass du gerettet bist, oder versuchst du noch immer, Gottes Gunst zu verdienen (Vers 8)?
 - **Sein Kunstwerk:** Welche guten Werke hat Gott für dich vorbereitet, damit du heute in ihnen wandelst (Vers 10)?
 

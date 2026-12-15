@@ -29,10 +29,13 @@ Hier staan die Calvinis en die Arminiaan skouer aan skouer. Geen ernstige Calvin
 2. **Albei kante bely: alleen genade, alleen geloof, alleen Christus.** Ons verdien nie ons verlossing nie, en ons dra nie daartoe by nie. Die stryd tussen Calvinisme en Arminianisme gaan nie oor die vraag of genade die bron is nie.
 3. **Genade begin by God se karakter.** *"Maar God, wat ryk is aan barmhartigheid"* (vers 4) – dit is die draaipunt van die hoofstuk. God het nie gewag tot ons lewend was nie; Hy het ons liefgehad toe ons dood was.
 4. **Genade lei tot goeie werke.** Ons word nie deur werke gered nie, maar vir werke. Die goeie werke is nie die wortel van die boom nie, maar die vrugte daarvan.
+5. **Albei ente van die tou.** Efesiërs 2 trek hard aan God se ent: ons was dood, God het ons lewend gemaak, en alles is *"die gawe van God"* (vers 8). Maar die mens se ent ontbreek nie. Ons word gered *deur geloof*, en dit is werklik ons geloof: dit is ons wat glo, nie God wat in ons plek glo nie. En die hoofstuk eindig met 'n opdrag: God het goeie werke vooraf berei, *"sodat ons daarin kan wandel"* (vers 10). Die gawe skakel ons nie uit nie; dit maak ons lewend sodat ons kan loop. Die Calvinis en die Arminiaan verklaar verskillend hoe 'n dooie mens tot geloof kom – die een deur 'n wedergeboorte wat die geloof voorafgaan, die ander deur 'n voorafgaande genade wat die wil vrymaak – maar albei hou hierdie twee ente vas: die geloof is ons s'n, en dit is nie ons verdienste nie.
 
 ## Praktiese Toepassing
 
 Dit is maklik om in 'n debat oor Calvinisme en Arminianisme vas te val en te vergeet hoeveel ons gemeen het. Daar is gelowiges wat mekaar nie meer as broers en susters beskou nie omdat hulle oor uitverkiesing verskil. Efesiërs 2 roep ons terug na die middelpunt: Ons was dood, en God het ons lewend gemaak. Wie dit bely, staan op dieselfde grond.
+
+Efesiërs 2 kan op twee maniere misbruik word, en albei los 'n ent van die tou. Die een sê: 'Dooie mense kan niks doen nie, dus wag ek maar.' Maar Paulus skryf aan lewende mense, en hy sê vir hulle dat hulle moet wandel. Die ander maak van die geloof 'n prestasie: 'Ek is gered omdat ek reg gekies het.' Maar dan het ons tog iets om op te roem, en dit is presies wat vers 9 uitsluit. Die geloof is soos 'n leë hand wat 'n geskenk neem. Die hand neem werklik – maar niemand roem op sy hand wanneer hy 'n geskenk ontvang het nie.
 
 Hierdie gedeelte is ook 'n middel teen trots. As jy gered is, is dit nie omdat jy slimmer, beter of meer godsdienstig was as ander nie. *"Sodat niemand kan roem nie"* (vers 9). Dit geld ook vir ons teologie. Wie trots is op sy korrekte leer oor genade, het die genade self nog nie mooi verstaan nie.
 
@@ -44,6 +47,7 @@ En dit is 'n bron van rus. Jou verlossing hang nie af van hoe goed jy hierdie we
 
 - **Dood of siek?** Dink jy aan jouself voor jou bekering as iemand wat net 'n bietjie hulp nodig gehad het, of as iemand wat dood was (vers 1)?
 - **Roem:** Is daar 'n stille trots in jou – op jou geloof, jou kennis, jou korrekte teologie – wat vers 9 aanspreek?
+- **Hand of prestasie?** Dink jy aan jou geloof as die leë hand wat God se geskenk ontvang, of as die keuse wat jou van ander onderskei? En as jy weet dat God alles gegee het, wandel jy dan in die goeie werke wat Hy vir jou berei het (verse 8–10)?
 - **Rus:** Leef jy uit die sekerheid dat jy gered is, of probeer jy steeds God se guns verdien (vers 8)?
 - **Sy kunswerk:** Watter goeie werke het God vir jou berei om vandag daarin te wandel (vers 10)?
 
