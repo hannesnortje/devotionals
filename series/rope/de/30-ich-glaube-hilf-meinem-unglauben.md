@@ -29,6 +29,7 @@ Der Glaube des Vaters ist schon angeschlagen. Er sagt nicht: ‚Wenn du willst�
 2. **Glaube und Unglaube können in einem Herzen wohnen.** Beide Seiten bekennen das. Der Gläubige ist nicht jemand, der nie zweifelt, sondern jemand, der mit seinem Zweifel zu Jesus geht.
 3. **Wir rufen, und er hilft.** Der Vater ruft: Hilf! – und Jesus hilft. Der Schrei des Menschen und die Gnade Gottes stehen nicht gegeneinander. Das ist Philipper 2,12–13 in einem Atemzug: Ich glaube; hilf du mir zu glauben.
 4. **Das letzte Wort ist Anbetung und Vertrauen.** Wir enden nicht bei einem System, das die Spannung auflöst, sondern bei Christus – dem Hirten, dessen Hand nicht loslässt, dem Bruder, der sich unser nicht schämt, dem Bräutigam, der uns für immer in Treue mit sich verlobt hat (Hosea 2).
+5. **Beide Enden des Seils.** Wir haben mit einem Streit aus dem fünften Jahrhundert begonnen, zwischen einem nordafrikanischen Bischof und einem britischen Mönch. Wir enden sechzehn Jahrhunderte später bei demselben Streit, noch immer ungelöst – aber jetzt als das gesehen, was er wirklich ist. Er ist kein Wettkampf, den man gewinnen muss, und kein System, das man wählen muss. Er ist ein Geheimnis, das man bekennen, und ein Retter, dem man vertrauen soll. Calvinismus und Arminianismus sind Vettern, keine Feinde. Sie teilen weit mehr, als sie trennt, und unterscheiden sich in nur einem Punkt: Wenn Gottes Gnade einem Sünder begegnet, kann er ihr widerstehen oder nicht (11. Tag)? Der Vater in Markus 9 hält die beiden Enden in einem Schrei fest: *„Ich glaube! Hilf meinem Unglauben!“* Das ‚Ich glaube‘ ist wirklich seine eigene Antwort. Das ‚Hilf‘ bekennt, dass selbst diese Antwort von Jesus kommen muss.
 
 ## Für das Leben heute
 
@@ -40,6 +41,8 @@ Nach dreißig Tagen halten wir das Seil immer noch an beiden Enden fest. Wir hab
 
 **Drittens: Verankere deine Gewissheit in Christus, nicht in deinem System – und lass diese Gewissheit im Gehorsam gehen.** Kein System, so sorgfältig es auch gebaut ist, kann eine Seele in den frühen Morgenstunden halten. Nur Christus kann das. Bete, als hinge alles von Gottes souveräner Gnade ab – denn so ist es. Lebe, als hinge alles von deinem treuen Wandel ab – denn auch das ist so. Beides, immer beides.
 
+Diese Reihe wollte dich nie für eine Position anwerben. Ihr Ziel war, dir beide Reihen von Wahrheiten zugleich in die Hände zu legen und dich einzuladen, dem Gott zu vertrauen, dessen Wege höher sind als deine und dessen Liebe tiefer ist als dein Verstehen. Nimm die Warnungen ernst, aber mach sie nicht zum Grund für Angst. Nimm die Verheißungen ernst, aber mach sie nicht zum Grund für Vermessenheit. Halte das Seil an beiden Enden fest. Bekenne das Geheimnis. Vertraue dem Retter. Bete den Gott an, der allein versöhnen kann, was wir nicht versöhnen können. Und lauf den Lauf mit all deiner Kraft, in dem Wissen, dass der, der in dir ein gutes Werk angefangen hat, es vollenden wird (19. Tag).
+
 Ein Schritt für heute: Bete das Gebet des Vaters, mit deinen eigenen Worten für das, was du glaubst, und für das, wo du zweifelst: ‚Ich glaube, Herr … hilf meinem Unglauben.‘ Schließe dann mit den alten Worten der Reformation: *Soli Deo gloria* – Gott allein die Ehre.
 
 ### Fragen zur persönlichen Besinnung
@@ -47,6 +50,7 @@ Ein Schritt für heute: Bete das Gebet des Vaters, mit deinen eigenen Worten fü
 - **Mein Gebet:** Wo in meinem Leben muss ich heute beten: „Ich glaube! Hilf meinem Unglauben!“?
 - **Das Tal:** Wo sehe ich in meiner Gemeinde „Schriftgelehrte, die streiten“, während jemand in Not wartet? Wie kann ich helfen?
 - **Das Seil:** Welches Ende des Seils habe ich in diesen dreißig Tagen neu festzuhalten gelernt?
+- **Was nehme ich mit?** Wenn ich aus diesen dreißig Tagen nur einen Satz mitnehmen kann, um mich in den frühen Morgenstunden daran zu erinnern – welcher wäre es?
 - **Die drei Überzeugungen:** Welche der drei Überzeugungen brauche ich am meisten – die falsche Wahl zu verweigern, das Geheimnis zu lieben oder meine Gewissheit in Christus zu verankern?
 
 ## Gebet

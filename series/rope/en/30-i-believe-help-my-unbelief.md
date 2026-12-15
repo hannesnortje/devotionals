@@ -29,6 +29,7 @@ The father's faith is already battered. He does not say, 'If you are willing', l
 2. **Faith and unbelief can live in one heart.** Both sides confess this. The believer is not someone who never doubts, but someone who goes to Jesus with his doubts.
 3. **We cry, and he helps.** The father cries: Help! – and Jesus helps. The human cry and God's grace do not stand against each other. This is Philippians 2:12–13 in one breath: I believe; help me to believe.
 4. **The last word is worship and trust.** We do not end with a system that resolves the tension, but with Christ – the Shepherd whose hand does not let go, the Brother who is not ashamed of us, the Bridegroom who has betrothed us to himself for ever in faithfulness (Hosea 2).
+5. **Both ends of the rope.** We began with a fight from the fifth century, between a North African bishop and a British monk. We end sixteen centuries later with the same fight, still unresolved – but now seen for what it really is. It is not a contest to be won, nor a system to be chosen. It is a mystery to be confessed, and a Saviour to be trusted. Calvinism and Arminianism are cousins, not enemies. They share far more than divides them, and differ at one point only: when God's grace meets a sinner, can he resist it or not (day 11)? The father in Mark 9 holds the two ends in one cry: *"I believe! Help my unbelief!"* The 'I believe' is truly his own answer. The 'Help' confesses that even that answer must come from Jesus.
 
 ## Living It Out
 
@@ -40,6 +41,8 @@ After thirty days we still hold the rope at both ends. We have not resolved the 
 
 **Third: plant your assurance in Christ, not in your system – and let that assurance walk in obedience.** No system, however carefully built, can hold a soul in the small hours of the morning. Only Christ can. Pray as if everything depends on God's sovereign grace – because it does. Live as if everything depends on your faithful walk – because it also does. Both, always both.
 
+This series never set out to recruit you to a position. Its aim was to put both sets of truths into your hands at once, and to invite you to trust the God whose ways are higher than yours and whose love is deeper than your understanding. Take the warnings seriously, but do not turn them into a ground for anxiety. Take the promises seriously, but do not turn them into a ground for presumption. Hold the rope at both ends. Confess the mystery. Trust the Saviour. Worship the God who alone can reconcile what we cannot. And run the race with all your strength, knowing that he who began a good work in you will bring it to completion (day 19).
+
 A step for today: Pray the father's prayer, in your own words for what you believe and for where you doubt: 'I believe, Lord … help my unbelief.' Then close with the old words of the Reformation: *Soli Deo gloria* – to God alone be the glory.
 
 ### Questions for Personal Reflection
@@ -47,6 +50,7 @@ A step for today: Pray the father's prayer, in your own words for what you belie
 - **My prayer:** Where in my life do I need to pray today, "I believe! Help my unbelief!"?
 - **The valley:** Where do I see "scribes arguing" in my church while someone in need waits? How can I help?
 - **The rope:** Which end of the rope have I learned to hold anew in these thirty days?
+- **What do I take with me?** If I could take only one sentence from these thirty days to remember in the small hours, which would it be?
 - **The three convictions:** Which of the three convictions do I need most – to refuse the false choice, to love the mystery, or to plant my assurance in Christ?
 
 ## Prayer

@@ -29,6 +29,7 @@ Die vader se geloof is reeds gehawend. Hy sê nie: 'As U wil' nie, soos die mela
 2. **Geloof en ongeloof kan in een hart woon.** Albei kante bely dit. Die gelowige is nie iemand wat nooit twyfel nie, maar iemand wat met sy twyfel na Jesus toe gaan.
 3. **Ons roep, en Hy help.** Die vader roep: Help! – en Jesus help. Die mens se kreet en God se genade staan nie teenoor mekaar nie. Dit is Filippense 2:12–13 in een asem: Ek glo; help U my om te glo.
 4. **Die laaste woord is aanbidding en vertroue.** Ons eindig nie by 'n stelsel wat die spanning oplos nie, maar by Christus – die Herder wie se hand nie los nie, die Broer wat Hom nie vir ons skaam nie, die Bruidegom wat ons vir ewig aan Hom verloof het in trou (Hosea 2).
+5. **Albei ente van die tou.** Ons het by 'n stryd uit die vyfde eeu begin, tussen 'n Noord-Afrikaanse biskop en 'n Britse monnik. Ons eindig sestien eeue later by dieselfde stryd, steeds onopgelos – maar nou gesien vir wat dit werklik is. Dit is nie 'n wedstryd wat gewen moet word nie, en ook nie 'n stelsel wat gekies moet word nie. Dit is 'n geheimenis wat bely moet word, en 'n Verlosser wat vertrou moet word. Calvinisme en Arminianisme is neefs, nie vyande nie. Hulle deel baie meer as wat hulle skei, en verskil op net een punt: wanneer God se genade 'n sondaar ontmoet, kan hy dit weerstaan of nie (dag 11)? Die vader in Markus 9 hou die twee ente in een kreet vas: *"Ek glo! Help my ongeloof!"* Die 'Ek glo' is werklik sy eie antwoord. Die 'Help' bely dat selfs daardie antwoord van Jesus moet kom.
 
 ## Praktiese Toepassing
 
@@ -40,6 +41,8 @@ Na dertig dae hou ons die tou nog aan albei kante vas. Ons het nie die spanning 
 
 **Derdens: plant jou sekerheid in Christus, nie in jou stelsel nie – en laat daardie sekerheid in gehoorsaamheid wandel.** Geen stelsel, hoe sorgvuldig ook al gebou, kan 'n siel in die klein uurtjies van die nag vashou nie. Net Christus kan. Bid asof alles van God se soewereine genade afhang – want dit is so. Leef asof alles van jou getroue wandel afhang – want dit is ook so. Albei, altyd albei.
 
+Hierdie reeks wou jou nooit vir 'n posisie werf nie. Die doel was om albei stelle waarhede tegelyk in jou hande te sit, en jou uit te nooi om die God te vertrou wie se weë hoër is as joune en wie se liefde dieper is as jou begrip. Neem die waarskuwings ernstig, maar moet dit nie 'n grond vir angs maak nie. Neem die beloftes ernstig, maar moet dit nie 'n grond vir vermetelheid maak nie. Hou die tou aan albei ente vas. Bely die geheimenis. Vertrou die Verlosser. Aanbid die God wat alleen kan versoen wat ons nie kan versoen nie. En hardloop die wedloop met al jou krag, in die wete dat Hy wat 'n goeie werk in jou begin het, dit sal voltooi (dag 19).
+
 'n Stap vir vandag: Bid die vader se gebed, met jou eie woorde vir wat jy glo en vir waar jy twyfel: 'Ek glo, Here … help my ongeloof.' Sluit dan af met die ou woorde van die Hervorming: *Soli Deo gloria* – aan God alleen die eer.
 
 ### Vrae vir Selfondersoek
@@ -47,6 +50,7 @@ Na dertig dae hou ons die tou nog aan albei kante vas. Ons het nie die spanning 
 - **My gebed:** Waar in my lewe moet ek vandag bid: "Ek glo! Help my ongeloof!"?
 - **Die vallei:** Waar sien ek in my gemeente "skrifgeleerdes wat redekawel" terwyl iemand met nood wag? Hoe kan ek help?
 - **Die tou:** Watter kant van die tou het ek in hierdie dertig dae opnuut leer vashou?
+- **Wat neem ek saam?** As ek uit hierdie dertig dae net een sin kan saamneem om in die klein uurtjies te onthou, watter een sal dit wees?
 - **Die drie oortuigings:** Watter van die drie oortuigings het ek die meeste nodig – om die valse keuse te weier, om die geheimenis lief te hê, of om my sekerheid in Christus te plant?
 
 ## Gebed
