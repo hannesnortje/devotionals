@@ -27,7 +27,8 @@ Romans 1 is the beginning of Paul's great indictment (1:18–3:20), whose conclu
 1. **The fall is deep.** Both sides confess that man is not merely ill or ignorant, but in rebellion. He suppresses the truth, exchanges the glory of God and serves the creature. No one who reads Romans 1 seriously can believe that man just needs a little good advice.
 2. **The Calvinist: a prisoner who will not.** Depravity is total, not in the sense that every person is as bad as he could be, but in the sense that sin has affected every part of man, including his will. That is why God must first make the heart new (Ezekiel 36:26, day 1) before man can believe. Like a corpse, he cannot cooperate with his own resurrection.
 3. **The Arminian: a prisoner whose chains are loosened.** Depravity is just as deep, but God's prevenient grace reaches deeper. It loosens the prisoner's chains enough for him to respond. The classical Arminian rejects just as firmly as the Calvinist the popular preaching that says, 'You just need to make a decision for Jesus,' as if one chose Christ the way one chooses a flavour of ice cream.
-4. **Both say: salvation is a rescue.** The testimony of converts through the centuries – from Augustine to Luther, Bunyan, Wesley and Newton – sounds far more like rescue from drowning than a free choice at a buffet. Not, 'I freely chose Christ', but, 'He came and got me, and I am still amazed.'
+4. **Both say: salvation is a rescue.** As we saw on day 3, the testimony of converts through the centuries – among Calvin's followers as well as Wesley's – sounds far more like rescue from drowning than a free choice at a buffet.
+5. **Both ends of the rope.** How do we test the two positions? The *Omnisnullus* test presses Dort only lightly. Dort does say that the new will responds freely and joyfully after regeneration. The pressure lies only at the moment of regeneration itself, where the sinner is as passive as a corpse at its resurrection. The witness of history is overwhelming and runs in one direction: left to ourselves, we do not seek God. That takes Dort's side on the depth of the bondage. But classical Arminianism can account for it too: prevenient grace is precisely what loosens the prisoner's chains. The pressure falls rather on popular Arminianism, which speaks as if choosing Christ were like choosing a flavour of ice cream. The verdict: both pass, each with a small residue. Dort's residue is a moment of regeneration so one-sided that the human response there looks like decoration; the Arminian residue is a tendency to see depravity as a serious illness rather than as death. Romans 1 holds both ends in one chapter: people *"exchanged the truth of God for the lie"* (verse 25), and *"Therefore God gave them up"* (verse 24). They do it themselves, and God leaves them in it.
 
 ## Living It Out
 
@@ -37,6 +38,8 @@ This passage also makes us humble in our witness. If man suppresses the truth, a
 
 And it changes how we speak of the gospel. We do not invite customers to buy a product; we call prisoners to the One who sets them free. The rope has two ends: man is guilty and responsible (*"so that they are without excuse"*), and he needs a grace that reaches deeper than his fall.
 
+This changes how we speak about people who live far from God. Because they themselves exchanged the truth, they are responsible: we need not pretend that they are mere victims, and we may call them to repentance. But because God has given them up to what they chose, they are also captive: we need not be surprised or indignant when they do not simply 'choose rightly'. Whoever holds only the first end becomes hard and judgemental. Whoever holds only the second end becomes sentimental and excusing. Whoever holds both can speak with seriousness and with compassion – like someone who was once rescued from the same water.
+
 A step for today: Ask yourself: what manageable god would most easily take the place of the living God in my life today? Confess it, and thank God that he came and got you.
 
 ### Questions for Personal Reflection
@@ -44,6 +47,7 @@ A step for today: Ask yourself: what manageable god would most easily take the p
 - **Suppressing:** Is there a truth about God or about myself that I "hold under water" because it is uncomfortable (verse 18)?
 - **The exchange:** What am I in danger of exchanging the glory of God for (verses 23 and 25)?
 - **Prisoner or customer:** Do I speak of the gospel as a product people can choose, or as a rescue they need?
+- **Hard or sentimental?** How do you speak about people who live far from God: judgementally, as if they were merely choosing wrongly, or excusingly, as if they were merely victims? How would it sound if you held both ends of Romans 1 (verses 24–25)?
 - **My testimony:** Does my own conversion story sound more like 'I chose' or like 'He came and got me'? Is there room for both?
 
 ## Prayer

@@ -27,7 +27,8 @@ Romeine 1 is die begin van Paulus se groot aanklag (1:18–3:20), waarvan ons op
 1. **Die val is diep.** Albei kante bely dat die mens nie bloot siek of onkundig is nie, maar in opstand. Hy onderdruk die waarheid, verruil die heerlikheid van God en dien die skepsel. Niemand wat Romeine 1 ernstig lees, kan glo dat die mens net 'n bietjie goeie raad nodig het nie.
 2. **Die Calvinis: 'n gevangene wat nie wil nie.** Die verdorwenheid is totaal, nie in die sin dat elke mens so sleg is as wat hy kan wees nie, maar in die sin dat die sonde elke deel van die mens aangetas het, ook sy wil. Daarom moet God eers die hart nuut maak (Esegiël 36:26, dag 1) voordat die mens kan glo. Soos 'n lyk kan hy nie aan sy eie opstanding meewerk nie.
 3. **Die Arminiaan: 'n gevangene wie se kettings losgemaak word.** Die verdorwenheid is ewe diep, maar God se voorafgaande genade reik dieper. Dit maak die gevangene se kettings los genoeg dat hy kan antwoord. Die klassieke Arminiaan verwerp net so sterk soos die Calvinis die gewilde prediking wat sê: 'Jy moet net 'n besluit vir Jesus neem,' asof 'n mens Christus kies soos jy 'n geurtjie roomys kies.
-4. **Albei sê: Die redding is 'n reddingsdaad.** Die getuienis van bekeerdes deur die eeue – van Augustinus tot Luther, Bunyan, Wesley en Newton – klink baie meer na 'n redding uit die water as na 'n vrye keuse by 'n buffet. Nie: 'Ek het Christus vrylik gekies' nie, maar: 'Hy het my kom haal, en ek is steeds verwonderd.'
+4. **Albei sê: Die redding is 'n reddingsdaad.** Soos ons op dag 3 gesien het, klink die getuienis van bekeerdes deur die eeue – by die volgelinge van Calvyn sowel as dié van Wesley – baie meer na 'n redding uit die water as na 'n vrye keuse by 'n buffet.
+5. **Albei ente van die tou.** Hoe toets ons die twee standpunte? Die *Omnisnullus*-toets druk net liggies op Dordrecht. Dordrecht sê immers dat die nuwe wil ná die wedergeboorte vrylik en met blydskap antwoord. Die druk lê net by die oomblik van die wedergeboorte self, waar die sondaar so passief is soos 'n lyk by sy opstanding. Die getuienis van die geskiedenis is oorweldigend en wys in een rigting: uit onsself soek ons God nie. Dit staan aan Dordrecht se kant oor die diepte van die gebondenheid. Maar die klassieke Arminianisme kan dit ook verklaar: die voorafgaande genade is juis wat die gevangene se kettings losmaak. Die druk val eerder op die populêre Arminianisme, wat praat asof 'n mens Christus kies soos jy 'n geurtjie roomys kies. Die oordeel: albei slaag, elkeen met 'n klein oorskot. Dordrecht se oorskot is 'n oomblik van wedergeboorte so eensydig dat die menslike antwoord daar soos versiering lyk; die Arminiaanse oorskot is 'n neiging om die verdorwenheid eerder as 'n ernstige siekte te sien pleks van die dood. Romeine 1 hou albei ente in een hoofstuk vas: die mense *"het die waarheid van God verruil"* (vers 25), en *"daarom het God hulle … oorgegee"* (vers 24). Hulle doen dit self, en God laat hulle daarin.
 
 ## Praktiese Toepassing
 
@@ -37,6 +38,8 @@ Hierdie gedeelte maak ons ook nederig in ons getuienis. As die mens die waarheid
 
 En dit verander hoe ons van die evangelie praat. Ons nooi nie klante om 'n produk te koop nie; ons roep gevangenes na die Een wat hulle kom bevry. Die tou het twee kante: Die mens is skuldig en verantwoordelik (*"sodat hulle sonder verontskuldiging is"*), en hy het genade nodig wat dieper reik as sy val.
 
+Dit verander hoe ons oor mense praat wat ver van God af lewe. Omdat hulle die waarheid self verruil het, is hulle verantwoordelik: ons hoef nie te maak asof hulle net slagoffers is nie, en ons mag hulle tot bekering roep. Maar omdat God hulle oorgegee het aan wat hulle gekies het, is hulle ook gevange: ons hoef nie verbaas of verontwaardig te wees as hulle nie eenvoudig 'reg kies' nie. Wie net die eerste ent vashou, word hard en veroordelend. Wie net die tweede ent vashou, word sentimenteel en verskonend. Wie albei vashou, kan met erns en met deernis praat – soos iemand wat self eens uit dieselfde water gered is.
+
 'n Stap vir vandag: Vra jouself af: Wat is die hanteerbare god wat ek vandag die maklikste in die plek van die lewende God sou stel? Bely dit, en dank God dat Hy jou kom haal het.
 
 ### Vrae vir Selfondersoek
@@ -44,6 +47,7 @@ En dit verander hoe ons van die evangelie praat. Ons nooi nie klante om 'n produ
 - **Onderdruk:** Is daar 'n waarheid oor God of oor myself wat ek "onder water hou" omdat dit ongemaklik is (vers 18)?
 - **Die ruil:** Waarvoor is ek in gevaar om die heerlikheid van God te verruil (verse 23 en 25)?
 - **Gevangene of klant:** Praat ek oor die evangelie asof dit 'n produk is wat mense kan kies, of as 'n redding wat hulle nodig het?
+- **Hard of sentimenteel?** Hoe praat jy oor mense wat ver van God af lewe: veroordelend, asof hulle net verkeerd kies, of verskonend, asof hulle net slagoffers is? Hoe sou dit klink as jy albei ente van Romeine 1 vashou (verse 24–25)?
 - **My getuienis:** Klink my eie bekeringsverhaal meer na 'ek het gekies' of na 'Hy het my kom haal'? Is daar ruimte vir albei?
 
 ## Gebed
