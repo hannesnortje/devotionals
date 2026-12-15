@@ -29,6 +29,7 @@ In vandag se gedeelte voer Paulus 'n argument aan uit Israel se eie geskiedenis.
 2. **Die nasies is kinders van Abraham deur geloof.** *"Dié wat uit die geloof is, [is] die kinders van Abraham."* Die heidene word nie 'n aparte familie naas Abraham s'n nie. Hulle word deur geloof in Abraham se familie opgeneem. Dit is weer die logika van inlywing, nie van die stigting van iets nuuts nie.
 3. **Die belofte is ouer as die wet en word nie deur die wet opgehef nie.** 'n Verbond wat God bekragtig het, kan nie deur iets wat *"vierhonderd en dertig jaar later"* gekom het, ongeldig gemaak word nie. Redding deur genade is dus nie 'n Nuwe-Testamentiese vernuwing wat 'n Ou-Testamentiese redding deur wetsonderhouding vervang het nie. Dit is die oorspronklike, ononderbroke beginsel, ouer as Sinai.
 4. **Christus is die Saad in wie die seën na die nasies vloei.** Hy het die vloek gedra *"sodat die seën van Abraham in Christus Jesus na die nasies kan kom"*. Wat in Genesis 12 belowe is, word deur die kruis vir die wêreld oopgemaak.
+5. **Een volk – nie vervang nie, en nie twee nie.** Teen die dispensasionalisme: die klassieke skema het maklik die indruk geskep dat God in verskillende tydperke op verskillende maniere red. Scofield skryf by Johannes 1:17 oor die bedeling van genade: "Die punt van toetsing is nie meer wetsgehoorsaamheid as die voorwaarde vir redding nie, maar die aanvaarding of verwerping van Christus." Die woorde "nie meer nie" laat die leser dink dat gehoorsaamheid aan die wet eens die voorwaarde was. Latere dispensasionaliste, soos Charles Ryrie, het met reg beklemtoon dat redding in elke tydperk deur genade en deur geloof was. Galasiërs 3 maak dit onontkombaar: die belofte aan Abraham kom *"vierhonderd en dertig jaar"* vóór die wet, en die wet kan dit nie ongeldig maak nie (vers 17). Een weg van redding beteken een volk van die geloof. Teen die vervangingsteologie: *"dié wat uit die geloof is"*, is kinders van Abraham (vers 7), maar dit maak die nasies nie Abraham se plaasvervangers nie. Die familie bly Abraham s'n, en die eerste kinders daarin is Abraham se eie nageslag wat geglo het. Die nasies word by sy familie gevoeg, nie in die plek daarvan nie.
 
 ## Praktiese Toepassing
 
@@ -38,12 +39,15 @@ Abraham was ook nie 'n perfekte man nie. Hy het twee keer gelieg oor sy vrou, en
 
 As jy nie van Joodse afkoms is nie, het hierdie gedeelte nog 'n boodskap vir jou: jy het 'n vader in die geloof. Jy is nie 'n weeskind sonder geskiedenis nie. Jou geestelike stamboom gaan terug na Abraham, en die beloftes aan hom is ook joune. Dit is 'n rede om die Ou Testament nie as "die Joodse deel" van die Bybel te sien nie, maar as jou eie familiegeskiedenis.
 
+Baie Christene het, dalk in die Sondagskool, geleer dat die mense in die Ou Testament gered is deur die wet te hou, en ons deur genade. Dit klink onskuldig, maar dit maak van die Bybel twee boeke met twee godsdienste. Ander het geleer dat die Ou Testament net agtergrond is, die storie van 'n volk wat sy kans verspeel het. Paulus wys albei weg. Abraham is gered soos ons: hy het God geglo. En ons word gered soos Abraham: deur geloof, as sy kinders. Wanneer jy die Ou Testament lees, lees jy dus nie oor ander mense op 'n ander pad nie, maar oor jou eie familie op dieselfde pad.
+
 'n Stap vir vandag: dink aan 'n gebied waar jy God se guns probeer verdien. Sê vandag hardop vir God: "Ek glo U, en ek ontvang u geregtigheid as 'n geskenk."
 
 ### Vrae vir Selfondersoek
 
 - **Toerekening of salaris:** Leef jy asof God se aanvaarding 'n salaris is wat jy moet verdien, of 'n geskenk wat op jou rekening geskryf is (vers 6)?
 - **Familie van Abraham:** Wat beteken dit vir jou dat jy deur geloof 'n kind van Abraham is (vers 7)? Hoe verander dit jou siening van die Ou Testament?
+- **Een pad of twee?** Het jy geleer dat mense in die Ou Testament deur die wet gered is, en ons deur genade? Wat sê dit vir jou dat Abraham reeds deur geloof regverdig verklaar is, vierhonderd en dertig jaar vóór die wet (verse 6 en 17)?
 - **Die evangelie aan Abraham:** Waar sien jy in die Ou Testament reeds die goeie nuus van Jesus (vers 8)?
 - **Vrygekoop:** Watter "vloek" of las dra jy nog asof Christus die prys nie reeds betaal het nie (vers 13)?
 

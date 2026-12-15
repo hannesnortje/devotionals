@@ -29,6 +29,7 @@ In today's passage Paul builds an argument from Israel's own history. He goes ba
 2. **The nations are children of Abraham by faith.** *"Those who are of faith are the children of Abraham."* The Gentiles do not become a separate family alongside Abraham's. They are taken into Abraham's family by faith. This again is the logic of incorporation, not of founding something new.
 3. **The promise is older than the law and is not cancelled by the law.** A covenant ratified by God cannot be made void by something that came *"four hundred and thirty years later"*. Salvation by grace is therefore not a New Testament innovation that replaced an Old Testament salvation by law-keeping. It is the original, unbroken principle, older than Sinai.
 4. **Christ is the Seed in whom the blessing flows to the nations.** He bore the curse *"so that the blessing of Abraham might come to the nations in Christ Jesus"*. What was promised in Genesis 12 is opened up to the world through the cross.
+5. **One people – not replaced, and not two.** Against dispensationalism: the classic scheme easily gave the impression that God saves in different ways in different eras. On John 1:17 Scofield writes about the dispensation of grace: "The point of testing is no longer legal obedience as the condition of salvation, but acceptance or rejection of Christ." The words "no longer" make the reader think that obedience to the law was once the condition. Later dispensationalists such as Charles Ryrie have rightly stressed that salvation in every era was by grace and through faith. Galatians 3 makes this inescapable: the promise to Abraham comes *"four hundred and thirty years"* before the law, and the law cannot annul it (verse 17). One way of salvation means one people of faith. Against replacement theology: *"those who are of faith are the children of Abraham"* (verse 7), but that does not make the nations Abraham's replacements. The family remains Abraham's, and the first children in it are Abraham's own descendants who believed. The nations are added to his family, not put in its place.
 
 ## Living It Out
 
@@ -38,12 +39,15 @@ Abraham was not a perfect man either. He lied twice about his wife, and he tried
 
 If you are not of Jewish descent, this passage has another message for you: you have a father in the faith. You are not an orphan without a history. Your spiritual family tree goes back to Abraham, and the promises to him are yours too. That is a reason not to see the Old Testament as "the Jewish part" of the Bible, but as your own family history.
 
+Many Christians were taught, perhaps in Sunday school, that people in the Old Testament were saved by keeping the law, and we by grace. It sounds harmless, but it turns the Bible into two books with two religions. Others were taught that the Old Testament is only background, the story of a people who wasted their chance. Paul rejects both. Abraham was saved as we are: he believed God. And we are saved as Abraham was: by faith, as his children. When you read the Old Testament, then, you are not reading about other people on another road, but about your own family on the same road.
+
 A step for today: think of an area where you are trying to earn God's favour. Say aloud to God today: "I believe you, and I receive your righteousness as a gift."
 
 ### Questions for Personal Reflection
 
 - **Credit or salary:** Do you live as if God's acceptance were a salary you must earn, or a gift written to your account (verse 6)?
 - **Abraham's family:** What does it mean to you that you are a child of Abraham by faith (verse 7)? How does that change your view of the Old Testament?
+- **One road or two?** Were you taught that people in the Old Testament were saved by the law, and we by grace? What does it say to you that Abraham was already declared righteous by faith, four hundred and thirty years before the law (verses 6 and 17)?
 - **The gospel to Abraham:** Where do you already see the good news of Jesus in the Old Testament (verse 8)?
 - **Bought free:** What "curse" or burden are you still carrying as if Christ had not already paid the price (verse 13)?
 
