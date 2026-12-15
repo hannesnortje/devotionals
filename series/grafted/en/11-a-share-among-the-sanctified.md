@@ -29,10 +29,13 @@ Notice the words with which Jesus sends Paul: to open eyes and bring people from
 2. **One way for all: faith.** The sanctified are sanctified *"by faith in me"*. That is the same condition for Jew and Gentile. The share is not obtained through descent or keeping the law, but through faith in Jesus.
 3. **Conversion is a transfer from one power to another.** The nations are to *"turn from darkness to light and from the power of Satan to God"*. The gospel is not merely new information, but a rescue from the power of darkness into the kingdom of God (cf. Colossians 1:13). Whoever receives the share has changed rulers.
 4. **True repentance leads to new deeds.** Paul proclaims that people should repent and *"do deeds that fit their repentance"*. We are not saved by works, but the faith that saves becomes visible in a new life.
+5. **One people – not replaced, and not two.** Classic dispensationalism distinguishes an *earthly* people, Israel, with earthly promises, from a *heavenly* people, the church, with heavenly promises. In his note on Romans 11 Scofield even writes: "That the Christian now inherits the distinctive Jewish promises is not taught in Scripture." But the risen Lord here uses the word *klēros* – the word for Israel's inheritances in the land – for the share the nations receive. They do not receive a different kind of inheritance in a different category, but *"a share among those who are sanctified by faith in me"* (verse 18). Against replacement theology: the word is *among*, not *instead of*. The nations do not take over the inheritances of Israel's tribes; they receive a share among them. Paul is on trial before King Agrippa precisely for the hope in the promise made to the fathers, the hope of Israel's twelve tribes (cf. 26:6–7).
 
 ## Living It Out
 
 If you are not of Jewish descent, verse 18 describes your place in God's story with one word: *share*. You are not a guest invited only for a meal, nor a stranger allowed to stay in the yard. You have received an allotted portion, just as the tribes of Israel each received their portion in the land. You belong. But you belong *to* a people that already existed before you came. That gives assurance and humility at the same time.
+
+Both errors take something away from this comfort. One makes you a second-class heir with a separate, paler "heavenly" promise, while the real promises remain for someone else. The other makes you the new owner of an inheritance taken away from Israel. Verse 18 gives you both back: the inheritance is truly yours, and it was theirs first.
 
 Think too of Paul's resistance. He was convinced he was serving God when he persecuted the church. He was zealous, sincere and completely wrong. It is possible to kick against the goads with all your heart. Is there something God has long been speaking to you about, which you resist and which only hurts you? Paul's story shows that it is not too late to turn around.
 
@@ -43,6 +46,7 @@ A step for today: write the words *"a share among those who are sanctified"* on 
 ### Questions for Personal Reflection
 
 - **Share:** Do you live like someone who has a secure share in God's people, or like a guest unsure whether he is welcome (verse 18)?
+- **Earthly and heavenly people?** Were you taught that Israel has earthly promises and the church heavenly ones? How does your view change when you notice that Jesus uses the same word for the nations as for Israel's inheritances (verse 18)?
 - **Goads:** What might you be *"kicking against"*, while God patiently steers you in another direction (verse 14)?
 - **Changed rulers:** Which areas of your life are still under the power of darkness and need to be brought into the light (verse 18)?
 - **Obedient to the vision:** What has God called you to do, and are you remaining obedient to it, even when it gets hard (verse 19)?

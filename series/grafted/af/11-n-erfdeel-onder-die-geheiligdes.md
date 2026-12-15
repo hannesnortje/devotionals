@@ -29,10 +29,13 @@ Let op die woorde waarmee Jesus Paulus stuur: om oë oop te maak en mense van du
 2. **Een weg vir almal: geloof.** Die geheiligdes is geheilig *"deur die geloof in My"*. Dit is dieselfde voorwaarde vir Jood en heiden. Die erfdeel word nie deur afkoms of wetsonderhouding verkry nie, maar deur geloof in Jesus.
 3. **Bekering is 'n oorgang van een mag na 'n ander.** Die nasies moet hulle bekeer *"van die duisternis na die lig … en van die mag van die Satan na God"*. Die evangelie is nie net nuwe inligting nie, maar 'n verlossing uit die mag van die duisternis na die koninkryk van God (vgl. Kolossense 1:13). Wie die erfdeel ontvang, het van heerser verander.
 4. **Ware bekering lei tot nuwe werke.** Paulus verkondig dat mense hulle moet bekeer en *"werke moet doen wat by die bekering pas"*. Ons word nie deur werke gered nie, maar die geloof wat red, word sigbaar in 'n nuwe lewe.
+5. **Een volk – nie vervang nie, en nie twee nie.** Die klassieke dispensasionalisme onderskei 'n *aardse* volk, Israel, met aardse beloftes, van 'n *hemelse* volk, die kerk, met hemelse beloftes. Scofield skryf in sy aantekening by Romeine 11 selfs: "Dat die Christen nou die kenmerkende Joodse beloftes erf, word nie in die Skrif geleer nie." Maar die opgestane Here gebruik hier die term *klēros* – die woord vir Israel se erfdele in die land – vir die deel wat die nasies ontvang. Hulle kry nie 'n ander soort erfenis in 'n ander kategorie nie, maar *"'n erfdeel onder dié wat deur die geloof in My geheilig is"* (vers 18). Teen die vervangingsteologie: die woord is *onder*, nie *in plaas van* nie. Die nasies neem nie die erfdele van Israel se stamme oor nie; hulle kry 'n deel tussen hulle. Paulus staan juis voor koning Agrippa tereg oor die hoop op die belofte aan die vaders, die hoop van Israel se twaalf stamme (vgl. 26:6–7).
 
 ## Praktiese Toepassing
 
 As jy nie van Joodse afkoms is nie, beskryf vers 18 jou plek in God se verhaal met een woord: *erfdeel*. Jy is nie 'n gas wat net vir 'n ete genooi is nie, en ook nie 'n vreemdeling wat op die werf mag bly nie. Jy het 'n toegewese deel ontvang, soos die stamme van Israel elkeen hulle deel in die land ontvang het. Jy hoort. Maar jy hoort *by* 'n volk wat reeds bestaan het voordat jy gekom het. Dit gee sekerheid en nederigheid tegelyk.
+
+Albei dwalings neem iets van hierdie troos weg. Die een maak jou 'n tweedeklaserfgenaam met 'n aparte, vaer "hemelse" belofte, terwyl die eintlike beloftes vir iemand anders bly. Die ander maak jou die nuwe eienaar van 'n erfenis wat van Israel weggeneem is. Vers 18 gee jou albei terug: die erfenis is werklik joune, en dit was eers hulle s'n.
 
 Dink ook aan Paulus se verset. Hy was oortuig daarvan dat hy God dien toe hy die gemeente vervolg het. Hy was ywerig, opreg en heeltemal verkeerd. Dit is moontlik om met al jou hart teen die prikkels te skop. Is daar iets waaroor God al lank met jou praat, waarteen jy jou verset, en wat jou net seermaak? Paulus se verhaal wys dat dit nie te laat is om om te draai nie.
 
@@ -43,6 +46,7 @@ En let op hoe Paulus sy lewe saamvat: *"Daarom, koning Agrippa, was ek nie ongeh
 ### Vrae vir Selfondersoek
 
 - **Erfdeel:** Leef jy soos iemand wat 'n vaste erfdeel in God se volk het, of soos 'n gas wat onseker is of hy welkom is (vers 18)?
+- **Aardse en hemelse volk?** Het jy geleer dat Israel aardse beloftes het en die kerk hemelse beloftes? Hoe verander dit jou siening wanneer jy raaksien dat Jesus vir die nasies dieselfde woord gebruik as vir Israel se erfdele (vers 18)?
 - **Prikkels:** Waarteen *"skop"* jy dalk, terwyl God jou geduldig in 'n ander rigting stuur (vers 14)?
 - **Van heerser verander:** Watter gebiede van jou lewe staan nog onder die mag van die duisternis, en moet na die lig gebring word (vers 18)?
 - **Gehoorsaam aan die visioen:** Wat het God jou geroep om te doen, en bly jy daaraan gehoorsaam, ook wanneer dit swaar word (vers 19)?

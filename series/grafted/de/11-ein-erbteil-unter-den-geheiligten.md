@@ -29,10 +29,13 @@ Achte auf die Worte, mit denen Jesus Paulus sendet: Augen zu öffnen und Mensche
 2. **Ein Weg für alle: der Glaube.** Die Geheiligten sind geheiligt *„durch den Glauben an mich“*. Das ist dieselbe Bedingung für Jude und Heide. Das Erbteil wird nicht durch Abstammung oder Gesetzeshalten erlangt, sondern durch den Glauben an Jesus.
 3. **Umkehr ist ein Übergang von einer Macht zu einer anderen.** Die Nationen sollen sich *„von der Finsternis zum Licht bekehren und von der Macht des Satans zu Gott“*. Das Evangelium ist nicht nur neue Information, sondern eine Befreiung aus der Macht der Finsternis in das Reich Gottes (vgl. Kolosser 1,13). Wer das Erbteil empfängt, hat den Herrscher gewechselt.
 4. **Echte Umkehr führt zu neuen Werken.** Paulus verkündigt, dass Menschen umkehren und *„Werke tun, die der Umkehr entsprechen“*. Wir werden nicht durch Werke gerettet, aber der Glaube, der rettet, wird in einem neuen Leben sichtbar.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Der klassische Dispensationalismus unterscheidet ein *irdisches* Volk, Israel, mit irdischen Verheißungen, von einem *himmlischen* Volk, der Kirche, mit himmlischen Verheißungen. Scofield schreibt in seiner Anmerkung zu Römer 11 sogar: „Dass der Christ jetzt die besonderen jüdischen Verheißungen erbt, wird in der Schrift nicht gelehrt.“ Aber der auferstandene Herr gebraucht hier das Wort *klēros* – das Wort für Israels Erbteile im Land – für den Anteil, den die Nationen empfangen. Sie bekommen keine andere Art von Erbe in einer anderen Kategorie, sondern *„ein Erbteil unter denen, die durch den Glauben an mich geheiligt sind“* (Vers 18). Gegen die Ersatztheologie: Das Wort heißt *unter*, nicht *an Stelle von*. Die Nationen übernehmen nicht die Erbteile von Israels Stämmen; sie bekommen einen Anteil unter ihnen. Paulus steht ja vor König Agrippa vor Gericht wegen der Hoffnung auf die Verheißung an die Väter, der Hoffnung von Israels zwölf Stämmen (vgl. 26,6–7).
 
 ## Für das Leben heute
 
 Wenn du nicht jüdischer Herkunft bist, beschreibt Vers 18 deinen Platz in Gottes Geschichte mit einem Wort: *Erbteil*. Du bist kein Gast, der nur zu einem Essen eingeladen ist, und auch kein Fremder, der auf dem Hof bleiben darf. Du hast einen zugeteilten Anteil empfangen, so wie die Stämme Israels jeder ihren Anteil im Land empfangen haben. Du gehörst dazu. Aber du gehörst *zu* einem Volk, das schon bestand, bevor du kamst. Das gibt Gewissheit und Demut zugleich.
+
+Beide Irrwege nehmen etwas von diesem Trost weg. Der eine macht dich zu einem Erben zweiter Klasse mit einer eigenen, blasseren „himmlischen“ Verheißung, während die eigentlichen Verheißungen jemand anderem gelten. Der andere macht dich zum neuen Besitzer eines Erbes, das Israel weggenommen wurde. Vers 18 gibt dir beides zurück: Das Erbe ist wirklich deins, und es war zuerst ihres.
 
 Denk auch an den Widerstand des Paulus. Er war überzeugt, Gott zu dienen, als er die Gemeinde verfolgte. Er war eifrig, aufrichtig und völlig im Irrtum. Es ist möglich, mit ganzem Herzen gegen den Stachel auszuschlagen. Gibt es etwas, worüber Gott schon lange mit dir spricht, wogegen du dich wehrst und was dich nur verletzt? Die Geschichte des Paulus zeigt, dass es nicht zu spät ist umzukehren.
 
@@ -43,6 +46,7 @@ Ein Schritt für heute: Schreib die Worte *„ein Erbteil unter denen, die … g
 ### Fragen zur persönlichen Besinnung
 
 - **Erbteil:** Lebst du wie jemand, der ein festes Erbteil in Gottes Volk hat, oder wie ein Gast, der unsicher ist, ob er willkommen ist (Vers 18)?
+- **Irdisches und himmlisches Volk?** Hast du gelernt, dass Israel irdische Verheißungen hat und die Kirche himmlische? Wie verändert sich dein Blick, wenn du siehst, dass Jesus für die Nationen dasselbe Wort gebraucht wie für Israels Erbteile (Vers 18)?
 - **Stachel:** Wogegen *„schlägst“* du vielleicht *„aus“*, während Gott dich geduldig in eine andere Richtung lenkt (Vers 14)?
 - **Den Herrscher gewechselt:** Welche Bereiche deines Lebens stehen noch unter der Macht der Finsternis und müssen ins Licht gebracht werden (Vers 18)?
 - **Der Vision gehorsam:** Wozu hat Gott dich berufen, und bleibst du diesem Ruf gehorsam, auch wenn es schwer wird (Vers 19)?
