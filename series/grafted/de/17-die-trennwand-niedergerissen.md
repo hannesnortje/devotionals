@@ -29,6 +29,7 @@ Das Bild einer Trennwand muss für die ersten Leser sehr konkret gewesen sein. I
 2. **Das Neue ist das Neue der Versöhnung, nicht einer neuen Religion.** Der „eine neue Mensch“ ist neu, weil zwei Gruppen, die lange Feinde waren, eins gemacht wurden. Gerade die Trennwand wurde niedergerissen. Dies als Errichtung einer neuen Trennlinie zwischen Kirche und Israel zu lesen, würde die Argumentation des Paulus völlig auf den Kopf stellen.
 3. **Christus ist unser Friede.** *„Denn er ist unser Friede“*. Die Einheit zwischen Juden und Heiden ist nicht die Frucht menschlicher Diplomatie, sondern des Kreuzes. Er hat die Feindschaft *„in seinem Fleisch“* getötet. Was das Gesetz als Trennung zwischen den beiden bewirkt hat, die *„Satzungen“*, die die Heiden draußen hielten, ist in ihm außer Kraft gesetzt. Das bedeutet nicht, dass Gottes gerechter Wille nicht mehr gilt (denk an Tag 13), sondern dass die Mauer des Ausschlusses weg ist.
 4. **Ein Bau, ein Tempel, eine Wohnung Gottes.** Das Bild wechselt vom Bürgerrecht zu einem Gebäude: das Fundament der Apostel und Propheten, *„wobei Christus Jesus selbst der Eckstein ist“*. Juden und Heiden werden zusammen aufgebaut *„zu einer Wohnung Gottes im Geist“*. Der Tempel mit seiner Trennwand wird durch einen lebendigen Tempel ersetzt, in dem beide zusammen wohnen.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Für den klassischen Dispensationalismus ist Epheser 2–3 ein Kerntext: Der „eine neue Mensch“ sei die Kirche, ein neuer Leib, der weder Israel noch die Nationen ist und den die Propheten nicht kannten. Aber der neue Mensch wird *aus den zweien* geschaffen (Vers 15), und einer der beiden ist Israel. Ein Leib, zu dem die jüdischen Gläubigen Jerusalems gehören, kann kein Volk sein, das außerhalb Israels steht. Und der neue Stand der Nationen wird mit Israels Worten beschrieben: Sie waren *„ausgeschlossen vom Bürgerrecht Israels“* (Vers 12), und jetzt sind sie *„Mitbürger der Heiligen“* (Vers 19). Gegen die Ersatztheologie: Die beiden werden nicht in einer Gruppe der Nationen aufgelöst. Paulus spricht weiterhin von *„wir beide“* (Vers 18), die *„in einem Geist Zugang zum Vater“* haben. Die Mauer fällt, aber die beiden, die versöhnt werden, bleiben erkennbar. Der neue Mensch ist kein Ersatz für Israel, sondern Israel und die Nationen, die im Messias Frieden geschlossen haben.
 
 ## Für das Leben heute
 
@@ -38,12 +39,15 @@ Denk auch an das Wort *Hausgenossen*. Ein Hausgenosse ist kein Gast, der nach de
 
 Schließlich das Bild des Tempels. Wir sind zusammen eine *„Wohnung Gottes im Geist“*. Nicht jeder für sich allein, sondern zusammen. Gottes Gegenwart findet sich nicht nur im einzelnen Gläubigen, sondern in der Gemeinschaft, in der die Mauern niedergerissen sind. Jedes Mal, wenn Menschen, die früher Feinde waren, zusammen anbeten, wird etwas von Gottes Herrlichkeit sichtbar.
 
+Mauern haben die Neigung zurückzukommen, sogar im Namen der Theologie. Die eine Mauer sagt: ‚Israel ist Vergangenheit; wir sind jetzt die Kirche.‘ Sie baut eine Mauer gegen das jüdische Volk. Die andere Mauer sagt: ‚Die Kirche ist ein himmlisches Geheimnis, das mit Israel nichts zu tun hat.‘ Sie baut eine Mauer zwischen den beiden Hälften der Bibel. Christus hat die Trennwand in seinem Fleisch niedergerissen. Es ist nicht unsere Aufgabe, sie mit unseren Schemata wieder aufzubauen, sondern als Hausgenossen gemeinsam in seinem Haus zu wohnen.
+
 Ein Schritt für heute: Benenne eine „Mauer“ in deinem Umfeld (in deiner Gemeinde, deiner Familie oder deinem Herzen), die Menschen trennt, die in Christus eins sein sollten. Bete dafür, und tu eine kleine Sache, um einen Stein aus dieser Mauer zu nehmen.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Fern und nahe:** Erinnerst du dich noch, wie es war, *„fern“* zu sein? Wie hilft dir das, andere, die noch fern sind, mit Mitgefühl zu sehen (Vers 13)?
 - **Mauern:** Welche Mauern zwischen Menschen hast du selbst mitgebaut oder aufrechterhalten, obwohl Christus sie niedergerissen hat (Vers 14)?
+- **Theologische Mauern:** Hast du gelernt, dass die Kirche etwas völlig Neues ist, das mit Israel nichts zu tun hat, oder dass Israel nun Vergangenheit ist? Welche der beiden Mauern muss in deinem eigenen Denken niedergerissen werden (Verse 14–15)?
 - **Hausgenossen:** Behandelst du andere Gläubige als Hausgenossen oder als Gäste, die du nur am Sonntag siehst (Vers 19)?
 - **Wohnung Gottes:** Was bedeutet es dir, dass Gott nicht nur in dir wohnt, sondern in der Gemeinschaft der Gläubigen zusammen (Vers 22)?
 

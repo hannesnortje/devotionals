@@ -29,6 +29,7 @@ Die beeld van 'n skeidsmuur sou vir die eerste lesers baie konkreet gewees het. 
 2. **Die nuutheid is die nuutheid van versoening, nie van 'n nuwe godsdiens nie.** Die "een nuwe mens" is nuut omdat twee groepe wat lank vyande was, een gemaak is. Juis die skeidsmuur is afgebreek. Om dit te lees as die oprigting van 'n nuwe skeidslyn tussen kerk en Israel, sou Paulus se argument heeltemal omkeer.
 3. **Christus is ons vrede.** *"Want Hy is ons vrede"*. Die eenheid tussen Jood en heiden is nie die vrug van menslike diplomasie nie, maar van die kruis. Hy het die vyandskap *"in sy vlees"* doodgemaak. Wat die wet as afskeiding tussen die twee bewerk het, die *"voorskrifte"* wat die heidene buitegehou het, is in Hom buite werking gestel. Dit beteken nie dat God se regverdige wil nie meer geld nie (onthou dag 13), maar dat die muur van uitsluiting weg is.
 4. **Een gebou, een tempel, een woonplek van God.** Die beeld verskuif van burgerskap na 'n gebou: die fondament van die apostels en profete, *"met Christus Jesus self as die hoeksteen"*. Jood en heiden word saam opgebou tot *"'n woonplek van God in die Gees"*. Die tempel met sy skeidsmuur word vervang deur 'n lewende tempel waarin albei saam woon.
+5. **Een volk – nie vervang nie, en nie twee nie.** Vir die klassieke dispensasionalisme is Efesiërs 2–3 'n kernteks: die "een nuwe mens" is die kerk, 'n nuwe liggaam wat nóg Israel nóg die nasies is, en wat die profete nie geken het nie. Maar die nuwe mens word *uit die twee* geskep (vers 15), en een van die twee is Israel. 'n Liggaam waarvan die Joodse gelowiges van Jerusalem deel is, kan nie 'n volk wees wat buite Israel staan nie. En die nasies se nuwe status word met Israel se woorde beskryf: hulle was *"uitgesluit van die burgerskap van Israel"* (vers 12), en nou is hulle *"medeburgers van die heiliges"* (vers 19). Teen die vervangingsteologie: die twee word nie in een groep van die nasies opgelos nie. Paulus praat steeds van *"ons albei"* (vers 18), wat *"in een Gees toegang tot die Vader"* het. Die muur val, maar die twee wat versoen word, bly herkenbaar. Die nuwe mens is nie 'n plaasvervanger vir Israel nie, maar Israel en die nasies wat in die Messias vrede gemaak het.
 
 ## Praktiese Toepassing
 
@@ -38,12 +39,15 @@ Dink ook aan die woord *huisgenote*. 'n Huisgenoot is nie 'n gas wat ná die ete
 
 Laastens: die beeld van die tempel. Ons is saam *"'n woonplek van God in die Gees"*. Nie elkeen alleen nie, maar saam. God se teenwoordigheid word nie net in die individuele gelowige gevind nie, maar in die gemeenskap waar die mure afgebreek is. Elke keer wanneer mense wat vroeër vyande was, saam aanbid, word iets van God se heerlikheid sigbaar.
 
+Mure het 'n manier om terug te kom, selfs in die naam van teologie. Die een muur sê: 'Israel is verlede tyd; ons is nou die kerk.' Dit bou 'n muur teen die Joodse volk. Die ander muur sê: 'Die kerk is 'n hemelse geheimenis wat niks met Israel te doen het nie.' Dit bou 'n muur tussen die twee helftes van die Bybel. Christus het die skeidsmuur in sy vlees afgebreek. Dit is nie aan ons om dit met ons skemas weer op te bou nie, maar om saam as huisgenote in sy huis te woon.
+
 'n Stap vir vandag: identifiseer een "muur" in jou omgewing (in jou gemeente, jou familie of jou hart) wat mense skei wat in Christus een behoort te wees. Bid daarvoor, en doen een klein ding om 'n baksteen uit daardie muur te haal.
 
 ### Vrae vir Selfondersoek
 
 - **Ver en naby:** Onthou jy nog hoe dit was om *"ver"* te wees? Hoe help dit jou om ander wat nog ver is, met deernis te sien (vers 13)?
 - **Mure:** Watter mure tussen mense het jy self help bou of in stand hou, al het Christus dit afgebreek (vers 14)?
+- **Teologiese mure:** Het jy geleer dat die kerk iets heeltemal nuuts is wat niks met Israel te doen het nie, of dat Israel nou verlede tyd is? Watter van die twee mure moet in jou eie denke afgebreek word (verse 14–15)?
 - **Huisgenote:** Behandel jy ander gelowiges as huisgenote, of as gaste wat jy net op Sondag sien (vers 19)?
 - **Woonplek van God:** Wat beteken dit vir jou dat God nie net in jou woon nie, maar in die gemeenskap van gelowiges saam (vers 22)?
 
