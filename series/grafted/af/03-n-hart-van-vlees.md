@@ -29,6 +29,7 @@ Die verse net voor vandag se gedeelte is ontstellend eerlik. Israel het God se N
 2. **Die Gees binne-in is die hart van die nuwe verbond.** Die ou verbond het God se wil op klip gegee, maar nie die krag om dit te doen nie. Die nuwe verbond gee God self, deur sy Gees, binne-in sy volk. Wanneer die Gees op Pinksterdag uitgestort word, is dit nie 'n nuwe uitvinding nie. Dit is presies wat Esegiël belowe het, en soos hy gesê het, gebeur dit eerste onder Israel.
 3. **Genade lei tot gehoorsaamheid, nie tot wetteloosheid nie.** Die doel van die nuwe hart is dat ons *"volgens my voorskrifte lewe en my verordeninge nakom en uitvoer"*. Die Gees bevry ons nie van God se wil nie, maar gee ons 'n hart wat dit wil doen.
 4. **Die verbondsformule bly dieselfde.** *"Julle sal vir My 'n volk wees, en Ek sal vir julle 'n God wees."* Dit is die woorde wat deur die hele Ou Testament klink, en dit is ook die woorde van Jeremia 31:33. God skep nie 'n tweede volk nie. Hy maak sy een volk nuut, en Hy trek, soos ons in die komende dae sal sien, die nasies daarby in.
+5. **Een volk – nie vervang nie, en nie twee nie.** Teen die vervangingsteologie: God sê nie vir die ontroue Israel: 'Ek sal 'n ander volk kies wat my Naam beter dra' nie. Hy sê: Ek sal júlle versamel, júlle reinig, júlle 'n nuwe hart gee (verse 24–26). En in die volgende hoofstuk word die dorre bene uitdruklik 'die hele huis van Israel' genoem (37:11). Die antwoord op Israel se ontrou is opstanding, nie vervanging nie. Teen die dispensasionalisme: die Gees wat in elke gelowige woon, is nie 'n ander Gees vir 'n ander volk nie. Dit is die Gees wat Esegiël aan Israel belowe het, op Pinksterdag eers oor Jode uitgestort en daarna, *"dieselfde gawe"*, oor die nasies (Handelinge 11:17). Sommige klassieke dispensasionaliste het selfs voorgestel dat daar twee nuwe verbonde is, een vir Israel en een vir die kerk. Maar die Nuwe Testament ken net een Gees, een verbond en een volk wat Hy nuut maak.
 
 ## Praktiese Toepassing
 
@@ -40,6 +41,8 @@ Dalk voel jy vandag dat jou hart van klip is: jy bid, maar voel niks; jy lees di
 
 En onthou dat hierdie belofte aan 'n *volk* gegee is, nie net aan individue nie. Die Gees woon in die hele gemeente. Wanneer jy in jou eie stryd vasval, het jy ander gelowiges nodig in wie dieselfde Gees woon.
 
+Dit sê ook iets oor wie die Gees in jou is. As jy nie van Joodse afkoms is nie, woon daar in jou 'n Gees wat eers aan Israel belowe is. Jy het Hom nie gekry omdat God Israel opsygeskuif het nie, en ook nie as 'n aparte gawe vir 'n aparte volk nie. Jy het by Israel se belofte ingekom. Dit maak die gebed vir Israel nie 'n stokperdjie van 'n paar Christene nie, maar 'n saak van familie. Wie die Gees van Esegiël 36 ontvang het, kan nie onverskillig teenoor die volk van Esegiël 37 wees nie.
+
 'n Stap vir vandag – bid elke oggend hierdie week: "HERE, neem vandag die klip weg en gee my 'n hart van vlees."
 
 ### Vrae vir Selfondersoek
@@ -47,6 +50,7 @@ En onthou dat hierdie belofte aan 'n *volk* gegee is, nie net aan individue nie.
 - **Wilskrag of Gees?** Op watter gebied van jou lewe probeer jy al lank om in eie krag te verander? Wat sou dit beteken om dit aan die Gees oor te gee (vers 27)?
 - **Klip in die hart:** Is daar 'n plek in jou hart wat koud of hard geword het, teenoor God of teenoor 'n mens (vers 26)?
 - **Afgode:** Van watter "afgode" moet God jou lewe nog reinig, dinge wat die vertroue of tyd opeis wat eintlik aan Hom toekom (vers 25)?
+- **Wie se belofte?** Het jy die Gees wat in jou woon, al ooit gesien as die vervulling van 'n belofte aan Israel (vers 27)? Wat verander dit aan die manier waarop jy oor die Joodse volk dink en vir hulle bid?
 - **Een volk:** Leef jy jou geloof alleen, of laat jy die Gees ook deur ander gelowiges in jou lewe werk (vers 28)?
 
 ## Gebed

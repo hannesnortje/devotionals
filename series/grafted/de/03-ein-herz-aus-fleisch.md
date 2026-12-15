@@ -29,6 +29,7 @@ Die Verse direkt vor dem heutigen Abschnitt sind erschütternd ehrlich. Israel h
 2. **Der Geist im Inneren ist das Herz des neuen Bundes.** Der alte Bund gab Gottes Willen auf Stein, aber nicht die Kraft, ihn zu tun. Der neue Bund gibt Gott selbst, durch seinen Geist, in das Innere seines Volkes. Wenn der Geist an Pfingsten ausgegossen wird, ist das keine neue Erfindung. Es ist genau das, was Hesekiel verheißen hat, und wie er gesagt hat, geschieht es zuerst unter Israel.
 3. **Gnade führt zum Gehorsam, nicht zur Gesetzlosigkeit.** Das Ziel des neuen Herzens nennt Gott selbst: Ich werde bewirken, dass ihr *„nach meinen Ordnungen lebt und meine Rechte bewahrt und tut“*. Der Geist befreit uns nicht von Gottes Willen, sondern gibt uns ein Herz, das ihn tun will.
 4. **Die Bundesformel bleibt dieselbe.** *„Ihr werdet mir Volk sein, und ich werde euch Gott sein.“* Das sind die Worte, die durch das ganze Alte Testament klingen, und es sind auch die Worte von Jeremia 31,33. Gott schafft kein zweites Volk. Er macht sein eines Volk neu, und er zieht, wie wir in den kommenden Tagen sehen werden, die Nationen hinein.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Gegen die Ersatztheologie: Gott sagt nicht zu dem untreuen Israel: ‚Ich werde ein anderes Volk erwählen, das meinen Namen besser trägt.‘ Er sagt: Ich werde *euch* sammeln, *euch* reinigen, *euch* ein neues Herz geben (Verse 24–26). Und im nächsten Kapitel werden die verdorrten Gebeine ausdrücklich ‚das ganze Haus Israel‘ genannt (37,11). Gottes Antwort auf Israels Untreue ist Auferstehung, nicht Ersatz. Gegen den Dispensationalismus: Der Geist, der in jedem Gläubigen wohnt, ist kein anderer Geist für ein anderes Volk. Es ist der Geist, den Ezechiel Israel verheißen hat, an Pfingsten zuerst über Juden ausgegossen und danach, *„die gleiche Gabe“*, über die Nationen (Apostelgeschichte 11,17). Manche klassische Dispensationalisten haben sogar vorgeschlagen, es gebe zwei neue Bünde, einen für Israel und einen für die Kirche. Aber das Neue Testament kennt nur einen Geist, einen Bund und ein Volk, das er neu macht.
 
 ## Für das Leben heute
 
@@ -40,6 +41,8 @@ Vielleicht hast du heute das Gefühl, dass dein Herz aus Stein ist: Du betest, a
 
 Und denk daran, dass diese Verheißung einem *Volk* gegeben wurde, nicht nur Einzelnen. Der Geist wohnt in der ganzen Gemeinde. Wenn du in deinem eigenen Kampf feststeckst, brauchst du andere Gläubige, in denen derselbe Geist wohnt.
 
+Das sagt auch etwas darüber, wer der Geist in dir ist. Wenn du nicht jüdischer Herkunft bist, wohnt in dir ein Geist, der zuerst Israel verheißen wurde. Du hast ihn nicht bekommen, weil Gott Israel beiseitegeschoben hat, und auch nicht als eine eigene Gabe für ein eigenes Volk. Du bist in Israels Verheißung hineingekommen. Das macht das Gebet für Israel nicht zum Steckenpferd einiger Christen, sondern zu einer Familiensache. Wer den Geist von Ezechiel 36 empfangen hat, kann dem Volk von Ezechiel 37 nicht gleichgültig gegenüberstehen.
+
 Ein Schritt für heute – bete diese Woche jeden Morgen: „HERR, nimm heute den Stein weg und gib mir ein Herz aus Fleisch.“
 
 ### Fragen zur persönlichen Besinnung
@@ -47,6 +50,7 @@ Ein Schritt für heute – bete diese Woche jeden Morgen: „HERR, nimm heute de
 - **Willenskraft oder Geist?** In welchem Bereich deines Lebens versuchst du schon lange, dich aus eigener Kraft zu ändern? Was würde es bedeuten, das dem Geist zu überlassen (Vers 27)?
 - **Stein im Herzen:** Gibt es einen Ort in deinem Herzen, der kalt oder hart geworden ist, gegenüber Gott oder gegenüber einem Menschen (Vers 26)?
 - **Götzen:** Welche „Götzen“ muss Gott noch aus deinem Leben entfernen, Dinge, die Vertrauen oder Zeit beanspruchen, die eigentlich ihm zustehen (Vers 25)?
+- **Wessen Verheißung?** Hast du den Geist, der in dir wohnt, schon einmal als die Erfüllung einer Verheißung an Israel gesehen (Vers 27)? Was verändert das an der Art, wie du über das jüdische Volk denkst und für es betest?
 - **Ein Volk:** Lebst du deinen Glauben allein, oder lässt du den Geist auch durch andere Gläubige in deinem Leben wirken (Vers 28)?
 
 ## Gebet

@@ -29,6 +29,7 @@ The verses just before today's passage are disturbingly honest. Israel has profa
 2. **The Spirit within is the heart of the new covenant.** The old covenant gave God's will on stone, but not the power to do it. The new covenant gives God himself, by his Spirit, within his people. When the Spirit is poured out at Pentecost, it is not a new invention. It is exactly what Ezekiel promised, and as he said, it happens first among Israel.
 3. **Grace leads to obedience, not to lawlessness.** God himself names the goal of the new heart: I will cause you *"to walk in my statutes and to keep my ordinances and do them"*. The Spirit does not set us free from God's will, but gives us a heart that wants to do it.
 4. **The covenant formula stays the same.** *"You shall be my people, and I will be your God."* These are the words that sound through the whole Old Testament, and they are also the words of Jeremiah 31:33. God does not create a second people. He makes his one people new, and he draws in, as we shall see in the coming days, the nations as well.
+5. **One people – not replaced, and not two.** Against replacement theology: God does not say to unfaithful Israel, 'I will choose another people who will bear my name better.' He says: I will gather *you*, cleanse *you*, give *you* a new heart (verses 24–26). And in the next chapter the dry bones are expressly called 'the whole house of Israel' (37:11). God's answer to Israel's unfaithfulness is resurrection, not replacement. Against dispensationalism: the Spirit who lives in every believer is not a different Spirit for a different people. He is the Spirit Ezekiel promised to Israel, poured out at Pentecost first on Jews and then, *"the same gift"*, on the nations (Acts 11:17). Some classic dispensationalists even proposed that there are two new covenants, one for Israel and one for the church. But the New Testament knows only one Spirit, one covenant and one people whom he makes new.
 
 ## Living It Out
 
@@ -40,6 +41,8 @@ Perhaps today you feel that your heart is made of stone: you pray but feel nothi
 
 And remember that this promise was made to a *people*, not just to individuals. The Spirit lives in the whole church. When you get stuck in your own struggle, you need other believers in whom the same Spirit lives.
 
+This also says something about who the Spirit in you is. If you are not of Jewish descent, there lives in you a Spirit who was first promised to Israel. You did not receive him because God pushed Israel aside, nor as a separate gift for a separate people. You have come into Israel's promise. That makes prayer for Israel not the hobby of a few Christians, but a family matter. Whoever has received the Spirit of Ezekiel 36 cannot be indifferent towards the people of Ezekiel 37.
+
 A step for today – pray every morning this week: "LORD, take away the stone today and give me a heart of flesh."
 
 ### Questions for Personal Reflection
@@ -47,6 +50,7 @@ A step for today – pray every morning this week: "LORD, take away the stone to
 - **Willpower or Spirit?** In which area of your life have you long been trying to change in your own strength? What would it mean to hand it over to the Spirit (verse 27)?
 - **Stone in the heart:** Is there a place in your heart that has grown cold or hard, towards God or towards a person (verse 26)?
 - **Idols:** Which "idols" does God still need to cleanse from your life, things that claim the trust or time that really belong to him (verse 25)?
+- **Whose promise?** Have you ever seen the Spirit who lives in you as the fulfilment of a promise to Israel (verse 27)? What does that change in the way you think about the Jewish people and pray for them?
 - **One people:** Do you live your faith alone, or do you let the Spirit work in your life through other believers too (verse 28)?
 
 ## Prayer
