@@ -29,6 +29,7 @@ Die Antwort der jüdischen Leiter ist selbst aufschlussreich. Sie haben keine Br
 2. **Die Spaltung verläuft durch Israel, nicht zwischen Israel und einer getrennten Kirche.** *„Einige ließen sich von dem überzeugen, was er sagte, andere aber glaubten nicht.“* Die Trennlinie am Ende der Apostelgeschichte verläuft mitten durch die jüdische Gemeinschaft. Das ist das ehrlichste Bild der Bewegung am Ende des Buches: eine umstrittene Überzeugung innerhalb Israels über Israels Messias, noch keine getrennte Religion außerhalb Israels.
 3. **Die Hinwendung zu den Nationen ist kein Abschied von Israel.** Das Jesaja-Zitat des Paulus und sein Wort, dass das Heil *„zu den Nationen gesandt ist; sie werden auch hören“*, dürfen nicht als der Moment gelesen werden, in dem das Christentum das Judentum hinter sich lässt. Es ist dasselbe Muster, das wir durch die ganze Apostelgeschichte gesehen haben: Die Hinwendung zu den Heiden folgt auf Spaltung in der Synagoge. Und das Wörtchen *„auch“* zeigt, dass die Nationen zu Israel hinzugefügt werden, nicht an Israels Stelle gesetzt.
 4. **Die Tür bleibt offen.** Das letzte Bild des Lukas ist, dass Paulus *„alle, die zu ihm kamen“* empfing, Juden und Heiden, und das Reich Gottes verkündigte, *„mit allem Freimut und ungehindert“*. Die Tür, die sich im Haus des Kornelius für die Nationen öffnete, ist dieselbe Tür, die für die natürlichen Zweige offen bleibt, und sie öffnet sich zu demselben Baum.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Vers 28 wird von beiden Irrwegen als Endpunkt gelesen. Die Ersatztheologie hört darin, dass Gott endgültig von den Juden zu den Nationen gewechselt hat. Der Dispensationalismus hört darin den Übergang zum Zeitalter der Kirche, in dem Israel beiseitegestellt wird. Seine extremste Form, der sogenannte „Apostelgeschichte-28-Dispensationalismus“ von E. W. Bullinger (1837–1913), lässt den Leib Christi sogar erst nach diesem Vers beginnen. Aber Lukas endet nicht mit einer Tür, die sich für Israel schließt. Die Spaltung geht mitten durch die jüdische Gemeinschaft (Vers 24), Paulus trägt seine Kette *„um der Hoffnung Israels willen“* (Vers 20), und das letzte Bild des Lukas ist, dass er *„alle, die zu ihm kamen“*, empfing (Vers 30). Das Wort *auch* in Vers 28 sagt dasselbe wie in Cäsarea (Tag 8): Die Nationen kommen hinzu, nicht an Israels Stelle.
 
 ## Für das Leben heute
 
@@ -38,6 +39,8 @@ Was bedeutet das für dich? Wenn du aus den Nationen kommst, bedeutet es, dass d
 
 Schließlich ist da das Schlusswort der Apostelgeschichte: *„ungehindert“*. Paulus war in Ketten, aber das Evangelium nicht. Wie auch immer deine Umstände sind, das Wort Gottes ist nicht gebunden. Vielleicht fühlst du dich heute gefangen, durch Krankheit, durch Rückschläge, durch das Alter oder durch Widerstand. Paulus machte seine Mietwohnung zu einem Ort der Aufnahme. Wo auch immer du bist, deine Tür kann offen sein für die, die kommen.
 
+Neunzehn Tage lang haben wir eine Frage gestellt: Hat Gott zwei Völker, oder hat er das eine Volk ersetzt? Die Schrift hat jedes Mal eine dritte Antwort gegeben. Der neue Bund ist mit Israel geschlossen, und die Nationen trinken aus seinem Becher (Tag 1). Der Geist ist Israel verheißen, und die Nationen haben *die gleiche Gabe* empfangen (Tag 3 und 8). Die Nationen haben Anteil an Israels Bürgerrecht (Tag 5 und 17), sind Erben der Verheißung an Abraham (Tag 11 und 13), wilde Zweige in Israels eigenem Ölbaum (Tag 15). Das ist keine theologische Debatte, die man gewinnen muss, sondern eine Familie, in der man leben darf. Wer das versteht, kann gegenüber dem jüdischen Volk nicht mehr hochmütig sein und auch nicht gleichgültig. Wir sind Gäste, die zur Familie geworden sind, und die Tür bleibt offen – für die Nationen und für Israel.
+
 Ein Schritt für heute: Schau auf diese neunzehn Tage zurück und schreib einen Satz auf über das, was Gott dich am meisten gelehrt hat. Danke ihm, dass du Teil des einen Volkes bist, das er nie verlassen oder ersetzt hat.
 
 ### Fragen zur persönlichen Besinnung
@@ -45,7 +48,7 @@ Ein Schritt für heute: Schau auf diese neunzehn Tage zurück und schreib einen 
 - **Die Hoffnung Israels:** Was bedeutet es dir, dass das Evangelium, an das du glaubst, die Hoffnung Israels ist und keine andere Hoffnung (Vers 20)?
 - **Spaltung:** Wie reagierst du, wenn manche Menschen das Evangelium annehmen und andere es ablehnen (Vers 24)? Bleibst du treu wie Paulus?
 - **Offene Tür:** Ist dein Leben und dein Zuhause ein Ort, an dem alle, die kommen, aufgenommen werden (Vers 30)?
-- **Rückblick:** Welche eine Wahrheit aus dieser Reihe willst du mitnehmen, und wie wird sie deine Haltung gegenüber dem jüdischen Volk und gegenüber deinen Mitgläubigen verändern?
+- **Rückblick:** Welche eine Wahrheit aus dieser Reihe willst du mitnehmen, und wie wird sie deine Haltung gegenüber dem jüdischen Volk und gegenüber deinen Mitgläubigen verändern? Welchem der beiden Irrwege bist du am meisten begegnet, und was siehst du jetzt anders?
 
 ## Gebet
 

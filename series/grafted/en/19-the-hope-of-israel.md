@@ -29,6 +29,7 @@ The Jewish leaders' reply is itself telling. They have received no letters from 
 2. **The division runs through Israel, not between Israel and a separate church.** *"Some were convinced by what he said, but others did not believe."* The dividing line at the end of Acts runs right through the Jewish community. That is the most honest picture of the movement at the end of the book: a contested conviction within Israel about Israel's Messiah, not yet a separate religion outside Israel.
 3. **The turn to the nations is not a farewell to Israel.** Paul's quotation of Isaiah and his statement that *"this salvation of God has been sent to the nations; they will also listen"* must not be read as the moment when Christianity leaves Judaism behind. It is the same pattern we have seen throughout Acts: the turn to the Gentiles follows division in the synagogue. And the little word *"also"* shows that the nations are added to Israel, not put in Israel's place.
 4. **The door remains open.** Luke's last picture is that Paul *"welcomed all who came to him"*, Jew and Gentile, and proclaimed the kingdom of God *"with all boldness and without hindrance"*. The door that opened to the nations in the house of Cornelius is the same door that remains open to the natural branches, and it opens onto the same tree.
+5. **One people – not replaced, and not two.** Verse 28 is read by both errors as an endpoint. Replacement theology hears in it that God has finally switched from the Jews to the nations. Dispensationalism hears in it the transition to the church age, in which Israel is set aside. Its most extreme form, the so-called "Acts 28 dispensationalism" of E. W. Bullinger (1837–1913), even has the body of Christ begin only after this verse. But Luke does not end with a door closing for Israel. The division runs right through the Jewish community (verse 24), Paul wears his chain *"for the sake of the hope of Israel"* (verse 20), and Luke's last picture is that he *"welcomed all who came to him"* (verse 30). The word *also* in verse 28 says the same as in Caesarea (day 8): the nations are added, not put in Israel's place.
 
 ## Living It Out
 
@@ -38,6 +39,8 @@ What does this mean for you? If you come from the nations, it means that you are
 
 Finally there is the closing word of Acts: *"without hindrance"*. Paul was in chains, but the gospel was not. Whatever your circumstances, the word of God is not bound. Perhaps you feel trapped today, by illness, by setbacks, by age or by opposition. Paul made his rented house a place of welcome. Wherever you are, your door can be open to those who come.
 
+For nineteen days we have asked one question: Does God have two peoples, or has he replaced the one people? Each time Scripture has given a third answer. The new covenant was made with Israel, and the nations drink from its cup (day 1). The Spirit was promised to Israel, and the nations have received *the same gift* (days 3 and 8). The nations share in Israel's citizenship (days 5 and 17), are heirs of the promise to Abraham (days 11 and 13), wild branches in Israel's own olive tree (day 15). This is not a theological debate to be won, but a family to live in. Whoever understands this can no longer be arrogant towards the Jewish people, nor indifferent. We are guests who have become family, and the door remains open – for the nations and for Israel.
+
 A step for today: look back over these nineteen days and write down one sentence about what God has taught you most. Thank him that you are part of the one people he has never abandoned or replaced.
 
 ### Questions for Personal Reflection
@@ -45,7 +48,7 @@ A step for today: look back over these nineteen days and write down one sentence
 - **The hope of Israel:** What does it mean to you that the gospel you believe is *"the hope of Israel"*, and not some other hope (verse 20)?
 - **Division:** How do you react when some people accept the gospel and others reject it (verse 24)? Do you remain faithful like Paul?
 - **Open door:** Is your life and your home a place where all who come are welcomed (verse 30)?
-- **Looking back:** Which one truth from this series do you want to take with you, and how will it change your attitude towards the Jewish people and towards your fellow believers?
+- **Looking back:** Which one truth from this series do you want to take with you, and how will it change your attitude towards the Jewish people and towards your fellow believers? Which of the two errors have you encountered most, and what do you see differently now?
 
 ## Prayer
 
