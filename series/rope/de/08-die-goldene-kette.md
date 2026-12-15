@@ -28,6 +28,7 @@ Paulus schreibt das nicht als Stück Philosophie, sondern als Trost. Die Gemeind
 2. **Das Ziel der Erwählung ist Christusähnlichkeit.** Gott bestimmt uns nicht nur, gerettet zu werden, sondern Jesus ähnlich zu werden. Wer sagt, er sei erwählt, und sich nicht nach dem Bild Christi sehnt, hat den Text nicht verstanden.
 3. **Die Kette bricht nicht.** Von der ewigen Vorkenntnis bis zur endgültigen Herrlichkeit ist das Werk Gottes ein Ganzes. Das ist eine Quelle tiefen Trostes für jeden Gläubigen.
 4. **Der Text ist ein Trost, kein Rätsel.** Paulus schreibt Römer 8 nicht, um unsere Neugier über Gottes Ratschlüsse zu befriedigen, sondern um uns zu versichern, dass nichts uns von seiner Liebe trennen kann.
+5. **Beide Enden des Seils.** Vers 28 hält beide Enden in einem Satz fest. Das Ende des Menschen: *„denen, die Gott lieben“*. Gottes Ende: *„denen, die nach seinem Vorsatz berufen sind“*. Paulus sagt nicht zuerst das eine und dann, als Folgerung, das andere. Er nennt dieselben Menschen zweimal: einmal von unten gesehen, als Menschen, die Gott lieben, und einmal von oben gesehen, als Menschen, die Gott berufen hat. Wer Gottes Ende loslässt, macht den Trost des Kapitels von der Stärke unserer eigenen Liebe abhängig – und dann gibt es an einem schlechten Tag keinen Trost mehr. Wer das Ende des Menschen loslässt, macht aus der goldenen Kette eine Maschine, die an uns vorbeiläuft, in der Liebe, Gebet und Glaube nichts bedeuten. Aber diese Wahrheit wird nicht Fremden erzählt; sie wird Menschen erzählt, die Gott lieben, damit sie in der Bedrängnis wissen können, dass er sie nicht loslassen wird.
 
 ## Für das Leben heute
 
@@ -37,6 +38,8 @@ Das verändert, wie wir auf unser eigenes Leiden blicken. Die Frage ist nicht im
 
 Und diese Verse machen uns demütig in der Debatte. Ob du *proegnō* als „vorher gewusst“ oder als „im Voraus geliebt“ liest, du bekennst denselben Gott, der beruft, gerecht macht und verherrlicht. Der Gläubige, der den Vers anders liest als du, steht in derselben Kette.
 
+Römer 8,28–30 wird in der Praxis auf zwei Arten missbraucht. Die eine gebraucht es als fatalistische Erklärung für Leid: ‚Es war so bestimmt; da gibt es nichts zu betrauern oder zu beten.‘ Aber Paulus hat nur ein paar Verse vorher geschrieben, dass wir seufzen und dass der Geist mit uns seufzt (8,22–26). Die andere macht daraus eine Quelle der Angst: ‚Bin ich wirklich einer der Berufenen?‘ Aber die Kette ist keine Liste, die du nachprüfen musst; sie ist eine Verheißung an die, die Gott lieben. Wenn du dich nach Gott sehnst und ihn liebst, musst du das himmlische Archiv nicht öffnen. Deine Liebe ist nicht der Grund deiner Berufung, aber sie ist ihr Zeichen.
+
 Ein Schritt für heute: Schreib eine Sache auf, die dir jetzt schwerfällt. Schreib darunter das Ziel von Vers 29: ‚dem Bild seines Sohnes gleichgestaltet‘. Bete, dass Gott diese schwere Sache für dieses Ziel gebraucht.
 
 ### Fragen zur persönlichen Besinnung
@@ -44,6 +47,7 @@ Ein Schritt für heute: Schreib eine Sache auf, die dir jetzt schwerfällt. Schr
 - **Zusammenwirken:** Wo hast du im Rückblick gesehen, wie Gott etwas Bitteres zum Guten hat zusammenwirken lassen (Vers 28)?
 - **Das Ziel:** Sehnst du dich danach, Jesus ähnlich zu werden, oder ist die Erwählung für dich eher eine Eintrittskarte in den Himmel (Vers 29)?
 - **Die Kette:** Welches Glied der Kette gibt dir heute den meisten Trost?
+- **Fatalismus oder Angst?** Gebrauchst du die goldene Kette manchmal, um Leid als ‚eben so bestimmt‘ abzutun, oder macht sie dich eher unsicher über deine eigene Berufung? Was sagt es dir, dass Paulus sie an die schreibt, *„die Gott lieben“* (Vers 28)?
 - **Karikaturen:** Hast du die andere Seite der Debatte schon einmal als fatalistisch oder als menschenzentriert abgetan, ohne zu wissen, dass beide Seiten diese Verse bekennen?
 
 ## Gebet

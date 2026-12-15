@@ -28,6 +28,7 @@ Paul does not write this as a piece of philosophy, but as comfort. The church in
 2. **The goal of election is likeness to Christ.** God does not determine us only to be saved, but to become like Jesus. Whoever says he is elect and does not long for the image of Christ has not understood the text.
 3. **The chain does not break.** From eternal foreknowledge to final glory, God's work is one whole. This is a source of deep comfort for every believer.
 4. **The text is a comfort, not a puzzle.** Paul does not write Romans 8 to satisfy our curiosity about God's decrees, but to assure us that nothing can separate us from his love.
+5. **Both ends of the rope.** Verse 28 holds both ends in one sentence. The human end: *"for those who love God"*. God's end: *"for those who are called according to his purpose"*. Paul does not first say the one and then, as a conclusion, the other. He names the same people twice: once seen from below, as people who love God, and once seen from above, as people whom God has called. Whoever lets go of God's end makes the comfort of the chapter depend on the strength of our own love – and then on a bad day there is no comfort left. Whoever lets go of the human end turns the golden chain into a machine that runs past us, in which love, prayer and faith mean nothing. But this truth is not told to strangers; it is told to people who love God, so that in affliction they may know that he will not let them go.
 
 ## Living It Out
 
@@ -37,6 +38,8 @@ That changes how we look at our own suffering. The question is not always, 'Why 
 
 And these verses make us humble in the debate. Whether you read *proegnō* as "foreknew" or as "loved beforehand", you confess the same God who calls, justifies and glorifies. The believer who reads the verse differently from you stands in the same chain.
 
+Romans 8:28–30 is misused in practice in two ways. One uses it as a fatalistic explanation for suffering: 'It was meant to be; there is nothing to grieve or pray about.' But only a few verses earlier Paul wrote that we groan and that the Spirit groans with us (8:22–26). The other turns it into a source of anxiety: 'Am I really one of the called?' But the chain is not a list you have to go and check; it is a promise to those who love God. If you long for God and love him, you do not need to open the heavenly archive. Your love is not the ground of your calling, but it is its sign.
+
 A step for today: Write down one thing that is hard for you right now. Underneath, write the purpose of verse 29: 'conformed to the image of his Son'. Pray that God will use this hard thing for that purpose.
 
 ### Questions for Personal Reflection
@@ -44,6 +47,7 @@ A step for today: Write down one thing that is hard for you right now. Underneat
 - **Working together:** Where, looking back, have you seen God make something bitter work together for good (verse 28)?
 - **The goal:** Do you long to become like Jesus, or is election for you more a ticket to heaven (verse 29)?
 - **The chain:** Which link of the chain gives you the most comfort today?
+- **Fatalism or anxiety?** Do you sometimes use the golden chain to dismiss suffering as 'just meant to be', or does it rather make you unsure of your own calling? What does it say to you that Paul writes it to *"those who love God"* (verse 28)?
 - **Caricatures:** Have you ever dismissed the other side of the debate as fatalistic or as man-centred, without knowing that both sides confess these verses?
 
 ## Prayer

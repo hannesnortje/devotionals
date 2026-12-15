@@ -28,6 +28,7 @@ Paulus skryf dit nie as 'n stuk filosofie nie, maar as troos. Die gemeente in Ro
 2. **Die doel van die uitverkiesing is Christusgelykvormigheid.** God bestem ons nie net om gered te word nie, maar om soos Jesus te word. Wie sê dat hy uitverkies is en nie na die beeld van Christus verlang nie, het die teks nie verstaan nie.
 3. **Die ketting breek nie.** Van die ewige voorkennis tot die finale heerlikheid is die werk van God een geheel. Dit is 'n bron van diepe troos vir elke gelowige.
 4. **Die teks is 'n troos, nie 'n raaisel nie.** Paulus skryf Romeine 8 nie om ons nuuskierigheid oor God se besluite te bevredig nie, maar om ons te verseker dat niks ons van sy liefde kan skei nie.
+5. **Albei ente van die tou.** Vers 28 hou albei ente in een sin vas. Die mens se ent: *"vir dié wat God liefhet"*. God se ent: *"vir dié wat volgens sy voorneme geroep is"*. Paulus sê nie eers die een en dan, as gevolgtrekking, die ander nie. Hy noem dieselfde mense twee keer: een keer van onder af gesien, as mense wat God liefhet, en een keer van bo af gesien, as mense wat God geroep het. Wie God se ent los, maak die troos van die hoofstuk afhanklik van die sterkte van ons eie liefde – en dan is daar op 'n slegte dag geen troos meer nie. Wie die mens se ent los, maak van die goue ketting 'n masjien wat buite ons om loop, waarin liefde, gebed en geloof niks beteken nie. Maar dié waarheid word nie aan vreemdelinge vertel nie; dit word aan mense vertel wat God liefhet, sodat hulle in die verdrukking kan weet dat Hy hulle nie sal los nie.
 
 ## Praktiese Toepassing
 
@@ -37,6 +38,8 @@ Dit verander hoe ons na ons eie lyding kyk. Die vraag is nie altyd: 'Waarom gebe
 
 En hierdie verse maak ons nederig in die debat. Of jy *proegnō* as "vooruit geweet" of as "vooraf liefgehad" lees, jy bely dieselfde God wat roep, regverdig en verheerlik. Die gelowige wat die vers anders lees as jy, staan in dieselfde ketting.
 
+Romeine 8:28–30 word in die praktyk op twee maniere misbruik. Die een gebruik dit as 'n fatalistiese verklaring vir lyding: 'Dit was so bestem; daar is niks om oor te treur of te bid nie.' Maar Paulus het net 'n paar verse vroeër geskryf dat ons sug en dat die Gees saam met ons sug (8:22–26). Die ander maak daarvan 'n bron van angs: 'Is ek wel een van die geroepenes?' Maar die ketting is nie 'n lys wat jy moet gaan nasien nie; dit is 'n belofte aan dié wat God liefhet. As jy na God verlang en Hom liefhet, hoef jy nie die hemelse argief oop te maak nie. Jou liefde is nie die grond van jou roeping nie, maar dit is wel die teken daarvan.
+
 'n Stap vir vandag: Skryf een ding neer wat jou nou swaar val. Skryf daaronder die doel van vers 29: 'gelykvormig aan die beeld van sy Seun'. Bid dat God hierdie swaar ding vir daardie doel sal gebruik.
 
 ### Vrae vir Selfondersoek
@@ -44,6 +47,7 @@ En hierdie verse maak ons nederig in die debat. Of jy *proegnō* as "vooruit gew
 - **Saamwerk:** Waar het jy terugskouend gesien hoe God iets bitters ten goede laat saamwerk het (vers 28)?
 - **Die doel:** Verlang jy daarna om soos Jesus te word, of is die uitverkiesing vir jou meer 'n kaartjie na die hemel (vers 29)?
 - **Die ketting:** Watter skakel van die ketting gee jou vandag die meeste troos?
+- **Fatalisme of angs?** Gebruik jy die goue ketting soms om lyding as 'net so bestem' af te maak, of maak dit jou eerder onseker oor jou eie roeping? Wat sê dit vir jou dat Paulus dit aan *"dié wat God liefhet"* skryf (vers 28)?
 - **Karikature:** Het jy al die ander kant van die debat as fatalisties of as mensgesentreerd afgemaak, sonder om te weet dat albei kante hierdie verse bely?
 
 ## Gebed
