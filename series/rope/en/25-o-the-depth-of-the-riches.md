@@ -29,6 +29,7 @@ Verses 34–35 are quotations from the Old Testament: Isaiah 40:13 (who has meas
 2. **The secret things belong to God.** The precise relation between God's sovereignty and human freedom is one of the secret things. Stop climbing into God's hidden counsel. Do not demand that it be made transparent to your reason before you will trust him.
 3. **The revealed things belong to us.** That we must believe, repent, preach, pray, persevere and love – this has been revealed. We live in the revealed and trust God with the secret.
 4. **God owes no one anything.** *"Or who has first given to him, that he should be repaid?"* Everything is grace. That is why the last word belongs not to our rights, but to his glory.
+5. **Both ends of the rope.** At the end of the argument stands this verdict: Calvinism and Arminianism both contain truth. Both are honest readings of Scripture by faithful people. But when either one wants to be the whole truth on its own, it distorts the very thing it is trying to protect. Calvinism then drifts towards the paradox of the screenplay and the actors (day 2). Arminianism drifts towards a confidence in human capacity that history refutes (day 4). Held together, in antinomy, they give a fuller picture than either gives alone. The systems offer the comfort of a closed loop in which everything is explained. The antinomy offers the harder comfort of a God whose judgements are *"unsearchable"* and *"how inscrutable his ways"*.
 
 ## Living It Out
 
@@ -38,6 +39,8 @@ This text also sets us free. You do not have to resolve the relation between God
 
 And it brings peace to the debate. If the last word belongs to God, I can meet my Calvinist or Arminian brother or sister in humility. None of us has seen the bottom of the sea.
 
+In truth, every believer who has wrestled honestly with his own sin already lives in the antinomy. You know that you did not come to God on your own; you watched grace find you while you were running the other way. And you also know that your choices matter, that your prayers move things, and that your pleading with your children who do not believe is not theatre. The systems want to capture these two experiences in a single explanation. The antinomy lets both stand and points you to a God whose ways are higher than yours. It is the harder comfort, but it is the honest one.
+
 A step for today: Read Romans 11:33–36 aloud, slowly, as a prayer. Then think of one question about God that you cannot answer, and deliberately hand it over to him: 'This belongs to you.'
 
 ### Questions for Personal Reflection
@@ -45,6 +48,7 @@ A step for today: Read Romans 11:33–36 aloud, slowly, as a prayer. Then think 
 - **The edge:** Where has my thinking about God come to its edge? Did I bow there, or become frustrated (verse 33)?
 - **Secret and revealed:** Which "secret things" am I trying to unravel while neglecting the "things revealed" (Deuteronomy 29:28)?
 - **Cold theology:** Does my study of the Bible and of theology lead me to worship, or only to arguments?
+- **Closed loop or higher ways?** Where do I look for the comfort of an answer that explains everything, rather than the comfort of a God whose ways are higher than mine (verse 33)?
 - **Everything is grace:** Is there an area where I secretly think God owes me something (verse 35)?
 
 ## Prayer

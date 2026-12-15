@@ -29,6 +29,7 @@ Verse 34–35 is aanhalings uit die Ou Testament: Jesaja 40:13 (wie het die Gees
 2. **Die verborge dinge behoort aan God.** Die presiese verhouding tussen God se soewereiniteit en die mens se vryheid is een van die verborge dinge. Hou op om in God se geheime raad op te klim. Moenie eis dat dit vir jou verstand deursigtig gemaak word voordat jy Hom vertrou nie.
 3. **Die geopenbaarde dinge behoort aan ons.** Dat ons moet glo, ons bekeer, preek, bid, volhard en liefhê – dit is geopenbaar. Ons leef in die geopenbaarde en vertrou God met die verborge.
 4. **God skuld niemand iets nie.** *"Of wie het Hom eerste iets gegee, sodat dit aan hom terugbetaal moet word?"* Alles is genade. Daarom is die laaste woord nie ons regte nie, maar sy heerlikheid.
+5. **Albei ente van die tou.** Aan die einde van die argument staan hierdie oordeel: Calvinisme en Arminianisme bevat albei waarheid. Albei is eerlike lesings van die Skrif deur getroue mense. Maar wanneer een daarvan alleen die hele waarheid wil wees, verwring dit juis wat dit wil beskerm. Calvinisme skuif dan na die paradoks van die draaiboek en die akteurs (dag 2). Arminianisme skuif na 'n vertroue in die mens se vermoë wat die geskiedenis weerlê (dag 4). Saam vasgehou, in antinomie, gee dit 'n voller beeld as wat enigeen alleen kan gee. Die stelsels bied die troos van 'n geslote kring waarin alles verklaar word. Die antinomie bied die moeiliker troos van 'n God wie se oordele *"ondeurgrondelik"* is, en *"onnaspeurlik sy weë"*.
 
 ## Praktiese Toepassing
 
@@ -38,6 +39,8 @@ Hierdie teks bevry ons ook. Jy hoef nie die verhouding tussen God se soewereinit
 
 En dit bring vrede in die debat. As die laaste woord aan God behoort, kan ek my Calvinistiese of Arminiaanse broer of suster in nederigheid tegemoet gaan. Nie een van ons het die bodem van die see gesien nie.
 
+Eintlik leef elke gelowige wat eerlik met sy eie sonde geworstel het, reeds in die antinomie. Jy weet dat jy nie uit jouself na God toe gekom het nie; jy het gesien hoe die genade jou gevind het terwyl jy in die ander rigting gehardloop het. En jy weet ook dat jou keuses saak maak, dat jou gebede iets beweeg, en dat jou pleidooi by jou kinders wat nie glo nie, nie toneelspel is nie. Die stelsels wil hierdie twee ervarings in een verklaring vasvang. Die antinomie laat albei staan en wys jou op 'n God wie se weë hoër is as joune. Dit is die moeiliker troos, maar dit is die eerlike troos.
+
 'n Stap vir vandag: Lees Romeine 11:33–36 hardop, stadig, as 'n gebed. Dink dan aan een vraag oor God wat jy nie kan beantwoord nie, en gee dit doelbewus aan Hom oor: 'Dit behoort aan U.'
 
 ### Vrae vir Selfondersoek
@@ -45,6 +48,7 @@ En dit bring vrede in die debat. As die laaste woord aan God behoort, kan ek my 
 - **Die rand:** Waar het my denke oor God al by sy rand gekom? Het ek daar gebuig, of gefrustreerd geraak (vers 33)?
 - **Verborge en geopenbaar:** Watter "verborge dinge" probeer ek ontrafel, terwyl ek die "geopenbaarde dinge" verwaarloos (Deuteronomium 29:28)?
 - **Koue teologie:** Lei my studie van die Bybel en van teologie my tot aanbidding, of net tot argumente?
+- **Geslote kring of hoër weë?** Waar soek ek die troos van 'n antwoord wat alles verklaar, eerder as die troos van 'n God wie se weë hoër is as myne (vers 33)?
 - **Alles is genade:** Is daar 'n terrein waar ek stilletjies dink God skuld my iets (vers 35)?
 
 ## Gebed
