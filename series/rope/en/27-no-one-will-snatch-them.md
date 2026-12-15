@@ -28,6 +28,7 @@ Jesus does not answer with a political programme, but with the image he has alre
 2. **The Calvinist: no one, not even the sheep itself.** "No one" is absolute. Whoever quietly adds "except yourself" reads into the text something it does not say. The true sheep will never perish.
 3. **The Arminian: no power from outside.** No devil, no persecutor, no wolf can snatch the believer out of Christ's hand. But the promise holds for those who listen and follow, and Scripture elsewhere truly warns against turning away (day 26).
 4. **The question changes shape.** For the one who has fled to Christ, the question slowly changes. It stops being, 'Can I lose him?' and becomes, 'Will he lose me?' And to that question he has given the answer himself.
+5. **Both ends of the rope.** The promises run just as widely through Scripture as yesterday's warnings. Paul goes through every part of created reality – death and life, angels and powers, present and future – and names none of it as able to separate us from the love of God in Christ (Romans 8:38–39). In the chain of Romans 8:30, even *glorified* stands in the past tense. And believers *"were sealed with the promised Holy Spirit"*, who is *"the guarantee of our inheritance"* (Ephesians 1:13–14). A seal that does not hold is not a seal. The Arminian response – that the promises depend on continuing faith – fits some of these texts. But it cannot do justice to all of them without softening them. So here we are again: two sets of texts, both biblical and both serious, pulling in opposite directions. The systems pick a side and force the other set of texts to fit. The antinomy holds both. How both are true, the author of this series does not fully know – and he says so honestly.
 
 ## Living It Out
 
@@ -37,6 +38,8 @@ This text also speaks to people who are afraid they are too weak to hold on. You
 
 And it changes how we pray for the people we love. We do not only pray, 'Lord, help them to hold on to you.' We pray, 'Lord, hold on to them. Let no one snatch them out of your hand.'
 
+You do not have to win the debate before you may make this promise your own. The promise is for the sheep who listen to his voice. If you listen to him – however weakly, however small your faith – then this promise is for you. Hold yesterday's text and today's together. Hebrews 6 keeps you awake when you grow sluggish; John 10 lets you sleep when you are afraid. Whoever reads only Hebrews 6 grows anxious. Whoever reads only John 10 grows careless. The Shepherd who warns is the same Shepherd who holds.
+
 A step for today: Write verse 28 on a card and put it where you can see it at night. When the question comes back in the small hours, read it aloud.
 
 ### Questions for Personal Reflection
@@ -44,6 +47,7 @@ A step for today: Write verse 28 on a card and put it where you can see it at ni
 - **Who holds on?** Do I think of my salvation as something I must hold on to, or as Someone who holds on to me (verse 28)?
 - **The wolf:** Which "wolves" in my life – doubt, persecution, temptation – make me afraid that I could be snatched out of God's hand?
 - **Listen and follow:** Am I listening to the Shepherd's voice today, and following him (verse 27)?
+- **Hebrews 6 or John 10?** Which of the two texts do I usually reach for, and which do I avoid? What would it mean for me to hold on to both?
 - **The question:** Has my question already changed from "Can I lose him?" to "Will he lose me?"
 
 ## Prayer

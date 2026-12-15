@@ -28,6 +28,7 @@ Jesus antwoord nie met 'n politieke program nie, maar met die beeld wat Hy reeds
 2. **Die Calvinis: niemand, ook nie die skaap self nie.** "Niemand" is absoluut. Wie stilweg byvoeg "behalwe jy self", lees iets in wat die teks nie sê nie. Die ware skape sal nooit verlore gaan nie.
 3. **Die Arminiaan: geen mag van buite nie.** Geen duiwel, geen vervolger, geen wolf kan die gelowige uit Christus se hand ruk nie. Maar die belofte geld vir dié wat luister en volg, en die Skrif waarsku elders werklik teen wegdraai (dag 26).
 4. **Die vraag verander van vorm.** Vir wie na Christus gevlug het, verander die vraag stadig. Dit hou op om te wees: 'Kan ek Hom verloor?' en word: 'Sal Hy my verloor?' En op daardie vraag het Hy self die antwoord gegee.
+5. **Albei ente van die tou.** Die beloftes loop net so wyd deur die Skrif soos die waarskuwings van gister. Paulus gaan elke deel van die geskape werklikheid deur – dood en lewe, engele en magte, hede en toekoms – en noem nie een daarvan wat ons van die liefde van God in Christus kan skei nie (Romeine 8:38–39). In die ketting van Romeine 8:30 staan selfs *verheerlik* in die verlede tyd. En gelowiges is *"verseël met die Heilige Gees van die belofte"*, wat *"die waarborg van ons erfenis"* is (Efesiërs 1:13–14). 'n Seël wat nie hou nie, is nie 'n seël nie. Die Arminiaanse antwoord – dat die beloftes van voortgesette geloof afhang – pas by sommige van hierdie tekste. Maar dit kan nie aan almal reg laat geskied sonder om dit te versag nie. So staan ons dan weer voor twee stelle tekste, albei Bybels en albei ernstig, wat in teenoorgestelde rigtings trek. Die stelsels kies 'n kant en dwing die ander stel tekste om in te pas. Die antinomie hou albei vas. Hoe albei waar is, weet die skrywer van hierdie reeks nie ten volle nie – en hy sê dit eerlik.
 
 ## Praktiese Toepassing
 
@@ -37,6 +38,8 @@ Hierdie teks praat ook met mense wat bang is dat hulle te swak is om vas te hou.
 
 En dit verander hoe ons bid vir mense wat ons liefhet. Ons bid nie net: 'Here, help hulle om aan U vas te hou' nie. Ons bid: 'Here, hou hulle vas. Laat niemand hulle uit u hand ruk nie.'
 
+Jy hoef nie eers die debat te wen voordat jy hierdie belofte jou eie mag maak nie. Die belofte is vir die skape wat na sy stem luister. As jy na Hom luister – al is dit maar swak, al is jou geloof klein – dan is dié belofte vir jou. Hou gister se teks en vandag s'n saam vas. Hebreërs 6 hou jou wakker wanneer jy traag word; Johannes 10 laat jou slaap wanneer jy bang word. Wie net Hebreërs 6 lees, word angstig. Wie net Johannes 10 lees, word sorgeloos. Die Herder wat waarsku, is dieselfde Herder wat vashou.
+
 'n Stap vir vandag: Skryf vers 28 op 'n kaartjie en sit dit waar jy dit in die nag kan sien. Wanneer die vraag in die klein uurtjies terugkom, lees dit hardop.
 
 ### Vrae vir Selfondersoek
@@ -44,6 +47,7 @@ En dit verander hoe ons bid vir mense wat ons liefhet. Ons bid nie net: 'Here, h
 - **Wie hou vas?** Dink ek aan my verlossing as iets wat ek moet vashou, of as Iemand wat my vashou (vers 28)?
 - **Die wolf:** Watter "wolwe" in my lewe – twyfel, vervolging, versoeking – laat my bang wees dat ek uit God se hand geruk kan word?
 - **Luister en volg:** Luister ek vandag na die stem van die Herder, en volg ek Hom (vers 27)?
+- **Hebreërs 6 of Johannes 10?** Na watter een van die twee tekste gryp ek gewoonlik, en watter een vermy ek? Wat sou dit vir my beteken om albei vas te hou?
 - **Die vraag:** Het my vraag al verander van "Kan ek Hom verloor?" na "Sal Hy my verloor?"
 
 ## Gebed
