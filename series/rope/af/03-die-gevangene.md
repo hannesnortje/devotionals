@@ -28,6 +28,7 @@ Maar vir ons vraag maak dit nie soveel saak nie. Of dit nou die mens onder die w
 2. **Ons kan onsself nie uit die tronk bevry nie.** Hoe harder die gevangene teen die tralies druk, hoe meer besef hy dat hy vasgevang is. Selfverbetering kan die tronk mooier maak, maar nie die deur oopmaak nie.
 3. **Die redding is 'n Persoon.** Die antwoord op *"Wie sal my verlos?"* is nie 'n leerstelling of 'n stelsel nie, maar Jesus Christus. Dit is waarom Calvinis en Arminiaan albei die evangelie preek: hulle wys albei na dieselfde Verlosser.
 4. **Die stryd is self 'n teken van lewe.** Wie hierdie hoofstuk as die gelowige se stryd lees, kan troos vind: 'n dooie mens stry nie teen die sonde nie. Die vreugde in God se wet (vers 22) is self die werk van genade.
+5. **Albei ente van die tou.** Romeine 7 hou albei ente in een mens vas. Die mens se ent: *"Die wil is daar by my"* (vers 18); die gevangene wil, stem in met die wet en vind daarin vreugde (vers 22). God se ent: die verlossing kom nie uit die gevangene nie, maar van buite, deur 'n Persoon (verse 24–25). Albei ente kan losgelaat word, selfs met hierdie hoofstuk in die hand. Wie die mens se ent los, maak van vers 17 'n verskoning: *"Maar nou is dit nie meer ek wat dit doen nie, maar die sonde wat in my woon"* – asof ek nie meer verantwoordelik is nie. Maar Paulus noem homself juis *"ellendige mens"*, nie 'n onskuldige slagoffer nie. Wie God se ent los, lees die hoofstuk asof die gevangene net 'n bietjie hulp nodig het om self die deur oop te maak. Maar Paulus vra nie: "Wat sal my help?" nie – hy vra: *"Wie sal my verlos"*?
 
 ## Praktiese Toepassing
 
@@ -37,11 +38,14 @@ Baie gelowiges dra 'n geheime skaamte. Hulle dink: 'As ek werklik 'n Christen wa
 
 Die gevangene word nie bevry deur harder teen die tralies te druk nie, maar deur iemand wat van buite die sleutel bring. Wanneer jy weer by vers 24 uitkom – moeg, skaam, gefrustreerd – moenie daar bly nie. Gaan aan na vers 25. Die kreet *"Ek ellendige mens!"* word gevolg deur *"Dank aan God"*.
 
+Die getuienis van die geskiedenis staan hier aan Paulus se kant. Bekeerde mense deur die eeue – Augustinus, Luther, Bunyan, Wesley, Newton – vertel hulle bekering selde as 'n vrye keuse by 'n buffet, maar eerder as 'n redding uit die water: 'Hy het my kom haal, en ek is nog steeds verwonderd.' Dit geld vir Calvyn se volgelinge en vir Wesley se volgelinge. Daarin stem die stelsels saam, en dit is 'n goeie toets vir ons eie geloof. Praat jy oor jou bekering as iets wat jy gedoen het, of as iets wat aan jou gedoen is? Albei is waar – jy het geglo, en jy is gered – maar die volgorde maak saak. Wie sy bekering as sy eie prestasie vertel, word maklik trots. Wie dit as genade vertel, bly verwonderd.
+
 'n Stap vir vandag: Dink aan een stryd wat jy al lank stry. Skryf dit neer, en skryf daaronder: 'Wie sal my verlos? Dank aan God deur Jesus Christus.' Bid nie net vir oorwinning nie, maar dank God vir die Verlosser.
 
 ### Vrae vir Selfondersoek
 
 - **Wil en kan:** Waar herken jy jouself in verse 18–19: jy wil die goeie, maar jy kry dit nie reg nie?
+- **Verskoning of verlossing?** Gebruik jy soms vers 17 – *"nie meer ek wat dit doen nie, maar die sonde"* – as verskoning? Of probeer jy jouself uit die tronk bevry, asof jy net 'n bietjie hulp nodig het? Watter ent van die tou los jy (verse 17 en 24)?
 - **Tralies of sleutel:** Probeer jy jou stryd in eie krag wen – deur meer voornemens en harder probeer – eerder as om dit na Christus te bring?
 - **Skaamte:** Dra jy 'n skaamte oor jou stryd wat jou van God en ander gelowiges weghou? Wat sê vers 25 vir jou?
 - **Wie, nie wat nie:** Soek jy jou verlossing in 'n metode of 'n program, of in 'n Persoon (vers 24)?

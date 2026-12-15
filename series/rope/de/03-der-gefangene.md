@@ -28,6 +28,7 @@ Für unsere Frage ist das aber nicht so entscheidend. Ob es der Mensch unter dem
 2. **Wir können uns nicht selbst aus dem Gefängnis befreien.** Je stärker der Gefangene gegen die Gitter drückt, desto mehr merkt er, dass er gefangen ist. Selbstverbesserung kann das Gefängnis schöner machen, aber nicht die Tür öffnen.
 3. **Die Rettung ist eine Person.** Die Antwort auf *„Wer wird mich retten“* ist keine Lehre und kein System, sondern Jesus Christus. Darum predigen Calvinist und Arminianer beide das Evangelium: Sie weisen beide auf denselben Erlöser.
 4. **Der Kampf selbst ist ein Zeichen von Leben.** Wer dieses Kapitel als Kampf des Gläubigen liest, kann Trost finden: Ein Toter kämpft nicht gegen die Sünde. Die Freude am Gesetz Gottes (Vers 22) ist selbst das Werk der Gnade.
+5. **Beide Enden des Seils.** Römer 7 hält beide Enden in einem Menschen fest. Das Ende des Menschen: *„Das Wollen ist bei mir vorhanden“* (Vers 18); der Gefangene will, stimmt dem Gesetz zu und hat Freude daran (Vers 22). Gottes Ende: Die Rettung kommt nicht aus dem Gefangenen, sondern von außen, durch eine Person (Verse 24–25). Beide Enden lassen sich loslassen, sogar mit diesem Kapitel in der Hand. Wer das Ende des Menschen loslässt, macht aus Vers 17 eine Ausrede: *„Nun aber tue nicht mehr ich es, sondern die Sünde, die in mir wohnt“* – als wäre ich nicht mehr verantwortlich. Aber Paulus nennt sich gerade *„elender Mensch“*, nicht ein unschuldiges Opfer. Wer Gottes Ende loslässt, liest das Kapitel so, als brauche der Gefangene nur ein wenig Hilfe, um die Tür selbst zu öffnen. Aber Paulus fragt nicht: „Was wird mir helfen?“ – er fragt: *„Wer wird mich retten“*?
 
 ## Für das Leben heute
 
@@ -37,11 +38,14 @@ Viele Gläubige tragen eine heimliche Scham. Sie denken: ‚Wenn ich wirklich Ch
 
 Der Gefangene wird nicht befreit, indem er stärker gegen die Gitter drückt, sondern durch jemanden, der von außen den Schlüssel bringt. Wenn du wieder bei Vers 24 ankommst – müde, beschämt, frustriert –, bleib nicht dort. Geh weiter zu Vers 25. Auf den Schrei *„Ich elender Mensch!“* folgt *„Dank sei Gott“*.
 
+Das Zeugnis der Geschichte steht hier auf der Seite des Paulus. Bekehrte Menschen durch die Jahrhunderte – Augustinus, Luther, Bunyan, Wesley, Newton – erzählen ihre Bekehrung selten als freie Wahl an einem Büfett, sondern eher als Rettung aus dem Wasser: ‚Er hat mich geholt, und ich staune noch immer.‘ Das gilt für die Nachfolger Calvins und für die Nachfolger Wesleys. Darin stimmen die Systeme überein, und es ist eine gute Prüfung für unseren eigenen Glauben. Sprichst du von deiner Bekehrung als etwas, das du getan hast, oder als etwas, das an dir getan wurde? Beides ist wahr – du hast geglaubt, und du bist gerettet worden –, aber die Reihenfolge ist wichtig. Wer seine Bekehrung als eigene Leistung erzählt, wird leicht stolz. Wer sie als Gnade erzählt, bleibt staunend.
+
 Ein Schritt für heute: Denk an einen Kampf, den du schon lange führst. Schreib ihn auf, und schreib darunter: ‚Wer wird mich retten? Dank sei Gott durch Jesus Christus.‘ Bete nicht nur um Sieg, sondern danke Gott für den Erlöser.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Wollen und Können:** Wo erkennst du dich in den Versen 18–19 wieder: Du willst das Gute, aber du schaffst es nicht?
+- **Ausrede oder Rettung?** Gebrauchst du manchmal Vers 17 – *„nicht mehr ich …, sondern die Sünde“* – als Ausrede? Oder versuchst du, dich selbst aus dem Gefängnis zu befreien, als bräuchtest du nur ein wenig Hilfe? Welches Ende des Seils lässt du los (Verse 17 und 24)?
 - **Gitter oder Schlüssel:** Versuchst du, deinen Kampf aus eigener Kraft zu gewinnen – mit mehr Vorsätzen und härterem Versuchen –, statt ihn zu Christus zu bringen?
 - **Scham:** Trägst du eine Scham über deinen Kampf, die dich von Gott und anderen Gläubigen fernhält? Was sagt dir Vers 25?
 - **Wer, nicht was:** Suchst du deine Rettung in einer Methode oder einem Programm, oder in einer Person (Vers 24)?

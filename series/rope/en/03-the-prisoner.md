@@ -28,6 +28,7 @@ But for our question this does not matter so much. Whether it is the person unde
 2. **We cannot free ourselves from prison.** The harder the prisoner pushes against the bars, the more he realises that he is trapped. Self-improvement can make the prison more pleasant, but it cannot open the door.
 3. **The rescue is a Person.** The answer to *"Who will rescue me"* is not a doctrine or a system, but Jesus Christ. That is why Calvinist and Arminian both preach the gospel: they both point to the same Redeemer.
 4. **The struggle itself is a sign of life.** Whoever reads this chapter as the believer's struggle can find comfort here: a dead man does not fight against sin. Delight in God's law (verse 22) is itself the work of grace.
+5. **Both ends of the rope.** Romans 7 holds both ends in one person. The human end: *"The wanting is there in me"* (verse 18); the prisoner wills, agrees with the law and delights in it (verse 22). God's end: rescue does not come from the prisoner, but from outside, through a Person (verses 24–25). Both ends can be let go, even with this chapter in hand. Whoever lets go of the human end turns verse 17 into an excuse: *"So now it is no longer I who do it, but sin that dwells in me"* – as if I were no longer responsible. But Paul calls himself precisely *"wretched man"*, not an innocent victim. Whoever lets go of God's end reads the chapter as if the prisoner only needed a little help to open the door himself. But Paul does not ask, "What will help me?" – he asks, *"Who will rescue me"*?
 
 ## Living It Out
 
@@ -37,11 +38,14 @@ Many believers carry a secret shame. They think: 'If I were really a Christian, 
 
 The prisoner is not freed by pushing harder against the bars, but by someone who brings the key from outside. When you arrive at verse 24 again – tired, ashamed, frustrated – do not stay there. Go on to verse 25. The cry *"Wretched man that I am!"* is followed by *"Thanks be to God"*.
 
+The witness of history stands on Paul's side here. Converted people through the centuries – Augustine, Luther, Bunyan, Wesley, Newton – seldom tell their conversion as a free choice at a buffet, but rather as a rescue from the water: 'He came and got me, and I am still amazed.' That holds for Calvin's followers and for Wesley's followers. In this the systems agree, and it is a good test for our own faith. Do you speak of your conversion as something you did, or as something done to you? Both are true – you believed, and you were saved – but the order matters. Whoever tells his conversion as his own achievement easily becomes proud. Whoever tells it as grace remains amazed.
+
 A step for today: Think of a struggle you have been fighting for a long time. Write it down, and underneath write: 'Who will rescue me? Thanks be to God through Jesus Christ.' Do not only pray for victory, but thank God for the Redeemer.
 
 ### Questions for Personal Reflection
 
 - **Wanting and doing:** Where do you recognise yourself in verses 18–19: you want the good, but you cannot manage it?
+- **Excuse or rescue?** Do you sometimes use verse 17 – *"no longer I who do it, but sin"* – as an excuse? Or do you try to free yourself from the prison, as if you only needed a little help? Which end of the rope do you let go of (verses 17 and 24)?
 - **Bars or key:** Are you trying to win your struggle in your own strength – with more resolutions and harder trying – rather than bringing it to Christ?
 - **Shame:** Do you carry a shame about your struggle that keeps you away from God and other believers? What does verse 25 say to you?
 - **Who, not what:** Are you looking for your rescue in a method or a programme, or in a Person (verse 24)?
