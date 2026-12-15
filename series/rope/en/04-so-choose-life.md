@@ -30,6 +30,7 @@ Paul later quoted this passage, in Romans 10:6–8. For him *"the word is very n
 2. **The consequences are real.** Life and death, blessing and curse. Ezekiel 18:20 says the same: each person will give account for his own sin. God holds us responsible, not as puppets but as human beings.
 3. **God acts and calls.** In the same chapter God promises to circumcise the heart (30:6) and calls the people to choose (30:19). The Bible sees no contradiction in this. We do not need to sacrifice the one in order to save the other.
 4. **The word is near because God has brought it near.** The command is not too hard, not because we are strong, but because God himself has come near. Paul sees Christ in these words, the Word who became flesh.
+5. **Both ends of the rope.** This chapter has been pulled loose from both sides. Pelagius argued from texts like this one: if God commands, we must be able to do it in our own strength. But that lets go of God's end: Moses had just said that the LORD himself will circumcise the heart (30:6), and Paul reads *"the word is very near you"* as the word of Christ that God has brought near (Romans 10:6–8). Others let go of the human end. In the eighteenth century some English Calvinistic Baptists taught that a preacher may not call the unconverted to believe, since they cannot do it anyway. Andrew Fuller answered in 1785 that the gospel is a call to all, and his friend William Carey soon afterwards left for India as a missionary. Deuteronomy 30 confirms what Fuller said: *"So choose life"* is not theatre, even if God himself must circumcise the heart.
 
 ## Living It Out
 
@@ -41,11 +42,14 @@ But the choice is not a burden you must carry alone. The word is *"very near you
 
 This is the second end of the rope. Do not let go of it just because the first end is also true. Whoever holds only the first end becomes passive and fatalistic. Whoever holds only the second becomes proud or exhausted. Hold both.
 
+This touches the way we share the gospel. Whoever holds only God's end becomes silent: 'If God wants to save someone, he will do it; I need not say anything.' Whoever holds only the human end becomes pushy: 'If only I find the right argument, he will choose.' Moses does neither. He sets out the choice clearly and urgently – life or death – and at the same time trusts that only God can circumcise the heart. So we too may speak: with seriousness, with clarity, with a real call, and with prayer, because we know that our words bear fruit only when God opens the heart.
+
 A step for today: Think of one choice that lies before you today, in which you know what God is asking of you. Choose life, and at the same time pray: 'Lord, circumcise my heart so that I can do it.'
 
 ### Questions for Personal Reflection
 
 - **Wait or choose?** Do you sometimes use the truth of our fallenness as an excuse not to choose?
+- **Silent or pushy?** When you talk with someone about the gospel, what is your temptation: to keep silent because 'God will do it anyway', or to push as if everything depended on your argument? What would it look like to hold both ends (30:6 and verse 19)?
 - **Too far away?** Does God's will sometimes feel too hard or too far away for you? What does verse 14 say to you?
 - **Choosing life:** What small choice lies before you today that is really a choice between life and death (verse 19)?
 - **Holding fast to him:** Is your choice for God a choice for a lifestyle, or for a Person to whom you hold fast (verse 20)?

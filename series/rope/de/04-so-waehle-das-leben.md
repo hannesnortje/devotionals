@@ -30,6 +30,7 @@ Paulus hat diesen Abschnitt später zitiert, in Römer 10,6–8. Für ihn ist *�
 2. **Die Folgen sind wirklich.** Leben und Tod, Segen und Fluch. Hesekiel 18,20 sagt dasselbe: Jeder wird für seine eigene Sünde Rechenschaft ablegen. Gott hält uns verantwortlich, nicht als Marionetten, sondern als Menschen.
 3. **Gott handelt und ruft.** Im selben Kapitel verheißt Gott, das Herz zu beschneiden (30,6), und ruft das Volk auf zu wählen (30,19). Die Bibel sieht darin keinen Widerspruch. Wir müssen nicht das eine opfern, um das andere zu retten.
 4. **Das Wort ist nahe, weil Gott es nahe gebracht hat.** Das Gebot ist nicht zu schwer, nicht weil wir stark sind, sondern weil Gott selbst nahe gekommen ist. Paulus sieht in diesen Worten Christus, das Wort, das Fleisch geworden ist.
+5. **Beide Enden des Seils.** Dieses Kapitel ist von beiden Seiten losgerissen worden. Pelagius argumentierte mit Texten wie diesem: Wenn Gott gebietet, müssen wir es aus eigener Kraft tun können. Aber das lässt Gottes Ende los: Mose hatte kurz zuvor gesagt, dass der HERR selbst das Herz beschneiden wird (30,6), und Paulus liest *„das Wort ist dir ganz nahe“* als das Wort von Christus, das Gott nahegebracht hat (Römer 10,6–8). Andere haben das Ende des Menschen losgelassen. Im 18. Jahrhundert lehrten einige englische calvinistische Baptisten, ein Prediger dürfe Unbekehrte nicht zum Glauben aufrufen, weil sie es ja doch nicht könnten. Andrew Fuller antwortete 1785, dass das Evangelium ein Ruf an alle ist, und sein Freund William Carey reiste kurz darauf als Missionar nach Indien. Deuteronomium 30 bestätigt, was Fuller sagte: *„So wähle das Leben“* ist kein Theater, auch wenn Gott selbst das Herz beschneiden muss.
 
 ## Für das Leben heute
 
@@ -41,11 +42,14 @@ Aber die Wahl ist keine Last, die du allein tragen musst. Das Wort ist dir *„g
 
 Das ist das zweite Ende des Seils. Lass es nicht los, nur weil das erste Ende auch wahr ist. Wer nur das erste Ende festhält, wird passiv und fatalistisch. Wer nur das zweite festhält, wird stolz oder erschöpft. Halte beide fest.
 
+Das betrifft die Art, wie wir das Evangelium weitergeben. Wer nur Gottes Ende festhält, wird still: ‚Wenn Gott jemanden retten will, wird er es tun; ich muss nichts sagen.‘ Wer nur das Ende des Menschen festhält, wird aufdringlich: ‚Wenn ich nur das richtige Argument finde, wird er sich entscheiden.‘ Mose tut keines von beiden. Er legt die Wahl klar und dringlich vor – Leben oder Tod – und vertraut zugleich darauf, dass nur Gott das Herz beschneiden kann. So dürfen auch wir reden: mit Ernst, mit Klarheit, mit einem echten Ruf und mit Gebet, weil wir wissen, dass unsere Worte nur Frucht tragen, wenn Gott das Herz öffnet.
+
 Ein Schritt für heute: Denk an eine Entscheidung, die heute vor dir liegt und bei der du weißt, was Gott von dir möchte. Wähle das Leben, und bete zugleich: ‚Herr, beschneide mein Herz, damit ich es tun kann.‘
 
 ### Fragen zur persönlichen Besinnung
 
 - **Warten oder wählen?** Benutzt du die Wahrheit unserer Gefallenheit manchmal als Ausrede, um nicht zu wählen?
+- **Still oder aufdringlich?** Wenn du mit jemandem über das Evangelium sprichst, was ist deine Versuchung: still zu bleiben, weil ‚Gott es ja tun wird‘, oder zu drängen, als hinge alles von deinem Argument ab? Wie sähe es aus, beide Enden festzuhalten (30,6 und Vers 19)?
 - **Zu fern?** Erscheint dir Gottes Wille manchmal zu schwer oder zu weit weg? Was sagt dir Vers 14?
 - **Das Leben wählen:** Welche kleine Entscheidung liegt heute vor dir, die eigentlich eine Entscheidung zwischen Leben und Tod ist (Vers 19)?
 - **Ihm anhängen:** Ist deine Entscheidung für Gott eine Entscheidung für einen Lebensstil oder für eine Person, der du anhängst (Vers 20)?

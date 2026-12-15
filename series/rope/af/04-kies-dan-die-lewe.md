@@ -30,6 +30,7 @@ Paulus het hierdie gedeelte later aangehaal, in Romeine 10:6–8. Vir hom is *"d
 2. **Die gevolge is werklik.** Lewe en dood, seën en vloek. Esegiël 18:20 sê dieselfde: elkeen sal vir sy eie sonde verantwoording doen. God hou ons aanspreeklik, nie as poppe nie, maar as mense.
 3. **God doen én roep.** In dieselfde hoofstuk belowe God om die hart te besny (30:6) en roep Hy die volk op om te kies (30:19). Die Bybel sien geen teenstrydigheid daarin nie. Ons hoef nie een van die twee op te offer om die ander te red nie.
 4. **Die woord is naby omdat God dit naby gebring het.** Die opdrag is nie te moeilik nie, nie omdat ons sterk is nie, maar omdat God self naby gekom het. Paulus sien in hierdie woorde Christus, die Woord wat vlees geword het.
+5. **Albei ente van die tou.** Hierdie hoofstuk is van albei kante af losgemaak. Pelagius het met tekste soos dié geredeneer: as God beveel, moet ons dit uit eie krag kan doen. Maar dit los God se ent: Moses het net vroeër gesê dat die HERE self die hart sal besny (30:6), en Paulus lees *"die woord is baie naby jou"* as die woord van Christus wat God nabygebring het (Romeine 10:6–8). Ander het die mens se ent losgelaat. In die agtiende eeu het sommige Engelse Calvinistiese Baptiste geleer dat 'n prediker onbekeerdes nie mag oproep om te glo nie, omdat hulle dit tog nie kan doen nie. Andrew Fuller het in 1785 geantwoord dat die evangelie 'n oproep aan almal is, en sy vriend William Carey het kort daarna as sendeling na Indië vertrek. Deuteronomium 30 bevestig wat Fuller gesê het: *"Kies dan die lewe"* is nie toneelspel nie, ook nie as God self die hart moet besny nie.
 
 ## Praktiese Toepassing
 
@@ -41,11 +42,14 @@ Maar die keuse is nie 'n las wat jy alleen moet dra nie. Die woord is *"baie nab
 
 Dit is die tweede kant van die tou. Moet dit nie los nie, net omdat die eerste kant ook waar is. Wie net die eerste kant vashou, word passief en fatalisties. Wie net die tweede kant vashou, word trots of uitgeput. Hou albei vas.
 
+Dit raak die manier waarop ons die evangelie deel. Wie net God se ent vashou, word stil: 'As God iemand wil red, sal Hy dit doen; ek hoef niks te sê nie.' Wie net die mens se ent vashou, word opdringerig: 'As ek net die regte argument vind, sal hy kies.' Moses doen nie een van die twee nie. Hy lê die keuse duidelik en dringend voor – lewe of dood – en hy vertrou terselfdertyd dat net God die hart kan besny. So mag ons ook praat: met erns, met helderheid, met 'n werklike oproep, en met gebed, omdat ons weet dat ons woorde net vrug dra as God die hart oopmaak.
+
 'n Stap vir vandag: Dink aan een keuse wat vandag voor jou lê en waarin jy weet wat God van jou vra. Kies die lewe, en bid terselfdertyd: 'Here, besny my hart sodat ek dit kan doen.'
 
 ### Vrae vir Selfondersoek
 
 - **Wag of kies?** Gebruik jy soms die waarheid van ons gevallenheid as 'n verskoning om nie te kies nie?
+- **Stil of opdringerig?** Wanneer jy met iemand oor die evangelie praat, wat is jou versoeking: om stil te bly omdat 'God dit tog sal doen', of om te druk asof alles van jou argument afhang? Hoe sou dit lyk om albei ente vas te hou (30:6 en vers 19)?
 - **Te ver?** Voel God se wil vir jou soms te moeilik of te ver weg? Wat sê vers 14 vir jou?
 - **Lewe kies:** Watter klein keuse lê vandag voor jou wat eintlik 'n keuse tussen lewe en dood is (vers 19)?
 - **Aan Hom vashou:** Is jou keuse vir God 'n keuse vir 'n leefstyl, of vir 'n Persoon aan wie jy vashou (vers 20)?
