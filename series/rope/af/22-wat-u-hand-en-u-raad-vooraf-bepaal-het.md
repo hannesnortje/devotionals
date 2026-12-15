@@ -29,6 +29,7 @@ Nou is hulle vrygelaat en gaan terug na *"hulle eie mense"*. Die gemeente kon op
 2. **God se soewereiniteit gee moed.** As Herodes en Pilatus nie buite God se hand kon tree nie, dan ook nie die Sanhedrin nie. Wie weet dat God in beheer is, hoef nie bang te wees vir dreigemente nie.
 3. **Die gebed is werklik.** God het die gebed verhoor: die plek het geskud, en hulle is met die Heilige Gees vervul. Die soewereine God werk deur die gebede van sy kinders. Ons bid omdat die gebed die hemel werklik beweeg; en ons vertrou God, wat die einde werklik ken, met die manier waarop die twee saamhang.
 4. **Albei kante kan hierdie gebed bid.** Die Calvinis bid dit met klem op *"vooraf bepaal"*; die Arminiaan met klem op *"gee aan u diensknegte om met alle vrymoedigheid u woord te spreek"*. Maar die gemeente het dit as een gebed gebid.
+5. **Albei ente van die tou.** Hierdie gemeente doen albei dinge wat die twee stelsels in die praktyk soms laat vaar. Die praktiese fout van hiper-Calvinisme was om op te hou preek vanweë die uitverkiesing. Die praktiese fout van populêre Arminianisme is om op te hou bid, asof alles van die mens se antwoord afhang. Die gemeente in Jerusalem bid dat God sy hand moet uitstrek, *"en gee aan u diensknegte om met alle vrymoedigheid u woord te spreek"*. So preek ons vir elke mens asof sy verlossing daarvan afhang of hy hierdie woord ontvang – want dit is so. En ons bid vir oop harte asof niemand sal antwoord as God nie werk nie – want niemand sal nie. Paulus het dieselfde gedoen. Hy kon Romeine 9, die sterkste hoofstuk oor die uitverkiesing in die Nuwe Testament, en Romeine 10, met sy ketting van menslike middele, rug aan rug skryf sonder om enige botsing te ervaar.
 
 ## Praktiese Toepassing
 
@@ -38,6 +39,8 @@ Dit is opvallend wat hulle nie vra nie. Hulle vra nie: 'Maak ons veilig' nie. Hu
 
 Hier sien ons ook die antinomie in die praktyk. Die gemeente glo dat God alles vooraf bepaal het – en hulle bid asof hulle gebed die verskil maak. Hulle hou die tou aan albei kante vas, nie in 'n studeerkamer nie, maar in 'n biduur in 'n krisis.
 
+Kyk hoe hulle gebed in verse 29–30 opgebou is: *"gee aan u diensknegte om met alle vrymoedigheid u woord te spreek, terwyl U u hand uitstrek"*. Die gemeente praat, en God werk – in een sin. Die meeste van ons hou in die praktyk net een van die twee vas. Party bid jare lank vir 'n buurman of kollega, maar praat nooit met hom oor Jesus nie. Ander praat en redeneer en oortuig, maar bid min, asof alles van die regte argument afhang. Om albei ente vas te hou, beteken: jy bid vir 'n oop hart omdat net God dit kan oopmaak, en jy maak jou mond oop omdat God deur jou woorde werk.
+
 'n Stap vir vandag: Dink aan een situasie waar jy bang is om oor jou geloof te praat. Bid die gebed van vers 29 daaroor: 'Here, let op … en gee my alle vrymoedigheid om u woord te spreek.'
 
 ### Vrae vir Selfondersoek
@@ -45,6 +48,7 @@ Hier sien ons ook die antinomie in die praktyk. Die gemeente glo dat God alles v
 - **Waar begin ek?** Wanneer ek onder druk is, begin my gebed by my probleem of by wie God is (vers 24)?
 - **Saam:** Met wie bid ek saam in moeilike tye? Is daar 'n groep gelowiges met wie ek "eendragtig" kan bid?
 - **Veiligheid of vrymoedigheid:** Waarvoor bid ek meer – vir 'n maklike lewe of vir vrymoedigheid om te getuig (vers 29)?
+- **Bid ek, of praat ek?** Dink aan iemand wat Jesus nie ken nie. Bid ek vir hom sonder om ooit met hom te praat, of praat ek met hom sonder om vir hom te bid (verse 29–30)?
 - **Soewereiniteit en moed:** Hoe kan die wete dat God in beheer is, my vandag moediger maak?
 
 ## Gebed

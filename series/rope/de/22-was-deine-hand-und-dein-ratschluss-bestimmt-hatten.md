@@ -29,6 +29,7 @@ Jetzt sind sie freigelassen und gehen zurück *„zu den Ihren“*. Die Gemeinde
 2. **Gottes Souveränität macht Mut.** Wenn Herodes und Pilatus nicht aus Gottes Hand heraustreten konnten, dann auch der Hohe Rat nicht. Wer weiß, dass Gott alles in der Hand hat, muss sich vor Drohungen nicht fürchten.
 3. **Das Gebet ist wirklich.** Gott hat das Gebet erhört: Der Ort erbebte, und sie wurden mit dem Heiligen Geist erfüllt. Der souveräne Gott wirkt durch die Gebete seiner Kinder. Wir beten, weil das Gebet den Himmel wirklich bewegt; und wir vertrauen Gott, der das Ende wirklich kennt, wie beides zusammenhängt.
 4. **Beide Seiten können dieses Gebet beten.** Der Calvinist betet es mit Betonung auf *„im Voraus bestimmt“*; der Arminianer mit Betonung auf *„gib deinen Knechten, mit allem Freimut dein Wort zu reden“*. Aber die Gemeinde hat es als ein Gebet gebetet.
+5. **Beide Enden des Seils.** Diese Gemeinde tut beides, was die zwei Systeme in der Praxis manchmal fallen lassen. Der praktische Fehler des Hyper-Calvinismus war, wegen der Erwählung mit dem Predigen aufzuhören. Der praktische Fehler des volkstümlichen Arminianismus ist, mit dem Beten aufzuhören, als ob alles von der Antwort des Menschen abhinge. Die Gemeinde in Jerusalem betet, dass Gott seine Hand ausstreckt, und *„gib deinen Knechten, mit allem Freimut dein Wort zu reden“*. So predigen wir jedem Menschen, als hinge seine Rettung davon ab, ob er dieses Wort annimmt – denn so ist es. Und wir beten um offene Herzen, als würde niemand antworten, wenn Gott nicht wirkt – denn niemand wird es tun. Paulus hat dasselbe getan. Er konnte Römer 9, das stärkste Kapitel über die Erwählung im Neuen Testament, und Römer 10 mit seiner Kette menschlicher Mittel unmittelbar hintereinander schreiben, ohne irgendeinen Widerspruch zu empfinden.
 
 ## Für das Leben heute
 
@@ -38,6 +39,8 @@ Es fällt auf, worum sie nicht bitten. Sie bitten nicht: ‚Mach uns sicher.‘ 
 
 Hier sehen wir auch die Antinomie in der Praxis. Die Gemeinde glaubt, dass Gott alles im Voraus bestimmt hat – und sie betet, als ob ihr Gebet den Unterschied macht. Sie hält das Seil an beiden Enden fest, nicht in einer Studierstube, sondern in einer Gebetsstunde mitten in der Krise.
 
+Sieh dir an, wie ihr Gebet in den Versen 29–30 aufgebaut ist: *„gib deinen Knechten, mit allem Freimut dein Wort zu reden, indem du deine Hand ausstreckst“*. Die Gemeinde redet, und Gott wirkt – in einem Satz. Die meisten von uns halten in der Praxis nur eines von beiden fest. Manche beten jahrelang für einen Nachbarn oder Kollegen, reden aber nie mit ihm über Jesus. Andere reden und argumentieren und überzeugen, beten aber wenig, als hinge alles vom richtigen Argument ab. Beide Enden festzuhalten heißt: Du betest um ein offenes Herz, weil nur Gott es öffnen kann, und du öffnest deinen Mund, weil Gott durch deine Worte wirkt.
+
 Ein Schritt für heute: Denk an eine Lage, in der du Angst hast, über deinen Glauben zu reden. Bete das Gebet von Vers 29 darüber: ‚Herr, sieh darauf … und gib mir allen Freimut, dein Wort zu reden.‘
 
 ### Fragen zur persönlichen Besinnung
@@ -45,6 +48,7 @@ Ein Schritt für heute: Denk an eine Lage, in der du Angst hast, über deinen Gl
 - **Wo fange ich an?** Wenn ich unter Druck bin, beginnt mein Gebet bei meinem Problem oder bei dem, wer Gott ist (Vers 24)?
 - **Gemeinsam:** Mit wem bete ich in schweren Zeiten zusammen? Gibt es eine Gruppe von Gläubigen, mit der ich „einmütig“ beten kann?
 - **Sicherheit oder Freimut:** Worum bete ich mehr – um ein leichtes Leben oder um Freimut zum Zeugnis (Vers 29)?
+- **Bete ich, oder rede ich?** Denk an jemanden, der Jesus nicht kennt. Bete ich für ihn, ohne je mit ihm zu reden, oder rede ich mit ihm, ohne für ihn zu beten (Verse 29–30)?
 - **Souveränität und Mut:** Wie kann mich das Wissen, dass Gott alles in der Hand hat, heute mutiger machen?
 
 ## Gebet
