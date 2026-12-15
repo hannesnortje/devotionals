@@ -28,6 +28,7 @@ Lydia stammt aus Thyatira in Kleinasien, einer Stadt, die für ihre Färberei un
 2. **Lydia hat gehört, und sie hat geantwortet.** Lukas sagt nicht nur, dass der Herr ihr das Herz öffnete, sondern auch, dass sie zuhörte, getauft wurde und ihr Haus öffnete. Ihre Antwort war wirklich ihre. Und doch war die Antwort etwas, das der Herr in ihr getan hat. Lukas verspürt kein Bedürfnis, beides gegeneinander auszuspielen.
 3. **Gott wirkt durch die Predigt.** Der Herr öffnet Lydias Herz, während Paulus redet. Das verborgene Werk Gottes und das sichtbare Werk des Predigers sind keine Konkurrenten. Darum darf die Kirche die Erwählung nie als Grund benutzen, mit dem Predigen aufzuhören.
 4. **Das geöffnete Herz führt zum offenen Haus.** Lydias Bekehrung beginnt am Fluss und endet an ihrer Haustür. Die erste Hausgemeinde Europas (Apostelgeschichte 16,40) beginnt bei einer Frau, deren Herz und Haus sich beide geöffnet haben.
+5. **Beide Enden des Seils.** Gestern haben wir gesagt, dass Gnade widerstanden werden kann. Heute müssen wir ebenso deutlich sagen: Wenn jemand Ja sagt, ist das nicht seine eigene Leistung. Lukas schreibt nicht: ‚Lydia öffnete ihr Herz‘, sondern: *„Der Herr öffnete ihr das Herz“*. Auch das arminianische Ende des Seils kann losgelassen werden – wenn Gnade nur noch ein Angebot ist, das der Mensch selbst aktivieren muss, und der Bekehrte im Stillen stolz wird auf seine gute Wahl. Genau das ist die Gefahr, die wir an Tag 11 eingeräumt haben: dass Verdienst wieder eingeschmuggelt wird. Die Reihe hält beide Wahrheiten fest, auch wenn wir sie nicht versöhnen können. Das Nein ist wirklich das des Menschen, und das Ja ist wirklich Gottes Werk. Wer verloren geht, hat der Gnade widerstanden; wer gerettet wird, dessen Herz hat die Gnade geöffnet. Das ist kein Kompromiss. Es ist die Antinomie, die die Bibel selbst in einem Vers festhält: Lydia *hörte zu*, und der Herr öffnete ihr das Herz.
 
 ## Für das Leben heute
 
@@ -37,11 +38,14 @@ Das verändert, wie wir Zeugnis geben. Deine Aufgabe ist nicht, das Herz eines M
 
 Es verändert auch, wie wir selbst zuhören. Lydia hat weiter zugehört. Wenn du die Bibel liest oder eine Predigt hörst, kannst du um das bitten, was Jesus für die Emmausjünger getan hat: ‚Herr, öffne mein Herz, damit ich auf dein Wort achte.‘
 
+Das betrifft die Art, wie wir unsere eigenen Bekehrungsgeschichten erzählen. Wir können sie als Geschichte einer guten Entscheidung erzählen: ‚Ich habe das Evangelium gehört und mich entschieden zu glauben.‘ Das ist wahr, aber es ist nur die Hälfte. Lydias Geschichte wird anders erzählt: Sie hörte zu, und der Herr öffnete ihr das Herz. Wer seine Bekehrung so erzählt, wird auch anders für andere beten. Wir werden nicht nur beten, dass Menschen richtig wählen, sondern dass der Herr ihre Herzen öffnet – und dann werden wir reden, wie Paulus am Fluss, damit es etwas gibt, worauf man hören kann.
+
 Ein Schritt für heute: Beginne dein Bibellesen heute mit dem Gebet: ‚Herr, öffne mein Herz.‘ Und bete dann dasselbe Gebet für einen Menschen, mit dem du diese Woche über Jesus reden möchtest.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Zwei Seiten:** Lydia hörte zu, und der Herr öffnete ihr das Herz (Vers 14). Welche Seite dieses Satzes betonst du gewöhnlich, und warum?
+- **Meine eigene Geschichte:** Wie erzählst du deine eigene Bekehrung: als Geschichte deiner guten Entscheidung oder als Geschichte eines Herzens, das der Herr geöffnet hat? Und wie betest du für andere: dass sie richtig wählen oder dass der Herr ihre Herzen öffnet (Vers 14)?
 - **Predigt:** Was lehrt uns Lydias Geschichte darüber, wie Gott durch die Predigt wirkt? Was bedeutet das für die Art, wie ich Zeugnis gebe?
 - **Zuhören:** Bin ich jemand, der weiter auf Gottes Wort hört, oder höre ich nur zu, wenn es leicht ist?
 - **Ein offenes Haus:** Ist mein geöffnetes Herz schon zu einem offenen Haus geworden? Wen kann ich diese Woche gastfreundlich aufnehmen (Vers 15)?

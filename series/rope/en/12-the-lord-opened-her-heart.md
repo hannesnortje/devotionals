@@ -28,6 +28,7 @@ Lydia comes from Thyatira in Asia Minor, a city known for its dyeing and its gui
 2. **Lydia heard, and she responded.** Luke does not only say that the Lord opened her heart, but also that she listened, was baptised and opened her house. Her response was truly hers. And yet the response was something the Lord did in her. Luke feels no need to play the two off against each other.
 3. **God works through preaching.** The Lord opens Lydia's heart while Paul is speaking. God's hidden work and the preacher's visible work are not rivals. That is why the church may never use election as a reason to stop preaching.
 4. **The opened heart leads to an open house.** Lydia's conversion begins by the river and ends at her front door. The first house church in Europe (Acts 16:40) begins with a woman whose heart and house were both opened.
+5. **Both ends of the rope.** Yesterday we said that grace can be resisted. Today we must say just as clearly: when someone says yes, it is not his own achievement. Luke does not write, 'Lydia opened her heart', but: *"The Lord opened her heart"*. The Arminian end of the rope can also be let go – when grace becomes merely an offer that a person must activate himself, and the convert quietly becomes proud of his good choice. That is exactly the danger we admitted on day 11: that merit is smuggled back in. The series holds both truths, even though we cannot reconcile them. The no is truly the person's own, and the yes is truly God's work. Whoever is lost has resisted grace; whoever is saved has had his heart opened by grace. This is not a compromise. It is the antinomy that the Bible itself holds in one verse: Lydia *was listening*, and the Lord opened her heart.
 
 ## Living It Out
 
@@ -37,11 +38,14 @@ That changes how we bear witness. Your task is not to break open someone's heart
 
 It also changes how we listen ourselves. Lydia kept listening. When you read the Bible or hear a sermon, you can ask for what Jesus did for the disciples on the road to Emmaus: 'Lord, open my heart to pay attention to your word.'
 
+This affects the way we tell our own conversion stories. We can tell them as the story of a good decision: 'I heard the gospel and chose to believe.' That is true, but it is only half. Lydia's story is told differently: she was listening, and the Lord opened her heart. Whoever tells his conversion like that will also pray differently for others. We will not only pray that people choose rightly, but that the Lord opens their hearts – and then we will speak, like Paul at the river, so that there is something to listen to.
+
 A step for today: Begin your Bible reading today with the prayer: 'Lord, open my heart.' And then pray the same prayer for one person you want to talk to about Jesus this week.
 
 ### Questions for Personal Reflection
 
 - **Two sides:** Lydia was listening, and the Lord opened her heart (verse 14). Which side of this sentence do you usually stress, and why?
+- **My own story:** How do you tell your own conversion: as the story of your good decision, or as the story of a heart the Lord opened? And how do you pray for others: that they will choose rightly, or that the Lord will open their hearts (verse 14)?
 - **Preaching:** What does Lydia's story teach us about how God works through preaching? What does that mean for the way I bear witness?
 - **Listening:** Am I someone who keeps listening to God's word, or do I only listen when it is easy?
 - **An open house:** Has my opened heart already become an open house? Whom can I welcome this week (verse 15)?

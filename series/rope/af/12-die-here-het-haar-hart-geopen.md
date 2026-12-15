@@ -28,6 +28,7 @@ Lidia kom van Tiatira in Klein-Asië, 'n stad bekend vir sy kleurstof en sy gild
 2. **Lidia het gehoor, en sy het geantwoord.** Lukas sê nie net dat die Here haar hart geopen het nie, maar ook dat sy geluister het, gedoop is en haar huis oopgemaak het. Haar antwoord was regtig hare. En tog was die antwoord iets wat die Here in haar gedoen het. Lukas voel nie die behoefte om die twee teen mekaar af te speel nie.
 3. **God werk deur die prediking.** Die Here open Lidia se hart terwyl Paulus praat. Die verborge werk van God en die sigbare werk van die prediker is nie mededingers nie. Daarom kan die kerk die uitverkiesing nooit as rede gebruik om op te hou preek nie.
 4. **Die geopende hart lei tot 'n oop huis.** Lidia se bekering begin by die rivier en eindig by haar voordeur. Die eerste huiskerk in Europa (Handelinge 16:40) begin by 'n vrou wie se hart en huis albei oopgegaan het.
+5. **Albei ente van die tou.** Gister het ons gesê dat genade weerstaan kan word. Vandag moet ons net so duidelik sê: wanneer iemand ja sê, is dit nie sy eie prestasie nie. Lukas skryf nie: 'Lidia het haar hart oopgemaak' nie, maar: *"Die Here het haar hart geopen"*. Die Arminiaanse kant van die tou kan ook losgelaat word – wanneer genade net 'n aanbod word wat die mens self moet aktiveer, en die bekeerling stilweg trots word op sy goeie keuse. Dit is presies die gevaar wat ons op dag 11 erken het: dat verdienste teruggesmokkel word. Die reeks hou albei waarhede vas, al kan ons dit nie versoen nie. Die nee is werklik die mens s'n, en die ja is werklik God se werk. Wie verlore gaan, het genade weerstaan; wie gered word, se hart is deur genade oopgemaak. Dit is nie 'n kompromis nie. Dit is die antinomie wat die Bybel self in een vers vashou: Lidia het *geluister*, en die Here het haar hart geopen.
 
 ## Praktiese Toepassing
 
@@ -37,11 +38,14 @@ Dit verander hoe ons getuig. Jou taak is nie om iemand se hart oop te breek nie;
 
 Dit verander ook hoe ons self luister. Lidia het aanhou luister. Wanneer jy die Bybel lees of 'n preek hoor, kan jy bid wat Jesus vir die Emmausgangers gedoen het: 'Here, open my hart om ag te gee op u woord.'
 
+Dit raak die manier waarop ons ons eie bekeringsverhale vertel. Ons kan dit vertel as die verhaal van 'n goeie besluit: 'Ek het die evangelie gehoor en gekies om te glo.' Dit is waar, maar dit is net die helfte. Lidia se verhaal word anders vertel: sy het geluister, en die Here het haar hart oopgemaak. Wie sy bekering so vertel, sal ook anders vir ander bid. Ons sal nie net bid dat mense reg kies nie, maar dat die Here hulle harte oopmaak – en dan sal ons praat, soos Paulus by die rivier, sodat daar iets is om na te luister.
+
 'n Stap vir vandag: Begin jou Bybellees vandag met die gebed: 'Here, open my hart.' En bid dan dieselfde gebed vir een persoon met wie jy hierdie week oor Jesus wil praat.
 
 ### Vrae vir Selfondersoek
 
 - **Twee kante:** Lidia het geluister, en die Here het haar hart geopen (vers 14). Watter kant van hierdie sin beklemtoon jy gewoonlik, en waarom?
+- **My eie verhaal:** Hoe vertel jy jou eie bekering: as die verhaal van jou goeie besluit, of as die verhaal van 'n hart wat die Here oopgemaak het? En hoe bid jy vir ander: dat hulle reg sal kies, of dat die Here hulle harte sal open (vers 14)?
 - **Prediking:** Wat leer Lidia se verhaal ons oor hoe God deur die prediking werk? Wat beteken dit vir die manier waarop ek getuig?
 - **Luister:** Is ek iemand wat aanhou luister na God se woord, of luister ek net wanneer dit maklik is?
 - **'n Oop huis:** Het my geopende hart al 'n oop huis geword? Wie kan ek hierdie week gasvry ontvang (vers 15)?
