@@ -28,6 +28,7 @@ Remarkably, both sides of the debate appear in the same conversation. On the one
 2. **Jesus is the bread of life.** Before we argue about the Father's drawing, we must remember where we are drawn to: to a Person who satisfies the hunger and thirst of the soul.
 3. **Whoever comes is never sent away.** This is a promise for every seeking heart. You do not first have to find out whether you are elect before you come. Come, and you will not be cast out.
 4. **The Bible holds both sides in one conversation.** *"All that the Father gives me will come to me"* and *"everyone who sees the Son and believes in him"* stand side by side. We do not have to drop either.
+5. **Both ends of the rope.** In verses 44–45 the two ends lie against each other. God's end: *"No one can come to me unless the Father who sent me draws him"*. The human end: *"Everyone who has heard and learned from the Father comes to me"*. The Father does not pull with ropes from outside, but through a voice that is heard and a lesson that is learned. His drawing does not happen past a person's mind and will, but through them. Whoever lets go of God's end turns coming to Jesus into a decision a person makes on his own. Whoever lets go of the human end turns the drawing into a mechanical dragging, like a net full of fish that have no choice – and then the invitation *"whoever comes to me"* (verse 37) becomes empty words. Whether this drawing can be resisted is the one question on which Calvinist and Arminian really differ. We come to it on days 11 and 12; today we hold fast to what both confess: no one comes without the Father, and whoever comes is not sent away.
 
 ## Living It Out
 
@@ -37,6 +38,8 @@ If you long for Jesus, if you are hungry for the bread of life, that is itself a
 
 But John 6 also warns. The crowd saw Jesus and yet did not believe (verse 36). They wanted bread, not the Bread. It is possible to be close to Jesus, in church, at the Lord's Supper, and still only seek what he gives instead of him.
 
+This changes how we pray for others and talk with them. If the Father draws by people hearing and learning, then our prayers and our words both have a place. We pray, because no one comes unless the Father draws; we cannot drag anyone to Jesus ourselves. And we speak, explain, invite, because the Father draws through words that are heard. Whoever only prays and never speaks lets go of the human end. Whoever only speaks and never prays lets go of God's end. The evangelist who holds both ends prays like someone who expects everything from God, and speaks like someone who knows that God wants to work through his words.
+
 A step for today: Bring your hunger to Jesus today – not only your requests, but yourself. Say to him: 'Lord, you are the bread of life. I come to you.'
 
 ### Questions for Personal Reflection
@@ -44,6 +47,7 @@ A step for today: Bring your hunger to Jesus today – not only your requests, b
 - **Gift or Giver?** Do you seek from Jesus mainly what he can give you, or do you seek him (verses 35–36)?
 - **Election:** Has the question "Am I elect?" ever made you uneasy? What does verse 37 say to you?
 - **Drawn:** Where do you see, looking back, the Father's drawing in your life – people, words, circumstances that led you to Jesus (verse 44)?
+- **Pray and speak:** For whom are you praying that the Father will draw him or her? And are you also talking with that person, so that there is something to hear and to learn (verses 44–45)? Which of the two comes more easily to you?
 - **Taught:** Do you let yourself be taught by God, through his word and his Spirit, or do you only hear what you want to hear (verse 45)?
 
 ## Prayer

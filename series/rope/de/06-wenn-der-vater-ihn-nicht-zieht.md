@@ -28,6 +28,7 @@ Bemerkenswert ist, dass beide Seiten der Debatte im selben Gespräch vorkommen. 
 2. **Jesus ist das Brot des Lebens.** Bevor wir über das Ziehen des Vaters streiten, müssen wir uns erinnern, wohin gezogen wird: zu einer Person, die den Hunger und den Durst der Seele stillt.
 3. **Wer kommt, wird niemals weggeschickt.** Das ist eine Verheißung für jedes suchende Herz. Du musst nicht erst herausfinden, ob du erwählt bist, bevor du kommst. Komm, und du wirst nicht hinausgestoßen.
 4. **Die Bibel hält beide Seiten in einem Gespräch.** *„Alles, was mir der Vater gibt, wird zu mir kommen“* und *„jeder, der den Sohn sieht und an ihn glaubt“* stehen nebeneinander. Wir müssen keines von beiden fallen lassen.
+5. **Beide Enden des Seils.** In den Versen 44–45 liegen die beiden Enden aneinander. Gottes Ende: *„Niemand kann zu mir kommen, wenn der Vater, der mich gesandt hat, ihn nicht zieht“*. Das Ende des Menschen: *„Jeder, der vom Vater gehört und gelernt hat, kommt zu mir“*. Der Vater zieht nicht mit Seilen von außen, sondern durch eine Stimme, die gehört, und eine Lektion, die gelernt wird. Sein Ziehen geschieht nicht am Verstand und Willen des Menschen vorbei, sondern durch sie hindurch. Wer Gottes Ende loslässt, macht das Kommen zu Jesus zu einer Entscheidung, die der Mensch auf eigene Faust trifft. Wer das Ende des Menschen loslässt, macht das Ziehen zu einem mechanischen Schleppen, wie ein Netz voller Fische, die keine Wahl haben – und dann wird die Einladung *„wer zu mir kommt“* (Vers 37) zu leeren Worten. Ob dieses Ziehen widerstanden werden kann, ist die eine Frage, in der Calvinist und Arminianer wirklich verschieden sind. Wir kommen an Tag 11 und 12 dazu; heute halten wir an dem fest, was beide bekennen: Niemand kommt ohne den Vater, und wer kommt, wird nicht weggeschickt.
 
 ## Für das Leben heute
 
@@ -37,6 +38,8 @@ Wenn du dich nach Jesus sehnst, wenn du Hunger hast nach dem Brot des Lebens, da
 
 Aber Johannes 6 warnt auch. Die Menge hat Jesus gesehen und doch nicht geglaubt (Vers 36). Sie wollte Brot, nicht das Brot. Es ist möglich, nahe bei Jesus zu sein, in der Kirche, beim Abendmahl, und doch nur zu suchen, was er gibt, statt ihn selbst.
 
+Das verändert, wie wir für andere beten und mit ihnen reden. Wenn der Vater zieht, indem Menschen hören und lernen, dann haben unser Gebet und unsere Worte beide ihren Platz. Wir beten, denn niemand kommt, wenn der Vater nicht zieht; wir können niemanden selbst zu Jesus schleppen. Und wir reden, erklären, laden ein, denn der Vater zieht durch Worte, die gehört werden. Wer nur betet und nie redet, lässt das Ende des Menschen los. Wer nur redet und nie betet, lässt Gottes Ende los. Der Evangelist, der beide Enden festhält, betet wie jemand, der alles von Gott erwartet, und redet wie jemand, der weiß, dass Gott durch seine Worte wirken will.
+
 Ein Schritt für heute: Bring heute deinen Hunger zu Jesus – nicht nur deine Bitten, sondern dich selbst. Sag zu ihm: ‚Herr, du bist das Brot des Lebens. Ich komme zu dir.‘
 
 ### Fragen zur persönlichen Besinnung
@@ -44,6 +47,7 @@ Ein Schritt für heute: Bring heute deinen Hunger zu Jesus – nicht nur deine B
 - **Gabe oder Geber?** Suchst du bei Jesus vor allem, was er dir geben kann, oder suchst du ihn selbst (Verse 35–36)?
 - **Erwählung:** Hat dich die Frage „Bin ich erwählt?“ schon einmal unruhig gemacht? Was sagt dir Vers 37?
 - **Gezogen:** Wo siehst du im Rückblick das Ziehen des Vaters in deinem Leben – Menschen, Worte, Umstände, die dich zu Jesus geführt haben (Vers 44)?
+- **Beten und reden:** Für wen betest du, dass der Vater ihn oder sie zieht? Und redest du auch mit diesem Menschen, damit es etwas zu hören und zu lernen gibt (Verse 44–45)? Was von beidem fällt dir leichter?
 - **Gelehrt:** Lässt du dich von Gott lehren, durch sein Wort und seinen Geist, oder hörst du nur, was du hören willst (Vers 45)?
 
 ## Gebet

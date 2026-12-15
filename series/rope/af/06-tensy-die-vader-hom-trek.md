@@ -28,6 +28,7 @@ Merkwaardig is dat albei kante van die debat in dieselfde gesprek voorkom. Aan d
 2. **Jesus is die brood van die lewe.** Voor ons oor die trek van die Vader stry, moet ons onthou waarheen getrek word: na 'n Persoon wat die honger en die dors van die siel stil.
 3. **Wie kom, word nooit weggestuur nie.** Dit is 'n belofte vir elke soekende hart. Jy hoef nie eers uit te vind of jy uitverkies is voordat jy kom nie. Kom, en jy sal nie uitgewerp word nie.
 4. **Die Bybel hou albei kante in een gesprek.** *"Alles wat die Vader aan My gee, sal na My toe kom"* en *"elkeen wat … in Hom glo"* staan langs mekaar. Ons hoef nie een van die twee te laat val nie.
+5. **Albei ente van die tou.** In verse 44–45 lê die twee ente teen mekaar. God se ent: *"Niemand kan na My toe kom tensy die Vader … hom trek nie"*. Die mens se ent: *"Elkeen wat van die Vader gehoor en geleer het, kom na My toe"*. Die Vader trek nie met toue van buite nie, maar deur 'n stem wat gehoor en 'n les wat geleer word. Sy trek gebeur nie verby die mens se verstand en wil nie, maar daardeur. Wie God se ent los, maak van die koms na Jesus 'n besluit wat die mens op eie houtjie neem. Wie die mens se ent los, maak van die trek 'n meganiese sleep, soos 'n net vol visse wat geen keuse het nie – en dan word die uitnodiging *"wie na My toe kom"* (vers 37) leë woorde. Of hierdie trek weerstaan kan word, is die een vraag waaroor Calvinis en Arminiaan werklik verskil. Ons kom op dag 11 en 12 daarby; vandag hou ons vas aan wat albei bely: niemand kom sonder die Vader nie, en wie kom, word nie weggestuur nie.
 
 ## Praktiese Toepassing
 
@@ -37,6 +38,8 @@ As jy na Jesus verlang, as jy honger is na die brood van die lewe, is dit self '
 
 Maar Johannes 6 waarsku ook. Die skare het Jesus gesien en tog nie geglo nie (vers 36). Hulle wou brood hê, nie die Brood nie. Dit is moontlik om naby Jesus te wees, in die kerk, by die nagmaal, en tog net te soek wat Hy gee in plaas van Hom self.
 
+Dit verander hoe ons vir ander bid en met hulle praat. As die Vader trek deurdat mense hoor en leer, dan het ons gebed en ons woorde albei 'n plek. Ons bid, want niemand kom tensy die Vader trek nie; ons kan niemand self na Jesus sleep nie. En ons praat, verduidelik, nooi uit, want die Vader trek deur woorde wat gehoor word. Wie net bid en nooit praat nie, los die mens se ent. Wie net praat en nooit bid nie, los God se ent. Die evangelis wat albei ente vashou, bid soos iemand wat alles van God verwag, en praat soos iemand wat weet dat God deur sy woorde wil werk.
+
 'n Stap vir vandag: Bring vandag jou honger na Jesus – nie net jou versoeke nie, maar jouself. Sê vir Hom: 'Here, U is die brood van die lewe. Ek kom na U toe.'
 
 ### Vrae vir Selfondersoek
@@ -44,6 +47,7 @@ Maar Johannes 6 waarsku ook. Die skare het Jesus gesien en tog nie geglo nie (ve
 - **Gawe of Gewer?** Soek jy by Jesus hoofsaaklik wat Hy vir jou kan gee, of soek jy Hom self (verse 35–36)?
 - **Uitverkiesing:** Het die vraag "Is ek uitverkies?" jou al onrustig gemaak? Wat sê vers 37 vir jou?
 - **Getrek:** Waar sien jy terugskouend die trek van die Vader in jou lewe – mense, woorde, omstandighede wat jou na Jesus gelei het (vers 44)?
+- **Bid en praat:** Vir wie bid jy dat die Vader hom of haar sal trek? En praat jy ook met daardie persoon, sodat daar iets is om te hoor en te leer (verse 44–45)? Watter een van die twee doen jy makliker?
 - **Geleer:** Laat jy jou deur God leer, deur sy woord en sy Gees, of hoor jy net wat jy wil hoor (vers 45)?
 
 ## Gebed
