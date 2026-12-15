@@ -29,10 +29,13 @@ Die vyandskap tussen Jode en Samaritane was bitter juis omdat dit 'n familietwis
 2. **Een beweging, nie twee nie.** Wat ook al verder in hierdie ongewone volgorde gebeur, die gevolg is duidelik: die Samaritaanse gelowiges word deur Petrus en Johannes aan die apostels in Jerusalem en so aan die een gemeenskap verbind. As die Gees onafhanklik op hulle geval het, sou die ou skeuring maklik weer kon ontstaan: 'n Samaritaanse kerk teenoor 'n Jerusalemse kerk, Gerisim teenoor Sion. In plaas daarvan word die twee sigbaar een.
 3. **God gebruik vervolging om sy werk te versprei.** Die verstrooiing wat soos 'n nederlaag gelyk het, word die saai van die evangelie. Wat mense bedoel om te vernietig, gebruik God om te bou.
 4. **Die evangelie bring blydskap en ware krag.** Simon die towenaar het die mense lank met indrukwekkende vertonings verbaas. Maar die *"goeie nuus van die koninkryk van God"* bring iets anders: genesing, bevryding en *"groot blydskap in daardie stad"*. Selfs Simon word getref, al sal die verhaal net ná ons gedeelte wys dat sy hart nog nie heeltemal reg was nie (8:18–24).
+5. **Een volk – nie vervang nie, en nie twee nie.** Esegiël het belowe dat God die twee stukke hout, Juda en Efraim, weer in sy hand een sal maak: een volk, met een koning (vgl. Esegiël 37:15–22). In Samaria begin dit gebeur. Die skeuring van eeue tussen noord en suid word geheel, en dit gebeur deur die Messias wat Filippus verkondig. Teen die dispensasionalisme: as God sy werk met Israel gedurende die kerkeeu opgeskort het, is dit vreemd dat die eerste groot uitbreiding van die gemeente juis die herstel van Israel se oudste breuk is. God se werk met Israel staan nie stil terwyl die kerk groei nie; dit gaan deur die evangelie voort. Teen die vervangingsteologie: God gee nie sy verdeelde huis op om iets nuuts te begin nie. Voordat Hy een heiden inbring, bring Hy sy eie huis bymekaar.
 
 ## Praktiese Toepassing
 
 Die verhaal van Samaria vra ons: Wie is my "Samaritane"? Nie die vreemdelinge ver weg nie, maar die mense naby wat amper soos ek is, en met wie daar juis daarom ou wrewel is. Dit kan 'n ander kerkverband wees, 'n familietak waarmee ons nie meer praat nie, 'n groep in ons volk met wie ons 'n bitter geskiedenis deel. Familietwiste is dikwels die moeilikste om te heel, juis omdat ons so baie gemeen het.
+
+Samaria leer ons dat God se werk met Israel nie 'n saak is wat net in die verlede of net in die toekoms lê nie. Dit gebeur nou reeds waar die evangelie verkondig word. Wie leer dat God tans net met die kerk besig is en eers later weer met Israel, kyk verby wat Lukas hier vertel. En wie leer dat God klaar is met Israel, moet verduidelik waarom die Gees soveel moeite doen om Israel se vervreemde broers by die gemeente in Jerusalem te voeg. Vir ons beteken dit: wanneer Joodse mense vandag Jesus as die Messias leer ken, is dit nie 'n eienaardigheid nie, maar presies wat God nog altyd belowe het.
 
 Dink aan Johannes. Dieselfde man wat eens vuur op 'n Samaritaanse dorp wou laat neerdaal, lê nou sy hande op Samaritane en bid dat hulle die Heilige Gees sal ontvang. Dit is wat die Gees met 'n mens doen. Hy verander nie net ons gedrag nie, maar ons houding teenoor die mense wat ons vroeër wou afskryf. Is daar iemand vir wie jy al "vuur uit die hemel" gevra het, en vir wie jy eerder seën moet vra?
 
@@ -44,6 +47,7 @@ En laastens: as jy vandag deur moeilikheid of teenstand "verstrooi" voel, onthou
 
 ### Vrae vir Selfondersoek
 
+- **God se werk met Israel:** Het jy geleer dat God nou net met die kerk besig is, en dat sy werk met Israel óf verby is, óf eers later weer begin? Wat sê die blydskap in Samaria daarvan (vers 8)?
 - **Jou Samaritane:** Met wie het jy 'n ou "familietwis", 'n mens of groep wat amper soos jy is, maar met wie daar bitterheid is (vers 5)?
 - **Vuur of seën?** Watter verandering het die Gees al in jou houding teenoor ander mense gebring, soos by Johannes (verse 14–17)?
 - **Verstrooi:** Is daar 'n moeilike verskuiwing in jou lewe wat God dalk wil gebruik om saad te saai (vers 4)?

@@ -29,10 +29,13 @@ The hostility between Jews and Samaritans was bitter precisely because it was a 
 2. **One movement, not two.** Whatever else is happening in this unusual sequence, the result is clear: the Samaritan believers are joined through Peter and John to the apostles in Jerusalem and so to the one community. Had the Spirit fallen on them independently, the old division could easily have arisen again: a Samaritan church against a Jerusalem church, Gerizim against Zion. Instead the two become visibly one.
 3. **God uses persecution to spread his work.** The scattering that looked like a defeat becomes the sowing of the gospel. What people intend for destruction, God uses for building.
 4. **The gospel brings joy and true power.** Simon the magician had amazed people for a long time with impressive displays. But *"the good news of the kingdom of God"* brings something else: healing, deliverance and *"great joy in that city"*. Even Simon is touched, though the story just after our passage shows that his heart was not yet quite right (8:18–24).
+5. **One people – not replaced, and not two.** Ezekiel promised that God would make the two sticks, Judah and Ephraim, one again in his hand: one people, with one king (cf. Ezekiel 37:15–22). In Samaria this begins to happen. The centuries-old split between north and south is healed, and it happens through the Messiah whom Philip proclaims. Against dispensationalism: if God had suspended his work with Israel during the church age, it would be strange that the church's first great expansion is precisely the healing of Israel's oldest breach. God's work with Israel does not stand still while the church grows; it goes on through the gospel. Against replacement theology: God does not give up his divided house to start something new. Before he brings in a single Gentile, he gathers his own house.
 
 ## Living It Out
 
 The story of Samaria asks us: Who are my "Samaritans"? Not the strangers far away, but the people nearby who are almost like me, and with whom, precisely for that reason, there is old resentment. It may be another denomination, a branch of the family we no longer speak to, a group in our nation with whom we share a bitter history. Family quarrels are often the hardest to heal, precisely because we have so much in common.
+
+Samaria teaches us that God's work with Israel is not a matter that lies only in the past or only in the future. It is already happening wherever the gospel is proclaimed. Whoever teaches that God is now busy only with the church and will turn to Israel again later overlooks what Luke tells here. And whoever teaches that God is finished with Israel must explain why the Spirit goes to so much trouble to add Israel's estranged brothers to the church in Jerusalem. For us this means: when Jewish people today come to know Jesus as the Messiah, it is not an oddity, but exactly what God has always promised.
 
 Think of John. The same man who once wanted to call down fire on a Samaritan village now lays his hands on Samaritans and prays that they will receive the Holy Spirit. That is what the Spirit does with a person. He changes not only our behaviour but our attitude towards the people we once wanted to write off. Is there someone for whom you have asked for "fire from heaven", and for whom you ought rather to ask for blessing?
 
@@ -44,6 +47,7 @@ A step for today: think of one "Samaritan" in your life, and pray today specific
 
 ### Questions for Personal Reflection
 
+- **God's work with Israel:** Were you taught that God is now busy only with the church, and that his work with Israel is either over or will only begin again later? What does the joy in Samaria say about that (verse 8)?
 - **Your Samaritans:** With whom do you have an old "family quarrel", a person or group almost like you, but with whom there is bitterness (verse 5)?
 - **Fire or blessing?** What change has the Spirit already brought about in your attitude towards other people, as with John (verses 14–17)?
 - **Scattered:** Is there a difficult move or change in your life that God may want to use to sow seed (verse 4)?
