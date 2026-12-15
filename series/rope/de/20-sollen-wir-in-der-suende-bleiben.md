@@ -30,6 +30,7 @@ Der Vorwurf hat jeden Reformator getroffen, der die Gnade freimütig gepredigt h
 2. **Die Antwort liegt in der Verbindung mit Christus.** Paulus beantwortet den Vorwurf nicht mit einer neuen Regel, sondern mit einer neuen Identität: Wir sind mit Christus gekreuzigt, begraben und auferweckt. Wer in ihm ist, hat einen neuen Herrn.
 3. **Beide Seiten müssen den Vorwurf ernst nehmen.** Der Calvinist muss dafür sorgen, dass seine Lehre von der Beharrlichkeit nicht in Sorglosigkeit verfällt. Der Arminianer muss dafür sorgen, dass seine Betonung der menschlichen Antwort nicht in eine neue Gesetzlichkeit verfällt. Paulus zeigt beiden den Weg.
 4. **Das Gesetz wird bestätigt.** Die Gnade setzt das Gesetz nicht außer Kraft, sondern bestätigt es (3,31). Das Gesetz zeigt, was der heilige Gott will; die Gnade schenkt das neue Herz, das es begehrt.
+5. **Beide Enden des Seils.** Hier lohnt sich eine geschichtliche Randbemerkung. Abstrakt betrachtet kann der Vorwurf des Antinomismus gegen jede Lehre von der Gnade durch den Glauben erhoben werden. Aber in der tatsächlichen Geschichte der Kirche hat die Versuchung zu einem sorglosen Leben stärker auf der reformierten Seite gelastet als auf der arminianischen. Luthers Kampf war mit seinem eigenen Schüler, nicht mit einem Arminianer. Die *Marrow*-Kontroverse im Schottland des achtzehnten Jahrhunderts war ein Streit innerhalb der reformierten Kirche. Tobias Crisp und die englischen antinomistischen Prediger des siebzehnten Jahrhunderts waren Calvinisten. Die quietistische Haltung der Hyper-Calvinisten – ‚Wenn Gott sie retten will, wird er es ohne unser Mühen tun‘ – war eine reformierte Versuchung, keine wesleyanische. Der Grund ist einfach: Eine Lehre von bedingungsloser Heilsgewissheit lässt sich leichter verdrehen zu ‚Es kommt nicht darauf an, wie ich lebe‘. Der reife Calvinismus hat diesen Kampf oft großartig geführt; er selbst ist nicht antinomistisch. Aber wer den Vorwurf gegen den Arminianer schwingt, schwingt ein Schwert, das öfter auf sein eigenes Haus gerichtet war. Die Antwort liegt nicht darin, das richtige System zu wählen, sondern in der Art, wie Paulus selbst beide Enden festhält: *„ihr seid nicht unter dem Gesetz, sondern unter der Gnade“* (Vers 14) – und doch: *„Ganz und gar nicht!“*
 
 ## Für das Leben heute
 
@@ -39,12 +40,15 @@ Das verändert, wie wir mit der Sünde umgehen. Wir kämpfen nicht gegen die Sü
 
 Und so schließt der vierte Teil mit dem Seil in beiden Händen. Wir sind allein aus Gnade gerettet, und wir sind gerettet, um heilig zu leben. Wer nur das eine Ende festhält, fällt entweder in Gesetzlichkeit oder in Sorglosigkeit. Paulus hält beides fest.
 
+Es gibt zwei Sätze, die ein Gläubiger niemals sagen kann. Der erste lautet: ‚Ich bin erwählt, also kann ich ungehindert sündigen.‘ Wer das sagen kann, hat die Erwählung so tief missverstanden, dass der Satz selbst ein Beweis gegen den Anspruch ist. Der zweite lautet: ‚Die Warnungen beweisen, dass meine Rettung von mir abhängt.‘ Wer das sagt, hat die Gnade wieder in einen Lohn verwandelt. Der erste Satz lässt das Ende der menschlichen Verantwortung los; der zweite das Ende der Gnade Gottes. Römer 6 hält beide fest: Du bist nicht unter dem Gesetz, sondern unter der Gnade – und gerade darum stellst du Gott deine Glieder zur Verfügung.
+
 Ein Schritt für heute: Bete heute Morgen Vers 13 über jeden Teil deines Tages: ‚Herr, ich stelle dir heute meine Hände, meine Zunge und meine Zeit zur Verfügung als Waffen der Gerechtigkeit.‘
 
 ### Fragen zur persönlichen Besinnung
 
 - **Das Ruhekissen:** Gibt es eine Sünde, die ich pflege, weil ich weiß, dass Gott ja vergibt (Vers 1)?
 - **Meine Identität:** Lebe ich aus dem Wissen, dass ich mit Christus gestorben und auferweckt bin, oder versuche ich nur, bessere Regeln zu befolgen (Verse 4–6)?
+- **Welchen Satz flüstere ich?** Welcher der beiden Sätze liegt meinem Herzen am nächsten: ‚Ich bin ja sowieso sicher‘ oder ‚Alles hängt von mir ab‘? Was sagen mir die Verse 11 und 14?
 - **Rechnen:** Was bedeutet es für mich heute, mich selbst „für tot für die Sünde, aber lebendig für Gott“ zu halten (Vers 11)?
 - **Waffen:** Welche meiner „Glieder“ – meine Augen, meine Zunge, meine Hände, meine Zeit – stehen im Augenblick im Dienst der Sünde (Vers 13)?
 

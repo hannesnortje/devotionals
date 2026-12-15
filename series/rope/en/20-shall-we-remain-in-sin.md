@@ -30,6 +30,7 @@ The charge has struck every Reformer who preached grace boldly. It struck Luther
 2. **The answer lies in union with Christ.** Paul does not answer the charge with a new rule, but with a new identity: we have been crucified, buried and raised with Christ. Whoever is in him has a new Lord.
 3. **Both sides must take the charge seriously.** The Calvinist must make sure that his doctrine of perseverance does not decay into carelessness. The Arminian must make sure that his stress on the human response does not decay into a new legalism. Paul shows both the way.
 4. **The law is upheld.** Grace does not nullify the law, but upholds it (3:31). The law shows what the holy God desires; grace gives the new heart that longs for it.
+5. **Both ends of the rope.** A historical aside is worth making here. In the abstract, the charge of antinomianism can be pressed against any doctrine of grace through faith. But in the actual history of the church, the temptation to careless living has pressed harder on the Reformed side than on the Arminian side. Luther's fight was with his own student, not with an Arminian. The Marrow Controversy in eighteenth-century Scotland was a quarrel within the Reformed church. Tobias Crisp and the English antinomian preachers of the seventeenth century were Calvinists. The quietism of the hyper-Calvinists – 'if God means to save them, he will do it without our striving' – was a Reformed temptation, not a Wesleyan one. The reason is simple: a doctrine of unconditional security is more easily twisted into 'it does not matter how I live'. Mature Calvinism has often fought this battle magnificently; it is not itself antinomian. But whoever wields the charge against the Arminian wields a sword that has more often been pointed at his own house. The answer is not found in choosing the right system, but in Paul's own way of holding both ends: *"you are not under law but under grace"* (verse 14) – and yet: *"Not at all!"*
 
 ## Living It Out
 
@@ -39,12 +40,15 @@ That changes how we deal with sin. We do not fight sin to earn God's favour, but
 
 And so the fourth part closes with the rope in both hands. We are saved by grace alone, and we are saved to live holy lives. Whoever holds only one end falls either into legalism or into carelessness. Paul holds both.
 
+There are two sentences a believer can never say. The first is: 'I am elect, therefore I can sin freely.' Anyone who can say that has misunderstood election so deeply that the saying itself is evidence against the claim. The second is: 'The warnings prove that my salvation is up to me.' Anyone who says that has turned grace back into wages. The first sentence lets go of the end of human responsibility; the second lets go of the end of God's grace. Romans 6 holds both: you are not under law but under grace – and precisely for that reason you present your members to God.
+
 A step for today: This morning, pray verse 13 over every part of your day: 'Lord, today I present my hands, my tongue and my time to you as weapons of righteousness.'
 
 ### Questions for Personal Reflection
 
 - **The pillow:** Is there a sin I cherish because I know God will forgive anyway (verse 1)?
 - **My identity:** Do I live from the knowledge that I have died and been raised with Christ, or am I just trying to follow better rules (verses 4–6)?
+- **Which sentence do I whisper?** Which of the two sentences lies closest to my heart: 'I am safe anyway' or 'It all depends on me'? What do verses 11 and 14 say to me?
 - **Reckoning:** What does it mean for me today to "consider yourselves dead to sin but alive to God" (verse 11)?
 - **Weapons:** Which of my "members" – my eyes, my tongue, my hands, my time – are standing in the service of sin at the moment (verse 13)?
 
