@@ -29,6 +29,7 @@ Notice too that the verb and the pronoun are plural: *"work out your own salvati
 2. **The church already confesses antinomies at the centre of the faith.** We confess one God in three Persons, though no one can explain how three are one. We confess that Jesus Christ is fully God and fully man, and at Chalcedon (451) the church refused to explain how, confessing only that his two natures are united "without confusion, without change, without division, without separation". Christ is not half God and half man; he is wholly both. Scripture calls marriage, in which two become one flesh, a profound mystery (Ephesians 5:31–32).
 3. **Our identity is gift and command at once.** *"For you have died, and your life is hidden with Christ in God"* (Colossians 3:3) – that is the gift. *"Put to death therefore what is earthly in you"* (Colossians 3:5) – that is the command. Already dead, and yet told to put to death.
 4. **If we can confess the Trinity and the two natures of Christ without being accused of cowardice, we can confess sovereignty and responsibility in the same way.** Even the physicist does as much with light, which behaves both as a wave and as a particle.
+5. **Both ends of the rope.** Here too stands the second great antinomy of this series: we are wholly lost, and yet wholly responsible. There are two ways to escape it. The fatalist says: 'I cannot, therefore I am not accountable.' The moralist says: 'I am accountable, therefore I must be able.' The gospel says: 'I cannot, and I am accountable, and I cry out for the grace that gives me what I cannot give myself.' That is exactly the shape of verses 12–13: *"work out your own salvation with fear and trembling, for it is God who is at work in you"*. The author of this series confesses it like this: 'I am not a Calvinist. I am not an Arminian. I am a Christian who confesses with Paul that from him and through him and to him are all things – and who confesses with the same Paul that I am to work out my salvation with fear and trembling, for it is God who is at work in me. Both. Always both.'
 
 ## Living It Out
 
@@ -38,11 +39,14 @@ Confess your sin as one who could not have done otherwise apart from grace, and 
 
 This text frees us from two burdens. The first is the burden of having to do everything yourself: you are not alone; God is at work in you, even in your will. The second is the burden of having nothing to do: your actions count; your obedience is the place where God's work becomes visible.
 
+The fatalist and the moralist both live in us. About a sin that has troubled you for years, the fatalist says: 'That is just how I am; I cannot help it.' The moralist says: 'I just need to try harder; next time I will be strong enough.' The one gives up, the other leans on himself. Paul shows a third way. Admit that you cannot. Take full responsibility all the same. Cry out for grace. And then get up and work, for God is at work in you. The series began with this prayer on day 1, and it is still the prayer of the believer: 'Give what You command, and command what You will.'
+
 A step for today: Choose one thing God is asking of you that you do not feel like doing. First pray: 'Lord, work in me the will.' Then do it, and thank him that he has worked it in you.
 
 ### Questions for Personal Reflection
 
 - **One half:** Which half of the sentence do I usually live out – "work out" or "God works"? What happens to me when I hold on to only one half?
+- **Fatalist or moralist?** When I wrestle with a stubborn sin, do I tend to say 'I cannot help it' or 'I just need to try harder'? What does the third way of verses 12–13 look like for me?
 - **Fear and trembling:** Is my obedience marked by reverence for God, by anxiety, or by indifference (verse 12)?
 - **The will:** Is there an area where I do not even have the *will* to obey God? Can I ask God to work the will in me too (verse 13)?
 - **Together:** How do we as a church work out our salvation together? With whom in my church might I need to make peace (cf. 4:2)?

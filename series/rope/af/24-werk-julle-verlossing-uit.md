@@ -29,6 +29,7 @@ Let ook op dat die werkwoord en die voornaamwoord meervoud is: *"werk julle verl
 2. **Die kerk bely reeds antinomieë in die middelpunt van die geloof.** Ons bely een God in drie Persone, al kan niemand verklaar hoe drie een is nie. Ons bely dat Jesus Christus ten volle God en ten volle mens is, en by Chalcedon (451) het die kerk geweier om te verklaar hoe, en net bely dat sy twee nature verenig is "sonder vermenging, sonder verandering, sonder skeiding, sonder verdeling". Christus is nie half God en half mens nie; Hy is ten volle albei. Die Skrif noem die huwelik, waarin twee een vlees word, 'n groot geheimenis (Efesiërs 5:31–32).
 3. **Ons identiteit is gawe en opdrag tegelyk.** *"Want julle het gesterf, en julle lewe is saam met Christus in God verborge"* (Kolossense 3:3) – dit is die gawe. *"Maak dan dood wat aards in julle is"* (Kolossense 3:5) – dit is die opdrag. Reeds dood, en tog word ons beveel om dood te maak.
 4. **As ons die Drie-eenheid en die twee nature van Christus kan bely sonder om van lafheid beskuldig te word, kan ons soewereiniteit en verantwoordelikheid op dieselfde manier bely.** Selfs die fisikus doen dit met lig, wat hom as sowel 'n golf as 'n deeltjie gedra.
+5. **Albei ente van die tou.** Hier staan ook die tweede groot antinomie van hierdie reeks: die mens is ten volle verlore, en tog ten volle verantwoordelik. Daar is twee maniere om daaruit te ontsnap. Die fatalis sê: 'Ek kan nie, daarom is ek nie verantwoordelik nie.' Die moralis sê: 'Ek is verantwoordelik, daarom moet ek daartoe in staat wees.' Die evangelie sê: 'Ek kan nie, en ek is verantwoordelik, en ek roep uit om die genade wat aan my gee wat ek myself nie kan gee nie.' Dit is presies die vorm van verse 12–13: *"werk julle verlossing uit met vrees en bewing, want dit is God wat in julle werk"*. Die skrywer van hierdie reeks bely dit so: 'Ek is nie 'n Calvinis nie. Ek is nie 'n Arminiaan nie. Ek is 'n Christen wat saam met Paulus bely dat alle dinge uit Hom en deur Hom en tot Hom is – en wat saam met dieselfde Paulus bely dat ek my verlossing moet uitwerk met vrees en bewing, want dit is God wat in my werk. Albei. Altyd albei.'
 
 ## Praktiese Toepassing
 
@@ -38,11 +39,14 @@ Bely jou sonde as iemand wat sonder genade nie anders sou kon nie, en veg teen j
 
 Hierdie teks bevry ons van twee laste. Die eerste is die las om alles self te moet doen: Jy is nie alleen nie; God werk in jou, selfs in jou wil. Die tweede is die las om niks te doen nie: Jou dade tel; jou gehoorsaamheid is die plek waar God se werk sigbaar word.
 
+Die fatalis en die moralis woon albei in ons. Oor 'n sonde wat jou al jare pla, sê die fatalis: 'So is ek nou maar; ek kan nie anders nie.' Die moralis sê: 'Ek moet net harder probeer; volgende keer sal ek sterk genoeg wees.' Die een gee op, die ander leun op homself. Paulus wys 'n derde weg. Erken dat jy nie kan nie. Neem tog volle verantwoordelikheid. Roep uit om genade. En staan dan op en werk, want God werk in jou. Met hierdie gebed het die reeks op dag 1 begin, en dit is steeds die gebed van die gelowige: 'Gee wat U beveel, en beveel wat U wil.'
+
 'n Stap vir vandag: Kies een ding wat God van jou vra en waarvoor jy nie lus het nie. Bid eers: 'Here, werk in my die wil.' Doen dit dan, en dank Hom dat Hy dit in jou gewerk het.
 
 ### Vrae vir Selfondersoek
 
 - **Een helfte:** Watter helfte van die sin leef ek gewoonlik uit – "werk uit" of "God werk"? Wat gebeur met my wanneer ek net die een helfte vashou?
+- **Fatalis of moralis?** Wanneer ek met 'n hardnekkige sonde worstel, sê ek eerder 'Ek kan nie anders nie' of 'Ek moet net harder probeer'? Hoe lyk die derde weg van verse 12–13 vir my?
 - **Vrees en bewing:** Is my gehoorsaamheid gekenmerk deur eerbied vir God, of deur angs, of deur onverskilligheid (vers 12)?
 - **Die wil:** Is daar 'n terrein waar ek nie eens die *wil* het om God te gehoorsaam nie? Kan ek God vra om ook die wil in my te werk (vers 13)?
 - **Saam:** Hoe werk ons as gemeente saam ons verlossing uit? Met wie in my gemeente moet ek dalk vrede maak (vgl. 4:2)?

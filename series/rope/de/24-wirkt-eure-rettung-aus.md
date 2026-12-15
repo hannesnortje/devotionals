@@ -29,6 +29,7 @@ Achte auch darauf, dass Verb und Fürwort im Plural stehen: *„wirkt eure Rettu
 2. **Die Kirche bekennt schon Antinomien in der Mitte des Glaubens.** Wir bekennen einen Gott in drei Personen, obwohl niemand erklären kann, wie drei eins sind. Wir bekennen, dass Jesus Christus ganz Gott und ganz Mensch ist, und in Chalcedon (451) hat die Kirche sich geweigert zu erklären, wie, und nur bekannt, dass seine zwei Naturen vereint sind "unvermischt, unverwandelt, ungetrennt, ungesondert". Christus ist nicht halb Gott und halb Mensch; er ist ganz beides. Die Schrift nennt die Ehe, in der zwei ein Fleisch werden, ein großes Geheimnis (Epheser 5,31–32).
 3. **Unsere Identität ist Gabe und Auftrag zugleich.** *„Denn ihr seid gestorben, und euer Leben ist mit Christus verborgen in Gott“* (Kolosser 3,3) – das ist die Gabe. *„So tötet nun, was irdisch an euch ist“* (Kolosser 3,5) – das ist der Auftrag. Schon gestorben, und doch geboten zu töten.
 4. **Wenn wir die Dreieinigkeit und die zwei Naturen Christi bekennen können, ohne der Feigheit beschuldigt zu werden, können wir Souveränität und Verantwortung auf dieselbe Weise bekennen.** Selbst der Physiker tut das mit dem Licht, das sich sowohl als Welle als auch als Teilchen verhält.
+5. **Beide Enden des Seils.** Hier steht auch die zweite große Antinomie dieser Reihe: Der Mensch ist ganz verloren und doch ganz verantwortlich. Es gibt zwei Wege, ihr zu entkommen. Der Fatalist sagt: ‚Ich kann nicht, also bin ich nicht verantwortlich.‘ Der Moralist sagt: ‚Ich bin verantwortlich, also muss ich es können.‘ Das Evangelium sagt: ‚Ich kann nicht, und ich bin verantwortlich, und ich rufe nach der Gnade, die mir gibt, was ich mir selbst nicht geben kann.‘ Das ist genau die Gestalt der Verse 12–13: *„wirkt eure Rettung aus mit Furcht und Zittern, denn Gott ist es, der in euch wirkt“*. Der Verfasser dieser Reihe bekennt es so: ‚Ich bin kein Calvinist. Ich bin kein Arminianer. Ich bin ein Christ, der mit Paulus bekennt, dass von ihm und durch ihn und zu ihm alle Dinge sind – und der mit demselben Paulus bekennt, dass ich meine Rettung mit Furcht und Zittern auswirken soll, denn Gott ist es, der in mir wirkt. Beides. Immer beides.‘
 
 ## Für das Leben heute
 
@@ -38,11 +39,14 @@ Bekenne deine Sünde als einer, der ohne Gnade nicht anders gekonnt hätte, und 
 
 Dieser Text befreit uns von zwei Lasten. Die erste ist die Last, alles selbst tun zu müssen: Du bist nicht allein; Gott wirkt in dir, sogar in deinem Wollen. Die zweite ist die Last, nichts tun zu müssen: Deine Taten zählen; dein Gehorsam ist der Ort, an dem Gottes Werk sichtbar wird.
 
+Der Fatalist und der Moralist wohnen beide in uns. Über eine Sünde, die dich seit Jahren plagt, sagt der Fatalist: ‚So bin ich eben; ich kann nicht anders.‘ Der Moralist sagt: ‚Ich muss mich nur mehr anstrengen; nächstes Mal werde ich stark genug sein.‘ Der eine gibt auf, der andere stützt sich auf sich selbst. Paulus zeigt einen dritten Weg. Gib zu, dass du es nicht kannst. Übernimm dennoch die volle Verantwortung. Ruf nach Gnade. Und dann steh auf und handle, denn Gott wirkt in dir. Mit diesem Gebet hat die Reihe an Tag 1 begonnen, und es ist noch immer das Gebet des Gläubigen: ‚Gib, was du befiehlst, und befiehl, was du willst.‘
+
 Ein Schritt für heute: Wähle eine Sache, die Gott von dir erwartet und zu der du keine Lust hast. Bete zuerst: ‚Herr, wirke in mir das Wollen.‘ Tu es dann, und danke ihm, dass er es in dir gewirkt hat.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Eine Hälfte:** Welche Hälfte des Satzes lebe ich gewöhnlich – „wirkt aus“ oder „Gott wirkt“? Was geschieht mit mir, wenn ich nur die eine Hälfte festhalte?
+- **Fatalist oder Moralist?** Wenn ich mit einer hartnäckigen Sünde ringe, sage ich eher ‚Ich kann nicht anders‘ oder ‚Ich muss mich nur mehr anstrengen‘? Wie sieht der dritte Weg der Verse 12–13 für mich aus?
 - **Furcht und Zittern:** Ist mein Gehorsam von Ehrfurcht vor Gott geprägt, von Angst oder von Gleichgültigkeit (Vers 12)?
 - **Das Wollen:** Gibt es einen Bereich, in dem ich nicht einmal das *Wollen* habe, Gott zu gehorchen? Kann ich Gott bitten, auch das Wollen in mir zu wirken (Vers 13)?
 - **Gemeinsam:** Wie wirken wir als Gemeinde gemeinsam unsere Rettung aus? Mit wem in meiner Gemeinde sollte ich vielleicht Frieden schließen (vgl. 4,2)?
