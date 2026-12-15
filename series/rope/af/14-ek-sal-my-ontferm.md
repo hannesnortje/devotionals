@@ -29,6 +29,7 @@ Paulus sluit sy betoog oor Israel in hoofstuk 11 nie af met 'n stelsel nie, maar
 2. **Die Calvinis: die uitverkiesing berus alleen op God.** Wie gered word, word gered omdat God Hom oor hom ontferm het, en om geen ander rede nie. Romeine 9:20–21 – die pottebakker en die klei – is sy eerlikste antwoord op die vraag: Is dit regverdig?
 3. **Die Arminiaan: die uitverkiesing is in Christus en hou rekening met die geloof.** God het verkies om dié te red wat glo, en Hy ken hulle vooruit. Romeine 9 verdedig God se reg om die weg van die redding te bepaal – deur geloof, nie deur afkoms of werke nie (9:30–32) – en nie 'n geheime lys van individue nie.
 4. **Albei moet Paulus se trane deel.** Wie oor Romeine 9 kan stry sonder Paulus se droefheid oor die verlorenes, het die hoofstuk nie verstaan nie.
+5. **Albei ente van die tou.** By die uitverkiesing byt die *Omnisnullus*-toets die hardste. As die uitverkiesing onvoorwaardelik is, is die hele morele drama van die geskiedenis die opvoering van 'n draaiboek waarvan die einde vasgestaan het voordat die gordyn opgegaan het. Die een wat verbygegaan word, kan nie anders nie; hy word veroordeel omdat God nie gekies het om hom anders te maak nie. Dan begin skuld en onskuld in mekaar stort, want die verskil tussen die geredde en die verlorene lê uiteindelik nie in hulle nie, maar in die besluit. Die Calvinis se beste antwoord is die pottebakker en die klei (verse 20–21), en dit is 'n werklike teks wat elke eerlike teologie moet verreken. Maar die toets vra nie óf God die reg het nie; dit vra of die prentjie saamhang. Aan die Arminiaanse kant byt die toets baie minder, want die verskil lê werklik in die antwoord – en geloof is nie 'n werk nie, maar 'n leë hand. Die oordeel: hier lê Dordrecht se diepste spanning. En tog los hierdie reeks nie die ent wat Romeine 9 vashou nie: *"Dit hang dus nie af van die een wat wil of van die een wat hardloop nie, maar van God wat Hom ontferm"* (vers 16). Die mens se antwoord is werklik, maar dit is nooit die grond van God se ontferming nie.
 
 ## Praktiese Toepassing
 
@@ -38,6 +39,8 @@ Maar let op hoe Paulus self die tou vashou. In hoofstuk 9 sê hy: *"Dit hang dus
 
 Vir ons beteken dit eerstens: dankbaarheid. As jy glo, is dit omdat God Hom oor jou ontferm het. Jy het niks om op te roem nie. Tweedens: dringendheid. Paulus se leer van die uitverkiesing het hom nie koud gemaak nie; dit het hom laat huil en preek. Derdens: nederigheid. Hierdie hoofstuk eindig nie met ons antwoord nie, maar met God se diepte.
 
+Die geskiedenis toets albei kante hier. Gemeenskappe wat die onvoorwaardelike uitverkiesing vas geglo het – die Puriteine, die Nederlandse Gereformeerdes, die Skotse Covenanters – het van die ernstigste en mees vormende Christendom voortgebring wat die wêreld ken. Maar waar die leer as 'n geslote logiese stelsel gehou is, het dit telkens tot hiper-Calvinisme gelei. Toe William Carey sendingwerk in Indië voorgestel het, het 'n ouer predikant hom glo toegesnou: 'Sit, jongman! As God die heidene wil bekeer, sal Hy dit sonder jou of my hulp doen.' Carey het nie gaan sit nie. Aan die ander kant ken sommige Arminiaanse strome 'n telkens terugkerende onrus: herhaalde toewydings, herhaalde altaaroproepe, die vraag of jy dié keer regtig gered is. Albei is die prys van 'n ent wat losgelaat is. Wie die uitverkiesing as troos vashou én die evangelie aan almal verkondig, hou albei ente vas – soos Paulus, wat Romeine 9 en Romeine 10 geskryf het.
+
 'n Stap vir vandag: Lees Romeine 9:1–3 en 10:1 en bid vir een persoon wat jy liefhet en wat nog nie glo nie, met Paulus se pyn in jou hart.
 
 ### Vrae vir Selfondersoek
@@ -45,6 +48,7 @@ Vir ons beteken dit eerstens: dankbaarheid. As jy glo, is dit omdat God Hom oor 
 - **Barmhartigheid:** Leef ek met die wete dat ek alles aan God se ontferming te danke het (vers 16), of dink ek stilletjies dat ek dit tog 'n bietjie verdien het?
 - **Paulus se trane:** Raak die verlorenheid van ander my soos dit vir Paulus geraak het (9:1–3), of is die uitverkiesing vir my net 'n debatsonderwerp?
 - **Moeilike tekste:** Watter vers in Romeine 9 vind ek die moeilikste? Kan ek dit eerlik laat staan sonder om dit weg te redeneer?
+- **Watter prys betaal jy?** Het die leer van die uitverkiesing jou al stilgemaak in evangelisasie – of het die onsekerheid oor jou eie uitverkiesing jou al onrustig gemaak? Watter ent van die tou moet jy weer optel (vers 16 en 10:13)?
 - **Albei hoofstukke:** Hoe hou ek Romeine 9 en Romeine 10 saam vas in my eie geloof en getuienis?
 
 ## Gebed

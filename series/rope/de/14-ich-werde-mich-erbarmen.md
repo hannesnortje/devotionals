@@ -29,6 +29,7 @@ Paulus schließt seine Ausführungen über Israel in Kapitel 11 nicht mit einem 
 2. **Der Calvinist: Die Erwählung beruht allein auf Gott.** Wer gerettet wird, wird gerettet, weil Gott sich über ihn erbarmt hat, und aus keinem anderen Grund. Römer 9,20–21 – der Töpfer und der Ton – ist seine ehrlichste Antwort auf die Frage: Ist das gerecht?
 3. **Der Arminianer: Die Erwählung geschieht in Christus und berücksichtigt den Glauben.** Gott hat beschlossen, die zu retten, die glauben, und er kennt sie im Voraus. Römer 9 verteidigt Gottes Recht, den Weg der Rettung zu bestimmen – durch Glauben, nicht durch Abstammung oder Werke (9,30–32) – und keine geheime Liste von Einzelnen.
 4. **Beide müssen die Tränen des Paulus teilen.** Wer über Römer 9 streiten kann ohne Paulus’ Traurigkeit über die Verlorenen, hat das Kapitel nicht verstanden.
+5. **Beide Enden des Seils.** Bei der Erwählung beißt die *Omnisnullus*-Prüfung am stärksten. Ist die Erwählung bedingungslos, dann ist das ganze moralische Drama der Geschichte die Aufführung eines Drehbuchs, dessen Ende feststand, bevor der Vorhang aufging. Wer übergangen wird, kann nicht anders; er wird verurteilt, weil Gott nicht gewählt hat, ihn anders zu machen. Dann beginnen Schuld und Unschuld ineinander zu fallen, denn der Unterschied zwischen dem Geretteten und dem Verlorenen liegt letztlich nicht in ihnen, sondern im Beschluss. Die beste Antwort des Calvinisten ist der Töpfer und der Ton (Verse 20–21), und das ist ein echter Text, mit dem jede ehrliche Theologie rechnen muss. Aber die Prüfung fragt nicht, ob Gott das Recht hat; sie fragt, ob das Bild zusammenhält. Auf der arminianischen Seite beißt die Prüfung viel weniger, denn der Unterschied liegt wirklich in der Antwort – und der Glaube ist kein Werk, sondern eine leere Hand. Das Urteil: Hier liegt Dordrechts tiefste Spannung. Und doch lässt diese Reihe das Ende nicht los, das Römer 9 festhält: *„So liegt es nun nicht an dem, der will, noch an dem, der läuft, sondern an Gott, der sich erbarmt“* (Vers 16). Die Antwort des Menschen ist wirklich, aber sie ist nie der Grund von Gottes Erbarmen.
 
 ## Für das Leben heute
 
@@ -38,6 +39,8 @@ Aber sieh, wie Paulus selbst das Seil festhält. In Kapitel 9 sagt er: *„So li
 
 Für uns bedeutet das erstens: Dankbarkeit. Wenn du glaubst, dann, weil Gott sich über dich erbarmt hat. Du hast nichts, dessen du dich rühmen könntest. Zweitens: Dringlichkeit. Die Lehre von der Erwählung hat Paulus nicht kalt gemacht; sie hat ihn weinen und predigen lassen. Drittens: Demut. Dieses Kapitel endet nicht mit unserer Antwort, sondern mit Gottes Tiefe.
 
+Die Geschichte prüft hier beide Seiten. Gemeinschaften, die fest an der bedingungslosen Erwählung festhielten – die Puritaner, die niederländischen Reformierten, die schottischen Covenanters –, haben einige der ernsthaftesten und prägendsten Formen des Christentums hervorgebracht, die die Welt kennt. Aber wo die Lehre als geschlossenes logisches System gehalten wurde, führte sie immer wieder zum Hyper-Calvinismus. Als William Carey eine Mission in Indien vorschlug, soll ihn ein älterer Pastor angefahren haben: ‚Setz dich, junger Mann! Wenn Gott die Heiden bekehren will, wird er es ohne deine oder meine Hilfe tun.‘ Carey setzte sich nicht. Auf der anderen Seite kennen manche arminianischen Strömungen eine immer wiederkehrende Unruhe: wiederholte Hingaben, wiederholte Altarrufe, die Frage, ob man diesmal wirklich gerettet ist. Beides ist der Preis eines Endes, das losgelassen wurde. Wer die Erwählung als Trost festhält und zugleich das Evangelium allen verkündigt, hält beide Enden fest – wie Paulus, der Römer 9 und Römer 10 geschrieben hat.
+
 Ein Schritt für heute: Lies Römer 9,1–3 und 10,1, und bete für einen Menschen, den du liebst und der noch nicht glaubt, mit dem Schmerz des Paulus im Herzen.
 
 ### Fragen zur persönlichen Besinnung
@@ -45,6 +48,7 @@ Ein Schritt für heute: Lies Römer 9,1–3 und 10,1, und bete für einen Mensch
 - **Erbarmen:** Lebe ich mit dem Wissen, dass ich alles Gottes Erbarmen verdanke (Vers 16), oder denke ich insgeheim, dass ich es doch ein bisschen verdient habe?
 - **Die Tränen des Paulus:** Berührt mich die Verlorenheit anderer so, wie sie Paulus berührt hat (9,1–3), oder ist die Erwählung für mich nur ein Thema für Debatten?
 - **Schwierige Texte:** Welcher Vers in Römer 9 fällt mir am schwersten? Kann ich ihn ehrlich stehen lassen, ohne ihn wegzuerklären?
+- **Welchen Preis zahlst du?** Hat dich die Lehre von der Erwählung schon in der Evangelisation verstummen lassen – oder hat dich die Unsicherheit über deine eigene Erwählung schon unruhig gemacht? Welches Ende des Seils musst du wieder aufheben (Vers 16 und 10,13)?
 - **Beide Kapitel:** Wie halte ich Römer 9 und Römer 10 in meinem eigenen Glauben und Zeugnis zusammen fest?
 
 ## Gebet

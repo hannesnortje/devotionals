@@ -29,6 +29,7 @@ Paul does not close his argument about Israel in chapter 11 with a system, but w
 2. **The Calvinist: election rests on God alone.** Whoever is saved is saved because God has had mercy on him, and for no other reason. Romans 9:20–21 – the potter and the clay – is his most honest answer to the question: is this just?
 3. **The Arminian: election is in Christ and takes faith into account.** God has decided to save those who believe, and he knows them beforehand. Romans 9 defends God's right to determine the way of salvation – by faith, not by descent or works (9:30–32) – and not a secret list of individuals.
 4. **Both must share Paul's tears.** Whoever can argue over Romans 9 without Paul's sorrow for the lost has not understood the chapter.
+5. **Both ends of the rope.** With election the *Omnisnullus* test bites hardest. If election is unconditional, then the whole moral drama of history is the playing-out of a script whose ending was settled before the curtain rose. The one passed by cannot do otherwise; he is condemned because God did not choose to make him otherwise. Then guilt and innocence begin to collapse into one another, because the difference between the saved and the lost lies finally not in them but in the decree. The Calvinist's best answer is the potter and the clay (verses 20–21), and it is a real text that any honest theology must reckon with. But the test does not ask whether God has the right; it asks whether the picture holds together. On the Arminian side the test bites much less, because the difference truly lies in the response – and faith is not a work, but an empty hand. The verdict: here lies Dort's deepest strain. And yet this series does not let go of the end that Romans 9 holds: *"So then it depends not on the one who wills or on the one who runs, but on God who has mercy"* (verse 16). The human response is real, but it is never the ground of God's mercy.
 
 ## Living It Out
 
@@ -38,6 +39,8 @@ But notice how Paul himself holds the rope. In chapter 9 he says: *"So then it d
 
 For us this means, first, gratitude. If you believe, it is because God has had mercy on you. You have nothing to boast about. Second, urgency. The doctrine of election did not make Paul cold; it made him weep and preach. Third, humility. This chapter does not end with our answer, but with God's depth.
 
+History tests both sides here. Communities that firmly held unconditional election – the Puritans, the Dutch Reformed, the Scottish Covenanters – produced some of the most serious and formative Christianity the world has seen. But where the doctrine was held as a closed logical system, it repeatedly produced hyper-Calvinism. When William Carey proposed a mission to India, an older pastor is reputed to have snapped at him: 'Sit down, young man! When God pleases to convert the heathen, he will do it without your aid or mine.' Carey did not sit down. On the other side, some Arminian streams know a recurring unrest: repeated rededications, repeated altar calls, the question whether one is really saved this time. Both are the price of an end let go. Whoever holds election as comfort and proclaims the gospel to all holds both ends – like Paul, who wrote both Romans 9 and Romans 10.
+
 A step for today: Read Romans 9:1–3 and 10:1, and pray for one person you love who does not yet believe, with Paul's anguish in your heart.
 
 ### Questions for Personal Reflection
@@ -45,6 +48,7 @@ A step for today: Read Romans 9:1–3 and 10:1, and pray for one person you love
 - **Mercy:** Do I live knowing that I owe everything to God's mercy (verse 16), or do I secretly think I deserved it a little after all?
 - **Paul's tears:** Does the lostness of others move me as it moved Paul (9:1–3), or is election for me just a topic for debate?
 - **Hard texts:** Which verse in Romans 9 do I find hardest? Can I let it stand honestly without explaining it away?
+- **What price are you paying?** Has the doctrine of election ever silenced you in evangelism – or has uncertainty about your own election made you restless? Which end of the rope do you need to pick up again (verse 16 and 10:13)?
 - **Both chapters:** How do I hold Romans 9 and Romans 10 together in my own faith and witness?
 
 ## Prayer
