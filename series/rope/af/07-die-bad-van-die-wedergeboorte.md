@@ -29,6 +29,7 @@ Verse 4–7 is een lang sin in Grieks, waarskynlik 'n stukkie belydenis of lied 
 2. **Die volgorde is 'n vraag; die noodsaaklikheid nie.** Of die wedergeboorte voor die geloof kom of andersom, is 'n eerlike vraag waaroor goeie gelowiges verskil. Maar dat die Gees moet werk, staan vas.
 3. **Genade maak nederig en vriendelik.** Paulus begin by wie ons was (vers 3) om te verduidelik waarom ons vriendelik moet wees teenoor ander (verse 1–2). Wie onthou waaruit hy gered is, kan nie op ander neersien nie.
 4. **Die doel is erfenis en hoop.** Die verlossing eindig nie by die vergewing nie. Ons word *"erfgename … volgens die hoop op die ewige lewe"* (vers 7).
+5. **Albei ente van die tou.** Verse 4–7 is een van die sterkste beskrywings van God se ent in die Nuwe Testament: God het ons gered, *"nie op grond van werke wat ons in geregtigheid gedoen het nie, maar volgens sy barmhartigheid"*. Maar kyk waar Paulus hierdie belydenis plaas. Direk daarvóór staan opdragte: wees onderdanig, gehoorsaam, gereed vir elke goeie werk, vriendelik en sagmoedig teenoor alle mense (3:1–2). Direk daarná staan nog 'n opdrag: wie in God glo, moet ywerig wees om goeie werke te doen (3:8). Die evangelie staan tussen twee opdragte, soos 'n hart tussen twee hande. Wie God se ent los, maak van verse 1–2 en 8 'n program om God se guns te verdien, en dan het die wedergeboorte nie meer 'n plek nie. Wie die mens se ent los, lees verse 4–7 asof dit die laaste woord is, en vergeet dat die genade nie by ons stilstaan nie, maar ons gereed maak vir elke goeie werk.
 
 ## Praktiese Toepassing
 
@@ -38,12 +39,15 @@ Dit verander hoe ons met ander omgaan. As ek eerlik onthou wie ek sonder God se 
 
 En dit is 'n troos as jy moedeloos is oor jou eie vordering. Die vernuwing is die werk van die Heilige Gees, en Hy is *"ryklik"* uitgestort. Jy is nie op jou eie aangewese nie.
 
+Die volgorde maak die hele verskil. As die goeie werke vóór die genade kom, word dit 'n las: ek moet bewys dat ek goed genoeg is. As die genade die goeie werke vervang, word dit 'n kussing: God het alles gedoen, ek kan maar rus. Titus 3 gee 'n derde weg: die genade kom eerste en maak ons nuut, en die nuwe mens wil die goeie doen – nie om gered te word nie, maar omdat hy gered is. So hou ons albei ente vas: ons rus volkome in wat God gedoen het, en ons werk ywerig uit wat Hy in ons begin het.
+
 'n Stap vir vandag: Dink aan iemand op wie jy maklik neersien – omdat hy nog onder die *"slawe van allerlei begeertes"* is, of omdat sy teologie jou irriteer. Bid vir hom of haar met die woorde van vers 4: 'Laat u goedheid en mensliewendheid ook aan hierdie mens verskyn.'
 
 ### Vrae vir Selfondersoek
 
 - **Wie ek was:** Watter van die woorde in vers 3 herinner jou aan jou eie lewe sonder Christus?
 - **Werke:** Is daar 'n deel van jou wat nog dink dat jou goeie werke iets tot jou verlossing bydra (vers 5)?
+- **Las of kussing?** Is jou goeie werke vir jou 'n las wat jy moet dra om God tevrede te hou, of het die genade vir jou 'n kussing geword waarop jy rus sonder om te werk? Hoe lyk die derde weg van Titus 3 in jou lewe (verse 1, 5 en 8)?
 - **Vriendelikheid:** Hoe beïnvloed die herinnering aan jou eie verlede die manier waarop jy oor ander praat en dink?
 - **Hoop:** Leef jy as erfgenaam, met jou oë op die ewige lewe (vers 7)?
 

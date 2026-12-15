@@ -29,6 +29,7 @@ Verses 4–7 form one long sentence in Greek, probably a piece of confession or 
 2. **The order is a question; the necessity is not.** Whether regeneration comes before faith or the other way round is an honest question on which good believers differ. That the Spirit must work stands firm.
 3. **Grace makes humble and kind.** Paul begins with who we were (verse 3) to explain why we must be kind to others (verses 1–2). Whoever remembers what he was saved from cannot look down on others.
 4. **The goal is inheritance and hope.** Salvation does not end with forgiveness. We become *"heirs according to the hope of eternal life"* (verse 7).
+5. **Both ends of the rope.** Verses 4–7 are one of the strongest descriptions of God's end in the New Testament: God saved us, *"not because of works done by us in righteousness, but according to his mercy"*. But look where Paul places this confession. Immediately before it stand commands: be submissive, obedient, ready for every good work, kind and gentle towards all people (3:1–2). Immediately after it stands another command: those who believe in God must be careful to devote themselves to good works (3:8). The gospel stands between two commands, like a heart between two hands. Whoever lets go of God's end turns verses 1–2 and 8 into a programme for earning God's favour, and then regeneration no longer has a place. Whoever lets go of the human end reads verses 4–7 as if they were the last word, and forgets that grace does not stop with us, but makes us ready for every good work.
 
 ## Living It Out
 
@@ -38,12 +39,15 @@ That changes how we treat others. When I honestly remember who I was without God
 
 And it is a comfort if you are discouraged about your own progress. Renewal is the work of the Holy Spirit, and he has been poured out *"richly"*. You are not left to yourself.
 
+The order makes all the difference. If good works come before grace, they become a burden: I must prove that I am good enough. If grace replaces good works, it becomes a cushion: God has done everything, I can just rest. Titus 3 gives a third way: grace comes first and makes us new, and the new person wants to do good – not in order to be saved, but because he is saved. So we hold both ends: we rest completely in what God has done, and we work out eagerly what he has begun in us.
+
 A step for today: Think of someone you easily look down on – because he is still among the *"slaves to all kinds of desires"*, or because her theology irritates you. Pray for him or her with the words of verse 4: 'Let your kindness and love for humankind appear to this person too.'
 
 ### Questions for Personal Reflection
 
 - **Who I was:** Which of the words in verse 3 reminds you of your own life without Christ?
 - **Works:** Is there a part of you that still thinks your good works contribute something to your salvation (verse 5)?
+- **Burden or cushion?** Are your good works a burden you must carry to keep God satisfied, or has grace become a cushion on which you rest without working? What does the third way of Titus 3 look like in your life (verses 1, 5 and 8)?
 - **Kindness:** How does remembering your own past affect the way you speak and think about others?
 - **Hope:** Do you live as an heir, with your eyes on eternal life (verse 7)?
 

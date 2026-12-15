@@ -29,6 +29,7 @@ Die Verse 4–7 sind im Griechischen ein einziger langer Satz, wahrscheinlich ei
 2. **Die Reihenfolge ist eine Frage; die Notwendigkeit nicht.** Ob die Wiedergeburt vor dem Glauben kommt oder umgekehrt, ist eine ehrliche Frage, über die gute Gläubige verschiedener Meinung sind. Dass der Geist wirken muss, steht fest.
 3. **Gnade macht demütig und freundlich.** Paulus beginnt bei dem, was wir waren (Vers 3), um zu erklären, warum wir freundlich zu anderen sein sollen (Verse 1–2). Wer sich daran erinnert, woraus er gerettet wurde, kann nicht auf andere herabsehen.
 4. **Das Ziel ist Erbe und Hoffnung.** Die Rettung endet nicht bei der Vergebung. Wir sollen *„Erben werden nach der Hoffnung auf das ewige Leben“* (Vers 7).
+5. **Beide Enden des Seils.** Die Verse 4–7 sind eine der stärksten Beschreibungen von Gottes Ende im Neuen Testament: Gott hat uns gerettet, *„nicht aufgrund von Werken, die wir in Gerechtigkeit getan hätten, sondern nach seinem Erbarmen“*. Aber achte darauf, wo Paulus dieses Bekenntnis hinstellt. Unmittelbar davor stehen Aufträge: sich unterordnen, gehorsam sein, bereit zu jedem guten Werk, freundlich und sanftmütig gegenüber allen Menschen (3,1–2). Unmittelbar danach steht noch ein Auftrag: Wer an Gott glaubt, soll eifrig sein, gute Werke zu tun (3,8). Das Evangelium steht zwischen zwei Aufträgen wie ein Herz zwischen zwei Händen. Wer Gottes Ende loslässt, macht aus den Versen 1–2 und 8 ein Programm, um Gottes Gunst zu verdienen, und dann hat die Wiedergeburt keinen Platz mehr. Wer das Ende des Menschen loslässt, liest die Verse 4–7, als wären sie das letzte Wort, und vergisst, dass die Gnade nicht bei uns stehen bleibt, sondern uns zu jedem guten Werk bereit macht.
 
 ## Für das Leben heute
 
@@ -38,12 +39,15 @@ Das verändert, wie wir mit anderen umgehen. Wenn ich mich ehrlich erinnere, wer
 
 Und es ist ein Trost, wenn du mutlos bist über deinen eigenen Fortschritt. Die Erneuerung ist das Werk des Heiligen Geistes, und er ist *„reichlich“* ausgegossen. Du bist nicht auf dich allein gestellt.
 
+Die Reihenfolge macht den ganzen Unterschied. Wenn die guten Werke vor der Gnade kommen, werden sie zur Last: Ich muss beweisen, dass ich gut genug bin. Wenn die Gnade die guten Werke ersetzt, wird sie zum Ruhekissen: Gott hat alles getan, ich kann mich ausruhen. Titus 3 zeigt einen dritten Weg: Die Gnade kommt zuerst und macht uns neu, und der neue Mensch will das Gute tun – nicht um gerettet zu werden, sondern weil er gerettet ist. So halten wir beide Enden fest: Wir ruhen völlig in dem, was Gott getan hat, und wir wirken eifrig aus, was er in uns begonnen hat.
+
 Ein Schritt für heute: Denk an jemanden, auf den du leicht herabsiehst – weil er noch zu den *„Sklaven vielerlei Begierden“* gehört, oder weil seine Theologie dich ärgert. Bete für ihn oder sie mit den Worten von Vers 4: ‚Lass deine Güte und Menschenfreundlichkeit auch diesem Menschen erscheinen.‘
 
 ### Fragen zur persönlichen Besinnung
 
 - **Wer ich war:** Welches der Wörter in Vers 3 erinnert dich an dein eigenes Leben ohne Christus?
 - **Werke:** Gibt es einen Teil in dir, der noch meint, deine guten Werke trügen etwas zu deiner Rettung bei (Vers 5)?
+- **Last oder Ruhekissen?** Sind deine guten Werke für dich eine Last, die du tragen musst, um Gott zufriedenzustellen, oder ist die Gnade für dich ein Ruhekissen geworden, auf dem du ausruhst, ohne zu wirken? Wie sieht der dritte Weg von Titus 3 in deinem Leben aus (Verse 1, 5 und 8)?
 - **Freundlichkeit:** Wie beeinflusst die Erinnerung an deine eigene Vergangenheit die Art, wie du über andere redest und denkst?
 - **Hoffnung:** Lebst du als Erbe, mit dem Blick auf das ewige Leben (Vers 7)?
 
