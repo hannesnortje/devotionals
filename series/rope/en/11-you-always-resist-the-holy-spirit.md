@@ -31,6 +31,7 @@ Today we listen to two texts that stand on one side of the fault line. The first
 2. **The Calvinist has an honest answer.** He distinguishes between the general call of the Spirit, which goes out to everyone through the word of prophets and preachers and which can be resisted, and the effectual call, by which the Spirit makes the heart new and which is not resisted. Stephen's hearers, he says, resisted the first – the Spirit who spoke through the prophets (verse 52) – and never received the second. The Arminian replies that the text itself does not draw this distinction. Both sides must handle this verse honestly.
 3. **Resisting God has a price.** *"See, your house is left to you desolate."* This is a tragedy, not a triumph. The person who resists God gains nothing.
 4. **The last word has not yet been spoken.** Jesus does not shut the door: *"you will not see me from now on until you say: Blessed is he who comes in the name of the Lord."* And at Stephen's feet stands *"a young man named Saul"*. He resisted the Spirit like all the others. A few chapters later grace seizes him on the road to Damascus (Acts 9). An old saying attributed to Augustine runs: "If Stephen had not prayed, the church would not have had Paul."
+5. **Both ends of the rope.** To the one question this series gives an answer: grace can be resisted. The Calvinist distinction between a general call that is resisted and an effectual call that is not is coherent – but it is a distinction the text itself does not draw. Stephen does not say, 'You resist the general call', but: *"You always resist the Holy Spirit"*. And Jesus does not say, 'I did not really want it', but: *"How often I wanted … and you were not willing"*! Both tests put heavy pressure on Dort here. If the difference between heaven and hell is finally that God gave the new heart to one and not to the other, the difference lies in the giving, not in the receiving. Yet this answer does not let go of God's end. The Arminian must admit that he cannot explain why one yields and another hardens himself without smuggling merit back in. The grace that makes yielding possible comes from God; why one says yes and another no remains a mystery – and it is a mystery the Bible itself leaves open. At Stephen's feet stands Saul. He resisted the Spirit like all the others, and yet God did not let him go.
 
 ## Living It Out
 
@@ -40,6 +41,8 @@ Look at how Stephen and Jesus respond to resistance. Jesus weeps over the city t
 
 And these texts are a mirror. The question is not only whether other people resist the Spirit, but whether I do. Perhaps there is an area of my life where the Spirit has long been knocking at my heart – a reconciliation I keep postponing, a habit I do not want to give up, a calling I avoid. *"You always resist the Holy Spirit"* can become a believer's pattern too.
 
+Every preacher, every parent praying for a child who has wandered, every missionary on a hard field has seen grace resisted: people powerfully drawn towards Christ who then turned away. The same kind of preaching that converted three thousand at Pentecost converted only a few on the Areopagus (Acts 17:34). This holds both ends. When someone resists the gospel, it is not necessarily because we spoke badly, nor because God was unwilling; it is the tragic seriousness of a real no. But it is not the last word either. Saul resisted first. That is why we weep like Jesus, pray like Stephen, and do not stop hoping.
+
 A step for today: Think of one person who has long resisted God. Pray for him or her with Stephen's words. And then ask the Spirit to show you where you yourself resist him.
 
 ### Questions for Personal Reflection
@@ -47,6 +50,7 @@ A step for today: Think of one person who has long resisted God. Pray for him or
 - **The one question:** How would you answer the question today: can a person resist God's saving grace? Which texts come to mind first, and which texts make your answer difficult?
 - **My own resistance:** Is there an area of my life where I resist the Holy Spirit (verse 51)?
 - **Tears or bitterness:** How do I respond to people who reject the gospel – with Jesus' tears and Stephen's prayer, or with bitterness (Matthew 23:37; Acts 7:60)?
+- **Who stops hoping:** Is there someone for whom you have stopped praying, because he or she has resisted the gospel for so long? What does the young man at Stephen's feet say to you (Acts 7:58)?
 - **Saul at the feet:** Who is the "Saul" in my life, the person I have given up on, but for whom God may still have plans?
 
 ## Prayer

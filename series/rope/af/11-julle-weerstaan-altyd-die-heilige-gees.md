@@ -31,6 +31,7 @@ Vandag luister ons na twee tekste wat aan die een kant van die breuklyn staan. D
 2. **Die Calvinis het 'n eerlike antwoord.** Hy onderskei tussen die algemene roeping van die Gees, wat deur die woord van die profete en predikers na almal uitgaan en wat weerstaan kan word, en die kragtige roeping, waardeur die Gees die hart nuut maak en wat nie weerstaan word nie. Stefanus se hoorders het, sê hy, die eerste weerstaan – die Gees wat deur die profete gespreek het (vers 52) – en het nooit die tweede ontvang nie. Die Arminiaan antwoord dat die teks self nie hierdie onderskeid maak nie. Albei kante moet hierdie vers eerlik hanteer.
 3. **Weerstand teen God het 'n prys.** *"Kyk, julle huis word verlate aan julle oorgelaat."* Dit is 'n tragedie, nie 'n triomf nie. Die mens wat God weerstaan, wen niks.
 4. **Die laaste woord is nog nie gespreek nie.** Jesus sluit nie die deur nie: *"Julle sal My van nou af nie meer sien voordat julle sê: Geseënd is Hy wat kom in die Naam van die Here nie."* En by Stefanus se voete staan *"'n jong man met die naam Saulus"*. Hy het die Gees weerstaan soos al die ander. 'n Paar hoofstukke later gryp die genade hom op die pad na Damaskus (Handelinge 9). 'n Ou gesegde wat aan Augustinus toegeskryf word, lui: "As Stefanus nie gebid het nie, sou die kerk nie Paulus gehad het nie."
+5. **Albei ente van die tou.** Op die een vraag gee hierdie reeks 'n antwoord: genade kan weerstaan word. Die Calvinistiese onderskeid tussen 'n algemene roeping wat weerstaan word en 'n kragtige roeping wat nie weerstaan word nie, is samehangend – maar dit is 'n onderskeid wat die teks self nie maak nie. Stefanus sê nie: 'Julle weerstaan die algemene roeping' nie, maar: *"Julle weerstaan altyd die Heilige Gees"*. En Jesus sê nie: 'Ek het nie regtig gewil nie' nie, maar: *"Hoe dikwels wou Ek … en julle wou nie"*! Albei toetse druk hier swaar op Dordrecht. As die verskil tussen hemel en hel uiteindelik is dat God die nuwe hart aan die een gegee het en nie aan die ander nie, lê die verskil in die gee, nie in die ontvang nie. Tog los hierdie antwoord nie God se ent nie. Die Arminiaan moet erken dat hy nie kan verklaar waarom die een toegee en die ander hom verhard nie, sonder om verdienste terug te smokkel. Die genade wat dit moontlik maak om toe te gee, kom van God; waarom die een ja sê en die ander nee, bly 'n geheimenis – en dit is 'n geheimenis wat die Bybel self ooplaat. By Stefanus se voete staan Saulus. Hy het die Gees weerstaan soos al die ander, en tog het God hom nie gelos nie.
 
 ## Praktiese Toepassing
 
@@ -40,6 +41,8 @@ Kyk hoe Stefanus en Jesus op weerstand reageer. Jesus huil oor die stad wat Hom 
 
 En hierdie tekste is 'n spieël. Die vraag is nie net of ander mense die Gees weerstaan nie, maar of ek dit doen. Daar is dalk 'n terrein in my lewe waar die Gees al lank aan my hart klop – 'n versoening wat ek uitstel, 'n gewoonte wat ek nie wil los nie, 'n roeping wat ek ontwyk. *"Julle weerstaan altyd die Heilige Gees"* kan ook 'n gelowige se patroon word.
 
+Elke prediker, elke ouer wat vir 'n kind bid wat weggedwaal het, elke sendeling op 'n moeilike veld het al gesien hoe genade weerstaan word: mense wat kragtig na Christus getrek is en dan omgedraai het. Dieselfde soort prediking wat op Pinksterdag drieduisend bekeer het, het op die Areopagus net 'n paar bekeer (Handelinge 17:34). Dit hou albei ente vas. Wanneer iemand die evangelie weerstaan, is dit nie noodwendig omdat ons sleg gepraat het nie, en ook nie omdat God nie wou nie; dit is die tragiese erns van 'n werklike nee. Maar dit is ook nie die laaste woord nie. Saulus het eers weerstaan. Daarom huil ons soos Jesus, bid ons soos Stefanus, en hou ons nie op om te hoop nie.
+
 'n Stap vir vandag: Dink aan een persoon wat al lank teen God weerstand bied. Bid vir hom of haar met Stefanus se woorde. En vra dan die Gees om jou te wys waar jy self teen Hom weerstand bied.
 
 ### Vrae vir Selfondersoek
@@ -47,6 +50,7 @@ En hierdie tekste is 'n spieël. Die vraag is nie net of ander mense die Gees we
 - **Die een vraag:** Hoe sou jy vandag die vraag beantwoord: Kan 'n mens God se reddende genade weerstaan? Watter tekste kom eerste by jou op, en watter tekste maak jou antwoord moeilik?
 - **My eie weerstand:** Is daar 'n terrein in my lewe waar ek die Heilige Gees weerstaan (vers 51)?
 - **Trane of bitterheid:** Hoe reageer ek op mense wat die evangelie verwerp – met Jesus se trane en Stefanus se gebed, of met bitterheid (Matteus 23:37; Handelinge 7:60)?
+- **Wie ophou hoop:** Is daar iemand vir wie jy opgehou het om te bid, omdat hy of sy die evangelie so lank al weerstaan? Wat sê die jongman by Stefanus se voete vir jou (Handelinge 7:58)?
 - **Saulus by die voete:** Wie is die "Saulus" in my lewe, die persoon wat ek al opgegee het, maar vir wie God dalk nog planne het?
 
 ## Gebed
