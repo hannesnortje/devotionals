@@ -30,6 +30,7 @@ Dieser Abschnitt enthält auch einen der bekanntesten Verse aus den Briefen des 
 2. **Freiheit vom Gesetz ist nicht Gesetzlosigkeit.** Es ist leicht zu denken: Wenn die Zeit des Gesetzes vorbei ist, zählt Gottes Wille nicht mehr. Aber genau diesen Irrtum schließt das Neue Testament aus. Der neue Bund schafft das Gesetz nicht ab; er schreibt das Gesetz aufs Herz (Jeremia 31,33, unser Tag 1). Paulus selbst sagt in Römer 6,1–2 ausdrücklich, dass wir nicht in der Sünde bleiben sollen, damit die Gnade zunimmt. Wir sind frei vom Gesetz als Weg zur Rechtfertigung, aber nicht von Gottes gerechtem Willen als Richtschnur für das Leben. (Martin Luther hat genau diesen Irrtum, den er „Antinomismus“ nannte, in den 1530er-Jahren bekämpft.)
 3. **Einer in Christus.** *„Da ist nicht mehr Jude noch Grieche, nicht Sklave noch Freier, nicht Mann und Frau, denn ihr seid alle einer in Christus Jesus.“* Paulus bleibt Jude, und Männer und Frauen bleiben Männer und Frauen. Aber was jemanden zu Gottes Volk gehören lässt, ist nicht Herkunft, Stand oder Geschlecht, sondern Christus.
 4. **Die Nationen sind Abrahams Nachkommenschaft und Erben.** *„Wenn ihr aber Christus gehört, dann seid ihr Abrahams Nachkommenschaft, Erben nach der Verheißung.“* Die Heiden werden keine zweite Familie. Sie werden durch Christus, den einen Samen, Teil der einen Nachkommenschaft Abrahams.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Vers 28 wird oft so gelesen, als sage Paulus, Israel habe aufgehört zu bestehen: Es gebe keinen Juden mehr, nur ein neues „drittes Volk“, die Kirche. Das ist der Kern der Ersatztheologie. Aber Paulus bleibt selbst Jude, so wie Männer Männer und Frauen Frauen bleiben. Was wegfällt, ist nicht der Unterschied, sondern die Rangordnung vor Gott. Und Vers 29 sagt nicht, dass die Nationen eine neue Familie werden, sondern dass sie *„Abrahams Nachkommenschaft“* sind: Sie kommen in Israels Stammbaum hinein, sie beginnen keinen neuen. Gegen den Dispensationalismus: Die Nationen sind *„Erben nach der Verheißung“*, der Verheißung an Abraham, nicht einer eigenen himmlischen Verheißung. Und das Gesetz war ein Aufseher, der zu Christus führt, kein Programm, das Israel nach dem Zeitalter der Kirche wieder aufnimmt. Scofield hat sogar die Bergpredigt von der Kirche gelöst: Sie gebe „in ihrer primären Anwendung“ weder das Vorrecht noch die Pflicht der Kirche wieder (Anmerkung zu Matthäus 5). Aber die Worte des Messias sind gerade das Gesetz, das Gott nach Jeremia auf das Herz seines einen Volkes schreibt (Tag 1).
 
 ## Für das Leben heute
 
@@ -39,6 +40,8 @@ Vers 28 hat auch viele praktische Folgen für die Gemeinde. Wenn Herkunft, Stand
 
 Und für jeden, der manchmal das Gefühl hat, nicht gut genug zu sein, um zu Gottes Volk zu gehören: Du hast Christus *„angezogen“*. Gott schaut nicht auf die alten Kleider deiner Vergangenheit. Er sieht dich im Gewand seines Sohnes.
 
+Vers 28 ist ein kostbarer Vers für die Einheit der Gemeinde, aber er kann auf zwei Arten missbraucht werden. Die eine sagt: ‚In Christus gibt es keinen Juden mehr; jüdische Gläubige müssen also werden wie wir.‘ Das ist Ersatz. Die andere sagt: ‚Wir sind eins in Christus, aber Israel hat eine ganz andere Zukunft und andere Verheißungen.‘ Das sind zwei Völker unter einem frommen Dach. Paulus sagt etwas anderes: ein Leib, ein Herr, ein Stammbaum Abrahams, mit Raum für den Juden, Jude zu bleiben, und für den Griechen, Grieche zu bleiben. Einheit bedeutet nicht, dass alle gleich werden; sie bedeutet, dass alle demselben Einen gehören.
+
 Ein Schritt für heute: Denk an jemanden in deiner Gemeinde, der sich in Kultur, Stand oder Hintergrund von dir unterscheidet. Such diese Woche eine Gelegenheit, mit diesem Menschen zu reden, nicht über die Unterschiede, sondern über das, was ihr in Christus gemeinsam habt.
 
 ### Fragen zur persönlichen Besinnung
@@ -46,6 +49,7 @@ Ein Schritt für heute: Denk an jemanden in deiner Gemeinde, der sich in Kultur,
 - **Zwei Gräben:** Zu welcher Seite neigst du eher: dir Gottes Gunst durch Regeln verdienen zu wollen, oder zu denken, dass sein Wille nicht mehr zählt (Verse 21–25)?
 - **Aufseher und Vater:** Gehorchst du Gott aus Angst vor Strafe oder aus Liebe zum Vater, dessen Willen du kennst (Vers 25)?
 - **Einer in Christus:** Welche Unterschiede (Herkunft, Stand, Geschlecht) bestimmen in deinem Herzen noch, wer „wirklich“ zu Gottes Volk gehört (Vers 28)?
+- **Eins, aber nicht gleich:** Wie liest du *„nicht mehr Jude noch Grieche“*: als das Ende Israels oder als das Ende der Rangordnung vor Gott? Was sagt Vers 29 darüber, wessen Nachkommenschaft du geworden bist?
 - **Angezogen:** Lebst du mit der Gewissheit, dass Gott dich in Christus sieht und nicht in den Kleidern deiner Vergangenheit (Vers 27)?
 
 ## Gebet

@@ -30,6 +30,7 @@ This passage also contains one of the best-known verses in Paul's letters: *"The
 2. **Freedom from the law is not lawlessness.** It is easy to think: if the time of the law is over, God's will no longer matters. But that is exactly the error the New Testament excludes. The new covenant does not abolish the law; it writes the law on the heart (Jeremiah 31:33, our day 1). Paul himself says expressly in Romans 6:1–2 that we must not go on sinning so that grace may increase. We are free from the law as a way of justification, but not from God's righteous will as a rule for life. (Martin Luther opposed precisely this error, which he called "antinomianism", in the 1530s.)
 3. **One in Christ.** *"There is neither Jew nor Greek, neither slave nor free, no male and female, for you are all one in Christ Jesus."* Paul remains a Jew, and men and women remain men and women. But what makes someone belong to God's people is not descent, status or sex, but Christ.
 4. **The nations are Abraham's offspring and heirs.** *"And if you belong to Christ, then you are Abraham's offspring, heirs according to the promise."* The Gentiles do not become a second family. Through Christ, the one Seed, they become part of Abraham's one offspring.
+5. **One people – not replaced, and not two.** Verse 28 is often read as if Paul were saying that Israel has ceased to exist: there is no longer any Jew, only a new "third people", the church. That is the core of replacement theology. But Paul himself remains a Jew, just as men remain men and women remain women. What falls away is not the difference, but the ranking before God. And verse 29 does not say that the nations become a new family, but that they are *"Abraham's offspring"*: they enter Israel's family tree, they do not begin a new one. Against dispensationalism: the nations are *"heirs according to the promise"*, the promise to Abraham, not a separate heavenly promise. And the law was a guardian leading to Christ, not a programme that Israel resumes after the church age. Scofield even detached the Sermon on the Mount from the church: "in its primary application" it "gives neither the privilege nor the duty of the Church" (note on Matthew 5). But the Messiah's words are precisely the law that, according to Jeremiah, God writes on the heart of his one people (day 1).
 
 ## Living It Out
 
@@ -39,6 +40,8 @@ Verse 28 also has many practical consequences for the church. If descent, status
 
 And for everyone who sometimes feels not good enough to belong to God's people: you have *"put on Christ"*. God does not look at the old clothes of your past. He sees you in the garment of his Son.
 
+Verse 28 is a precious verse for the unity of the church, but it can be misused in two ways. One says: 'In Christ there is no longer any Jew; so Jewish believers must become like us.' That is replacement. The other says: 'We are one in Christ, but Israel has a quite different future and different promises.' That is two peoples under one pious roof. Paul says something else: one body, one Lord, one family tree of Abraham, with room for the Jew to remain a Jew and for the Greek to remain a Greek. Unity does not mean that everyone becomes the same; it means that everyone belongs to the same One.
+
 A step for today: think of someone in your church who differs from you in culture, status or background. Look for an opportunity this week to talk with that person, not about the differences, but about what you have in common in Christ.
 
 ### Questions for Personal Reflection
@@ -46,6 +49,7 @@ A step for today: think of someone in your church who differs from you in cultur
 - **Two ditches:** Which way do you tend to lean: trying to earn God's favour through rules, or thinking his will no longer matters (verses 21–25)?
 - **Guardian and Father:** Do you obey God out of fear of punishment, or out of love for the Father whose will you know (verse 25)?
 - **One in Christ:** Which differences (descent, status, sex) still determine in your heart who "really" belongs to God's people (verse 28)?
+- **One, but not the same:** How do you read *"neither Jew nor Greek"*: as the end of Israel, or as the end of ranking before God? What does verse 29 say about whose offspring you have become?
 - **Put on:** Do you live with the assurance that God sees you in Christ, and not in the clothes of your past (verse 27)?
 
 ## Prayer

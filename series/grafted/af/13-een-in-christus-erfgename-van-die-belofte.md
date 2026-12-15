@@ -30,6 +30,7 @@ Hierdie gedeelte bevat ook een van die bekendste verse in Paulus se briewe: *"Da
 2. **Vryheid van die wet is nie wetteloosheid nie.** Dit is maklik om te dink: as die wet se tyd verby is, maak God se wil nie meer saak nie. Maar dit is presies die dwaling wat die Nuwe Testament uitsluit. Die nuwe verbond skaf die wet nie af nie; dit skryf die wet op die hart (Jeremia 31:33, ons dag 1). Paulus self sê in Romeine 6:1–2 uitdruklik dat ons nie in sonde moet bly sodat die genade kan toeneem nie. Ons is vry van die wet as weg tot regverdiging, maar nie van God se regverdige wil as rigsnoer vir die lewe nie. (Martin Luther het juis hierdie dwaling, wat hy "antinomianisme" genoem het, in die 1530's teengestaan.)
 3. **Een in Christus.** *"Daar is nie meer Jood of Griek nie, nie slaaf of vry nie, nie man en vrou nie, want julle is almal een in Christus Jesus."* Paulus bly 'n Jood, en mans en vroue bly mans en vroue. Maar wat iemand by God se volk laat hoort, is nie afkoms, status of geslag nie, maar Christus.
 4. **Die nasies is Abraham se nageslag en erfgename.** *"En as julle aan Christus behoort, dan is julle die nageslag van Abraham, erfgename volgens die belofte."* Die heidene word nie 'n tweede familie nie. Hulle word deur Christus, die een Saad, deel van Abraham se een nageslag.
+5. **Een volk – nie vervang nie, en nie twee nie.** Vers 28 word dikwels gelees asof Paulus sê dat Israel opgehou het om te bestaan: daar is nie meer Jood nie, net 'n nuwe "derde volk", die kerk. Dit is die kern van die vervangingsteologie. Maar Paulus bly self 'n Jood, net soos mans en vroue mans en vroue bly. Wat wegval, is nie die verskil nie, maar die rangorde voor God. En vers 29 sê nie dat die nasies 'n nuwe familie word nie, maar dat hulle *"die nageslag van Abraham"* word: hulle kom in Israel se stamboom in, hulle begin nie 'n nuwe een nie. Teen die dispensasionalisme: die nasies is *"erfgename volgens die belofte"*, die belofte aan Abraham, nie 'n aparte hemelse belofte nie. En die wet was 'n toesighouer wat na Christus lei, nie 'n program wat Israel ná die kerkeeu weer hervat nie. Scofield het selfs die Bergpredikasie van die kerk losgemaak: "in sy primêre toepassing" gee dit "nóg die voorreg nóg die plig van die kerk" (aantekening by Matteus 5). Maar die Messias se woorde is juis die wet wat God volgens Jeremia op die hart van sy een volk skryf (dag 1).
 
 ## Praktiese Toepassing
 
@@ -39,6 +40,8 @@ Vers 28 het ook baie praktiese gevolge vir die gemeente. As afkoms, status en ge
 
 En vir elkeen wat soms voel dat hy nie goed genoeg is om by God se volk te hoort nie: jy het Christus *"aangetrek"*. God kyk nie na die ou klere van jou verlede nie. Hy sien jou in die kleed van sy Seun.
 
+Vers 28 is 'n kosbare vers vir die eenheid van die gemeente, maar dit kan op twee maniere misbruik word. Die een sê: 'In Christus is daar nie meer Jood nie; Joodse gelowiges moet dus soos ons word.' Dit is vervanging. Die ander sê: 'Ons is een in Christus, maar Israel het 'n heel ander toekoms en ander beloftes.' Dit is twee volke onder 'n vroom dak. Paulus sê iets anders: een liggaam, een Here, een stamboom van Abraham, met plek vir die Jood om 'n Jood te bly en vir die Griek om 'n Griek te bly. Eenheid beteken nie dat almal dieselfde word nie; dit beteken dat almal aan dieselfde Een behoort.
+
 'n Stap vir vandag: dink aan iemand in jou gemeente wat van jou verskil in kultuur, status of agtergrond. Soek hierdie week 'n geleentheid om met daardie persoon te praat, nie oor die verskille nie, maar oor wat julle in Christus gemeen het.
 
 ### Vrae vir Selfondersoek
@@ -46,6 +49,7 @@ En vir elkeen wat soms voel dat hy nie goed genoeg is om by God se volk te hoort
 - **Twee slote:** Na watter kant toe is jy meer geneig: om God se guns deur reëls te probeer verdien, of om te dink dat sy wil nie meer saak maak nie (verse 21–25)?
 - **Toesighouer en Vader:** Gehoorsaam jy God uit vrees vir straf, of uit liefde vir die Vader wie se wil jy ken (vers 25)?
 - **Een in Christus:** Watter verskille (afkoms, status, geslag) bepaal nog in jou hart wie "regtig" by God se volk hoort (vers 28)?
+- **Een, maar nie eenders nie:** Hoe lees jy *"nie meer Jood of Griek nie"*: as die einde van Israel, of as die einde van die rangorde voor God? Wat sê vers 29 oor wie se nageslag jy geword het?
 - **Aangetrek:** Leef jy met die versekering dat God jou in Christus sien, en nie in die klere van jou verlede nie (vers 27)?
 
 ## Gebed
