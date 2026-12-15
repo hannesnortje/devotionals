@@ -28,6 +28,7 @@ How do the two sides read verse 4? The Arminian takes it largely at face value: 
 2. **That is why the church prays for all.** If God wants all people to be saved, our prayers cannot be smaller. The church prays for kings and neighbours, for friends and enemies.
 3. **There is only one way.** God's wide heart does not mean that all roads lead to him. There is one mediator, Christ Jesus.
 4. **Difficult texts deserve honest reading.** The Calvinist must explain verse 4 honestly; the Arminian must explain Romans 8:29 and Ephesians 1:4 honestly. Whoever takes both sides' texts seriously becomes humble.
+5. **Both ends of the rope.** This series reads verse 4 as it stands: God *"wants all people to be saved"*, and he means it. The Calvinist distinction between God's decretive and his preceptive will has a real biblical basis (Acts 2:23); it is itself an antinomy that we will see on days 21 and 22. But the reading "all kinds of people" has to bend the text too far: Paul has just had prayer made for *all* people, and he says in verse 6 that Christ gave himself as a ransom *for all*. Yet verse 4 does not let go of the other end. God's desire does not save automatically; people must *"come to the knowledge of the truth"*, and the church must pray for them (verse 1). God's wide heart is no guarantee that all will be saved, and human responsibility does not make God's desire smaller. Both ends are held: God wills, and people must come.
 
 ## Living It Out
 
@@ -37,12 +38,15 @@ Think of the people you regularly pray for. Often it is your family, your friend
 
 And it gives rest in evangelism. You do not need to know who is elect before you share the gospel. You know enough: God wants all people to be saved, and there is one mediator. That is enough to speak with boldness.
 
+The witness of history is especially clear here. Almost every Christian tradition, including most Calvinist churches, preaches the gospel to all and invites all. Spurgeon, a convinced Calvinist, simply preached: *whosoever will may come*. Where the church forgot this and no longer wanted to preach to all, evangelism came to a standstill (day 4). For us this means: when you pray and speak, you do not first have to find out whether God desires a particular person's salvation. He has already said so. So pray for everyone – also for the politician you do not trust, also for the neighbour who annoys you – and trust that your prayer is part of the way God fulfils his desire.
+
 A step for today: Write down three names of people you have never prayed for – someone in a high position, someone far from God, and someone you struggle with. Pray for all three today.
 
 ### Questions for Personal Reflection
 
 - **My prayer circle:** How wide are my prayers? Who is missing from my list (verses 1–2)?
 - **God's heart:** Do I really believe that God desires the salvation of the people around me, even those I find difficult (verse 4)?
+- **All people or all kinds?** Do you sometimes silently read verse 4 as 'God wants some people to be saved'? What difference would it make to your prayers and your witness if you read it as it stands (verses 1 and 4)?
 - **One mediator:** Are there things I rely on as a bridge to God, besides Christ (verse 5)?
 - **Honesty:** Which text makes it hard for me to hold on to my own position in the debate? Can I let it stand honestly?
 

@@ -28,6 +28,7 @@ Wie lesen die beiden Seiten Vers 4? Der Arminianer nimmt ihn weitgehend wörtlic
 2. **Darum betet die Kirche für alle.** Wenn Gott will, dass alle Menschen gerettet werden, können unsere Gebete nicht kleiner sein. Die Gemeinde betet für Könige und Nachbarn, für Freunde und Feinde.
 3. **Es gibt nur einen Weg.** Gottes weites Herz bedeutet nicht, dass alle Wege zu ihm führen. Es gibt einen Mittler, Christus Jesus.
 4. **Schwierige Texte verdienen ehrliches Lesen.** Der Calvinist muss Vers 4 ehrlich erklären; der Arminianer muss Römer 8,29 und Epheser 1,4 ehrlich erklären. Wer die Texte beider Seiten ernst nimmt, wird demütig.
+5. **Beide Enden des Seils.** Diese Reihe liest Vers 4 so, wie er dasteht: Gott *„will, dass alle Menschen gerettet werden“*, und er meint es so. Die calvinistische Unterscheidung zwischen Gottes beschließendem und seinem gebietenden Willen hat einen echten biblischen Grund (Apostelgeschichte 2,23); sie ist selbst eine Antinomie, die wir an Tag 21 und 22 sehen werden. Aber die Lesart „alle Arten von Menschen“ muss den Text zu sehr biegen: Paulus hat ja für *alle* Menschen beten lassen, und er sagt in Vers 6, dass Christus sich selbst als Lösegeld *für alle* gegeben hat. Doch Vers 4 lässt das andere Ende nicht los. Gottes Wunsch rettet nicht automatisch; Menschen müssen *„zur Erkenntnis der Wahrheit kommen“*, und die Kirche muss für sie beten (Vers 1). Gottes weites Herz ist keine Garantie, dass alle gerettet werden, und die Verantwortung des Menschen macht Gottes Wunsch nicht kleiner. Beide Enden werden festgehalten: Gott will, und Menschen müssen kommen.
 
 ## Für das Leben heute
 
@@ -37,12 +38,15 @@ Denk an die Menschen, für die du regelmäßig betest. Oft sind es deine Familie
 
 Und es gibt Ruhe in der Evangelisation. Du musst nicht wissen, wer erwählt ist, bevor du das Evangelium weitersagst. Du weißt genug: Gott will, dass alle Menschen gerettet werden, und es gibt einen Mittler. Das genügt, um mit Freimut zu reden.
 
+Das Zeugnis der Geschichte ist hier besonders deutlich. Fast jede christliche Tradition, auch die meisten calvinistischen Gemeinden, predigt das Evangelium allen und lädt alle ein. Spurgeon, ein überzeugter Calvinist, predigte schlicht: *Wer will, darf kommen*. Wo die Kirche das vergessen hat und nicht mehr allen predigen wollte, kam die Evangelisation zum Erliegen (Tag 4). Für uns heißt das: Wenn du betest und redest, musst du nicht erst herausfinden, ob Gott die Rettung eines bestimmten Menschen wünscht. Er hat es schon gesagt. Bete also für alle – auch für den Politiker, dem du nicht traust, auch für den Nachbarn, der dich ärgert – und vertraue darauf, dass dein Gebet Teil der Art ist, wie Gott seinen Wunsch verwirklicht.
+
 Ein Schritt für heute: Schreib drei Namen von Menschen auf, für die du noch nie gebetet hast – jemanden in hoher Stellung, jemanden, der fern von Gott ist, und jemanden, mit dem du dich schwertust. Bete heute für alle drei.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Mein Gebetskreis:** Wie weit sind meine Gebete? Wer fehlt auf meiner Liste (Verse 1–2)?
 - **Gottes Herz:** Glaube ich wirklich, dass Gott die Rettung der Menschen um mich herum will, auch derer, die ich schwierig finde (Vers 4)?
+- **Alle Menschen oder alle Arten?** Liest du Vers 4 manchmal stillschweigend als ‚Gott will, dass einige Menschen gerettet werden‘? Welchen Unterschied würde es für deine Gebete und dein Zeugnis machen, wenn du ihn so liest, wie er dasteht (Verse 1 und 4)?
 - **Ein Mittler:** Gibt es Dinge, auf die ich mich als Brücke zu Gott verlasse, außer Christus (Vers 5)?
 - **Ehrlichkeit:** Welcher Text macht es mir schwer, an meiner eigenen Position in der Debatte festzuhalten? Kann ich ihn ehrlich stehen lassen?
 

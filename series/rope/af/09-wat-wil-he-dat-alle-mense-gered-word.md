@@ -28,6 +28,7 @@ Hoe lees die twee kante vers 4? Die Arminiaan neem dit grotendeels letterlik: Go
 2. **Daarom bid die kerk vir almal.** As God wil hê dat alle mense gered word, kan ons gebede nie kleiner wees nie. Die gemeente bid vir konings en buurmanne, vir vriende en vyande.
 3. **Daar is net een weg.** God se wye hart beteken nie dat alle paaie na Hom lei nie. Daar is een Middelaar, Christus Jesus.
 4. **Moeilike tekste verdien eerlike lesing.** Die Calvinis moet vers 4 eerlik verklaar; die Arminiaan moet Romeine 8:29 en Efesiërs 1:4 eerlik verklaar. Wie albei kante se tekste ernstig opneem, word nederig.
+5. **Albei ente van die tou.** Hierdie reeks lees vers 4 soos dit staan: God *"wil hê dat alle mense gered word"*, en Hy meen dit. Die Calvinistiese onderskeid tussen God se besluitende en sy voorskrywende wil het 'n werklike Bybelse grond (Handelinge 2:23); dit is self 'n antinomie wat ons op dag 21 en 22 sal sien. Maar die lesing "alle soorte mense" moet die teks te veel buig: Paulus het juis vir *alle* mense laat bid, en hy sê in vers 6 dat Christus Homself as losprys *vir almal* gegee het. Tog los vers 4 nie die ander ent nie. God se begeerte red nie outomaties nie; mense moet *"tot kennis van die waarheid kom"*, en die kerk moet vir hulle bid (vers 1). God se wye hart is nie 'n waarborg dat almal gered sal word nie, en die mens se verantwoordelikheid maak God se begeerte nie kleiner nie. Albei ente word vasgehou: God wil, en mense moet kom.
 
 ## Praktiese Toepassing
 
@@ -37,12 +38,15 @@ Dink aan die mense vir wie jy gereeld bid. Dikwels is dit jou gesin, jou vriende
 
 En dit gee rus in die evangelisasie. Jy hoef nie te weet wie uitverkies is voordat jy die evangelie vertel nie. Jy weet genoeg: God wil hê dat alle mense gered word, en daar is een Middelaar. Dit is genoeg om met vrymoedigheid te praat.
 
+Die getuienis van die geskiedenis is hier besonder duidelik. Byna elke Christelike tradisie, ook die meeste Calvinistiese gemeentes, preek die evangelie aan almal en nooi almal uit. Spurgeon, 'n oortuigde Calvinis, het eenvoudig gepreek: *wie wil, mag kom*. Waar die kerk dit vergeet het en nie meer aan almal wou preek nie, het evangelisasie stilgeval (dag 4). Vir ons beteken dit: wanneer jy bid en praat, hoef jy nie eers uit te vind of God 'n bepaalde mens se redding begeer nie. Hy het dit reeds gesê. Bid dus vir almal – ook vir die politikus wat jy nie vertrou nie, ook vir die buurman wat jou irriteer – en vertrou dat jou gebed deel is van die manier waarop God sy begeerte verwesenlik.
+
 'n Stap vir vandag: Skryf drie name neer van mense vir wie jy nog nooit gebid het nie – iemand in 'n hoë posisie, iemand wat ver van God af is, en iemand met wie jy sukkel. Bid vandag vir al drie.
 
 ### Vrae vir Selfondersoek
 
 - **My gebedssirkel:** Hoe wyd is my gebede? Wie ontbreek op my lys (verse 1–2)?
 - **God se hart:** Glo ek werklik dat God die redding van die mense rondom my begeer, ook van dié wat ek moeilik vind (vers 4)?
+- **Alle mense of alle soorte?** Lees jy vers 4 soms stilweg as 'God wil hê dat sommige mense gered word'? Watter verskil sou dit maak vir jou gebede en jou getuienis as jy dit lees soos dit staan (verse 1 en 4)?
 - **Een Middelaar:** Is daar dinge waarop ek my verlaat as brug na God, buiten Christus (vers 5)?
 - **Eerlikheid:** Watter teks maak dit vir my moeilik om my eie standpunt in die debat vas te hou? Kan ek dit eerlik laat staan?
 
