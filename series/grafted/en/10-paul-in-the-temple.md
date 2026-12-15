@@ -29,6 +29,7 @@ Today's passage takes place at the end of Paul's third missionary journey, aroun
 2. **Jewish identity in Christ is fully valid.** The tens of thousands of Jewish believers zealous for the law are not regarded as weak or backward. They are a reason for praise. The gospel does not require Jews to stop being Jews, just as it does not require Gentiles to become Jews.
 3. **Unity requires sacrifice.** Paul had the right to say: 'I have done nothing wrong; the rumours are false.' Instead he takes a visible, costly step to preserve peace in the church. He literally pays the price for other people's consciences.
 4. **One church, two ways of life, one Lord.** The church in Jerusalem holds both groups together: Jewish believers who keep the law, and Gentile believers who are free of that yoke. Their unity lies not in uniform customs, but in the one Messiah.
+5. **One people – not replaced, and not two.** Against dispensationalism: if the church age were an interval in which God had suspended his work with Israel, one would expect the foremost apostle of that age to stand outside Israel's covenant life. Instead Paul worships in the temple, takes part in a vow, and will later declare before the governor that he believes everything written in the law and the prophets (24:14). The man who supposedly began the "parenthesis" lived and died a practising Jew. Against replacement theology: at the heart of the church in Jerusalem stand *tens of thousands* of Jewish believers, *"they are all zealous for the law"* (verse 20). The church did not replace Israel; her heart was Israel believing in the Messiah. Paul says it himself later: *"For I myself am also an Israelite"* (Romans 11:1).
 
 ## Living It Out
 
@@ -38,13 +39,15 @@ Paul's response is also a lesson in humility. He was an apostle with great autho
 
 And for readers who are not of Jewish descent, this passage has a simple message: Jewish believers who honour their traditions and the law of Moses are not "less free" or "less Christian" than we are. Paul was one of them. We have no right to look down on them, nor to expect them to become like us.
 
+Jewish people who believe in Jesus today often hear one of two messages from the church. One is: 'Now you are a Christian; leave your Jewishness behind.' That is replacement theology in practice, even if no one would call it that. The other is: 'You really belong to a different programme of God.' That is dispensationalism in practice. James said neither. He glorified God for the tens of thousands of Jewish believers, and at the same time he protected the freedom of the believers from the nations (verse 25). One church, one Lord, and room for both to be who God has made them.
+
 A step for today: if you have recently heard something negative about another believer, decide not to pass it on, and pray for that person instead.
 
 ### Questions for Personal Reflection
 
 - **Rumours:** Do you help stop rumours in the church, or do you carry them further (verse 21)?
 - **Humility:** Is there a situation where you are right, but for the sake of peace should be willing to take a step you are not obliged to take (verse 24)?
-- **Jewish brothers and sisters:** What do you think of Jewish believers who still keep the law and Jewish customs? Do you find it strange, or can you glorify God for it like James (verse 20)?
+- **Jewish brothers and sisters:** What do you think of Jewish believers who still keep the law and Jewish customs? Do you find it strange, or can you glorify God for it like James (verse 20)? Do you expect, perhaps without realising it, that they should stop being Jews, or that they do not really belong in your church?
 - **Unity in diversity:** Where in your church do people with different customs need to learn to live together under the one Lord (verse 25)?
 
 ## Prayer

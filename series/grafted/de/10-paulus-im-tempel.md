@@ -29,6 +29,7 @@ Der heutige Abschnitt spielt am Ende der dritten Missionsreise des Paulus, um 57
 2. **Jüdische Identität in Christus ist voll gültig.** Die Zehntausende jüdischer Gläubiger, die für das Gesetz eifern, werden nicht als schwach oder rückständig angesehen. Sie sind ein Grund zum Lob. Das Evangelium verlangt von Juden nicht, aufzuhören, Juden zu sein, so wie es von Heiden nicht verlangt, Juden zu werden.
 3. **Einheit verlangt Opfer.** Paulus hätte das Recht gehabt zu sagen: ‚Ich habe nichts falsch gemacht; die Gerüchte sind falsch.‘ Stattdessen geht er einen sichtbaren, teuren Schritt, um den Frieden in der Gemeinde zu bewahren. Er bezahlt buchstäblich den Preis für das Gewissen anderer.
 4. **Eine Gemeinde, zwei Lebensweisen, ein Herr.** Die Gemeinde in Jerusalem hält beide Gruppen zusammen: jüdische Gläubige, die das Gesetz halten, und heidnische Gläubige, die von diesem Joch frei sind. Ihre Einheit liegt nicht in einheitlichen Bräuchen, sondern in dem einen Messias.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Gegen den Dispensationalismus: Wäre das Zeitalter der Kirche eine Zwischenzeit, in der Gott sein Handeln mit Israel ausgesetzt hat, müsste man erwarten, dass der wichtigste Apostel dieses Zeitalters außerhalb von Israels Bundesleben steht. Stattdessen betet Paulus im Tempel, nimmt an einem Gelübde teil und wird später vor dem Statthalter erklären, dass er alles glaubt, was im Gesetz und in den Propheten geschrieben steht (24,14). Der Mann, der die „Parenthese“ begonnen haben soll, hat als praktizierender Jude gelebt und ist als solcher gestorben. Gegen die Ersatztheologie: Mitten in der Gemeinde in Jerusalem stehen *Zehntausende* jüdische Gläubige, *„alle sind Eiferer für das Gesetz“* (Vers 20). Die Kirche hat Israel nicht ersetzt; ihr Herz war Israel, das an den Messias glaubt. Paulus sagt es später selbst: *„Denn ich bin selbst auch ein Israelit“* (Römer 11,1).
 
 ## Für das Leben heute
 
@@ -38,13 +39,15 @@ Die Reaktion des Paulus ist auch eine Lektion in Demut. Er war ein Apostel mit g
 
 Und für Leser, die nicht jüdischer Herkunft sind, hat dieser Abschnitt eine einfache Botschaft: Jüdische Gläubige, die ihre Traditionen und das Gesetz des Mose ehren, sind nicht „weniger frei“ oder „weniger christlich“ als wir. Paulus war einer von ihnen. Wir haben kein Recht, auf sie herabzusehen, und auch nicht, von ihnen zu erwarten, dass sie wie wir werden.
 
+Juden, die heute an Jesus glauben, bekommen von der Kirche oft eine von zwei Botschaften zu hören. Die eine lautet: ‚Jetzt bist du Christ; lass dein Judentum hinter dir.‘ Das ist Ersatztheologie in der Praxis, auch wenn niemand sie so nennen würde. Die andere lautet: ‚Du gehörst eigentlich zu einem anderen Programm Gottes.‘ Das ist Dispensationalismus in der Praxis. Jakobus hat keines von beiden gesagt. Er hat Gott für die Zehntausende jüdischen Gläubigen verherrlicht und zugleich die Freiheit der Gläubigen aus den Nationen geschützt (Vers 25). Eine Gemeinde, ein Herr und Raum für beide, das zu sein, wozu Gott sie gemacht hat.
+
 Ein Schritt für heute: Wenn du in letzter Zeit etwas Negatives über einen anderen Gläubigen gehört hast, entscheide dich, es nicht weiterzuerzählen, und bete stattdessen für diesen Menschen.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Gerüchte:** Hilfst du, Gerüchte in der Gemeinde zu stoppen, oder trägst du sie weiter (Vers 21)?
 - **Demut:** Gibt es eine Situation, in der du recht hast, aber um des Friedens willen bereit sein solltest, einen Schritt zu gehen, zu dem du nicht verpflichtet bist (Vers 24)?
-- **Jüdische Geschwister:** Wie denkst du über jüdische Gläubige, die weiterhin das Gesetz und die jüdischen Bräuche halten? Findest du das seltsam, oder kannst du Gott dafür verherrlichen wie Jakobus (Vers 20)?
+- **Jüdische Geschwister:** Wie denkst du über jüdische Gläubige, die weiterhin das Gesetz und die jüdischen Bräuche halten? Findest du das seltsam, oder kannst du Gott dafür verherrlichen wie Jakobus (Vers 20)? Erwartest du, vielleicht unbewusst, dass sie aufhören, Juden zu sein, oder dass sie eigentlich nicht in deine Gemeinde gehören?
 - **Einheit in Vielfalt:** Wo in deiner Gemeinde müssen Menschen mit verschiedenen Bräuchen lernen, unter dem einen Herrn zusammenzuleben (Vers 25)?
 
 ## Gebet

@@ -29,6 +29,7 @@ Vandag se gedeelte speel af aan die einde van Paulus se derde sendingreis, omstr
 2. **Joodse identiteit in Christus is ten volle geldig.** Die tienduisende Joodse gelowiges wat ywerig is vir die wet, word nie as swak of agterlik beskou nie. Hulle is 'n rede tot lof. Die evangelie vra nie van Jode om op te hou om Jode te wees nie, net soos dit nie van heidene vra om Jode te word nie.
 3. **Eenheid vra opoffering.** Paulus het die reg gehad om te sê: 'Ek het niks verkeerd gedoen nie; die gerugte is vals.' In plaas daarvan neem hy 'n sigbare, duur stap om die vrede in die gemeente te bewaar. Hy betaal letterlik die prys vir ander se gewete.
 4. **Een gemeente, twee leefwyses, een Here.** Die gemeente in Jerusalem hou albei groepe bymekaar: Joodse gelowiges wat die wet onderhou, en heidense gelowiges wat vry is van daardie juk. Hulle eenheid lê nie in eenvormige gebruike nie, maar in die een Messias.
+5. **Een volk – nie vervang nie, en nie twee nie.** Teen die dispensasionalisme: as die kerkeeu 'n tussenpouse was waarin God sy werk met Israel opgeskort het, sou 'n mens verwag dat die vernaamste apostel van daardie eeu buite Israel se verbondslewe staan. In plaas daarvan aanbid Paulus in die tempel, neem hy aan 'n gelofte deel, en sal hy later voor die goewerneur verklaar dat hy alles glo wat in die wet en die profete geskryf staan (24:14). Die man wat die "parentese" sou begin het, het as 'n praktiserende Jood geleef en gesterf. Teen die vervangingsteologie: in die middel van die gemeente in Jerusalem staan *tienduisende* Joodse gelowiges, *"almal ywerig vir die wet"* (vers 20). Die kerk het Israel nie vervang nie; haar hart was Israel wat in die Messias glo. Paulus sê dit later self: *"Want ek is self ook 'n Israeliet"* (Romeine 11:1).
 
 ## Praktiese Toepassing
 
@@ -38,13 +39,15 @@ Paulus se reaksie is ook 'n les in nederigheid. Hy was 'n apostel met groot gesa
 
 En vir lesers wat nie van Joodse afkoms is nie, het hierdie gedeelte 'n eenvoudige boodskap: Joodse gelowiges wat hulle tradisies en die wet van Moses eer, is nie "minder vry" of "minder Christelik" as ons nie. Paulus was een van hulle. Ons het nie die reg om op hulle neer te kyk nie, en ook nie om van hulle te verwag dat hulle soos ons moet word nie.
 
+Joodse mense wat vandag in Jesus glo, kry dikwels een van twee boodskappe van die kerk. Die een is: 'Nou is jy 'n Christen; los jou Joodsheid agter.' Dit is vervangingsteologie in die praktyk, al sou niemand dit so noem nie. Die ander is: 'Jy hoort eintlik by 'n ander program van God.' Dit is dispensasionalisme in die praktyk. Jakobus het geen van die twee gesê nie. Hy het God verheerlik vir die tienduisende Joodse gelowiges, en hy het tegelyk die vryheid van die gelowiges uit die nasies beskerm (vers 25). Een gemeente, een Here, en ruimte vir albei om te wees wie God hulle gemaak het.
+
 'n Stap vir vandag: as jy die afgelope tyd iets negatiefs oor 'n ander gelowige gehoor het, besluit om dit nie verder te vertel nie, en bid eerder vir daardie persoon.
 
 ### Vrae vir Selfondersoek
 
 - **Gerugte:** Help jy om gerugte in die gemeente te stop, of dra jy dit verder (vers 21)?
 - **Nederigheid:** Is daar 'n situasie waar jy reg is, maar ter wille van die vrede bereid moet wees om 'n stap te doen wat jy nie verplig is om te doen nie (vers 24)?
-- **Joodse broers en susters:** Hoe dink jy oor Joodse gelowiges wat steeds die wet en die Joodse gebruike onderhou? Vind jy dit vreemd, of kan jy God daarvoor verheerlik soos Jakobus (vers 20)?
+- **Joodse broers en susters:** Hoe dink jy oor Joodse gelowiges wat steeds die wet en die Joodse gebruike onderhou? Vind jy dit vreemd, of kan jy God daarvoor verheerlik soos Jakobus (vers 20)? Verwag jy, dalk onbewus, dat hulle moet ophou om Jode te wees, of dat hulle eintlik nie by jou gemeente hoort nie?
 - **Eenheid in verskeidenheid:** Waar in jou gemeente moet mense met verskillende gebruike leer om saam te leef onder die een Here (vers 25)?
 
 ## Gebed
