@@ -31,6 +31,7 @@ Und dann gibt es ein bemerkenswertes Detail: Petrus ist in Joppe. Jahrhunderte z
 2. **Die Vision über Speisen wird auf Menschen angewandt.** Die Schlussfolgerung des Petrus ist genau: *„Mir aber hat Gott gezeigt, dass ich keinen Menschen unheilig oder unrein nennen soll.“* Was Gott umkehrt, ist die Kategorie der Reinheit: wer angesprochen und aufgenommen werden darf und mit wem man zusammen essen darf. Was nicht angetastet wird, ist die Identität des Bundes. Gott sagt nicht zu Petrus: Ich gründe eine neue Religion neben Israel. Er sagt: Die Nationen, die du für unerreichbar gehalten hast, sollen jetzt aufgenommen werden.
 3. **Gott sieht die Suchenden.** Die Gebete und Almosen des Kornelius sind nicht vergessen. Gott hat ihn gesucht, während er Gott suchte. Aber beachte: Es ist nicht seine Frömmigkeit, die ihn rettet (vgl. 11,14). Sie macht ihn bereit, die Botschaft zu hören, durch die er gerettet werden wird.
 4. **Der Diener ist auch nur ein Mensch.** Als Kornelius vor Petrus niederfällt, richtet Petrus ihn auf: *„ich bin auch nur ein Mensch“*. Die Grenze zwischen Jude und Heide wird nicht überschritten, indem ein Überlegener zu einem Unterlegenen herabsteigt, sondern indem zwei Menschen beide vor Gott stehen.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Was Gott in Joppe wegnimmt, ist eine Mauer der Reinheit zwischen Menschen, nicht Israel. Gegen die Ersatztheologie: Die Vision wird manchmal so gelesen, als sei Gott damit mit Israel und seinem Gesetz fertig. Aber Petrus hört nicht auf, Jude zu sein. Er spricht nach der Vision weiterhin als *„jüdischen Mann“* von sich (Vers 28), und Jahre später betet Paulus noch im Tempel (Tag 10). Gott macht aus Petrus keinen Heiden; er öffnet die Tür, damit ein Heide zu Petrus' Gott kommen kann. Gegen den Dispensationalismus: Kornelius ist nicht das erste Mitglied einer eigenen Kirche der Nationen. Er betet schon zur Stunde von Israels Nachmittagsopfer zu Israels Gott (Vers 3), und er wird durch einen jüdischen Apostel und jüdische Zeugen hereingebracht. Er wird nicht neben Israel gestellt, sondern vom Rand Israels in die Mitte geholt.
 
 ## Für das Leben heute
 
@@ -40,6 +41,8 @@ Auch Petrus war nicht sofort überzeugt. Er sagt: *„Auf keinen Fall, Herr“*,
 
 Schau auch auf Kornelius. Er betete, gab und hörte, und als Gott sagte: „Sende nach Joppe“, sandte er sofort. Seine letzten Worte in unserem Abschnitt sind ein Vorbild für jeden Gottesdienst und jedes Bibelgespräch: *„Nun sind wir alle hier vor Gott, um alles zu hören, was dir vom Herrn aufgetragen ist.“* Kommen wir so zu Gottes Wort: alle, vor Gott, um alles zu hören?
 
+Dieses Kapitel wird auf zwei Arten falsch gelesen. Die eine liest das Tuch, als hätte Gott gesagt: ‚Israel und sein Gesetz sind nun vorbei; die Kirche übernimmt.‘ Die andere liest Kornelius, als hätte Gott gesagt: ‚Jetzt beginne ich etwas Eigenes für die Nationen.‘ Lukas sagt etwas anderes: Gott hat kein Volk weggeworfen und kein zweites begonnen. Er hat eine Mauer niedergerissen, die Menschen voneinander trennte, sodass ein Mann aus Joppe und ein Mann aus Cäsarea zusammen unter einem Dach sitzen konnten. Das ist auch für uns der Prüfstein: nicht, ob unsere Theorie über Israel stimmt, sondern ob wir mit denen, die Gott angenommen hat, an einem Tisch sitzen können.
+
 Ein Schritt für heute: Bitte Gott, dir einen Menschen oder eine Gruppe zu zeigen, die du als „unrein“ betrachtet hast. Tu diese Woche etwas Konkretes, um diesen Menschen aufzunehmen, wie Petrus, der die Boten hereinbat und als Gäste aufnahm (Vers 23).
 
 ### Fragen zur persönlichen Besinnung
@@ -47,6 +50,7 @@ Ein Schritt für heute: Bitte Gott, dir einen Menschen oder eine Gruppe zu zeige
 - **Dein Tuch:** Wer steht auf der Liste der Menschen, die du *„unheilig oder unrein“* nennst, auch wenn du es nie laut sagen würdest (Vers 28)?
 - **„Auf keinen Fall, Herr“:** Wo sagst du „Herr“ zu Jesus, aber „nein“ zu dem, was er von dir möchte (Vers 14)?
 - **Suchende:** Kennst du Menschen wie Kornelius, die Gott suchen, aber das Evangelium noch nicht gehört haben? Wie kannst du helfen, dass sie die Botschaft hören – musst du selbst zu ihnen gehen, wie Petrus (Vers 5)?
+- **Was hat Gott weggenommen?** Hast du gelernt, dass die Vision vom Tuch bedeutet, dass Gott mit Israel fertig ist – oder dass Kornelius eine neue, eigene Kirche begonnen hat? Was hat Gott nach Petrus' eigenen Worten eigentlich weggenommen (Vers 28)?
 - **Bereit zu hören:** Kommst du zu Gottes Wort wie Kornelius, bereit, *„alles zu hören“* (Vers 33)?
 
 ## Gebet

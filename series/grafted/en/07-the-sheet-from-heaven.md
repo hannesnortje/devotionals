@@ -31,6 +31,7 @@ And then there is a remarkable detail: Peter is in Joppa. Centuries earlier anot
 2. **The vision about food is applied to people.** Peter's conclusion is precise: *"But God has shown me that I should call no human being common or unclean."* What God overturns is the category of purity: who may be approached and received, and with whom one may share a meal. What is not touched is the identity of the covenant. God does not say to Peter: I am founding a new religion alongside Israel. He says: The nations you regarded as unreachable are now to be received.
 3. **God sees those who seek.** Cornelius's prayers and alms have not been forgotten. God sought him while he was seeking God. But notice: it is not his piety that saves him (cf. 11:14). It prepares him to hear the message by which he will be saved.
 4. **The servant is only a human being himself.** When Cornelius falls at Peter's feet, Peter raises him up: *"I am only a human being myself"*. The boundary between Jew and Gentile is not crossed by a superior stooping to an inferior, but by two human beings who both stand before God.
+5. **One people – not replaced, and not two.** What God takes away in Joppa is a wall of purity between people, not Israel. Against replacement theology: the vision is sometimes read as if God were thereby finished with Israel and its law. But Peter does not stop being a Jew. After the vision he still speaks of himself as *"a Jewish man"* (verse 28), and years later Paul still worships in the temple (day 10). God does not make Peter a Gentile; he opens the door so that a Gentile can come to Peter's God. Against dispensationalism: Cornelius is not the first member of a separate church of the nations. He already prays to Israel's God at the hour of Israel's afternoon offering (verse 3), and he is brought in by a Jewish apostle and Jewish witnesses. He is not placed beside Israel, but brought from the edge of Israel into its centre.
 
 ## Living It Out
 
@@ -40,6 +41,8 @@ Peter was not convinced at once either. He says: *"By no means, Lord"*, a strang
 
 Look at Cornelius too. He prayed, gave and listened, and when God said: "Send to Joppa," he sent at once. His last words in our passage are a model for every church service and every Bible study: *"Now we are all here before God to hear everything the Lord has commanded you."* Do we come to God's word like that: all of us, before God, to hear everything?
 
+This chapter is misread in two ways. One reads the sheet as if God had said: 'Israel and its law are now over; the church takes over.' The other reads Cornelius as if God had said: 'Now I am beginning something separate for the nations.' Luke says something else: God did not throw away one people or begin a second. He tore down a wall that separated people from each other, so that a man from Joppa and a man from Caesarea could sit together under one roof. That is the test for us too: not whether our theory about Israel is right, but whether we can sit at one table with those whom God has accepted.
+
 A step for today: ask God to show you one person or group you have regarded as "unclean". Do one concrete thing this week to welcome that person, like Peter, who invited the messengers in and received them as guests (verse 23).
 
 ### Questions for Personal Reflection
@@ -47,6 +50,7 @@ A step for today: ask God to show you one person or group you have regarded as "
 - **Your sheet:** Who is on the list of people you call *"common or unclean"*, even if you would never say it aloud (verse 28)?
 - **"By no means, Lord":** Where do you say "Lord" to Jesus, but "no" to what he asks (verse 14)?
 - **Seekers:** Do you know people like Cornelius, who are seeking God but have not yet heard the gospel? How can you help them hear the message – must you go to them yourself, like Peter (verse 5)?
+- **What did God take away?** Were you taught that the vision of the sheet means that God is finished with Israel – or that Cornelius began a new, separate church? What, according to Peter himself, did God actually take away (verse 28)?
 - **Ready to hear:** Do you come to God's word like Cornelius, ready *"to hear everything"* (verse 33)?
 
 ## Prayer

@@ -31,6 +31,7 @@ En dan is daar 'n merkwaardige detail: Petrus is in Joppe. Eeue vroeër het 'n a
 2. **Die visioen oor kos word op mense toegepas.** Petrus se gevolgtrekking is noukeurig: *"Maar God het my gewys dat ek geen mens onheilig of onrein moet noem nie."* Wat God omkeer, is die kategorie van reinheid: wie benader en ontvang mag word, en met wie daar saamgeëet mag word. Wat nie aangeraak word nie, is die identiteit van die verbond. God sê nie vir Petrus: Ek stig 'n nuwe godsdiens langs Israel nie. Hy sê: Die nasies wat jy as onbereikbaar beskou het, moet nou ontvang word.
 3. **God sien die soekendes raak.** Kornelius se gebede en aalmoese is nie vergeet nie. God het hom gesoek terwyl hy God gesoek het. Maar let op: dit is nie sy vroomheid wat hom red nie (vgl. 11:14). Dit maak hom gereed om die boodskap te hoor waardeur hy gered sal word.
 4. **Die dienaar is self ook 'n mens.** Wanneer Kornelius voor Petrus neerval, lig Petrus hom op: *"ek is self ook 'n mens"*. Die grens tussen Jood en heiden word nie oorgesteek deur 'n meerderwaardige wat afkom na 'n minderwaardige nie, maar deur twee mense wat albei voor God staan.
+5. **Een volk – nie vervang nie, en nie twee nie.** Wat God in Joppe wegneem, is 'n muur van reinheid tussen mense, nie Israel nie. Teen die vervangingsteologie: die visioen word soms gelees asof God daarmee klaar is met Israel en sy wet. Maar Petrus hou nie op om 'n Jood te wees nie. Hy noem homself ná die visioen steeds *"'n Joodse man"* (vers 28), en jare later aanbid Paulus nog in die tempel (dag 10). God maak nie van Petrus 'n heiden nie; Hy maak die deur oop sodat 'n heiden by Petrus se God kan kom. Teen die dispensasionalisme: Kornelius is nie die eerste lid van 'n aparte kerk van die nasies nie. Hy bid reeds op die uur van Israel se middagoffer tot Israel se God (vers 3), en hy word deur 'n Joodse apostel en Joodse getuies ingebring. Hy word nie langs Israel geplaas nie, maar van die rand van Israel na die middel gebring.
 
 ## Praktiese Toepassing
 
@@ -40,6 +41,8 @@ Petrus was ook nie onmiddellik oortuig nie. Hy sê: *"Beslis nie, Here"*, 'n vre
 
 Kyk ook na Kornelius. Hy het gebid, gegee en geluister, en toe God sê: "Stuur na Joppe," het hy dadelik gestuur. Sy laaste woorde in ons gedeelte is 'n model vir elke kerkdiens en elke Bybelstudie: *"Nou is ons almal hier voor God om alles te hoor wat die Here jou beveel het."* Kom ons so na God se woord toe: almal, voor God, om alles te hoor?
 
+Hierdie hoofstuk word op twee maniere verkeerd gelees. Die een lees die laken asof God gesê het: 'Israel en sy wet is nou verby; die kerk neem oor.' Die ander lees Kornelius asof God gesê het: 'Nou begin Ek iets aparts vir die nasies.' Lukas sê iets anders: God het nie 'n volk weggegooi of 'n tweede een begin nie. Hy het 'n muur afgebreek wat mense van mekaar geskei het, sodat een man uit Joppe en een man uit Sesarea saam onder dieselfde dak kon sit. Dit is die toets vir ons ook: nie of ons teorie oor Israel reg is nie, maar of ons met dié wat God aanvaar het, aan een tafel kan sit.
+
 'n Stap vir vandag: vra God om jou een persoon of groep te wys wat jy as "onrein" beskou het. Doen hierdie week een konkrete ding om daardie persoon te ontvang, soos Petrus wat die boodskappers ingenooi en as gaste ontvang het (vers 23).
 
 ### Vrae vir Selfondersoek
@@ -47,6 +50,7 @@ Kyk ook na Kornelius. Hy het gebid, gegee en geluister, en toe God sê: "Stuur n
 - **Jou laken:** Wie staan op die lys van mense wat jy *"onheilig of onrein"* noem, al sou jy dit nooit hardop sê nie (vers 28)?
 - **"Beslis nie, Here":** Waar sê jy "Here" vir Jesus, maar "nee" vir wat Hy vra (vers 14)?
 - **Soekendes:** Ken jy mense soos Kornelius, wat God soek maar nog nie die evangelie gehoor het nie? Hoe kan jy help dat hulle die boodskap hoor – moet jy self na hulle toe gaan, soos Petrus (vers 5)?
+- **Wat het God weggeneem?** Het jy geleer dat die visioen van die laken beteken dat God klaar is met Israel – of dat Kornelius 'n nuwe, aparte kerk begin het? Wat het God volgens Petrus self eintlik weggeneem (vers 28)?
 - **Gereed om te hoor:** Kom jy na God se woord soos Kornelius, gereed om *"alles te hoor"* (vers 33)?
 
 ## Gebed
