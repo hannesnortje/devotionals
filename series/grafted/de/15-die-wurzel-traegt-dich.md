@@ -30,6 +30,7 @@ Paulus antwortet mit einem Bild aus der Landwirtschaft, das jedem in der Mittelm
 2. **Die Wurzel trägt dich: Für Hochmut ist kein Platz.** *„Sei nicht hochmütig, sondern fürchte dich.“* Die heidnischen Gläubigen haben keinen Grund, auf die ausgebrochenen Zweige herabzusehen. Sie haben ihren Platz nicht verdient; sie stehen durch den Glauben. Die Kirchengeschichte hat leider oft genau den Hochmut gezeigt, vor dem Paulus hier warnt, mit bitteren Folgen für das jüdische Volk.
 3. **Die Zugehörigkeit zum Baum ist durch Glauben, in beide Richtungen.** *„Durch ihren Unglauben wurden sie ausgebrochen, du aber stehst durch den Glauben.“* Nicht die Abstammung bestimmt, wer im Baum ist, sondern der Glaube. Israeliten werden durch Unglauben ausgebrochen, Heiden durch Glauben eingepfropft, und die Möglichkeit der Umkehr besteht in beide Richtungen.
 4. **Die Tür zurück ist dieselbe Tür.** *„Und auch jene, wenn sie nicht im Unglauben bleiben, werden eingepfropft werden, denn Gott ist mächtig, sie wieder einzupfropfen.“* Die natürlichen Zweige werden *„in ihren eigenen Ölbaum“* zurückgepfropft, denn er war immer ihrer. Aber sie werden auf dieselbe Weise zurückgepfropft, wie die wilden Zweige eingepfropft wurden: durch Glauben, in den Messias, in dem der neue Bund besiegelt ist. Es gibt keinen eigenen Bund für Israel und einen anderen für die Nationen.
+5. **Ein Volk – nicht ersetzt und nicht zwei.** Die Kirche hat die Warnung des Paulus, *„rühme dich nicht gegenüber den Zweigen“* (Vers 18), jahrhundertelang überhört. 386 und 387 n. Chr. hielt Johannes Chrysostomus in Antiochia eine Reihe von Predigten *gegen die Juden*. Und 1543 empfahl der alte Luther, der am Anfang seines Wirkens noch mit großer Hoffnung über das jüdische Volk geschrieben hatte, in *Von den Juden und ihren Lügen*, ihre Synagogen in Brand zu stecken. Das ist die bittere Frucht der Ersatztheologie: wilde Zweige, die vergessen haben, dass die Wurzel sie trägt. Der Dispensationalismus verdient Anerkennung dafür, dass er diesem Hochmut widerstanden und Gottes Treue zu Israel verteidigt hat. Aber seine Antwort war ein zweiter Baum, und das ist nicht die Antwort des Paulus. Paulus antwortet auf den Hochmut nicht mit Trennung, sondern mit Demut innerhalb des einen Baumes: Die natürlichen Zweige werden wieder eingepfropft, nicht in einen eigenen Baum, sondern *„in ihren eigenen Ölbaum“* (Vers 24) – den Baum, in dem wir als Gäste wachsen.
 
 ## Für das Leben heute
 
@@ -41,12 +42,15 @@ Achte auch auf das, was Paulus über Eifersucht sagt. Gott will, dass Israel eif
 
 Und schließlich: *„Sieh nun die Güte und die Strenge Gottes.“* Wir mögen die Güte, aber vergessen leicht die Strenge. Der Gärtner beschneidet. Das ist keine Drohung, um uns Angst zu machen, sondern eine Einladung, bei seiner Güte zu bleiben.
 
+Wir können die Geschichte nicht ungeschehen machen, aber wir können aus ihr lernen. Wer heute über Israel spricht, kann die Wurzel auf zwei Arten vergessen. Die eine redet abfällig über „die Juden“, als hätte Gott sie abgeschrieben. Die andere macht Israel zu einem eigenen Projekt, das mit unserem eigenen Glauben nichts zu tun hat. Paulus erwartet etwas anderes von uns: dass wir mit Ehrfurcht über das jüdische Volk sprechen, weil wir aus seiner Wurzel leben; dass wir für es beten, weil Gott mächtig ist, es wieder einzupfropfen; und dass unser Leben so aussieht, dass sie eifersüchtig werden auf den Messias, dem wir dienen.
+
 Ein Schritt für heute: Danke Gott für fünf Dinge, die du durch Israel empfangen hast: die Schrift, die Verheißungen, die Psalmen, die Propheten und den Messias selbst.
 
 ### Fragen zur persönlichen Besinnung
 
 - **Eingepfropft:** Was bedeutet es dir, ein wilder Zweig zu sein, der in Israels Ölbaum eingepfropft ist (Vers 17)?
 - **Die Wurzel trägt dich:** Wo siehst du bei dir selbst oder in deiner Kirche eine Haltung des Hochmuts gegenüber dem jüdischen Volk (Vers 18)?
+- **Die Geschichte:** Weißt du, wie deine eigene Kirche oder Tradition durch die Jahrhunderte über das jüdische Volk gesprochen hat? Gibt es etwas, das wir als Kirche bereuen müssen, und wie sähe Ehrfurcht vor der Wurzel heute aus (Vers 18)?
 - **Eifersüchtig machen:** Würde ein jüdischer Mensch, der dein Leben sieht, eifersüchtig auf den Messias, dem du dienst (Vers 14)?
 - **Bei seiner Güte bleiben:** Was bedeutet es für dich, *„bei seiner Güte“* zu bleiben, mit Ehrfurcht vor seiner Strenge (Vers 22)?
 

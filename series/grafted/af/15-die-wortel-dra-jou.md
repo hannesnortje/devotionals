@@ -30,6 +30,7 @@ Paulus antwoord met 'n beeld uit die landbou, bekend aan almal in die Mediterree
 2. **Die wortel dra jou: daar is geen plek vir hoogmoed nie.** *"Moenie hoogmoedig wees nie, maar vrees."* Die heidense gelowiges het geen rede om op die afgebreekte takke neer te kyk nie. Hulle het nie hulle plek verdien nie; hulle staan deur geloof. Die kerkgeskiedenis het ongelukkig dikwels presies die hoogmoed vertoon waarteen Paulus hier waarsku, met bitter gevolge vir die Joodse volk.
 3. **Lidmaatskap van die boom is deur geloof, in albei rigtings.** *"Deur hulle ongeloof is hulle afgebreek, maar jy staan deur die geloof."* Nie afkoms bepaal wie in die boom is nie, maar geloof. Israeliete word deur ongeloof afgebreek, heidene deur geloof ingeënt, en die moontlikheid van omkering bly in albei rigtings bestaan.
 4. **Die deur terug is dieselfde deur.** *"En hulle ook, as hulle nie in die ongeloof bly nie, sal ingeënt word, want God is magtig om hulle weer in te ent."* Die natuurlike takke word op *"hulle eie olyfboom"* teruggeënt, want dit was nog altyd hulle s'n. Maar hulle word teruggeënt op dieselfde manier as wat die wilde takke ingeënt is: deur geloof, in die Messias in wie die nuwe verbond verseël is. Daar is nie 'n aparte verbond vir Israel en 'n ander vir die nasies nie.
+5. **Een volk – nie vervang nie, en nie twee nie.** Die kerk het Paulus se waarskuwing *"moet jou dan nie teenoor die takke beroem nie"* (vers 18) eeue lank nie gehoor nie. In 386 en 387 n.C. het Johannes Chrysostomus in Antiochië 'n reeks preke *teen die Jode* gehou. En in 1543 het die bejaarde Luther, wat aan die begin van sy loopbaan nog met groot hoop oor die Joodse volk geskryf het, in *Oor die Jode en hulle leuens* aanbeveel dat hulle sinagoges aan die brand gesteek word. Dit is die bitter vrug van die vervangingsteologie: wilde takke wat vergeet het dat die wortel hulle dra. Die dispensasionalisme verdien erkenning daarvoor dat dit hierdie hoogmoed teëgestaan en God se trou aan Israel verdedig het. Maar sy antwoord was 'n tweede boom, en dit is nie Paulus se antwoord nie. Paulus antwoord die hoogmoed nie met skeiding nie, maar met nederigheid binne een boom: die natuurlike takke sal weer ingeënt word, nie op 'n eie boom nie, maar *"op hulle eie olyfboom"* (vers 24) – die boom waarin ons as gaste groei.
 
 ## Praktiese Toepassing
 
@@ -41,12 +42,15 @@ Let ook op wat Paulus oor jaloesie sê. God wil hê dat Israel jaloers moet word
 
 En laastens: *"Kyk dan na die goedheid en die strengheid van God."* Ons hou van die goedheid, maar vergeet maklik die strengheid. Die tuinier snoei. Dit is nie 'n bedreiging om ons bang te maak nie, maar 'n uitnodiging om in sy goedheid te bly.
 
+Ons kan nie die geskiedenis ongedaan maak nie, maar ons kan daaruit leer. Wie vandag oor Israel praat, kan op twee maniere die wortel vergeet. Die een praat neerhalend oor 'die Jode' asof God hulle afgeskryf het. Die ander maak van Israel 'n aparte projek wat niks met ons eie geloof te doen het nie. Paulus vra iets anders van ons: dat ons met eerbied oor die Joodse volk praat, omdat ons uit hulle wortel lewe; dat ons vir hulle bid, omdat God magtig is om hulle weer in te ent; en dat ons lewe so lyk dat hulle jaloers word op die Messias wat ons dien.
+
 'n Stap vir vandag: dank God vir vyf dinge wat jy deur Israel ontvang het: die Skrif, die beloftes, die Psalms, die profete, en die Messias self.
 
 ### Vrae vir Selfondersoek
 
 - **Ingeënt:** Wat beteken dit vir jou om 'n wilde tak te wees wat in Israel se olyfboom ingeënt is (vers 17)?
 - **Die wortel dra jou:** Waar sien jy by jouself of in jou kerk 'n houding van hoogmoed teenoor die Joodse volk (vers 18)?
+- **Die geskiedenis:** Weet jy hoe jou eie kerk of tradisie deur die eeue oor die Joodse volk gepraat het? Is daar iets waaroor ons as kerk berou moet hê, en hoe sou eerbied vir die wortel vandag lyk (vers 18)?
 - **Jaloers maak:** Sal 'n Joodse persoon wat jou lewe sien, jaloers word op die Messias wat jy dien (vers 14)?
 - **In sy goedheid bly:** Wat beteken dit vir jou om *"in sy goedheid"* te bly, met eerbied vir sy strengheid (vers 22)?
 

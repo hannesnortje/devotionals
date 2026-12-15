@@ -30,6 +30,7 @@ Paul answers with a picture from agriculture, familiar to everyone in the Medite
 2. **The root bears you: there is no room for pride.** *"Do not be proud, but fear."* The Gentile believers have no reason to look down on the broken-off branches. They did not earn their place; they stand by faith. Church history has sadly often shown exactly the pride Paul warns against here, with bitter consequences for the Jewish people.
 3. **Membership of the tree is by faith, in both directions.** *"Because of their unbelief they were broken off, but you stand by faith."* It is not descent that determines who is in the tree, but faith. Israelites are broken off through unbelief, Gentiles grafted in through faith, and the possibility of reversal remains in both directions.
 4. **The door back is the same door.** *"And they too, if they do not remain in unbelief, will be grafted in, for God is able to graft them in again."* The natural branches are grafted back *"into their own olive tree"*, for it was always theirs. But they are grafted back in the same way the wild branches were grafted in: through faith, into the Messiah in whom the new covenant is sealed. There is no separate covenant for Israel and another for the nations.
+5. **One people – not replaced, and not two.** For centuries the church did not hear Paul's warning *"do not boast over the branches"* (verse 18). In 386 and 387 John Chrysostom preached a series of sermons *against the Jews* in Antioch. And in 1543 the ageing Luther, who early in his career had written with great hope about the Jewish people, recommended in *On the Jews and Their Lies* that their synagogues be set on fire. That is the bitter fruit of replacement theology: wild branches that forgot that the root bears them. Dispensationalism deserves credit for resisting this arrogance and defending God's faithfulness to Israel. But its answer was a second tree, and that is not Paul's answer. Paul answers arrogance not with separation, but with humility within one tree: the natural branches will be grafted in again, not into a tree of their own, but *"into their own olive tree"* (verse 24) – the tree in which we grow as guests.
 
 ## Living It Out
 
@@ -41,12 +42,15 @@ Notice too what Paul says about jealousy. God wants Israel to become jealous whe
 
 And finally: *"Look then at the kindness and the severity of God."* We like the kindness, but easily forget the severity. The gardener prunes. That is not a threat to frighten us, but an invitation to remain in his kindness.
 
+We cannot undo history, but we can learn from it. Whoever speaks about Israel today can forget the root in two ways. One speaks disparagingly about "the Jews" as if God had written them off. The other makes Israel a separate project that has nothing to do with our own faith. Paul asks something else of us: that we speak about the Jewish people with reverence, because we live from their root; that we pray for them, because God is able to graft them in again; and that our lives look such that they become jealous of the Messiah we serve.
+
 A step for today: thank God for five things you have received through Israel: the Scriptures, the promises, the Psalms, the prophets, and the Messiah himself.
 
 ### Questions for Personal Reflection
 
 - **Grafted in:** What does it mean to you to be a wild branch grafted into Israel's olive tree (verse 17)?
 - **The root bears you:** Where do you see in yourself or in your church an attitude of pride towards the Jewish people (verse 18)?
+- **History:** Do you know how your own church or tradition has spoken about the Jewish people through the centuries? Is there something we as the church need to repent of, and what would reverence for the root look like today (verse 18)?
 - **Making jealous:** Would a Jewish person who sees your life become jealous for the Messiah you serve (verse 14)?
 - **Remaining in his kindness:** What does it mean for you to remain *"in his kindness"*, with reverence for his severity (verse 22)?
 
