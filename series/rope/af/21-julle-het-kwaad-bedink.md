@@ -29,6 +29,7 @@ Die verhaal van Josef is een van die duidelikste voorbeelde in die Skrif. Sy bro
 2. **Die mens se kwaad maak God se soewereiniteit nie minder soewerein nie.** God was nie verras nie, en Hy het nie net agterna die skade herstel nie. Hy het die kwaad ten goede bedink.
 3. **Die Skrif hou albei in een sin.** Genesis 50:20 en Handelinge 2:23 voel geen behoefte om die twee met mekaar te versoen nie. Dit is die vorm van 'n antinomie: twee waarhede, albei ten volle waar, saamgebind op 'n plek wat ons nie kan sien nie.
 4. **Die soewereiniteit van God lei tot vergifnis, nie tot wraak nie.** Omdat Josef weet dat God die geskiedenis in sy hand het, hoef hy nie self wraak te neem nie.
+5. **Albei ente van die tou.** Is so 'n antinomie nie maar 'n uitvlug nie – die skuilplek van iemand wat nie kan besluit nie? Volgens hierdie reeks is dit juis die strengste posisie van almal, want dit wys twee versoekings af waaraan albei stelsels toegee. Die Calvinistiese versoeking is om die spanning op te los deur die mens se verantwoordelikheid só in God se besluit in te vou dat dit net op papier bestaan. Die Arminiaanse versoeking is om God se soewereiniteit so te versag dat dit net reageer en nie meer bepaal nie. Albei oplossings lyk netjies, maar albei word betaal met tekste wat die stelsel moet verdof. Die antinomie gee die netheid prys sodat elke teks met sy volle helderheid kan bly skyn. Jesaja 10 gaan nog verder as Josef: God noem Assirië die stok waarmee Hy in sy toorn slaan, en gebruik dit om sy volk te tugtig. Daarna oordeel Hy Assirië oor die hoogmoed waarmee dit gedoen het wat God daardeur gedoen het.
 
 ## Praktiese Toepassing
 
@@ -38,6 +39,8 @@ Die volgorde is belangrik. Ons kan nie die tweede sin te gou sê nie, asof die e
 
 En die vrug van Josef se geloof is vergifnis. Hy hoef nie God se plek in te neem nie. Hy kan sy broers vertroos en vir hulle kinders sorg. Wie glo dat God die geskiedenis in sy hand het, word bevry van die las om self alles reg te stel.
 
+Hierdie twee versoekings lê nie net in boeke nie, maar ook in jou eie Bybel. Elkeen van ons het tekste wat ons graag lees en tekste waarby ons vinnig verbyblaai. Die Calvinis blaai maklik verby Deuteronomium 30:19, waar Moses sê: *"Kies dan die lewe"* (dag 4). Die Arminiaan blaai maklik verby Romeine 9. Wanneer jy agterkom dat jy 'n teks verdof omdat dit nie in jou raamwerk pas nie, het jy 'n ent van die tou gelos. Om albei ente vas te hou, beteken om elke teks te laat sê wat dit sê, en te bely dat die knoop in God se gedagtes lê, nie in ons stelsel nie. Dit is nie intellektuele luiheid nie, maar nederigheid. Josef het nie verduidelik hoe sy broers se kwaad en God se goeie bedoeling saam deur dieselfde gebeure geloop het nie. Hy het dit bely – en vergewe.
+
 'n Stap vir vandag: Dink aan iets wat iemand jou aangedoen het. Sê albei sinne voor God: 'Hulle het kwaad bedink …' en: 'U kan dit ten goede bedink.' Vra Hom om jou te help om, soos Josef, die oordeel by Hom te laat.
 
 ### Vrae vir Selfondersoek
@@ -45,6 +48,7 @@ En die vrug van Josef se geloof is vergifnis. Hy hoef nie God se plek in te neem
 - **Twee sinne:** Watter van Josef se twee sinne vind ek die moeilikste om te sê oor 'n seer in my eie lewe (vers 20)?
 - **God se plek:** Waar probeer ek "in die plek van God" staan – as regter wat moet straf, of as een wat alles moet verstaan (vers 19)?
 - **Vertroosting:** Is daar iemand wat bang is vir my, en wie se hart ek kan bemoedig, soos Josef sy broers s'n (vers 21)?
+- **Watter teks verdof ek?** Watter gedeelte van die Bybel lees ek liewer nie, omdat dit nie in my manier van dink pas nie? Wat sou gebeur as ek dit met volle helderheid laat skyn?
 - **Die kruis:** Wat beteken dit vir my dat die grootste kwaad in die geskiedenis, die kruisiging, ook die grootste goed geword het (Handelinge 2:23)?
 
 ## Gebed

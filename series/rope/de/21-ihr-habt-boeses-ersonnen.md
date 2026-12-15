@@ -29,6 +29,7 @@ Die Geschichte Josefs ist eines der deutlichsten Beispiele in der Schrift. Seine
 2. **Das Böse des Menschen macht Gottes Souveränität nicht weniger souverän.** Gott war nicht überrascht, und er hat nicht nur hinterher den Schaden behoben. Er hat das Böse zum Guten ersonnen.
 3. **Die Schrift hält beides in einem Satz.** 1. Mose 50,20 und Apostelgeschichte 2,23 verspüren kein Bedürfnis, die beiden miteinander zu versöhnen. Das ist die Gestalt einer Antinomie: zwei Wahrheiten, beide ganz wahr, verbunden an einem Ort, den wir nicht sehen können.
 4. **Gottes Souveränität führt zur Vergebung, nicht zur Rache.** Weil Josef weiß, dass Gott die Geschichte in seiner Hand hat, muss er sich nicht selbst rächen.
+5. **Beide Enden des Seils.** Ist eine solche Antinomie nicht bloß eine Ausflucht – die Zuflucht von jemandem, der sich nicht entscheiden kann? Nach dieser Reihe ist sie gerade die strengste Position von allen, denn sie widersteht zwei Versuchungen, denen beide Systeme nachgeben. Die calvinistische Versuchung besteht darin, die Spannung aufzulösen, indem man die Verantwortung des Menschen so in Gottes Ratschluss einfaltet, dass sie nur noch auf dem Papier besteht. Die arminianische Versuchung besteht darin, Gottes Souveränität so abzuschwächen, dass sie nur noch reagiert und nicht mehr bestimmt. Beide Lösungen sehen ordentlich aus, aber beide werden mit Texten bezahlt, die das System abdunkeln muss. Die Antinomie gibt die Ordnung preis, damit jeder Text in seiner vollen Helligkeit leuchten kann. Jesaja 10 geht noch weiter als Josef: Gott nennt Assyrien den Stock, mit dem er in seinem Zorn schlägt, und gebraucht es, um sein Volk zu züchtigen. Danach richtet er Assyrien für den Hochmut, mit dem es das tat, was Gott durch es tat.
 
 ## Für das Leben heute
 
@@ -38,6 +39,8 @@ Die Reihenfolge ist wichtig. Wir können den zweiten Satz nicht zu schnell sagen
 
 Und die Frucht von Josefs Glauben ist Vergebung. Er muss nicht Gottes Platz einnehmen. Er kann seine Brüder trösten und für ihre Kinder sorgen. Wer glaubt, dass Gott die Geschichte in seiner Hand hat, wird von der Last befreit, selbst alles in Ordnung bringen zu müssen.
 
+Diese beiden Versuchungen liegen nicht nur in Büchern, sondern auch in deiner eigenen Bibel. Jeder von uns hat Texte, die er gern liest, und Texte, über die er schnell hinwegblättert. Der Calvinist blättert leicht über 5. Mose 30,19 hinweg, wo Mose sagt: *„So wähle das Leben“* (Tag 4). Der Arminianer blättert leicht über Römer 9 hinweg. Wenn du merkst, dass du einen Text abdunkelst, weil er nicht in deinen Rahmen passt, hast du ein Ende des Seils losgelassen. Beide Enden festzuhalten heißt, jeden Text sagen zu lassen, was er sagt, und zu bekennen, dass der Knoten in Gottes Gedanken liegt, nicht in unserem System. Das ist keine intellektuelle Faulheit, sondern Demut. Josef hat nicht erklärt, wie die Bosheit seiner Brüder und Gottes gute Absicht durch dasselbe Geschehen gelaufen sind. Er hat es bekannt – und vergeben.
+
 Ein Schritt für heute: Denk an etwas, das dir jemand angetan hat. Sag beide Sätze vor Gott: ‚Sie haben Böses ersonnen …‘ und: ‚Du kannst es zum Guten ersinnen.‘ Bitte ihn, dir zu helfen, das Urteil wie Josef bei ihm zu lassen.
 
 ### Fragen zur persönlichen Besinnung
@@ -45,6 +48,7 @@ Ein Schritt für heute: Denk an etwas, das dir jemand angetan hat. Sag beide Sä
 - **Zwei Sätze:** Welcher von Josefs zwei Sätzen fällt mir am schwersten, wenn ich an eine Wunde in meinem eigenen Leben denke (Vers 20)?
 - **Gottes Stelle:** Wo versuche ich, „an Gottes Stelle“ zu stehen – als Richter, der strafen muss, oder als einer, der alles verstehen muss (Vers 19)?
 - **Trost:** Gibt es jemanden, der Angst vor mir hat und dem ich zu Herzen reden kann, wie Josef seinen Brüdern (Vers 21)?
+- **Welchen Text dunkle ich ab?** Welchen Abschnitt der Bibel lese ich lieber nicht, weil er nicht zu meiner Denkweise passt? Was würde geschehen, wenn ich ihn in voller Helligkeit leuchten ließe?
 - **Das Kreuz:** Was bedeutet es mir, dass das größte Böse der Geschichte, die Kreuzigung, auch das größte Gute geworden ist (Apostelgeschichte 2,23)?
 
 ## Gebet
