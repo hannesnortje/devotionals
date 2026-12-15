@@ -28,6 +28,7 @@ Und Gott sagt zu Mose: *„Nun lass mich, damit mein Zorn gegen sie entbrennt un
 2. **Der Calvinist: Gott hat das Gebet als Mittel verordnet.** Calvin hat gesagt, dass Gott in solchen Texten mit uns redet wie Eltern mit einem Kind: Er passt seine Sprache unserem Verständnis an. Gott hat von Ewigkeit her beschlossen, Israel zu verschonen, und zwar durch die Fürbitte des Mose. Das Gebet ist wirklich, denn Gott hat es zu einem wirklichen Mittel gemacht.
 3. **Der Arminianer: Gott antwortet wirklich auf das Gebet.** Gott kennt das Ende, aber er steht in einer wirklichen Beziehung zu seinem Volk und lässt sich durch ihre Gebete bewegen. „Reue“ bedeutet nicht, dass Gott einen Fehler gemacht hat, sondern dass er auf die Fürbitte des Menschen antwortet, so wie er es selbst will.
 4. **Beide beten.** Die Schrift gebietet uns zu beten, und sie verheißt, dass das Gebet eines Gerechten viel vermag (Jakobus 5,16). Wir beten, wie die Schrift es gebietet, weil das Gebet den Himmel wirklich bewegt; und wir vertrauen Gott, der das Ende wirklich kennt, wie beides zusammenhängt.
+5. **Beide Enden des Seils.** Es gibt zwei Wege, diesen Text zum Schweigen zu bringen. Der erste sagt: Gebet verändert nichts bei Gott, nur bei mir; es ist eine fromme Übung, die mein Herz zurechtrückt. Daran ist etwas Wahres, aber dann hat Vers 14 nichts mehr zu sagen: *„Da reute den HERRN das Unheil, von dem er gesagt hatte, er werde es seinem Volk antun.“* Der zweite sagt: Gott wusste nicht, wie es ausgehen würde, und Mose hat ihn umgestimmt wie einen Menschen. Dann hat 1. Samuel 15,29 nichts mehr zu sagen. Das erste ist die calvinistische Versuchung von Tag 21, das zweite die arminianische. Aber sieh, wie der Text selbst beides zusammenbindet. Gott selbst macht Mose Raum, in die Bresche zu treten (Vers 10). Und Mose bittet nicht mit etwas Neuem, das Gott nicht gewusst hätte, sondern mit Gottes eigenem Eid: Abraham, Isaak und Israel, *„denen du bei dir selbst geschworen“* hast (Vers 13). Das Gebet bewegt Gott – auf Grund dessen, was Gott selbst gesagt hat. Wir müssen nicht wählen zwischen einem Gott, der uns hört, und einem Gott, der sich nicht ändert.
 
 ## Für das Leben heute
 
@@ -37,6 +38,8 @@ So können auch wir beten – für unsere Kinder, unsere Gemeinde, unser Land. W
 
 Lass dich von der Frage „Verändert das Gebet Gott?“ nicht vom Beten abhalten. Mose hat nicht gewartet, bis er es erklären konnte. Er hat gebetet. Das Geheimnis, wie Gottes unwandelbarer Ratschluss und unsere wirklichen Gebete zusammenhängen, gehört Gott. Der Auftrag zu beten gehört uns (5. Mose 29,28, 25. Tag).
 
+Die zwei Wege, das Seil loszulassen, werden darin sichtbar, wie wir beten. Wer meint, Gebet verändere nur mich, betet vage. Jede Bitte endet mit ‚wenn es dein Wille ist‘ – nicht aus Hingabe, sondern weil wir nicht wirklich erwarten, dass etwas geschieht. Wer meint, alles hänge von meinem Gebet ab, betet ängstlich: Wenn ich aufhöre, habe ich den anderen im Stich gelassen. Mose betet nicht vage. Er nennt das Volk und die Verheißung beim Namen und beruft sich auf Gottes eigenen Namen. Und er betet nicht ängstlich, denn er steht auf Gottes eigenem Wort. Bete konkret und mit Erwartung, und überlass den Ausgang dem, der das Ende kennt.
+
 Ein Schritt für heute: Wähle einen Menschen oder eine Lage, die du für „verloren“ hältst. Bete heute dafür wie Mose: aufgrund von Gottes Werk, seinem Namen und seinen Verheißungen.
 
 ### Fragen zur persönlichen Besinnung
@@ -44,6 +47,7 @@ Ein Schritt für heute: Wähle einen Menschen oder eine Lage, die du für „ver
 - **In der Bresche:** Für wen stehe ich in der Bresche? Gibt es Menschen, für die ich bitte, obwohl sie es nicht verdienen?
 - **Gründe des Gebets:** Bete ich aufgrund der Güte von Menschen oder aufgrund von Gottes Werk, Namen und Verheißungen (Verse 11–13)?
 - **Persönlicher Vorteil:** Wo bin ich versucht, ein Angebot anzunehmen, das mich groß macht, während andere darunter leiden (Vers 10)?
+- **Vage oder ängstlich?** Sind meine Gebete eher vage, weil ich nicht wirklich erwarte, dass Gott antwortet? Oder sind sie ängstlich, als hinge alles von meiner Ausdauer ab (Verse 11–14)?
 - **Die Frage:** Lässt mich die Frage „Verändert das Gebet Gott?“ weniger oder mehr beten? Warum?
 
 ## Gebet

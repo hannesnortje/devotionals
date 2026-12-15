@@ -28,6 +28,7 @@ And God says to Moses: *"Now leave me alone, so that my anger may burn against t
 2. **The Calvinist: God has ordained prayer as a means.** Calvin said that in such texts God speaks to us as a parent speaks to a child: he accommodates his language to our understanding. God decided from eternity to spare Israel, and to do it through Moses' intercession. Prayer is real, because God has made it a real means.
 3. **The Arminian: God truly responds to prayer.** God knows the end, but he stands in a real relationship with his people and lets himself be moved by their prayers. "Relenting" does not mean that God made a mistake, but that he responds to human intercession, as he himself wills.
 4. **Both pray.** Scripture commands us to pray, and it promises that the prayer of a righteous person is powerful and effective (James 5:16). We pray as Scripture commands, because prayer truly moves heaven; and we trust God, who truly knows the end, with how the two are joined.
+5. **Both ends of the rope.** There are two ways to silence this text. The first says: prayer changes nothing in God, only in me; it is a pious exercise that sets my heart right. There is something true in that, but then verse 14 has nothing left to say: *"Then the LORD relented from the disaster that he had said he would bring on his people."* The second says: God did not know how it would turn out, and Moses changed his mind as one changes a man's. Then 1 Samuel 15:29 has nothing left to say. The first is the Calvinist temptation of day 21, the second the Arminian one. But see how the text itself ties the two together. God himself makes room for Moses to stand in the gap (verse 10). And Moses pleads not with something new that God did not know, but with God's own oath: Abraham, Isaac and Israel, *"to whom you swore by yourself"* (verse 13). Prayer moves God – on the ground of what God himself has said. We do not have to choose between a God who hears us and a God who does not change.
 
 ## Living It Out
 
@@ -37,6 +38,8 @@ We can pray like that too – for our children, our church, our country. We do n
 
 Do not let the question "Does prayer change God?" stop you from praying. Moses did not wait until he could explain it. He prayed. The mystery of how God's unchanging counsel and our real prayers fit together belongs to God. The command to pray belongs to us (Deuteronomy 29:28, day 25).
 
+The two ways of letting go of the rope show in how we pray. Whoever thinks prayer changes only me prays vaguely. Every request ends with 'if it is your will' – not out of surrender, but because we do not really expect anything to happen. Whoever thinks everything depends on my prayer prays anxiously: if I stop, I have let the other person down. Moses does not pray vaguely. He names the people and the promise, and appeals to God's own Name. Nor does he pray anxiously, for he stands on God's own word. Pray specifically and with expectation, and leave the outcome to him who knows the end.
+
 A step for today: Choose one person or situation you consider "lost". Pray for it today as Moses did: on the basis of God's work, his name and his promises.
 
 ### Questions for Personal Reflection
@@ -44,6 +47,7 @@ A step for today: Choose one person or situation you consider "lost". Pray for i
 - **In the gap:** For whom am I standing in the gap? Are there people I plead for even though they do not deserve it?
 - **Grounds for prayer:** Do I pray on the basis of people's goodness, or on the basis of God's work, name and promises (verses 11–13)?
 - **Personal gain:** Where am I tempted to accept an offer that makes me great while others suffer for it (verse 10)?
+- **Vague or anxious?** Are my prayers rather vague, because I do not really expect God to answer? Or are they anxious, as if everything depended on my persistence (verses 11–14)?
 - **The question:** Does the question "Does prayer change God?" make me pray less or more? Why?
 
 ## Prayer
