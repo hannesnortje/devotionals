@@ -28,10 +28,13 @@ Who was there? Luke says so explicitly: living in Jerusalem were Jews, *"devout 
 2. **The scattered are gathered.** At this stage the languages are not yet an outreach to the Gentiles. They are the gathering of scattered Israel, as the prophets promised. Anyone who understands Pentecost as the "birthday of the church" alongside and apart from Israel misses what Luke so carefully describes.
 3. **The new covenant comes into force.** What Jeremiah and Ezekiel promised happens: God puts his Spirit within his people. Pentecost is not the founding of something new, but the fulfilment of something old.
 4. **Babel is reversed, but not erased.** At Babel God confused the languages and scattered the people. At Pentecost the languages remain, but the gospel addresses everyone. The unity God brings is not uniformity but one message in many languages. It is already a foretaste of the day when the nations themselves will hear.
+5. **One people – not replaced, and not two.** Even the word "church" is not new. The Greek *ekklēsia* (ἐκκλησία) is the word with which the Greek translation of the Old Testament renders Israel's assembly (*qahal*), such as the people gathered before God at Sinai (Deuteronomy 4:10; 9:10). Stephen calls Israel at Sinai *the assembly in the wilderness* (Acts 7:38). When the first believers called themselves *ekklēsia*, they were not founding a new people, but understood themselves as Israel's assembly in the last days. Against dispensationalism this means: Pentecost is not the birthday of a second people. Against replacement theology it means: the church did not take Israel's place at Pentecost. The three thousand baptised that day were all Jews and proselytes. Before a single Gentile joined the church, she was already Israel, renewed by the Spirit.
 
 ## Living It Out
 
 It is no accident that God poured out his Spirit on a day when Jerusalem was full of people from everywhere. He wanted the message to go further. The pilgrims would travel back to Rome, Egypt, Mesopotamia and Asia and take the news with them. What begins in Jerusalem is meant from the start to go out into the world. The question for us is: What happens to the gospel when I go home from church?
+
+Many of us were taught to call Pentecost the "birthday of the church". It is not wrong to celebrate the day, but the label can make us forget something. Whoever thinks that the church began at Pentecost as something entirely new sees the church as a second people beside Israel, or as a younger people that succeeded the old one. Luke tells the story differently: the Spirit comes at a festival that Jews still celebrate today as *Shavuot*, and he is poured out first on Jews. The next time you celebrate Pentecost, thank God not only for the Spirit, but also for the people to whom he came first – and pray that they will recognise who sent him.
 
 Notice too how God addresses people in their own language. The gospel is not bound to one culture. For the many readers of these devotionals who live in a country other than the one they were born in, that is a comfort: God speaks your language. You do not first have to become a different person before he understands you. But it is also a challenge: Are there people around me who have never yet heard the gospel in their own "language" – in words, deeds and a way of life they can understand?
 
@@ -41,7 +44,7 @@ A step for today: thank God in your mother tongue for one mighty deed he has don
 
 ### Questions for Personal Reflection
 
-- **Jewish roots:** How does it change your view of the church that the Spirit was first poured out on Jewish believers at a Jewish festival (verse 5)?
+- **Birthday or fulfilment?** Were you taught that the church began at Pentecost as a new people? How does it change your view of the church that the Spirit was first poured out on Jewish believers at a Jewish festival (verse 5)?
 - **Your language:** What does it mean to you that God addresses people *"in our own languages"* (verse 11)? For whom around you do you need to "translate" the gospel?
 - **Praise first:** Is praise for *"the mighty deeds of God"* the first thing that comes out of your mouth, or rather complaints and requests (verse 11)?
 - **Mockery:** How do you react when people find your faith ridiculous (verse 13)?

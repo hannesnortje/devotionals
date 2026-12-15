@@ -28,10 +28,13 @@ Wie was daar? Lukas sê dit uitdruklik: in Jerusalem het Jode gewoon, *"godvrese
 2. **Die verstrooides word versamel.** Die tale is op hierdie stadium nog nie 'n uitreik na die heidene nie. Dit is die versameling van verstrooide Israel, soos die profete beloof het. Wie Pinkster as die "geboortedag van die kerk" naas en los van Israel verstaan, mis wat Lukas so noukeurig beskryf.
 3. **Die nuwe verbond word in werking gestel.** Wat Jeremia en Esegiël beloof het, gebeur: God gee sy Gees binne-in sy volk. Pinkster is nie die stigting van iets nuuts nie, maar die vervulling van iets ouds.
 4. **Babel word omgekeer, maar nie uitgewis nie.** By Babel het God die tale verwar en die mense verstrooi. Op Pinkster bly die tale, maar die evangelie spreek almal aan. Die eenheid wat God bring, is nie eenvormigheid nie, maar een boodskap in baie tale. Dit is reeds 'n voorsmaak van die dag wanneer die nasies self sal hoor.
+5. **Een volk – nie vervang nie, en nie twee nie.** Selfs die woord "kerk" is nie nuut nie. Die Griekse *ekklēsia* (ἐκκλησία) is die woord waarmee die Griekse vertaling van die Ou Testament Israel se vergadering (*qahal*) weergee, soos die volk wat by Sinai voor God vergader het (Deuteronomium 4:10; 9:10). Stefanus noem Israel by Sinai *die gemeente in die woestyn* (Handelinge 7:38). Toe die eerste gelowiges hulle *ekklēsia* genoem het, het hulle nie 'n nuwe volk gestig nie, maar hulleself as Israel se vergadering in die laaste dae verstaan. Teen die dispensasionalisme beteken dit: Pinkster is nie die verjaarsdag van 'n tweede volk nie. Teen die vervangingsteologie beteken dit: die gemeente het nie op Pinksterdag Israel se plek ingeneem nie. Die drieduisend wat daardie dag gedoop is, was almal Jode en proseliete. Voordat 'n enkele heiden by die gemeente gekom het, was sy reeds Israel, deur die Gees vernuwe.
 
 ## Praktiese Toepassing
 
 Dit is nie toevallig dat God sy Gees uitstort op 'n dag toe Jerusalem vol mense van oral was nie. Hy wou hê dat die boodskap verder moes gaan. Die pelgrims sou terugreis na Rome, Egipte, Mesopotamië en Asië, en die nuus saamneem. Wat in Jerusalem begin, is van die begin af bedoel om die wêreld in te gaan. Die vraag vir ons is: Wat gebeur met die evangelie wanneer ek van die kerk af terug huis toe gaan?
+
+Baie van ons het geleer om Pinkster die "verjaarsdag van die kerk" te noem. Dit is nie verkeerd om die dag te vier nie, maar dié benaming kan ons iets laat vergeet. Wie dink dat die kerk op Pinksterdag as iets heeltemal nuuts begin het, sien die kerk as 'n tweede volk langs Israel, of as 'n jonger volk wat die oue opgevolg het. Lukas vertel die storie anders: die Gees kom op 'n fees wat Jode vandag nog as *Shavuot* vier, en Hy word eerste op Jode uitgestort. Vier jy volgende keer Pinkster, dank God dan nie net vir die Gees nie, maar ook vir die volk by wie Hy eerste gekom het – en bid dat hulle sal herken wie Hom gestuur het.
 
 Let ook op hoe God die mense in hulle eie taal aanspreek. Die evangelie is nie gebonde aan een kultuur nie. Vir die baie lesers van hierdie oordenkings wat in 'n ander land as hulle geboorteland woon, is dit 'n troos: God praat jou taal. Jy hoef nie eers 'n ander mens te word voordat Hy jou verstaan nie. Maar dit is ook 'n uitdaging: Is daar mense in my omgewing wat die evangelie nog nooit in hulle eie "taal" gehoor het nie – in woorde, dade en 'n leefstyl wat hulle kan verstaan?
 
@@ -41,7 +44,7 @@ En dan is daar die spotters: *"Hulle is vol soet wyn."* Nie almal wat die werk v
 
 ### Vrae vir Selfondersoek
 
-- **Joodse wortels:** Hoe verander dit jou siening van die kerk dat die Gees eerste op Joodse gelowiges op 'n Joodse fees uitgestort is (vers 5)?
+- **Verjaarsdag of vervulling?** Het jy geleer dat die kerk op Pinksterdag as 'n nuwe volk begin het? Hoe verander dit jou siening van die kerk dat die Gees eerste op Joodse gelowiges tydens 'n Joodse fees uitgestort is (vers 5)?
 - **Jou taal:** Wat beteken dit vir jou dat God mense *"in ons eie tale"* aanspreek (vers 11)? Vir wie in jou omgewing moet jy die evangelie "vertaal"?
 - **Lof eerste:** Is lof vir *"die groot dade van God"* die eerste ding wat uit jou mond kom, of eerder klagtes en versoeke (vers 11)?
 - **Spot:** Hoe reageer jy wanneer mense jou geloof belaglik vind (vers 13)?
