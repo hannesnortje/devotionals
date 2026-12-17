@@ -2,7 +2,7 @@
 day: 2
 lang: de
 title: "Keiner, der Gott sucht: Das Zeugnis der Geschichte"
-ref: "Rom 3:9-3:20"
+ref: "Rom 3:9-3:24"
 ---
 
 ## Tiefer graben: Zusammenhang und Bedeutung

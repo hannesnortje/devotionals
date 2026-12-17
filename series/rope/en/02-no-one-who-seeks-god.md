@@ -2,7 +2,7 @@
 day: 2
 lang: en
 title: "No One Who Seeks God: The Witness of History"
-ref: "Rom 3:9-3:20"
+ref: "Rom 3:9-3:24"
 ---
 
 ## Digging Deeper: Context and Meaning

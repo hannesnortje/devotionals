@@ -2,7 +2,7 @@
 day: 2
 lang: af
 title: "Niemand wat God Soek Nie: Die Getuienis van die Geskiedenis"
-ref: "Rom 3:9-3:20"
+ref: "Rom 3:9-3:24"
 ---
 
 ## Dieper Delf: Konteks en Betekenis

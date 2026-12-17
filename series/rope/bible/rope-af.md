@@ -280,6 +280,10 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 
 **19** Ons weet dat alles wat die wet sê, dit sê vir dié wat onder die wet is, sodat elke mond gestop word en die hele wêreld voor God strafskuldig staan.
 **20** Want uit die werke van die wet sal geen mens voor Hom geregverdig word nie, want deur die wet kom die kennis van die sonde.
+**21** Maar nou is die geregtigheid van God sonder die wet geopenbaar, en die wet en die profete getuig daarvan –
+**22** die geregtigheid van God deur die geloof in Jesus Christus, vir almal wat glo. Want daar is geen onderskeid nie,
+**23** want almal het gesondig en kom die heerlikheid van God kort,
+**24** en hulle word as 'n geskenk geregverdig deur sy genade, deur die verlossing wat in Christus Jesus is.
 **31** Maak ons dan die wet deur die geloof kragteloos? Glad nie! Nee, ons bevestig die wet.
 
 ## Hoofstuk 6

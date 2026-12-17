@@ -280,6 +280,10 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 
 **19** Wir wissen aber: Alles, was das Gesetz sagt, sagt es denen, die unter dem Gesetz sind, damit jeder Mund gestopft werde und die ganze Welt vor Gott schuldig dastehe.
 **20** Denn aus Werken des Gesetzes wird kein Mensch vor ihm gerecht werden; denn durch das Gesetz kommt die Erkenntnis der Sünde.
+**21** Jetzt aber ist ohne Gesetz die Gerechtigkeit Gottes offenbart worden, bezeugt vom Gesetz und von den Propheten –
+**22** die Gerechtigkeit Gottes durch den Glauben an Jesus Christus, für alle, die glauben. Denn es gibt keinen Unterschied,
+**23** denn alle haben gesündigt und es fehlt ihnen die Herrlichkeit Gottes,
+**24** und sie werden als Geschenk gerecht gesprochen durch seine Gnade, durch die Erlösung, die in Christus Jesus ist.
 **31** Setzen wir also das Gesetz durch den Glauben außer Kraft? Ganz und gar nicht! Vielmehr bestätigen wir das Gesetz.
 
 ## Kapitel 6

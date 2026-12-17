@@ -23,7 +23,7 @@ Every ref names its book: `Ezek 36:25-36:27`; several passages with `;`. OT vers
 | Day | ref | Part / theme |
 |---|---|---|
 | 01 | Ezek 36:25-36:27 | 1 The old question – "Give what You command" (Augustine, Pelagius) |
-| 02 | Rom 3:9-3:20 | 1 No one seeks God – the witness of history |
+| 02 | Rom 3:9-3:24 | 1 No one seeks God – the witness of history |
 | 03 | Rom 7:14-7:25 | 1 The prisoner – the bondage of the will |
 | 04 | Deut 30:11-30:20 | 1 Choose life – real responsibility |
 | 05 | Eph 2:1-2:10 | 2 What both share: dead, made alive – by grace through faith |

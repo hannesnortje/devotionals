@@ -280,6 +280,10 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 
 **19** Now we know that whatever the law says, it says to those who are under the law, so that every mouth may be stopped and the whole world may stand accountable before God.
 **20** For by works of the law no human being will be justified before him, for through the law comes the knowledge of sin.
+**21** But now, apart from the law, the righteousness of God has been made known, borne witness to by the Law and the Prophets –
+**22** the righteousness of God through faith in Jesus Christ, for all who believe. For there is no distinction,
+**23** for all have sinned and come short of the glory of God,
+**24** and are justified as a gift by his grace, through the redemption that is in Christ Jesus.
 **31** Do we then nullify the law through faith? Not at all! On the contrary, we uphold the law.
 
 ## Chapter 6
