@@ -1,7 +1,7 @@
 ---
 title: "Zum Weiterstudium: Die beiden Systeme auf dem Prüfstand"
 eyebrow: "Anhang"
-lead: "Dieser Abschnitt gehört nicht zu den dreißig Andachten. In den Andachten habe ich beide Seiten so fair wie möglich zu Wort kommen lassen. Hier gebe ich meine eigene Beurteilung und den Hintergrund für alle, die tiefer graben wollen."
+lead: "Dieser Abschnitt gehört nicht zu den dreißig Andachten. In den Andachten habe ich beide Seiten fair zu Wort kommen lassen und meine Beurteilung kurz gegeben. Hier gebe ich sie vollständig, mit dem Hintergrund für alle, die tiefer graben wollen."
 ---
 
 ## 1. Die beiden Extreme

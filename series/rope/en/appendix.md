@@ -1,7 +1,7 @@
 ---
 title: "For Further Study: The Two Systems Tested"
 eyebrow: "Appendix"
-lead: "This section is not part of the thirty devotionals. In the devotionals I let both sides speak as fairly as I could. Here I give my own assessment, and the background for those who want to dig deeper."
+lead: "This section is not part of the thirty devotionals. In the devotionals I let both sides speak fairly and gave my assessment briefly. Here I give it in full, with the background for those who want to dig deeper."
 ---
 
 ## 1. The two extremes

@@ -22,6 +22,8 @@
     </ol>
     <ul class="drawer-links small">
       <li><a href="index.html">{{ t.series_overview }}</a></li>
+      {% if intro %}<li><a href="intro.html">{{ intro.eyebrow }}</a></li>{% endif %}
+      {% if appendix %}<li><a href="appendix.html">{{ appendix.eyebrow }}</a></li>{% endif %}
       <li><a href="book.html">{{ t.whole_book }}</a></li>
       <li><a href="kit.html">{{ t.kit }}</a></li>
       <li><a href="../pdf/{{ series }}-{{ lang }}.pdf">{{ t.pdf }}</a></li>

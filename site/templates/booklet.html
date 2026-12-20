@@ -33,11 +33,21 @@
 <section class="toc">
   <h2>{{ t.contents }}</h2>
   <ol>
+    {% if intro %}<li class="toc-extra"><span class="toc-n"></span><span class="toc-t">{{ intro.title }}</span></li>{% endif %}
     {% for d in days %}<li><span class="toc-n">{{ t.day }} {{ d.n }}</span><span class="toc-t">{{ d.title }}<small>{{ d.ref_label }}</small></span></li>{% endfor %}
     {% if appendix %}<li class="toc-extra"><span class="toc-n"></span><span class="toc-t">{{ appendix.title }}</span></li>{% endif %}
     <li class="toc-extra"><span class="toc-n"></span><span class="toc-t">{{ t.whole_book }}</span></li>
   </ol>
 </section>
+
+{% if intro %}
+<article class="day appendix intro">
+  <p class="eyebrow">{{ intro.eyebrow }}</p>
+  <h1>{{ intro.title }}</h1>
+  {% if intro.lead %}<p class="lead">{{ intro.lead }}</p>{% endif %}
+  <div class="body">{{ intro.html }}</div>
+</article>
+{% endif %}
 
 {% for d in days %}
 <article class="day">

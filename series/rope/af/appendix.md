@@ -1,7 +1,7 @@
 ---
 title: "Vir Verdere Studie: Die Twee Stelsels Getoets"
 eyebrow: "Aanhangsel"
-lead: "Hierdie afdeling is nie deel van die dertig oordenkings nie. In die oordenkings het ek albei kante so regverdig moontlik aan die woord gelaat. Hier gee ek my eie beoordeling, en die agtergrond vir dié wat verder wil delf."
+lead: "Hierdie afdeling is nie deel van die dertig oordenkings nie. In die oordenkings het ek albei kante regverdig aan die woord gelaat en kortliks my beoordeling gegee. Hier gee ek dit volledig, met die agtergrond vir dié wat verder wil delf."
 ---
 
 ## 1. Die twee uiterstes

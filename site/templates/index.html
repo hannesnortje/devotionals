@@ -27,6 +27,7 @@
     <h2>{{ t.days }}</h2>
     <p class="progress" data-progress-template="{{ t.progress }}"><span class="bar"><span></span></span><span class="label"></span></p>
   </div>
+  {% if intro %}<p class="plan-extra plan-intro"><a href="intro.html">{{ intro.eyebrow }}: {{ intro.title }} →</a>{% if intro.lead %}<br><small>{{ intro.lead }}</small>{% endif %}</p>{% endif %}
   <ol class="days">
     {% for d in days %}
     <li data-day="{{ d.n }}">

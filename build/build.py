@@ -256,9 +256,10 @@ def load_days(lang):
     return days
 
 
-def load_appendix(lang):
-    """Optional '<lang>/appendix.md' (title, eyebrow, lead in front matter): shown after the last day."""
-    p = SERIES["dir"] / lang / "appendix.md"
+def load_appendix(lang, name="appendix"):
+    """Optional '<lang>/appendix.md' (shown after the last day) or '<lang>/intro.md' (shown before day 1);
+    title, eyebrow, lead in front matter. Neither counts as a reading day."""
+    p = SERIES["dir"] / lang / f"{name}.md"
     if not p.exists():
         return None
     meta, body = read_front_matter(p)
@@ -434,6 +435,7 @@ def build_series(env, sdir: Path):
                    site_url=conf.get("site_url"), olang=conf.get("original_language", "he"))
         ctx["catalog_lang"] = catalog_for(lang)
         ctx["appendix"] = load_appendix(lang)
+        ctx["intro"] = load_appendix(lang, "intro")
         ldir = sdocs / lang
         ldir.mkdir(parents=True)
         web = dict(root="../../")
@@ -452,6 +454,9 @@ def build_series(env, sdir: Path):
             w["alt"] = {l: f"../{l}/{DAYWORD[l]}-{d['n']:02d}.html" for l in LANGS}
             page = env.get_template("day.html").render(**ctx, **w, d=d, prev=prev, next=nxt)
             (ldir / f"{d['slug']}.html").write_text(page, encoding="utf-8")
+        if ctx["intro"]:
+            (ldir / "intro.html").write_text(
+                env.get_template("appendix.html").render(**ctx, page_doc=ctx["intro"], **W("intro", fname="intro.html")), encoding="utf-8")
         if ctx["appendix"]:
             (ldir / "appendix.html").write_text(
                 env.get_template("appendix.html").render(**ctx, **W("appendix", fname="appendix.html")), encoding="utf-8")

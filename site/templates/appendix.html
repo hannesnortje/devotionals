@@ -1,14 +1,20 @@
 {% extends "base.html" %}
-{% block title %}{{ appendix.title }} – {{ t.series_title }}{% endblock %}
+{% block title %}{% set doc = page_doc if page_doc else appendix %}{{ doc.title }} – {{ t.series_title }}{% endblock %}
 {% block main %}
-<article class="wrap day appendix">
-  <p class="eyebrow"><a href="index.html">{{ t.series_title }}</a> · {{ appendix.eyebrow }}</p>
-  <h1>{{ appendix.title }}</h1>
-  {% if appendix.lead %}<p class="lead">{{ appendix.lead }}</p>{% endif %}
-  <div class="body">{{ appendix.html }}</div>
+{% set doc = page_doc if page_doc else appendix %}
+<article class="wrap day appendix{% if page_doc %} intro{% endif %}">
+  <p class="eyebrow"><a href="index.html">{{ t.series_title }}</a> · {{ doc.eyebrow }}</p>
+  <h1>{{ doc.title }}</h1>
+  {% if doc.lead %}<p class="lead">{{ doc.lead }}</p>{% endif %}
+  <div class="body">{{ doc.html }}</div>
   <nav class="pager">
+    {% if page_doc %}
+    <a class="prev" href="index.html"><small>← {{ t.overview }}</small><span>{{ t.series_title }}</span></a>
+    <a class="next" href="{{ days[0].slug }}.html"><small>{{ t.day }} {{ days[0].n }} →</small><span>{{ days[0].title }}</span></a>
+    {% else %}
     <a class="prev" href="{{ days[-1].slug }}.html"><small>← {{ t.day }} {{ days[-1].n }}</small><span>{{ days[-1].title }}</span></a>
     <a class="next" href="index.html"><small>{{ t.overview }} →</small><span>{{ t.series_title }}</span></a>
+    {% endif %}
   </nav>
 </article>
 {% endblock %}

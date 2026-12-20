@@ -310,3 +310,4 @@ html[data-fs="3"] .day :is(h1, h2, h3), html[data-fs="4"] .day :is(h1, h2, h3) {
 .plan-extra { margin: 1.4rem 0 0; padding: .9rem 1.1rem; border-left: 3px solid var(--sea, #1f4e5f); background: var(--sea-tint); border-radius: .5rem; }
 .plan-extra a { font-weight: 600; }
 .plan-extra small { color: var(--ink-soft); }
+.plan-extra.plan-intro { margin: 0 0 1.2rem; }
