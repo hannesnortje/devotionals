@@ -44,6 +44,15 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 **27** Meinen Geist werde ich in euer Inneres legen, und ich werde bewirken, dass ihr nach meinen Ordnungen lebt und meine Rechte bewahrt und tut.
 **28** Ihr werdet in dem Land wohnen, das ich euren Vätern gegeben habe. Ihr werdet mir Volk sein, und ich werde euch Gott sein.
 
+# Matthäus {Matt}
+
+## Kapitel 3
+
+**7** Als er aber viele von den Pharisäern und Sadduzäern zu seiner Taufe kommen sah, sagte er zu ihnen: Ihr Vipernbrut, wer hat euch gezeigt, dem kommenden Zorn zu entfliehen?
+**8** Bringt nun Frucht, die der Umkehr entspricht,
+**9** und meint nicht, ihr könntet bei euch selbst sagen: Wir haben Abraham zum Vater; denn ich sage euch: Gott kann dem Abraham aus diesen Steinen Kinder erwecken.
+**10** Schon liegt die Axt an der Wurzel der Bäume. Jeder Baum nun, der keine gute Frucht bringt, wird abgehauen und ins Feuer geworfen.
+
 # Apostelgeschichte {Acts}
 
 ## Kapitel 2
@@ -252,6 +261,21 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 **31** Er verkündigte das Reich Gottes und lehrte über den Herrn Jesus Christus, mit allem Freimut und ungehindert.
 
 # Römer {Rom}
+
+## Kapitel 9
+
+**1** Ich sage die Wahrheit in Christus, ich lüge nicht – mein Gewissen bezeugt es mir im Heiligen Geist –,
+**2** dass ich große Trauer und unaufhörlichen Schmerz in meinem Herzen habe.
+**3** Denn ich könnte wünschen, selbst verflucht und von Christus getrennt zu sein für meine Brüder, meine Volksgenossen dem Fleisch nach.
+**4** Sie sind Israeliten; ihnen gehören die Annahme als Kinder, die Herrlichkeit, die Bündnisse, die Gabe des Gesetzes, der Gottesdienst und die Verheißungen;
+**5** ihnen gehören die Väter, und aus ihnen stammt der Christus dem Fleisch nach – er, der über allem ist, Gott, gepriesen in Ewigkeit. Amen.
+
+## Kapitel 10
+
+**1** Geschwister, das Verlangen meines Herzens und mein Gebet zu Gott für sie ist, dass sie gerettet werden.
+**2** Denn ich bezeuge ihnen, dass sie Eifer für Gott haben, aber nicht nach rechter Erkenntnis.
+**3** Weil sie die Gerechtigkeit Gottes nicht kennen und ihre eigene aufzurichten suchen, haben sie sich der Gerechtigkeit Gottes nicht unterworfen.
+**4** Denn Christus ist das Ende des Gesetzes, zur Gerechtigkeit für jeden, der glaubt.
 
 ## Kapitel 11
 

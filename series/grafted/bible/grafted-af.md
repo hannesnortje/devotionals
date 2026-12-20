@@ -44,6 +44,15 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **27** My Gees sal Ek binne-in julle gee, en Ek sal maak dat julle volgens my voorskrifte lewe en my verordeninge nakom en uitvoer.
 **28** Julle sal woon in die land wat Ek aan julle vaders gegee het. Julle sal vir My 'n volk wees, en Ek sal vir julle 'n God wees.
 
+# Matteus {Matt}
+
+## Hoofstuk 3
+
+**7** Toe hy baie van die Fariseërs en Sadduseërs na sy doop sien kom, sê hy vir hulle: Adderkroos, wie het julle gewys om te vlug vir die toorn wat kom?
+**8** Dra dan vrug wat by die bekering pas,
+**9** en moenie dink dat julle by julleself kan sê dat julle Abraham as vader het nie; want ek sê vir julle dat God uit hierdie klippe vir Abraham kinders kan verwek.
+**10** Die byl lê reeds aan die wortel van die bome. Elke boom wat nie goeie vrug dra nie, word dan uitgekap en in die vuur gegooi.
+
 # Handelinge {Acts}
 
 ## Hoofstuk 2
@@ -252,6 +261,21 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 **31** Hy het die koninkryk van God verkondig en oor die Here Jesus Christus geleer, met alle vrymoedigheid en sonder enige verhindering.
 
 # Romeine {Rom}
+
+## Hoofstuk 9
+
+**1** Ek praat die waarheid in Christus, ek lieg nie – my gewete getuig saam met my in die Heilige Gees –
+**2** dat ek groot droefheid en aanhoudende pyn in my hart het.
+**3** Want ek sou self kon wens om vervloek en van Christus afgesny te wees ter wille van my broers, my volksgenote na die vlees.
+**4** Hulle is Israeliete; aan hulle behoort die aanneming as kinders, die heerlikheid, die verbonde, die gee van die wet, die erediens en die beloftes;
+**5** aan hulle behoort die vaders, en uit hulle is die Christus wat sy menslike afkoms betref – Hy wat oor alles is, God, geseënd tot in ewigheid. Amen.
+
+## Hoofstuk 10
+
+**1** Broers en susters, die verlange van my hart en my gebed tot God vir hulle is dat hulle gered word.
+**2** Want ek getuig van hulle dat hulle ywer vir God het, maar nie volgens die regte kennis nie.
+**3** Omdat hulle die geregtigheid van God nie ken nie en hulle eie geregtigheid probeer oprig, het hulle hulle nie aan die geregtigheid van God onderwerp nie.
+**4** Want Christus is die einde van die wet, tot geregtigheid vir elkeen wat glo.
 
 ## Hoofstuk 11
 

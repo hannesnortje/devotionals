@@ -33,12 +33,12 @@ Beide wollen etwas Kostbares schützen: die Ersatztheologie die Einheit aller Gl
 
 ## Wie die Reihe verläuft
 
-Die neunzehn Tage sind in fünf Teile gegliedert, die den fünf Treffen im Leiterheft entsprechen:
+Die zwanzig Tage sind in fünf Teile gegliedert, die den fünf Treffen im Leiterheft entsprechen:
 
 1. **1.–3. Tag – Die Verheißung:** Der neue Bund mit Israel, der Segen für die Nationen und das neue Herz.
 2. **4.–8. Tag – Von Jerusalem nach Cäsarea:** Pfingsten und die Ausbreitung in der Apostelgeschichte bis zu Kornelius.
 3. **9.–11. Tag – Die Tür für die Nationen:** Die Versammlung in Jerusalem, Paulus im Tempel und sein Auftrag: Die Nationen werden hereingebracht, ohne dass Israel preisgegeben wird.
 4. **12.–16. Tag – Ein Baum, eine Wurzel:** Abrahams Kinder durch den Glauben (Galater 3) und der eine Ölbaum (Römer 11).
-5. **17.–19. Tag – Ein Haus, eine Hoffnung:** Ein neuer Mensch aus den beiden, Miterben, die einander annehmen, und die Hoffnung Israels.
+5. **17.–20. Tag – Ein Haus, eine Hoffnung:** Ein neuer Mensch aus den beiden, Miterben, die einander annehmen, die Hoffnung Israels und wie wir heute auf Israel blicken.
 
 Der Anhang am Ende, *Zur Vertiefung*, ist für alle, die tiefer graben wollen; er handelt vom Dispensationalismus, vom Ursprung der Lehre von zwei Völkern und von der späteren Trennung zwischen Kirche und Synagoge.

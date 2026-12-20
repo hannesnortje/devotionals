@@ -1,7 +1,7 @@
 ---
 title: "Vir Verdere Studie: Een Volk of Twee?"
 eyebrow: "Aanhangsel"
-lead: "Hierdie afdeling is nie deel van die negentien oordenkings nie. Dit is bedoel vir dié wat verder wil delf: oor die dispensasionalisme, die oorsprong van die leer van twee volke, en die latere skeiding tussen kerk en sinagoge."
+lead: "Hierdie afdeling is nie deel van die twintig oordenkings nie. Dit is bedoel vir dié wat verder wil delf: oor die dispensasionalisme, die oorsprong van die leer van twee volke, en die latere skeiding tussen kerk en sinagoge."
 ---
 
 ## 1. Wat is dispensasionalisme?

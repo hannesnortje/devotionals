@@ -33,12 +33,12 @@ Both want to protect something precious: replacement theology the unity of all b
 
 ## How the series unfolds
 
-The nineteen days are divided into five parts, matching the five sessions of the leader's guide:
+The twenty days are divided into five parts, matching the five sessions of the leader's guide:
 
 1. **Days 1–3 – The promise:** The new covenant with Israel, the blessing for the nations and the new heart.
 2. **Days 4–8 – From Jerusalem to Caesarea:** Pentecost and the widening in Acts, up to Cornelius.
 3. **Days 9–11 – The door for the nations:** The council in Jerusalem, Paul in the temple and his commission: the nations are brought in without Israel being given up.
 4. **Days 12–16 – One tree, one root:** Abraham's children through faith (Galatians 3) and the one olive tree (Romans 11).
-5. **Days 17–19 – One house, one hope:** One new humanity out of the two, fellow heirs who welcome one another, and the hope of Israel.
+5. **Days 17–20 – One house, one hope:** One new humanity out of the two, fellow heirs who welcome one another, the hope of Israel, and how we look at Israel today.
 
 The appendix at the end, *For Further Study*, is for those who want to dig deeper; it deals with dispensationalism, the origin of the two-peoples teaching and the later separation of church and synagogue.

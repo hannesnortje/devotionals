@@ -44,6 +44,15 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **27** My Spirit I will put within you, and I will cause you to walk in my statutes and to keep my ordinances and do them.
 **28** You shall live in the land that I gave to your fathers. You shall be my people, and I will be your God.
 
+# Matthew {Matt}
+
+## Chapter 3
+
+**7** But when he saw many of the Pharisees and Sadducees coming to his baptism, he said to them: You brood of vipers! Who showed you how to flee from the coming wrath?
+**8** Bear fruit, then, that fits repentance,
+**9** and do not presume to say among yourselves, 'We have Abraham as our father,' for I tell you that God is able to raise up children for Abraham from these stones.
+**10** Already the axe lies at the root of the trees. Every tree, then, that does not bear good fruit is cut down and thrown into the fire.
+
 # Acts {Acts}
 
 ## Chapter 2
@@ -252,6 +261,21 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 **31** He proclaimed the kingdom of God and taught about the Lord Jesus Christ, with all boldness and without hindrance.
 
 # Romans {Rom}
+
+## Chapter 9
+
+**1** I am speaking the truth in Christ, I am not lying – my conscience bears me witness in the Holy Spirit –
+**2** that I have great sorrow and unceasing anguish in my heart.
+**3** For I could wish that I myself were accursed and cut off from Christ for the sake of my brothers, my own people according to the flesh.
+**4** They are Israelites; to them belong the adoption as children, the glory, the covenants, the giving of the law, the worship and the promises;
+**5** to them belong the fathers, and from them, according to the flesh, comes the Christ – who is over all, God, blessed for ever. Amen.
+
+## Chapter 10
+
+**1** Brothers and sisters, my heart's desire and my prayer to God for them is that they may be saved.
+**2** For I testify about them that they have zeal for God, but not according to knowledge.
+**3** Not knowing the righteousness of God and seeking to establish their own, they did not submit to the righteousness of God.
+**4** For Christ is the end of the law, for righteousness to everyone who believes.
 
 ## Chapter 11
 

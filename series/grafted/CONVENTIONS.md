@@ -31,6 +31,7 @@ Old Testament verse numbers follow the Hebrew text (checked against WLC).
 | 17 | Eph 2:11-2:22 | Hannes's paper “Grafted, Not Replaced” (EN/DE, uploaded 2026-12-05) |
 | 18 | Eph 3:1-3:6; Rom 14:1-14:12 | Hannes's paper “Grafted, Not Replaced” (EN/DE, uploaded 2026-12-05) |
 | 19 | Acts 28:16-28:31 | Hannes's paper “Grafted, Not Replaced” (EN/DE, uploaded 2026-12-05) |
+| 20 | Matt 3:7-3:10; Rom 9:1-9:5; Rom 10:1-10:4 | Hannes's request 2026-12-20: how we look at Israel today |
 
 ## Further study (after day 19, not a numbered day)
 "Vir verdere studie / Zur Vertiefung / For further study": dispensationalism (fair presentation, four points),

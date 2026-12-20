@@ -1,7 +1,7 @@
 ---
 title: "For Further Study: One People or Two?"
 eyebrow: "Appendix"
-lead: "This section is not part of the nineteen devotionals. It is meant for those who want to dig deeper: into dispensationalism, the origin of the two-peoples teaching, and the later separation of church and synagogue."
+lead: "This section is not part of the twenty devotionals. It is meant for those who want to dig deeper: into dispensationalism, the origin of the two-peoples teaching, and the later separation of church and synagogue."
 ---
 
 ## 1. What is dispensationalism?

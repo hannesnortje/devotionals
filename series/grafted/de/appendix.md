@@ -1,7 +1,7 @@
 ---
 title: "Zur Vertiefung: Ein Volk oder zwei?"
 eyebrow: "Anhang"
-lead: "Dieser Abschnitt gehört nicht zu den neunzehn Andachten. Er ist für alle gedacht, die tiefer graben wollen: über den Dispensationalismus, den Ursprung der Lehre von zwei Völkern und die spätere Trennung von Kirche und Synagoge."
+lead: "Dieser Abschnitt gehört nicht zu den zwanzig Andachten. Er ist für alle gedacht, die tiefer graben wollen: über den Dispensationalismus, den Ursprung der Lehre von zwei Völkern und die spätere Trennung von Kirche und Synagoge."
 ---
 
 ## 1. Was ist Dispensationalismus?

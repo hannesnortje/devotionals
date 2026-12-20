@@ -33,12 +33,12 @@ Albei wil iets kosbaars beskerm: die vervangingsteologie die eenheid van alle ge
 
 ## Hoe die reeks verloop
 
-Die negentien dae is in vyf dele ingedeel, wat ooreenstem met die vyf byeenkomste in die leiersgids:
+Die twintig dae is in vyf dele ingedeel, wat ooreenstem met die vyf byeenkomste in die leiersgids:
 
 1. **Dae 1–3 – Die belofte:** Die nuwe verbond met Israel, die seën vir die nasies en die nuwe hart.
 2. **Dae 4–8 – Van Jerusalem tot Sesarea:** Pinksterdag en die uitbreiding in Handelinge, tot by Kornelius.
 3. **Dae 9–11 – Die deur vir die nasies:** Die vergadering in Jerusalem, Paulus in die tempel en sy opdrag: die nasies word ingebring sonder dat Israel prysgegee word.
 4. **Dae 12–16 – Een boom, een wortel:** Abraham se kinders deur geloof (Galasiërs 3) en die een olyfboom (Romeine 11).
-5. **Dae 17–19 – Een huis, een hoop:** Een nuwe mens uit die twee, mede-erfgename wat mekaar aanneem en die hoop van Israel.
+5. **Dae 17–20 – Een huis, een hoop:** Een nuwe mens uit die twee, mede-erfgename wat mekaar aanneem, die hoop van Israel, en hoe ons vandag na Israel kyk.
 
 Die aanhangsel aan die einde, *Vir Verdere Studie*, is vir dié wat verder wil delf, en handel oor die dispensasionalisme, die oorsprong van die leer van twee volke en die latere skeiding tussen kerk en sinagoge.
