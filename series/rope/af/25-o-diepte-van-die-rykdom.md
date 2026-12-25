@@ -2,7 +2,7 @@
 day: 25
 lang: af
 title: "O Diepte van die Rykdom: Waar die Verstand Ophou, Begin Aanbidding"
-ref: "Rom 11:33-11:36"
+ref: "Rom 11:33-11:36; Deut 29:28-29:28"
 ---
 
 ## Dieper Delf: Konteks en Betekenis

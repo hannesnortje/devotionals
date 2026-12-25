@@ -2,7 +2,7 @@
 day: 29
 lang: en
 title: "I Will Write It on Their Heart: The New Covenant"
-ref: "Jer 31:31-31:34"
+ref: "Jer 31:31-31:34; Heb 7:25-7:25"
 ---
 
 ## Digging Deeper: Context and Meaning

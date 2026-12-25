@@ -2,7 +2,7 @@
 day: 21
 lang: en
 title: "You Meant Evil: One Act, Two Intentions"
-ref: "Gen 50:15-50:21"
+ref: "Gen 50:15-50:21; Acts 2:23-2:23"
 ---
 
 ## Digging Deeper: Context and Meaning

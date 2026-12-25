@@ -2,7 +2,7 @@
 day: 14
 lang: de
 title: "Ich werde mich erbarmen, wessen ich mich erbarme: Erwählung"
-ref: "Rom 9:6-9:18"
+ref: "Rom 9:6-9:18; Acts 13:48-13:48"
 ---
 
 ## Tiefer graben: Zusammenhang und Bedeutung

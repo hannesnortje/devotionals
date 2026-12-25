@@ -2,7 +2,7 @@
 day: 29
 lang: af
 title: "Ek Sal Dit op hulle Hart Skryf: Die Nuwe Verbond"
-ref: "Jer 31:31-31:34"
+ref: "Jer 31:31-31:34; Heb 7:25-7:25"
 ---
 
 ## Dieper Delf: Konteks en Betekenis

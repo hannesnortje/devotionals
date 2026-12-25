@@ -2,7 +2,7 @@
 day: 21
 lang: af
 title: "Julle het Kwaad Bedink: Een Daad, Twee Bedoelings"
-ref: "Gen 50:15-50:21"
+ref: "Gen 50:15-50:21; Acts 2:23-2:23"
 ---
 
 ## Dieper Delf: Konteks en Betekenis

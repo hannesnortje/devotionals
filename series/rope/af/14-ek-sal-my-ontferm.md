@@ -2,7 +2,7 @@
 day: 14
 lang: af
 title: "Ek Sal My Ontferm oor wie Ek My Ontferm: Uitverkiesing"
-ref: "Rom 9:6-9:18"
+ref: "Rom 9:6-9:18; Acts 13:48-13:48"
 ---
 
 ## Dieper Delf: Konteks en Betekenis

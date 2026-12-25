@@ -35,22 +35,22 @@ Every ref names its book: `Ezek 36:25-36:27`; several passages with `;`. OT vers
 | 11 | Acts 7:51-7:60; Matt 23:37-23:39 | 3 The one question: grace resisted |
 | 12 | Acts 16:13-16:15 | 3 The Lord opened her heart |
 | 13 | Rom 1:18-1:25 | 4 Depravity – both readings |
-| 14 | Rom 9:6-9:18 | 4 Election – both readings; Acts 13:48 tetagmenoi |
+| 14 | Rom 9:6-9:18; Acts 13:48-13:48 | 4 Election – both readings; Acts 13:48 tetagmenoi |
 | 15 | 1Sam 15:10-15:23 | 4 Chosen for an office: Saul and Judas (1 Sam 10:24; John 6:70; Acts 1:25) |
 | 16 | John 10:11-10:18 | 4 Atonement: for the sheep |
 | 17 | 1John 2:1-2:2; 2Pet 2:1-2:1 | 4 Atonement: for the whole world |
 | 18 | John 6:60-6:71 | 4 Grace: many turned back |
 | 19 | Phil 1:3-1:11 | 4 Perseverance: he who began |
 | 20 | Rom 6:1-6:14 | 4 Grace and law (Rom 3:31) |
-| 21 | Gen 50:15-50:21 | 5 You meant evil, God meant good (Acts 2:23) |
+| 21 | Gen 50:15-50:21; Acts 2:23-2:23 | 5 You meant evil, God meant good (Acts 2:23) |
 | 22 | Acts 4:23-4:31 | 5 What your hand and counsel determined – and they prayed |
 | 23 | Exod 32:7-32:14 | 5 The LORD relented (1 Sam 15:11, 29) |
 | 24 | Phil 2:12-2:13 | 5 Work out – for God works (Col 3:1–5; Trinity, Chalcedon, marriage) |
-| 25 | Rom 11:33-11:36 | 5 O the depth! (Deut 29:28) |
+| 25 | Rom 11:33-11:36; Deut 29:28-29:28 | 5 O the depth! (Deut 29:28) |
 | 26 | Heb 6:4-6:20 | 6 The warnings are real – and the anchor |
 | 27 | John 10:22-10:30 | 6 No one will snatch them |
 | 28 | 1John 3:1-3:3; Luke 15:20-15:32 | 6 Children, not employees |
-| 29 | Jer 31:31-31:34 | 6 The new covenant – he always intercedes (Heb 7:25) |
+| 29 | Jer 31:31-31:34; Heb 7:25-7:25 | 6 The new covenant – he always intercedes (Heb 7:25) |
 | 30 | Mark 9:14-9:29 | 6 "I believe; help my unbelief" |
 
 Kit: six sessions, one per part (1–4, 5–10, 11–12, 13–20, 21–25, 26–30), built on the discussion guide in

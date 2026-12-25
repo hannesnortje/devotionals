@@ -2,7 +2,7 @@
 day: 25
 lang: de
 title: "O Tiefe des Reichtums: Wo der Verstand aufhört, beginnt die Anbetung"
-ref: "Rom 11:33-11:36"
+ref: "Rom 11:33-11:36; Deut 29:28-29:28"
 ---
 
 ## Tiefer graben: Zusammenhang und Bedeutung

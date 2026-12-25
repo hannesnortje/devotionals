@@ -2,7 +2,7 @@
 day: 29
 lang: de
 title: "Ich schreibe es auf ihr Herz: Der neue Bund"
-ref: "Jer 31:31-31:34"
+ref: "Jer 31:31-31:34; Heb 7:25-7:25"
 ---
 
 ## Tiefer graben: Zusammenhang und Bedeutung

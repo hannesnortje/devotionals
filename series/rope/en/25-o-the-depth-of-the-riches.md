@@ -2,7 +2,7 @@
 day: 25
 lang: en
 title: "O the Depth of the Riches: Where Reason Ends, Worship Begins"
-ref: "Rom 11:33-11:36"
+ref: "Rom 11:33-11:36; Deut 29:28-29:28"
 ---
 
 ## Digging Deeper: Context and Meaning

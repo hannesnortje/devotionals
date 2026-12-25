@@ -2,7 +2,7 @@
 day: 14
 lang: en
 title: "I Will Have Mercy on Whom I Have Mercy: Election"
-ref: "Rom 9:6-9:18"
+ref: "Rom 9:6-9:18; Acts 13:48-13:48"
 ---
 
 ## Digging Deeper: Context and Meaning
