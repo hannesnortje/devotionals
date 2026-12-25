@@ -2,7 +2,7 @@
 day: 10
 lang: de
 title: "Erwählt in ihm: Ein Trost, kein Zahlungsmittel"
-ref: "Eph 1:3-1:14"
+ref: "Eph 1:3-1:14; Rev 13:8-13:8"
 ---
 
 ## Tiefer graben: Zusammenhang und Bedeutung

@@ -2,7 +2,7 @@
 day: 10
 lang: en
 title: "Chosen in Him: A Comfort, Not a Currency"
-ref: "Eph 1:3-1:14"
+ref: "Eph 1:3-1:14; Rev 13:8-13:8"
 ---
 
 ## Digging Deeper: Context and Meaning

@@ -2,7 +2,7 @@
 day: 10
 lang: af
 title: "Uitverkies in Hom: 'n Troos, nie 'n Betaalmiddel nie"
-ref: "Eph 1:3-1:14"
+ref: "Eph 1:3-1:14; Rev 13:8-13:8"
 ---
 
 ## Dieper Delf: Konteks en Betekenis

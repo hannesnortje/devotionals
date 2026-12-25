@@ -31,7 +31,7 @@ Every ref names its book: `Ezek 36:25-36:27`; several passages with `;`. OT vers
 | 07 | Titus 3:3-3:7 | 2 The Spirit regenerates |
 | 08 | Rom 8:28-8:30 | 2 Both confess predestination |
 | 09 | 1Tim 2:1-2:6 | 2 God wants all people to be saved |
-| 10 | Eph 1:3-1:14 | 2 Chosen in him – election as comfort; Rev 13:8 |
+| 10 | Eph 1:3-1:14; Rev 13:8-13:8 | 2 Chosen in him – election as comfort; Rev 13:8 |
 | 11 | Acts 7:51-7:60; Matt 23:37-23:39 | 3 The one question: grace resisted |
 | 12 | Acts 16:13-16:15 | 3 The Lord opened her heart |
 | 13 | Rom 1:18-1:25 | 4 Depravity – both readings |
