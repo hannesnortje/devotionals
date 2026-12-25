@@ -2,7 +2,7 @@
 day: 15
 lang: en
 title: "To Obey Is Better than Sacrifice: Chosen for an Office"
-ref: "1Sam 15:10-15:23"
+ref: "1Sam 15:10-15:23; 1Sam 10:24-10:24"
 ---
 
 ## Digging Deeper: Context and Meaning

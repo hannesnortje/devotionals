@@ -36,7 +36,7 @@ Every ref names its book: `Ezek 36:25-36:27`; several passages with `;`. OT vers
 | 12 | Acts 16:13-16:15 | 3 The Lord opened her heart |
 | 13 | Rom 1:18-1:25 | 4 Depravity – both readings |
 | 14 | Rom 9:6-9:18; Acts 13:48-13:48 | 4 Election – both readings; Acts 13:48 tetagmenoi |
-| 15 | 1Sam 15:10-15:23 | 4 Chosen for an office: Saul and Judas (1 Sam 10:24; John 6:70; Acts 1:25) |
+| 15 | 1Sam 15:10-15:23; 1Sam 10:24-10:24 | 4 Chosen for an office: Saul and Judas (1 Sam 10:24; John 6:70; Acts 1:25) |
 | 16 | John 10:11-10:18 | 4 Atonement: for the sheep |
 | 17 | 1John 2:1-2:2; 2Pet 2:1-2:1 | 4 Atonement: for the whole world |
 | 18 | John 6:60-6:71 | 4 Grace: many turned back |

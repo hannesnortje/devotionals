@@ -2,7 +2,7 @@
 day: 15
 lang: de
 title: "Gehorchen ist besser als Opfer: Erwählt für ein Amt"
-ref: "1Sam 15:10-15:23"
+ref: "1Sam 15:10-15:23; 1Sam 10:24-10:24"
 ---
 
 ## Tiefer graben: Zusammenhang und Bedeutung

@@ -2,7 +2,7 @@
 day: 15
 lang: af
 title: "Om te Gehoorsaam is Beter as Offers: Uitverkies vir 'n Amp"
-ref: "1Sam 15:10-15:23"
+ref: "1Sam 15:10-15:23; 1Sam 10:24-10:24"
 ---
 
 ## Dieper Delf: Konteks en Betekenis
