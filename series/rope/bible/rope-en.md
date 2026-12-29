@@ -342,6 +342,9 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 
 ## Chapter 11
 
+**13** Now I am speaking to you who are from the nations. Inasmuch as I am the apostle of the nations, I magnify my ministry,
+**14** in the hope that I may make my own flesh and blood jealous and save some of them.
+
 **33** O the depth of the riches and wisdom and knowledge of God! How unsearchable are his judgements and how inscrutable his ways!
 
 > **34** For who has known the mind of the Lord?

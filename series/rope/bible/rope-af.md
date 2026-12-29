@@ -342,6 +342,9 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 
 ## Hoofstuk 11
 
+**13** Aan julle wat uit die nasies kom, sê ek: Vir sover ek die apostel van die nasies is, maak ek my bediening groot,
+**14** of ek miskien my eie vlees en bloed jaloers kan maak en sommige van hulle kan red.
+
 **33** O diepte van die rykdom en die wysheid en die kennis van God! Hoe ondeurgrondelik is sy oordele en onnaspeurlik sy weë!
 
 > **34** Want wie het die gedagtes van die Here geken?

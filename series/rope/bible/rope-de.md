@@ -342,6 +342,9 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 
 ## Kapitel 11
 
+**13** Euch aber, die ihr aus den Nationen seid, sage ich: Sofern ich Apostel der Nationen bin, mache ich meinen Dienst groß,
+**14** ob ich vielleicht mein eigenes Fleisch und Blut eifersüchtig machen und einige von ihnen retten kann.
+
 **33** O Tiefe des Reichtums und der Weisheit und der Erkenntnis Gottes! Wie unergründlich sind seine Gerichte und unerforschlich seine Wege!
 
 > **34** Denn wer hat die Gedanken des Herrn erkannt?
