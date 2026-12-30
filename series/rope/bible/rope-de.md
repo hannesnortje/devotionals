@@ -198,6 +198,7 @@ divine_name: "HERR (Kapitälchen) = JHWH; Gott = Elohim; Herr = Kyrios; Gott = T
 
 ## Kapitel 1
 
+**24** Und sie beteten und sagten: Du, Herr, der du die Herzen aller kennst, zeige an, welchen von diesen beiden du erwählt hast,
 **25** den Platz dieses Dienstes und Apostelamtes einzunehmen, von dem Judas abgewichen ist, um an seinen eigenen Ort zu gehen.
 
 ## Kapitel 2

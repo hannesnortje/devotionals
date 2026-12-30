@@ -198,6 +198,7 @@ divine_name: "HERE (klein hoofletters) = JHWH; God = Elohim; Here = Kurios; God 
 
 ## Hoofstuk 1
 
+**24** En hulle het gebid en gesê: U, Here, wat almal se harte ken, wys aan watter een van hierdie twee U uitverkies het
 **25** om die plek in te neem van hierdie diens en apostelamp, waarvan Judas afgewyk het om na sy eie plek te gaan.
 
 ## Hoofstuk 2

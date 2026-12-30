@@ -198,6 +198,7 @@ divine_name: "LORD (small capitals) = YHWH; God = Elohim; Lord = Kyrios; God = T
 
 ## Chapter 1
 
+**24** And they prayed and said: You, Lord, who know the hearts of all, show which one of these two you have chosen
 **25** to take the place in this ministry and apostleship from which Judas turned aside to go to his own place.
 
 ## Chapter 2
