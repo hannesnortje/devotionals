@@ -23,7 +23,7 @@ Judas was chosen by Jesus himself: *"Did I not choose you, the twelve? And one o
 
 ### Core Theological Truths
 
-1. **Election to an office is not the same as election to salvation.** Saul and Judas were truly chosen – for a task. This should make us careful before reading every election text as a decision about a person's eternal destiny.
+1. **Election to an office is not the same as election to salvation.** An office is about what God does *through* you; salvation is about what God does *for* you and *in* you. Saul and Judas had an office, and it did not keep them. The criminal on the cross had no office, and Jesus said to him: 'Today you will be with me in paradise' (Luke 23:43). That is why we should be careful before reading every election text as a decision about a person's eternal destiny.
 2. **The Calvinist reads them like this:** Saul and Judas were chosen for an office, not for eternal life. Their fall therefore does not prove that the truly elect can be lost. Jesus knew of Judas' betrayal beforehand (John 6:64, 70), and God even took that betrayal up into his plan.
 3. **The Arminian reads them like this:** God's choice does not switch off the human response, and a person can truly forfeit what God has given him. God chose Saul and called Judas, but both turned aside by their own choice and lost what had been entrusted to them.
 4. **Both say:** to be chosen and used by God is no guarantee that your heart is right. God does not seek sacrifices, but a listening heart.
@@ -38,6 +38,8 @@ Notice Saul's pattern. He does only half of what God says, builds himself a monu
 Saul's story can be misused in two ways. One says: 'God has called and used me; so I am safe, whatever I do.' But Saul and Judas too were called and used. The other says: 'I have failed like Saul; perhaps God has rejected me too.' But Saul was not rejected over a stumble, but because he rejected the word of the LORD and shifted the blame onto others. David later sinned gravely, but he did not look for excuses; he said, 'I have sinned against the LORD' (2 Samuel 12:13). The difference between the two kings is not the size of their sin, but whether they listen when God speaks.
 
 Judas' story goes deeper still. For three years he was close to Jesus, and no one noticed anything. Close to Jesus' work is not yet close to Jesus. And when Judas realised what he had done, he too felt remorse, but he took it to the priests and not to Jesus (Matthew 27:3–4). On the night of the betrayal Peter denied Jesus three times and wept bitterly (Luke 22:61–62), but he let Jesus restore him (John 21:15–17). Do not stay alone with your guilt. Bring it to the one who already knows your heart.
+
+When the disciples he had sent out rejoiced over what they could do in Jesus' name, he told them to rejoice rather that their names are written in heaven (Luke 10:20). Our assurance does not lie in what we do for him, but in the fact that he knows us.
 
 A step for today: Think of the role you have in God's work, large or small. Ask the LORD: 'Is there a place where I am bringing sacrifices instead of listening?'
 

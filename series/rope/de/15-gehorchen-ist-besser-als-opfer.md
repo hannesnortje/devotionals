@@ -23,7 +23,7 @@ Judas wurde von Jesus selbst gewählt: *„Habe ich nicht euch, die Zwölf, erw�
 
 ### Zentrale theologische Wahrheiten
 
-1. **Erwählung für ein Amt ist nicht dasselbe wie Erwählung zur Rettung.** Saul und Judas waren wirklich erwählt – für eine Aufgabe. Das sollte uns vorsichtig machen, bevor wir jeden Text über Erwählung als Beschluss über die ewige Bestimmung eines Menschen lesen.
+1. **Erwählung für ein Amt ist nicht dasselbe wie Erwählung zur Rettung.** Bei einem Amt geht es darum, was Gott *durch* dich tut; bei der Rettung geht es darum, was Gott *für* dich und *in* dir tut. Saul und Judas hatten ein Amt, und es hat sie nicht bewahrt. Der Verbrecher am Kreuz hatte kein Amt, und Jesus sagte zu ihm: ‚Heute wirst du mit mir im Paradies sein‘ (Lukas 23,43). Darum sollten wir vorsichtig sein, bevor wir jeden Text über Erwählung als Beschluss über die ewige Bestimmung eines Menschen lesen.
 2. **Der Calvinist liest sie so:** Saul und Judas waren für ein Amt erwählt, nicht zum ewigen Leben. Ihr Fall beweist also nicht, dass wahrhaft Erwählte verloren gehen können. Jesus wusste im Voraus von Judas’ Verrat (Johannes 6,64.70), und Gott hat sogar diesen Verrat in seinen Plan aufgenommen.
 3. **Der Arminianer liest sie so:** Gottes Wahl schaltet die Antwort des Menschen nicht aus, und ein Mensch kann wirklich verspielen, was Gott ihm gegeben hat. Gott hat Saul gewählt und Judas berufen, aber beide sind durch ihre eigene Entscheidung abgewichen und haben verloren, was ihnen anvertraut war.
 4. **Beide sagen:** Von Gott gewählt und gebraucht zu werden ist keine Garantie dafür, dass dein Herz recht ist. Gott sucht nicht Opfer, sondern ein hörendes Herz.
@@ -38,6 +38,8 @@ Achte auf Sauls Muster. Er tut nur halb, was Gott sagt, baut sich selbst ein Den
 Sauls Geschichte kann auf zwei Arten falsch gebraucht werden. Die eine sagt: ‚Gott hat mich berufen und gebraucht; also bin ich sicher, was ich auch tue.‘ Aber auch Saul und Judas wurden berufen und gebraucht. Die andere sagt: ‚Ich habe versagt wie Saul; vielleicht hat Gott mich auch verworfen.‘ Aber Saul wurde nicht wegen eines Strauchelns verworfen, sondern weil er das Wort des HERRN verworfen und die Schuld auf andere geschoben hat. David hat später schwer gesündigt, aber er hat keine Ausreden gesucht; er sagte: ‚Ich habe gegen den HERRN gesündigt‘ (2. Samuel 12,13). Der Unterschied zwischen den beiden Königen ist nicht die Größe ihrer Sünde, sondern ob sie hören, wenn Gott redet.
 
 Judas’ Geschichte geht noch tiefer. Drei Jahre lang war er in der Nähe von Jesus, und niemand hat etwas gemerkt. Nahe bei Jesu Werk ist noch nicht nahe bei Jesus. Und als Judas erkannte, was er getan hatte, reute es auch ihn, aber er ging damit zu den Priestern und nicht zu Jesus (Matthäus 27,3–4). Petrus hat Jesus in der Nacht des Verrats dreimal verleugnet und bitterlich geweint (Lukas 22,61–62), aber er ließ sich von Jesus wieder aufrichten (Johannes 21,15–17). Bleib mit deiner Schuld nicht allein. Bring sie zu dem, der dein Herz schon kennt.
+
+Als die ausgesandten Jünger sich über das freuten, was sie im Namen Jesu tun konnten, sagte er, sie sollten sich lieber darüber freuen, dass ihre Namen im Himmel aufgeschrieben sind (Lukas 10,20). Unsere Gewissheit liegt nicht in dem, was wir für ihn tun, sondern darin, dass er uns kennt.
 
 Ein Schritt für heute: Denk an die Aufgabe, die du in Gottes Werk hast, ob groß oder klein. Frag den HERRN: ‚Gibt es eine Stelle, an der ich Opfer bringe, statt zu hören?‘
 

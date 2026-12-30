@@ -23,7 +23,7 @@ Judas is deur Jesus self gekies: *"Het Ek nie julle, die twaalf, uitverkies nie?
 
 ### Teologiese Kernwaarhede
 
-1. **Uitverkiesing vir 'n amp is nie dieselfde as uitverkiesing tot redding nie.** Saul en Judas was werklik uitverkies – vir 'n taak. Dit moet ons versigtig maak voordat ons elke teks oor uitverkiesing as 'n besluit oor iemand se ewige bestemming lees.
+1. **Uitverkiesing vir 'n amp is nie dieselfde as uitverkiesing tot redding nie.** 'n Amp gaan oor wat God *deur* jou doen; redding gaan oor wat God *vir* jou en *in* jou doen. Saul en Judas het 'n amp gehad, en dit het hulle nie bewaar nie. Die misdadiger aan die kruis het geen amp gehad nie, en Jesus het vir hom gesê: 'Vandag sal jy saam met My in die paradys wees' (Lukas 23:43). Daarom moet ons versigtig wees voordat ons elke teks oor uitverkiesing as 'n besluit oor iemand se ewige bestemming lees.
 2. **Die Calvinis lees hulle so:** Saul en Judas was uitverkies vir 'n amp, nie tot die ewige lewe nie. Hulle val bewys dus nie dat ware uitverkorenes verlore kan gaan nie. Jesus het vooraf van Judas se verraad geweet (Johannes 6:64, 70), en God het selfs daardie verraad in sy plan opgeneem.
 3. **Die Arminiaan lees hulle so:** God se keuse skakel die mens se antwoord nie uit nie, en 'n mens kan werklik verbeur wat God hom gegee het. God het Saul gekies en Judas geroep, maar albei het deur hulle eie keuse afgewyk en verloor wat aan hulle toevertrou is.
 4. **Albei sê:** Om deur God gekies en gebruik te word, is geen waarborg dat jou hart reg is nie. God soek nie offers nie, maar 'n luisterende hart.
@@ -38,6 +38,8 @@ Let op Saul se patroon. Hy doen net half wat God sê, bou vir homself 'n gedenkt
 Saul se verhaal kan op twee maniere verkeerd gebruik word. Die een sê: 'God het my geroep en gebruik; ek is dus veilig, wat ek ook al doen.' Maar Saul en Judas is ook geroep en gebruik. Die ander sê: 'Ek het misluk soos Saul; dalk het God my ook verwerp.' Maar Saul is nie oor 'n struikeling verwerp nie, maar omdat hy die woord van die HERE verwerp en die skuld op ander geskuif het. Dawid het later swaar gesondig, maar hy het nie verskonings gesoek nie; hy het gesê: 'Ek het teen die HERE gesondig' (2 Samuel 12:13). Die verskil tussen die twee konings is nie die grootte van hulle sonde nie, maar of hulle luister wanneer God praat.
 
 Judas se verhaal gaan nog dieper. Hy was drie jaar lank naby Jesus, en niemand het iets agtergekom nie. Naby Jesus se werk is nog nie naby Jesus nie. En toe Judas besef wat hy gedoen het, het hy ook berou gehad, maar hy het daarmee na die priesters gegaan en nie na Jesus nie (Matteus 27:3–4). Petrus het Jesus in die nag van die verraad drie keer verloën en bitterlik gehuil (Lukas 22:61–62), maar hy het hom deur Jesus laat herstel (Johannes 21:15–17). Moenie met jou skuld alleen bly nie. Bring dit na Hom toe wat jou hart reeds ken.
+
+Toe die uitgestuurde dissipels bly was oor wat hulle in Jesus se Naam kon doen, het Hy gesê dat hulle eerder bly moet wees omdat hulle name in die hemel opgeskryf is (Lukas 10:20). Ons sekerheid lê nie in wat ons vir Hom doen nie, maar in die feit dat Hy ons ken.
 
 'n Stap vir vandag: Dink aan die rol wat jy in God se werk het, groot of klein. Vra die HERE: 'Is daar 'n plek waar ek offers bring in plaas daarvan om te luister?'
 
