@@ -39,8 +39,6 @@ Saul's story can be misused in two ways. One says: 'God has called and used me; 
 
 Judas' story goes deeper still. For three years he was close to Jesus, and no one noticed anything. Close to Jesus' work is not yet close to Jesus. And when Judas realised what he had done, he too felt remorse, but he took it to the priests and not to Jesus (Matthew 27:3–4). On the night of the betrayal Peter denied Jesus three times and wept bitterly (Luke 22:61–62), but he let Jesus restore him (John 21:15–17). Do not stay alone with your guilt. Bring it to the one who already knows your heart.
 
-Judas' story goes deeper still. For three years he was close to Jesus, and no one noticed anything. Close to Jesus' work is not yet close to Jesus. And when Judas realised what he had done, he too felt remorse, but he took it to the priests and not to Jesus (Matthew 27:3–4). On the night of the betrayal Peter denied Jesus three times and wept bitterly (Luke 22:61–62), but he let himself be restored by Jesus (John 21:15–17). Do not stay alone with your guilt. Bring it to the one who already knows your heart.
-
 A step for today: Think of the role you have in God's work, large or small. Ask the LORD: 'Is there a place where I am bringing sacrifices instead of listening?'
 
 ### Questions for Personal Reflection
@@ -51,8 +49,6 @@ A step for today: Think of the role you have in God's work, large or small. Ask 
 - **Monuments:** What "monument" am I building for myself instead of for God (verse 12)?
 - **Close to Jesus:** Am I only close to Jesus' work, or close to Jesus himself? Where do I go with my guilt?
 - **Listening:** What does it mean for me to listen to God's voice instead of just bringing sacrifices (verse 22)?
-- **Listening:** What does it mean for me to listen to God's voice instead of just bringing sacrifices (verse 22)?
-- **Close to Jesus:** Am I only close to Jesus' work, or close to Jesus himself? Where do I go with my guilt?
 
 ## Prayer
 

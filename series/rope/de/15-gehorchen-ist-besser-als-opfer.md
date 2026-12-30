@@ -39,8 +39,6 @@ Sauls Geschichte kann auf zwei Arten falsch gebraucht werden. Die eine sagt: ‚
 
 Judas’ Geschichte geht noch tiefer. Drei Jahre lang war er in der Nähe von Jesus, und niemand hat etwas gemerkt. Nahe bei Jesu Werk ist noch nicht nahe bei Jesus. Und als Judas erkannte, was er getan hatte, reute es auch ihn, aber er ging damit zu den Priestern und nicht zu Jesus (Matthäus 27,3–4). Petrus hat Jesus in der Nacht des Verrats dreimal verleugnet und bitterlich geweint (Lukas 22,61–62), aber er ließ sich von Jesus wieder aufrichten (Johannes 21,15–17). Bleib mit deiner Schuld nicht allein. Bring sie zu dem, der dein Herz schon kennt.
 
-Die Geschichte von Judas geht noch tiefer. Drei Jahre lang war er in Jesu Nähe, und niemand hat etwas gemerkt. Nahe bei Jesu Werk ist noch nicht nahe bei Jesus. Und als Judas erkannte, was er getan hatte, reute es auch ihn, aber er ging damit zu den Priestern und nicht zu Jesus (Matthäus 27,3–4). Petrus hat Jesus in der Nacht des Verrats dreimal verleugnet und bitterlich geweint (Lukas 22,61–62), aber er hat sich von Jesus wiederherstellen lassen (Johannes 21,15–17). Bleib mit deiner Schuld nicht allein. Bring sie zu dem, der dein Herz schon kennt.
-
 Ein Schritt für heute: Denk an die Aufgabe, die du in Gottes Werk hast, ob groß oder klein. Frag den HERRN: ‚Gibt es eine Stelle, an der ich Opfer bringe, statt zu hören?‘
 
 ### Fragen zur persönlichen Besinnung
@@ -51,8 +49,6 @@ Ein Schritt für heute: Denk an die Aufgabe, die du in Gottes Werk hast, ob gro�
 - **Denkmäler:** Welches „Denkmal“ baue ich mir selbst statt Gott (Vers 12)?
 - **Nahe bei Jesus:** Bin ich nur nahe bei Jesu Werk oder nahe bei Jesus selbst? Wohin gehe ich mit meiner Schuld?
 - **Hören:** Was bedeutet es für mich, auf Gottes Stimme zu hören, statt nur Opfer zu bringen (Vers 22)?
-- **Hören:** Was bedeutet es für mich, auf Gottes Stimme zu hören, statt nur Opfer zu bringen (Vers 22)?
-- **Nahe bei Jesus:** Bin ich nur nahe bei Jesu Werk oder nahe bei Jesus selbst? Wohin gehe ich mit meiner Schuld?
 
 ## Gebet
 
