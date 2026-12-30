@@ -37,6 +37,10 @@ Let op Saul se patroon. Hy doen net half wat God sê, bou vir homself 'n gedenkt
 
 Saul se verhaal kan op twee maniere verkeerd gebruik word. Die een sê: 'God het my geroep en gebruik; ek is dus veilig, wat ek ook al doen.' Maar Saul en Judas is ook geroep en gebruik. Die ander sê: 'Ek het misluk soos Saul; dalk het God my ook verwerp.' Maar Saul is nie oor 'n struikeling verwerp nie, maar omdat hy die woord van die HERE verwerp en die skuld op ander geskuif het. Dawid het later swaar gesondig, maar hy het nie verskonings gesoek nie; hy het gesê: 'Ek het teen die HERE gesondig' (2 Samuel 12:13). Die verskil tussen die twee konings is nie die grootte van hulle sonde nie, maar of hulle luister wanneer God praat.
 
+Judas se verhaal gaan nog dieper. Hy was drie jaar lank naby Jesus, en niemand het iets agtergekom nie. Naby Jesus se werk is nog nie naby Jesus nie. En toe Judas besef wat hy gedoen het, het hy ook berou gehad, maar hy het daarmee na die priesters gegaan en nie na Jesus nie (Matteus 27:3–4). Petrus het Jesus in die nag van die verraad drie keer verloën en bitterlik gehuil (Lukas 22:61–62), maar hy het hom deur Jesus laat herstel (Johannes 21:15–17). Moenie met jou skuld alleen bly nie. Bring dit na Hom toe wat jou hart reeds ken.
+
+Judas se verhaal gaan nog dieper. Hy was drie jaar lank naby Jesus, en niemand het iets agtergekom nie. Naby Jesus se werk is nog nie naby Jesus nie. En toe Judas besef wat hy gedoen het, het hy ook berou gehad, maar hy het daarmee na die priesters gegaan en nie na Jesus nie (Matteus 27:3–4). Petrus het Jesus in die nag van die verraad drie keer verloën en bitterlik gehuil (Lukas 22:61–62), maar hy het hom deur Jesus laat herstel (Johannes 21:15–17). Moenie met jou skuld alleen bly nie. Bring dit na Hom toe wat jou hart reeds ken.
+
 'n Stap vir vandag: Dink aan die rol wat jy in God se werk het, groot of klein. Vra die HERE: 'Is daar 'n plek waar ek offers bring in plaas daarvan om te luister?'
 
 ### Vrae vir Selfondersoek
@@ -45,6 +49,10 @@ Saul se verhaal kan op twee maniere verkeerd gebruik word. Die een sê: 'God het
 - **Halwe gehoorsaamheid:** Is daar 'n opdrag van God wat ek net half uitgevoer het, en wat ek met goeie redes regverdig (verse 20–21)?
 - **Saul of Dawid?** Wanneer God my met 'n sonde konfronteer – deur sy woord, deur 'n vriend, deur my gewete – skuif ek die skuld af soos Saul (verse 20–21), of erken ek dit soos Dawid? En as ek gestruikel het: glo ek dat die deur vir my nog oop is (2 Samuel 12:13)?
 - **Gedenktekens:** Watter "gedenkteken" bou ek vir myself in plaas van vir God (vers 12)?
+- **Naby Jesus:** Is ek net naby Jesus se werk, of naby Jesus self? Waarheen gaan ek met my skuld?
+- **Luister:** Wat beteken dit vir my om na die stem van God te luister in plaas daarvan om net offers te bring (vers 22)?
+- **Luister:** Wat beteken dit vir my om na die stem van God te luister in plaas daarvan om net offers te bring (vers 22)?
+- **Naby Jesus:** Is ek net naby Jesus se werk, of naby Jesus self? Waarheen gaan ek met my skuld?
 
 ## Gebed
 

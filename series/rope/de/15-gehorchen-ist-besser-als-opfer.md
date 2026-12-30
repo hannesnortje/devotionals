@@ -37,6 +37,10 @@ Achte auf Sauls Muster. Er tut nur halb, was Gott sagt, baut sich selbst ein Den
 
 Sauls Geschichte kann auf zwei Arten falsch gebraucht werden. Die eine sagt: ‚Gott hat mich berufen und gebraucht; also bin ich sicher, was ich auch tue.‘ Aber auch Saul und Judas wurden berufen und gebraucht. Die andere sagt: ‚Ich habe versagt wie Saul; vielleicht hat Gott mich auch verworfen.‘ Aber Saul wurde nicht wegen eines Strauchelns verworfen, sondern weil er das Wort des HERRN verworfen und die Schuld auf andere geschoben hat. David hat später schwer gesündigt, aber er hat keine Ausreden gesucht; er sagte: ‚Ich habe gegen den HERRN gesündigt‘ (2. Samuel 12,13). Der Unterschied zwischen den beiden Königen ist nicht die Größe ihrer Sünde, sondern ob sie hören, wenn Gott redet.
 
+Judas’ Geschichte geht noch tiefer. Drei Jahre lang war er in der Nähe von Jesus, und niemand hat etwas gemerkt. Nahe bei Jesu Werk ist noch nicht nahe bei Jesus. Und als Judas erkannte, was er getan hatte, reute es auch ihn, aber er ging damit zu den Priestern und nicht zu Jesus (Matthäus 27,3–4). Petrus hat Jesus in der Nacht des Verrats dreimal verleugnet und bitterlich geweint (Lukas 22,61–62), aber er ließ sich von Jesus wieder aufrichten (Johannes 21,15–17). Bleib mit deiner Schuld nicht allein. Bring sie zu dem, der dein Herz schon kennt.
+
+Die Geschichte von Judas geht noch tiefer. Drei Jahre lang war er in Jesu Nähe, und niemand hat etwas gemerkt. Nahe bei Jesu Werk ist noch nicht nahe bei Jesus. Und als Judas erkannte, was er getan hatte, reute es auch ihn, aber er ging damit zu den Priestern und nicht zu Jesus (Matthäus 27,3–4). Petrus hat Jesus in der Nacht des Verrats dreimal verleugnet und bitterlich geweint (Lukas 22,61–62), aber er hat sich von Jesus wiederherstellen lassen (Johannes 21,15–17). Bleib mit deiner Schuld nicht allein. Bring sie zu dem, der dein Herz schon kennt.
+
 Ein Schritt für heute: Denk an die Aufgabe, die du in Gottes Werk hast, ob groß oder klein. Frag den HERRN: ‚Gibt es eine Stelle, an der ich Opfer bringe, statt zu hören?‘
 
 ### Fragen zur persönlichen Besinnung
@@ -45,6 +49,10 @@ Ein Schritt für heute: Denk an die Aufgabe, die du in Gottes Werk hast, ob gro�
 - **Halber Gehorsam:** Gibt es einen Auftrag Gottes, den ich nur halb ausgeführt habe und den ich mit guten Gründen rechtfertige (Verse 20–21)?
 - **Saul oder David?** Wenn Gott mich mit einer Sünde konfrontiert – durch sein Wort, durch einen Freund, durch mein Gewissen –, schiebe ich die Schuld ab wie Saul (Verse 20–21), oder bekenne ich sie wie David? Und wenn ich gestrauchelt bin: Glaube ich, dass die Tür für mich noch offen ist (2. Samuel 12,13)?
 - **Denkmäler:** Welches „Denkmal“ baue ich mir selbst statt Gott (Vers 12)?
+- **Nahe bei Jesus:** Bin ich nur nahe bei Jesu Werk oder nahe bei Jesus selbst? Wohin gehe ich mit meiner Schuld?
+- **Hören:** Was bedeutet es für mich, auf Gottes Stimme zu hören, statt nur Opfer zu bringen (Vers 22)?
+- **Hören:** Was bedeutet es für mich, auf Gottes Stimme zu hören, statt nur Opfer zu bringen (Vers 22)?
+- **Nahe bei Jesus:** Bin ich nur nahe bei Jesu Werk oder nahe bei Jesus selbst? Wohin gehe ich mit meiner Schuld?
 
 ## Gebet
 
